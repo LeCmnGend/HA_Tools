@@ -1,0 +1,84 @@
+{
+  "SoftwareVersion": 0,
+  "TinhId": 1,
+  "HuyenId": 17,
+  "KhuVuc": "",
+  "IdHSTamQTDongDat": 1,
+  "IsTinhHSTamQTDongDatTheoTang": false,
+  "IdSoTang": 2,
+  "IsKhongTinhDongDat": false,
+  "IdLoaiDat": 3,
+  "ListSlab": [
+    {
+      "Name": "Hệ mái Hexagon",
+      "ListVatLieuCauTao": [
+        {
+          "VatLieu": {
+            "Name": "Tôn múi",
+            "TrongLuong": 0.03,
+            "DonVi": "kN/m²",
+            "HSDoTinCay": 1.3
+          },
+          "ChieuDay": "",
+          "TaiTieuChuan": 0.03,
+          "TaiTinhToan": 0.039
+        },
+        {
+          "VatLieu": {
+            "Name": "Lớp xà gồ đỡ mái tôn",
+            "TrongLuong": 0.15,
+            "DonVi": "kN/m²",
+            "HSDoTinCay": 1.3
+          },
+          "ChieuDay": "",
+          "TaiTieuChuan": 0.15,
+          "TaiTinhToan": 0.195
+        },
+        {
+          "VatLieu": {
+            "Name": "Lớp vì kèo đỡ xà gồ",
+            "TrongLuong": 0.15,
+            "DonVi": "kN/m²",
+            "HSDoTinCay": 1.3
+          },
+          "ChieuDay": "",
+          "TaiTieuChuan": 0.15,
+          "TaiTinhToan": 0.195
+        },
+        {
+          "VatLieu": {
+            "Name": "Trần thạch cao",
+            "TrongLuong": 0.3,
+            "DonVi": "kN/m²",
+            "HSDoTinCay": 1.1
+          },
+          "ChieuDay": "",
+          "TaiTieuChuan": 0.3,
+          "TaiTinhToan": 0.33
+        }
+      ]
+    }
+  ],
+  "ListWall": [],
+  "ListStory": [],
+  "ListLiveLoad": [
+    {
+      "ID": 7,
+      "KyHieuKhuVuc": "H",
+      "TenKhuVuc": "H1: Mái không sử dụng, chỉ có người đi lại sửa chữa",
+      "PhanLoai": "H1.1. Mái ngói, mái fibrô xi măng, mái tôn và các mái tương tự",
+      "TaiPhanBoTieuChuan": 0.3,
+      "HSDoTinCay": 1.3,
+      "PhanDaiHan": 0.35,
+      "TaiPhanBoTinhToan": 0.39
+    }
+  ],
+  "ListTaiQuyDoi": null,
+  "Is4Den8Tang": false,
+  "Is9Den24": true,
+  "IsTren24": false,
+  "IsLoaiA": false,
+  "IsLoaiB": false,
+  "IsLoaiC": false,
+  "IsLoaiD": true
+}

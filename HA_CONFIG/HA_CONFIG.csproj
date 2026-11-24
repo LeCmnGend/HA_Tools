@@ -31,11 +31,13 @@
     <HaConfigAssetSeed Include="Assets\HA_CONFIG\**\*.txt" />
     <HaConfigAssetOverwrite Include="@(HaConfigAssetAll)" Exclude="@(HaConfigAssetSeed)" />
     <HaConfigImage Include="Assets\Images\**\*" />
+    <HaConfigSharedImage Include="..\Resources\Images\**\*" />
     <HaConfigLogo Include="..\Resources\HA icon.png" />
   </ItemGroup>
   <Target Name="DeployHaConfigAssets" AfterTargets="Build">
     <MakeDir Directories="$(HaConfigDeployDir)" />
     <MakeDir Directories="@(HaConfigImage->'$(HaConfigDeployDir)\Assets\Images\%(RecursiveDir)')" />
+    <MakeDir Directories="@(HaConfigSharedImage->'$(HaConfigDeployDir)\Assets\Images\%(RecursiveDir)')" />
     <Copy SourceFiles="$(TargetPath)"
           DestinationFiles="$(HaConfigDeployDir)\$(TargetFileName)"
           Condition="'$(TargetFramework)' == 'net48'"
@@ -53,6 +55,9 @@
           ContinueOnError="true" />
     <Copy SourceFiles="@(HaConfigImage)"
           DestinationFiles="@(HaConfigImage->'$(HaConfigDeployDir)\Assets\Images\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" ContinueOnError="true" />
+    <Copy SourceFiles="@(HaConfigSharedImage)"
+          DestinationFiles="@(HaConfigSharedImage->'$(HaConfigDeployDir)\Assets\Images\%(RecursiveDir)%(Filename)%(Extension)')"
           SkipUnchangedFiles="true" ContinueOnError="true" />
     <Copy SourceFiles="@(HaConfigLogo)"
           DestinationFiles="$(HaConfigDeployDir)\HA icon.png"
