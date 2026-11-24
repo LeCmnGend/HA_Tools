@@ -1,0 +1,3 @@
+# Work log
+- 2026-11-24 19:49+07:00 [c] project bootstrap | PASS | did: initialized tMemory 1.5.1; set shared resource root to F:\HA TOOLS\Resources | ev: .ai-context/PROTOCOL.md; AGENTS.md; CLAUDE.md | risk: canonical path is host-specific by user choice | next: none [event:ha-tools-resource-root-20261124]
+- 2026-11-24 19:50+07:00 [c] project handover | PASS | did: aligned current handover with the recorded resource-root decision | ev: .ai-context/CURRENT_HANDOVER.md; .ai-context/DECISIONS.md | risk: resource path is host-specific by user choice | next: none [event:ha-tools-handover-20261124]

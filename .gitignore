@@ -44,3 +44,8 @@ TestResults/
 # Windows-generated files
 Thumbs.db
 Desktop.ini
+
+# tMemory transaction journals and Python bytecode cache
+.ai-context/.tmemory/
+**/__pycache__/
+*.py[cod]
