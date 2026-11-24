@@ -1,4 +1,4 @@
 {
   "schema_version": 1,
-  "user_managed": ["Resources"]
+  "user_managed": ["Resources", "HA_CONFIG", "HA_CTK_desktop", "HA_CTK_lisp", "README.md"]
 }

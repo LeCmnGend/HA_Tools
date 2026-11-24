@@ -4,11 +4,14 @@ authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_
 active_task: ha-ctk-lisp-shared-context
 status: PASS
 next_step: none
-updated_at: 2026-11-24T20:17:44+07:00
-updated_by: codex
+updated_at: 2026-11-24T23:10:01+07:00
+updated_by: claude
 NOW: HA_CTK_lisp follows only the shared root project memory
 DECISIONS: 2026-11-24 ha-ctk-lisp-shared-context -> no nested context
 NEXT: clients must read root PROTOCOL.md before HA_CTK_lisp work
-rules_full (global, 2 of 2):
+rules_full (global, 5 of 5):
 ! DECISION 2026-11-24 ha-tools-resource-root: All apps/AI clients editing HA Tools resource assets must use F:\HA TOOLS\Resources as the canonical source directory. | user: "F:\HA TOOLS\Resources" | why: user explicitly selected the shared resource edit location.
 ! DECISION 2026-11-24 ha-ctk-lisp-shared-context: HA_CTK_lisp uses only the shared project memory at F:\HA TOOLS\.ai-context; no nested context. | user: "ai-context" | why: user clarified HA_CTK_lisp depends on the project-wide context.
+! DECISION 2026-11-24 ha-tools-layout-shared-rules: declare user-created root entries HA_CONFIG, HA_CTK_desktop, HA_CTK_lisp, README.md in LAYOUT.json and add tMemory shared-rules block to CLAUDE.md and AGENTS.md | user: "Yes, do it" (translated from Vietnamese) | why: doctor and layout reported 4 undeclared root entries and shared_rules UNMARKED
+! DECISION 2026-11-24 sub-app-build-copy: after a successful sub-app build, overwrite-copy its deliverables to C:\HA_TOOL\{app name}; HA_CONFIG maps to C:\HA_TOOL\HA_CONFIG and HA_CTK_lisp to C:\HA_TOOL\HA_CTK per the HA_CTK_lisp README; HA_CTK_desktop target not yet confirmed | user: "After building the sub-apps, overwrite-copy them to C:\HA_TOOL\{app name}; if the protocol lacks this, write it in" (translated from Vietnamese) | why: no protocol rule covered copying build outputs to C:\HA_TOOL
+! DECISION 2026-11-24 sub-app-build-copy-protocol: after a successful sub-app build, overwrite-copy its deliverables to C:\HA_TOOL\{app name}; HA_CTK_lisp maps to C:\HA_TOOL\HA_CTK; HA_CONFIG and HA_CTK_desktop have no confirmed target yet and are not copied; rule written into PROTOCOL.md | user: "Write it directly into the protocol" (translated from Vietnamese) | why: user asked to put the copy rule in the protocol itself

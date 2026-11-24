@@ -12,6 +12,12 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 ## HA_CTK_lisp context
 ! @ctk_lisp HA_CTK_lisp uses only the shared project memory at `F:\HA TOOLS\.ai-context`; do not create, read, or use a nested `HA_CTK_lisp\.ai-context`.
 
+## Sub-app build output (all clients)
+! After a sub-app builds successfully, overwrite-copy its deliverables to `C:\HA_TOOL\{app name}`; the copy replaces existing files. Failed builds are never copied.
+- confirmed targets: `HA_CTK_lisp` => `C:\HA_TOOL\HA_CTK` (per HA_CTK_lisp/README.md)
+- unconfirmed targets: `HA_CONFIG`, `HA_CTK_desktop` => no copy until the user confirms a target and it is recorded in DECISIONS.md
+- `HA_CONFIG.csproj` currently deploys to the legacy `F:\Resources`; it conflicts with `@resources` above and needs a user decision before this rule applies to it
+
 ## Startup (any AI client)
 1. read active client's native root file; keep other file's non-conflicting project rules
 2. read this PROTOCOL.md; follow project routing + canonical task-local journals

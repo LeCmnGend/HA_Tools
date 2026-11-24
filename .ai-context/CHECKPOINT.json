@@ -1,45 +1,54 @@
 {
-  "created_at": "2026-11-24T20:17:44+07:00",
-  "last_event_id": "ha-ctk-lisp-shared-context-20261124",
+  "created_at": "2026-11-24T23:10:02+07:00",
+  "last_event_id": "ha-tools-sub-app-build-copy-protocol-2026-11-24",
   "manifest": {
     "AGENTS.md": {
-      "sha256": "c41a70698decdc33d104cdedd7ec5afff2cff7f844552b7fe7a4ed48fc49a0c6",
-      "size": 237
+      "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
+      "size": 747
     },
     "CLAUDE.md": {
-      "sha256": "c41a70698decdc33d104cdedd7ec5afff2cff7f844552b7fe7a4ed48fc49a0c6",
-      "size": 237
+      "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
+      "size": 747
     },
     "CURRENT_HANDOVER.md": {
       "sha256": "718e7bdb768c12ee85b25d0a3ccc27df5078cb07a27ea9fd00b33eea324905ff",
       "size": 218
     },
     "DECISIONS.md": {
-      "sha256": "d25148f06cf510aabc338ea51a6665c42af03d9a400e9d39615c9ac1e8da864b",
-      "size": 513
+      "sha256": "31cfb47801be9c99412d7c544d89da6ad5831bac79d0a87323d62bddcbe79eea",
+      "size": 1789
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "fffa002598268b1dcfe2a616dffda4dff7470b1a8adfe1350dc06787c3b95d3a",
-      "size": 1034
+      "sha256": "90792e8f4dde2e912ae7b0c7a2fadc8fed1d5def248aa3fee037c771aee6df88",
+      "size": 2311
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
       "size": 16
     },
     "PROTOCOL.md": {
-      "sha256": "d6ac2c942ca25cef9c6a63310b719c77b811e334344ac37e1f863d15a856bbce",
-      "size": 8461
+      "sha256": "7eb9bb71f9187fd4e5ee15edc57f68b94a799530226b6bac0d6393d2615ca0fe",
+      "size": 9046
     },
     "STATE.json": {
-      "sha256": "c0e2339ac5a34902b5802f659e7a3b12d545f2711cfe68eb3a67e4cfca9ea7c9",
-      "size": 423
+      "sha256": "c59a8fd94ff10f8666b96d82906279eca5b44c07bc4d0983fe6318beac7e6af6",
+      "size": 424
     },
     "WORK_LOG.md": {
-      "sha256": "7058d47508a83e6a3fb2161d8ab871e41f573f8fb9c86472ffed1991cd7686ce",
-      "size": 907
+      "sha256": "9ad932506c7c81a09c17c24738708fb71648d97a9423e9c31e2509989d2fbcd2",
+      "size": 2762
     }
   },
   "protocol_version": "1.5.1",
-  "shared_rules": null,
-  "state_updated_at": "2026-11-24T20:17:44+07:00"
+  "shared_rules": {
+    "block": {
+      "AGENTS.md": "135989ef02bbbf795c92450a065b6e3bce9f5837e597c0137635d6443ba1adfe",
+      "CLAUDE.md": "135989ef02bbbf795c92450a065b6e3bce9f5837e597c0137635d6443ba1adfe"
+    },
+    "outside": {
+      "AGENTS.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b",
+      "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
+    }
+  },
+  "state_updated_at": "2026-11-24T23:10:01+07:00"
 }
