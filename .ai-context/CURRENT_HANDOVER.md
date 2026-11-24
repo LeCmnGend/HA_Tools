@@ -1,4 +1,4 @@
 # Current AI handover
-NOW: project memory initialized; resource editing rule recorded in protocol
-DECISIONS: 2026-11-24 ha-tools-resource-root -> F:\HA TOOLS\Resources
-NEXT: clients editing HA Tools assets must follow PROTOCOL.md
+NOW: HA_CTK_lisp follows only the shared root project memory
+DECISIONS: 2026-11-24 ha-ctk-lisp-shared-context -> no nested context
+NEXT: clients must read root PROTOCOL.md before HA_CTK_lisp work

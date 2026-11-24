@@ -9,6 +9,9 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 ## Resource editing (all clients)
 ! @resources All apps/AI clients editing, creating, exporting, or replacing HA Tools resource assets MUST use `F:\HA TOOLS\Resources` as the canonical source directory. Save resource changes there; do not use the legacy `F:\Resources` directory or another project-local resource folder. In Git, this is `<project-root>\Resources`. Applies to XAML forms, images, drawings, CUIX/MNR, configuration/templates, and other static assets; source code remains in its source project folder.
 
+## HA_CTK_lisp context
+! @ctk_lisp HA_CTK_lisp uses only the shared project memory at `F:\HA TOOLS\.ai-context`; do not create, read, or use a nested `HA_CTK_lisp\.ai-context`.
+
 ## Startup (any AI client)
 1. read active client's native root file; keep other file's non-conflicting project rules
 2. read this PROTOCOL.md; follow project routing + canonical task-local journals
