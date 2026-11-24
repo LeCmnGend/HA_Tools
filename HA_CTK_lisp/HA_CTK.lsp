@@ -1,0 +1,32 @@
+(setq ha-ctk-lsp-name "HA_CTK.lsp")
+(setq ha-ctk-build-dir "C:/HA_TOOL/HA_CTK")
+
+(defun c:HA_CTK_LOAD (/ lsp-path dll-path)
+  (setq lsp-path (findfile ha-ctk-lsp-name))
+  (if (not lsp-path)
+    (setq lsp-path (findfile (strcat ha-ctk-build-dir "/" ha-ctk-lsp-name))))
+  (if lsp-path
+    (progn
+      (setq dll-path (strcat (vl-filename-directory lsp-path) "/" (vl-filename-base lsp-path) ".dll"))
+      (if (findfile dll-path)
+        (command "_.NETLOAD" dll-path)
+        (prompt (strcat "\nHA_CTK: matching DLL not found: " dll-path))))
+    (prompt "\nHA_CTK: cannot locate this LSP. Add its folder to the AutoCAD support path."))
+  (princ))
+
+(defun c:itk () (command "HA_CTK_IMPORT") (princ))
+(defun c:ctkk () (command "HA_CTK_MAIN") (princ))
+(defun c:tkmm () (command "HA_CTK_ADJUST_STATISTICS") (princ))
+(defun c:thtt () (command "HA_CTK_TONGHOPTHEP") (princ))
+(defun c:tht22 () (command "HA_CTK_TONGHOPTHEP2") (princ))
+(defun c:tht33 () (command "HA_CTK_TONGHOPTHEP3") (princ))
+(defun c:thdd () (command "HA_CTK_TONGHOPCOTDAI") (princ))
+(defun c:thll () (command "HA_CTK_TONGHOPLAI") (princ))
+(defun c:ctii () (command "HA_CTK_CHENTHONGKE") (princ))
+(defun c:ctmm () (command "HA_CTK_HIEUCHINHTHONGKE2") (princ))
+(defun c:cte () (command "HA_CTK_XUATEXCEL") (princ))
+(defun c:ctc () (command "HA_CTK_LAYDULIEUTK") (princ))
+(defun c:hccdd () (command "HA_CTK_HIEUCHINHCHIEUDAINOITHEP") (princ))
+
+(c:HA_CTK_LOAD)
+(princ)

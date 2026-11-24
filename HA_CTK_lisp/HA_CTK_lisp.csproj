@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0-windows;net48</TargetFrameworks>
+    <AssemblyName>HA_CTK</AssemblyName>
+    <RootNamespace>HA_CTK</RootNamespace>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(TargetFramework)' != 'net48'">
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Dropbox conflict copies are preserved as evidence, never compiled. -->
+    <Compile Remove="**/*conflicted copy*.cs" />
+    <EmbeddedResource Include="F:\Resources\HA_CTK\RebarTypes\T*.bmp" LogicalName="HA_CTK.Resources.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="F:\Resources\HA_CTK\Forms\CtkMainForm.xaml" LogicalName="HA_CTK.Resources.CtkMainForm.xaml" />
+    <EmbeddedResource Include="F:\Resources\HA_CTK\Forms\CtkQuickCalculator.xaml" LogicalName="HA_CTK.Resources.CtkQuickCalculator.xaml" />
+    <!-- Static CTK assets and shared config template are maintained under F:\Resources. -->
+    <Content Include="F:\Resources\HA_CTK\HA_STYLE.dwg" Link="HA_STYLE.dwg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="F:\Resources\HA_CONFIG.txt" Link="HA_Config.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="HA_CTK.lsp">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <!-- net48 build -> AutoCAD 2024 (.NET Framework) -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="AcMgd">
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AcDbMgd">
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acdbmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AcCoreMgd">
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2024\accoremgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <!-- net10 build -> AutoCAD 2025-2027 according to the user's version decision. -->
+  <ItemGroup Condition="'$(TargetFramework)' != 'net48'">
+    <Reference Include="AcMgd">
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AcDbMgd">
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acdbmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AcCoreMgd">
+      <HintPath>C:\Program Files\Autodesk\AutoCAD 2027\accoremgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <!-- DLL output for the loader HA_CTK.lsp in C:\HA_TOOL\HA_CTK.
+       net48 -> HA_CTK.dll (AutoCAD 2024); net10 -> HA_CTK_net10.dll (AutoCAD 2025-2027). -->
+  <Target Name="CopyLispPluginToWorkspace" AfterTargets="Build">
+    <PropertyGroup>
+      <LispExportDir>C:\HA_TOOL\HA_CTK</LispExportDir>
+      <ConfigExportDir>C:\HA_TOOL\HA_CONFIG</ConfigExportDir>
+      <LispDllName Condition="'$(TargetFramework)' == 'net48'">HA_CTK.dll</LispDllName>
+      <LispDllName Condition="'$(TargetFramework)' != 'net48'">HA_CTK_net10.dll</LispDllName>
+    </PropertyGroup>
+    <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(LispExportDir)\$(LispDllName)" ContinueOnError="true" />
+    <Copy SourceFiles="F:\Resources\HA_CTK\HA_STYLE.dwg" DestinationFiles="$(ConfigExportDir)\HA_STYLE.dwg" ContinueOnError="true" />
+    <Copy SourceFiles="F:\Resources\HA_CONFIG.txt" DestinationFiles="$(ConfigExportDir)\HA_Config.txt" Condition="!Exists('$(ConfigExportDir)\HA_Config.txt')" ContinueOnError="true" />
+    <Message Importance="high" Text="HA_CTK copied: $(LispExportDir)\$(LispDllName)" />
+  </Target>
+</Project>
