@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="kcs_common_wpf.vMat_Manager" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_common_wpf" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vMat_Manager" Width="560" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" Loaded="MaterialManager_Loaded">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_DataGridStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="60" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="EH0aiViOwk">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Material Manager">
+                <!--Unknown connection ID: 4-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_FlatButtonHover}">
+                <materialDesign:PackIcon Kind="Close" />
+              </Button>
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Padding="10">
+          <GroupBox Height="400" Margin="0,0,5,0">
+            <Grid>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="35" />
+                <RowDefinition />
+                <RowDefinition Height="30" />
+              </Grid.RowDefinitions>
+              <Grid Margin="0,0,0,5">
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="auto" />
+                  <ColumnDefinition />
+                  <ColumnDefinition Width="auto" />
+                  <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <TextBlock VerticalAlignment="Center" Text="Design Code" />
+                <ComboBox Name="cboDesign_CODE" Grid.Column="1" SelectionChanged="K4pa1sFKHm" />
+                <TextBlock Grid.Column="2" Margin="15,0,0,0" VerticalAlignment="Center" Text="Math type" />
+                <ComboBox Name="cboMat_Type" Grid.Column="3" SelectionChanged="K4pa1sFKHm" />
+              </Grid>
+              <DataGrid Name="gridMain" Grid.Row="1" HorizontalContentAlignment="Center" AutoGenerateColumns="True" CanUserAddRows="False" CanUserDeleteRows="False" CanUserReorderColumns="False" CanUserResizeRows="False" CanUserSortColumns="False" ColumnWidth="*" IsReadOnly="True" RowHeight="25" ScrollViewer.VerticalScrollBarVisibility="Auto" MouseDoubleClick="tlyaUBGpLp" />
+              <StackPanel Grid.Row="2" Orientation="Horizontal">
+                <Button Name="butAddMat" Foreground="{StaticResource KCS_TextIconColor}" Style="{StaticResource KCS_SuccessButton}" Click="Oipa9jJoXM">
+                  <StackPanel Orientation="Horizontal">
+                    <materialDesign:PackIcon FrameworkElement.VerticalAlignment="Center" Kind="Add" />
+                    <TextBlock VerticalAlignment="Center" Foreground="{StaticResource KCS_TextIconColor}" Text="New Material" />
+                  </StackPanel>
+                </Button>
+              </StackPanel>
+            </Grid>
+          </GroupBox>
+        </Border>
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+          <Button Width="80" Height="36" Padding="5" Content="Confirm" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" Click="Confirm_Click" />
+          <Button Width="60" Height="36" Margin="5,0,0,0" Padding="5" Content="Cancel" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
+        </StackPanel>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+</Window>

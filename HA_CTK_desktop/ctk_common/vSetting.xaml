@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="ctk_common.vSetting" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Width="auto" Height="320" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Width" Topmost="True" WindowStartupLocation="CenterScreen" WindowStyle="None" xmlns:ctk_common="clr-namespace:ctk_common" Loaded="k3mFDnf2sv">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_MenuItemStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Grid>
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="250" />
+        <ColumnDefinition Width="*" />
+      </Grid.ColumnDefinitions>
+      <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="26" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="80" />
+          </Grid.RowDefinitions>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250" />
+            <ColumnDefinition Width="*" />
+          </Grid.ColumnDefinitions>
+          <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="g6YFluDcAm">
+            <Grid Margin="-13,0,13,0">
+              <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+                <Image Height="18" Margin="20,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />
+                <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Các đoạn không xét">
+                  <!--Unknown connection ID: 4-->
+                </TextBlock>
+              </StackPanel>
+              <StackPanel Margin="230,0,0,0" HorizontalAlignment="Left" Orientation="Horizontal">
+                <Button Width="20" Height="20" Margin="0,0,5,0" Style="{StaticResource KCS_FlatButtonHover}" Click="h6UFFaa1VZ">
+                  <materialDesign:PackIcon FrameworkElement.VerticalAlignment="Center" Kind="Close" />
+                </Button>
+              </StackPanel>
+            </Grid>
+          </Border>
+          <Border Grid.Row="1" Margin="10,10,20,0">
+            <Grid>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+              </Grid.RowDefinitions>
+              <GroupBox Grid.Row="0" Header="Độ dài các đoạn sẽ bỏ qua">
+                <Grid>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                  </Grid.RowDefinitions>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="100" />
+                  </Grid.ColumnDefinitions>
+                  <Label Grid.Row="0" Content="Độ dài thép" Foreground="#FF000000" />
+                  <TextBox Name="txt_L_Steel" Grid.Row="0" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Foreground="#FF000000" Text="100" PreviewMouseDown="CicFZ6VRxQ" />
+                  <Label Grid.Row="1" Grid.Column="0" Content="Đoạn bẻ cong" Foreground="#FF000000" />
+                  <TextBox Name="txt_R_Steel" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Foreground="#FF000000" Text="50" PreviewMouseDown="DA2FNHAKPk" />
+                </Grid>
+              </GroupBox>
+              <Image Name="myImage" Width="300" Height="300" Margin="220,10,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Source="/Resources/L_Steel.jpg" Visibility="Collapsed">
+                <!--Unknown connection ID: 8-->
+              </Image>
+              <Button Name="btn_Get_L" Grid.Row="0" Grid.Column="2" Background="#00FFFFFF" BorderBrush="#00FFFFFF" BorderThickness="0" Visibility="Hidden" Click="pKyFvJkufs">
+                <materialDesign:PackIcon Kind="Target" />
+              </Button>
+              <Button Name="btn_Get_N" Grid.Row="1" Grid.Column="2" Background="#00FFFFFF" BorderBrush="#00FFFFFF" BorderThickness="0" Visibility="Hidden" Click="pKyFvJkufs">
+                <materialDesign:PackIcon Kind="Target" />
+              </Button>
+              <GroupBox Grid.Row="1" Grid.ColumnSpan="2" Header="Cách chọn khoảng dải thép">
+                <StackPanel Orientation="Vertical">
+                  <RadioButton Name="chk_Dim" Content="Chọn Dimension" IsChecked="True">
+                    <!--Unknown connection ID: 11-->
+                  </RadioButton>
+                  <RadioButton Name="chk_Input" Content="Nhập tay">
+                    <!--Unknown connection ID: 12-->
+                  </RadioButton>
+                </StackPanel>
+              </GroupBox>
+            </Grid>
+          </Border>
+          <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+            <Button Name="butOK" Width="80" Height="36" Padding="5" Content="Hoàn thành" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" Click="PQ0Fyga23y" />
+            <Button Width="60" Height="36" Margin="2,0,0,0" Padding="5" Content="Hủy bỏ" Style="{StaticResource KCS_DangerButton}" Click="h6UFFaa1VZ" />
+          </StackPanel>
+        </Grid>
+        <!--Unknown connection ID: 2-->
+      </Border>
+      <Border Grid.Column="1" Margin="5">
+        <Grid>
+          <Image Name="img_L_Steel" Width="250" Height="200" HorizontalAlignment="Left" Source="/Resources/L_Steel.jpg">
+            <!--Unknown connection ID: 15-->
+          </Image>
+          <Image Name="img_R_Steel" Width="250" Height="200" HorizontalAlignment="Left" Source="/Resources/R_Steel.jpg">
+            <!--Unknown connection ID: 16-->
+          </Image>
+        </Grid>
+      </Border>
+    </Grid>
+  </Grid>
+</Window>

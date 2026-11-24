@@ -1,0 +1,231 @@
+using System.Diagnostics;
+using System.IO;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+using System.Windows.Markup;
+using Microsoft.VisualBasic.CompilerServices;
+using SbudETorNaD1NcbNFmu;
+using TEgiIpq4XelSMI4I2c7;
+using kcs_common;
+
+namespace kcs_common_wpf;
+
+[DesignerGenerated]
+public partial class vMessageBox : Window, IComponentConnector
+{
+	public clsFunc.ENUM_Dialog_Result result;
+
+	[AccessedThroughProperty("borMain")]
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	private Border ThtC1uksud;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("lblForm_Title")]
+	private TextBlock CtQCqvf5sk;
+
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	[AccessedThroughProperty("imgMain")]
+	private Image dnsConRrPD;
+
+	[CompilerGenerated]
+	[AccessedThroughProperty("txtMessage")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	private TextBlock Q9WCflvP2b;
+
+	[AccessedThroughProperty("butYes")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	private Button WCYCu6ytJM;
+
+	[AccessedThroughProperty("butNo")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	private Button ApjCAJI7sq;
+
+	[AccessedThroughProperty("butCancel")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	private Button W2cCM7bwV4;
+
+	private bool vPrCJ4Hbii;
+
+	internal static vMessageBox tXqgKM6zVtKQQKYJgb5Q;
+
+	internal virtual Border HA_LEGACY_borMain
+	{
+		[CompilerGenerated]
+		get
+		{
+			return ThtC1uksud;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			ThtC1uksud = value;
+		}
+	}
+
+	internal virtual TextBlock HA_LEGACY_lblForm_Title
+	{
+		[CompilerGenerated]
+		get
+		{
+			return CtQCqvf5sk;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			CtQCqvf5sk = value;
+		}
+	}
+
+	internal virtual Image HA_LEGACY_imgMain
+	{
+		[CompilerGenerated]
+		get
+		{
+			return dnsConRrPD;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			dnsConRrPD = value;
+		}
+	}
+
+	internal virtual TextBlock HA_LEGACY_txtMessage
+	{
+		[CompilerGenerated]
+		get
+		{
+			return Q9WCflvP2b;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			Q9WCflvP2b = value;
+		}
+	}
+
+	internal virtual Button HA_LEGACY_butYes
+	{
+		[CompilerGenerated]
+		get
+		{
+			return WCYCu6ytJM;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			WCYCu6ytJM = value;
+		}
+	}
+
+	internal virtual Button HA_LEGACY_butNo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return ApjCAJI7sq;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			ApjCAJI7sq = value;
+		}
+	}
+
+	internal virtual Button HA_LEGACY_butCancel
+	{
+		[CompilerGenerated]
+		get
+		{
+			return W2cCM7bwV4;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			W2cCM7bwV4 = value;
+		}
+	}
+
+	public vMessageBox()
+	{
+		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
+		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
+		// Constructor call supplied by C#.
+
+		clsLocator clsLocator2 = new clsLocator();
+		string directoryName = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+		clsLocator2.InstallLocator(directoryName);
+		InitializeComponent();
+		if (clsSYS_VAR.SYS_Language != 0)
+		{
+			LanguageHelper.ApplyLanguage_Local(clsSYS_VAR.SYS_Language, this);
+		}
+		else
+		{
+			LanguageHelper.ApplyLanguage_Local(clsSYS_TYPE.ENUM_Language.Vietnamese, this);
+		}
+	}
+
+	private void k0hCiNyR7s(object P_0, RoutedEventArgs P_1)
+	{
+		if (clsSYS_VAR.SYS_Language != 0)
+		{
+			LanguageHelper.ApplyLanguage_Local(clsSYS_VAR.SYS_Language, this);
+		}
+		else
+		{
+			LanguageHelper.ApplyLanguage_Local(clsSYS_TYPE.ENUM_Language.Vietnamese, this);
+		}
+	}
+
+	private void LZWCURZSXi(object P_0, MouseButtonEventArgs P_1)
+	{
+		if (P_1.ChangedButton == MouseButton.Left)
+		{
+			DragMove();
+		}
+	}
+
+	private void ymwC9AAIYH(object P_0, RoutedEventArgs P_1)
+	{
+		result = clsFunc.ENUM_Dialog_Result.YesOk;
+		DialogResult = true;
+	}
+
+	private void uxlCeKsHoB(object P_0, RoutedEventArgs P_1)
+	{
+		result = clsFunc.ENUM_Dialog_Result.No;
+		DialogResult = true;
+	}
+
+	static vMessageBox()
+	{
+		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
+	}
+
+	internal static bool wXSXa76zgX009oWlZaHt()
+	{
+		return tXqgKM6zVtKQQKYJgb5Q == null;
+	}
+
+	internal static vMessageBox SM566R6zj3vC7PRxIi0M()
+	{
+		return tXqgKM6zVtKQQKYJgb5Q;
+	}
+}

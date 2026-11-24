@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="ctk_common.vType" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="Loại thống kê" Width="600" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" xmlns:ctk_common="clr-namespace:ctk_common">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="#ecebef" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="MainBorder_MouseDown">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" Stretch="Fill" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Chọn loại thống kê">
+                <!--Unknown connection ID: 3-->
+              </TextBlock>
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Margin="10" Background="#a7c1a0">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+              <RowDefinition Height="Auto" MinHeight="55" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Grid.Row="0" Grid.Column="0" Width="112" Height="54" BorderBrush="#00FFFFFF" BorderThickness="0">
+              <Image Name="picT1" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T1.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="1" Width="112" Height="54" BorderBrush="#00FFFFFF" BorderThickness="0">
+              <Image Name="picT3" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T3.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT5" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T5.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT7" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T7.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT8" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T8.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT11" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T11.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT12" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T12.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT13" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T13.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT14" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T14.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT15" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T15.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT16" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T16.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT17" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T17.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT19" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T19.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT20" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T20.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT21" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T21.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT22" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T22.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT23" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T23.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT24" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T24.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT25" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T25.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT26" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T26.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT27" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T27.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT28" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T28.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT29" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T29.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT30" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T30.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT31" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T31.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT32" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T32.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT33" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T33.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT34" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T34.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT36" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T36.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT37" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T37.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT38" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T38.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT39" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T39.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT40" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T40.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT41" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T41.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT42" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T42.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT43" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T43.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT44" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T44.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT45" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T45.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT46" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T46.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT47" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T47.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT49" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T49.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT51" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T51.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT52" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T52.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT54" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T54.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT57" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T57.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT58" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T58.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="1" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT61" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T61.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="2" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT63" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T63.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="3" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT64" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T64.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="4" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Image Name="picT67" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T67.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+            </Border>
+            <Border Grid.Row="10" Grid.Column="0" Width="112" Height="54" BorderBrush="#FF000000" BorderThickness="0">
+              <Grid>
+                <Image Name="picT0" RenderOptions.BitmapScalingMode="HighQuality" Source="/HA_CTK;component/Resources/T0.bmp" Stretch="Fill" MouseLeftButtonDown="xnXFqCj9Ga" />
+                <TextBlock Padding="2" HorizontalAlignment="Center" VerticalAlignment="Center" Background="#00FFFFFF" FontSize="15" Foreground="#FFFFFFFF" IsHitTestVisible="False" Text="User Define" />
+              </Grid>
+            </Border>
+            <Border Grid.Row="10" Grid.Column="1" Background="#ecebef" BorderBrush="#FFFFFFFF" BorderThickness="0" />
+            <Border Grid.Row="10" Grid.Column="2" Background="#ecebef" BorderBrush="#FFFFFFFF" BorderThickness="0" />
+            <Border Grid.Row="10" Grid.Column="3" Background="#ecebef" BorderBrush="#FFFFFFFF" BorderThickness="0" />
+            <Border Grid.Row="10" Grid.Column="4" Background="#ecebef" BorderBrush="#FFFFFFFF" BorderThickness="0" />
+          </Grid>
+        </Border>
+      </Grid>
+      <!--Unknown connection ID: 1-->
+    </Border>
+  </Grid>
+</Window>

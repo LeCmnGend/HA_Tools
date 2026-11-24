@@ -1,0 +1,343 @@
+using System;
+using System.ComponentModel;
+using System.Diagnostics;
+using System.Drawing;
+using System.Runtime.CompilerServices;
+using System.Windows.Forms;
+using Microsoft.VisualBasic.CompilerServices;
+using SbudETorNaD1NcbNFmu;
+using TEgiIpq4XelSMI4I2c7;
+
+namespace kcs_common;
+
+[DesignerGenerated]
+public class frmSelect_CheckList : Form
+{
+	private IContainer iLUY8QldGZ;
+
+	[AccessedThroughProperty("butOk")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	private Button UeAYOLTFsf;
+
+	[AccessedThroughProperty("butCancel")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	private Button tuuY4KrG7L;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("GroupBox1")]
+	private GroupBox RAbYlHCh0h;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("butCOMB_Clear")]
+	private Button qbbYyaQqtD;
+
+	[AccessedThroughProperty("butCOMB_All")]
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	private Button PaSYF0ZppZ;
+
+	[AccessedThroughProperty("lstCOMB")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[CompilerGenerated]
+	private CheckedListBox h1KYvpNwmQ;
+
+	private static frmSelect_CheckList O5a33B6eoe74mSqGPNPy;
+
+	internal virtual Button butOk
+	{
+		[CompilerGenerated]
+		get
+		{
+			return UeAYOLTFsf;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			EventHandler value2 = C3aY6y0WAD;
+			Button button = UeAYOLTFsf;
+			if (button != null)
+			{
+				button.Click -= value2;
+			}
+			UeAYOLTFsf = value;
+			button = UeAYOLTFsf;
+			if (button != null)
+			{
+				button.Click += value2;
+			}
+		}
+	}
+
+	internal virtual Button butCancel
+	{
+		[CompilerGenerated]
+		get
+		{
+			return tuuY4KrG7L;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			EventHandler value2 = yejYTew9Cy;
+			Button button = tuuY4KrG7L;
+			if (button != null)
+			{
+				button.Click -= value2;
+			}
+			tuuY4KrG7L = value;
+			button = tuuY4KrG7L;
+			if (button != null)
+			{
+				button.Click += value2;
+			}
+		}
+	}
+
+	internal virtual GroupBox GroupBox1
+	{
+		[CompilerGenerated]
+		get
+		{
+			return RAbYlHCh0h;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			RAbYlHCh0h = value;
+		}
+	}
+
+	internal virtual Button butCOMB_Clear
+	{
+		[CompilerGenerated]
+		get
+		{
+			return qbbYyaQqtD;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			EventHandler value2 = ybHYHUPX6q;
+			Button button = qbbYyaQqtD;
+			if (button != null)
+			{
+				button.Click -= value2;
+			}
+			qbbYyaQqtD = value;
+			button = qbbYyaQqtD;
+			if (button != null)
+			{
+				button.Click += value2;
+			}
+		}
+	}
+
+	internal virtual Button butCOMB_All
+	{
+		[CompilerGenerated]
+		get
+		{
+			return PaSYF0ZppZ;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			EventHandler value2 = RUdY7KxN6P;
+			Button button = PaSYF0ZppZ;
+			if (button != null)
+			{
+				button.Click -= value2;
+			}
+			PaSYF0ZppZ = value;
+			button = PaSYF0ZppZ;
+			if (button != null)
+			{
+				button.Click += value2;
+			}
+		}
+	}
+
+	internal virtual CheckedListBox lstCOMB
+	{
+		[CompilerGenerated]
+		get
+		{
+			return h1KYvpNwmQ;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			h1KYvpNwmQ = value;
+		}
+	}
+
+	public frmSelect_CheckList()
+	{
+		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
+		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
+		// Constructor call supplied by C#.
+
+		tyvWzWrfks();
+	}
+
+	[DebuggerNonUserCode]
+	protected override void Dispose(bool disposing)
+	{
+		try
+		{
+			if (disposing && iLUY8QldGZ != null)
+			{
+				iLUY8QldGZ.Dispose();
+			}
+		}
+		finally
+		{
+			base.Dispose(disposing);
+		}
+	}
+
+	[DebuggerStepThrough]
+	private void tyvWzWrfks()
+	{
+		ComponentResourceManager componentResourceManager = new ComponentResourceManager(typeof(frmSelect_CheckList));
+		butOk = new Button();
+		butCancel = new Button();
+		GroupBox1 = new GroupBox();
+		butCOMB_Clear = new Button();
+		butCOMB_All = new Button();
+		lstCOMB = new CheckedListBox();
+		GroupBox1.SuspendLayout();
+		SuspendLayout();
+		butOk.BackColor = Color.White;
+		butOk.FlatStyle = FlatStyle.Flat;
+		butOk.Image = (Image)componentResourceManager.GetObject(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30132));
+		butOk.ImageAlign = ContentAlignment.MiddleLeft;
+		butOk.Location = new Point(252, 133);
+		butOk.Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(13514);
+		butOk.Size = new Size(98, 42);
+		butOk.TabIndex = 0;
+		butOk.Text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30158);
+		butOk.TextAlign = ContentAlignment.MiddleRight;
+		butOk.UseVisualStyleBackColor = false;
+		butCancel.FlatStyle = FlatStyle.Flat;
+		butCancel.Image = (Image)componentResourceManager.GetObject(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30182));
+		butCancel.ImageAlign = ContentAlignment.MiddleLeft;
+		butCancel.Location = new Point(252, 181);
+		butCancel.Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30216);
+		butCancel.Size = new Size(98, 42);
+		butCancel.TabIndex = 0;
+		butCancel.Text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30238);
+		butCancel.TextAlign = ContentAlignment.MiddleRight;
+		butCancel.UseVisualStyleBackColor = true;
+		GroupBox1.Controls.Add(butCOMB_Clear);
+		GroupBox1.Controls.Add(butCOMB_All);
+		GroupBox1.Controls.Add(lstCOMB);
+		GroupBox1.Location = new Point(10, 12);
+		GroupBox1.Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30254);
+		GroupBox1.Size = new Size(236, 322);
+		GroupBox1.TabIndex = 1;
+		GroupBox1.TabStop = false;
+		butCOMB_Clear.FlatStyle = FlatStyle.Flat;
+		butCOMB_Clear.Location = new Point(61, 287);
+		butCOMB_Clear.Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30276);
+		butCOMB_Clear.Size = new Size(51, 25);
+		butCOMB_Clear.TabIndex = 12;
+		butCOMB_Clear.Text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30306);
+		butCOMB_Clear.UseVisualStyleBackColor = true;
+		butCOMB_All.FlatStyle = FlatStyle.Flat;
+		butCOMB_All.Location = new Point(9, 287);
+		butCOMB_All.Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30320);
+		butCOMB_All.Size = new Size(51, 25);
+		butCOMB_All.TabIndex = 11;
+		butCOMB_All.Text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30346);
+		butCOMB_All.UseVisualStyleBackColor = true;
+		lstCOMB.CheckOnClick = true;
+		lstCOMB.FormattingEnabled = true;
+		lstCOMB.Location = new Point(9, 16);
+		lstCOMB.Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30356);
+		lstCOMB.Size = new Size(221, 260);
+		lstCOMB.TabIndex = 10;
+		AutoScaleDimensions = new SizeF(7f, 15f);
+		AutoScaleMode = AutoScaleMode.Font;
+		ClientSize = new Size(362, 342);
+		Controls.Add(GroupBox1);
+		Controls.Add(butCancel);
+		Controls.Add(butOk);
+		Font = new Font(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(13696), 9f, FontStyle.Regular, GraphicsUnit.Point, 0);
+		FormBorderStyle = FormBorderStyle.FixedSingle;
+		Icon = (Icon)componentResourceManager.GetObject(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(13740));
+		MaximizeBox = false;
+		Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30374);
+		StartPosition = FormStartPosition.CenterScreen;
+		Text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30416);
+		GroupBox1.ResumeLayout(performLayout: false);
+		ResumeLayout(performLayout: false);
+	}
+
+	public bool Check_Input()
+	{
+		if (lstCOMB.CheckedItems.Count != 0)
+		{
+			return true;
+		}
+		clsFunc.MsgBox_Error(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30448));
+		return false;
+	}
+
+	private void yejYTew9Cy(object P_0, EventArgs P_1)
+	{
+		DialogResult = DialogResult.Cancel;
+		Close();
+	}
+
+	private void C3aY6y0WAD(object P_0, EventArgs P_1)
+	{
+		if (!Check_Input())
+		{
+			return;
+		}
+		clsSYS_VAR.SYS_Dialog_Result_Array_1.Clear();
+		foreach (object checkedItem in lstCOMB.CheckedItems)
+		{
+			string value = Conversions.ToString(checkedItem);
+			clsSYS_VAR.SYS_Dialog_Result_Array_1.Add(value);
+		}
+		DialogResult = DialogResult.OK;
+		Close();
+	}
+
+	private void RUdY7KxN6P(object P_0, EventArgs P_1)
+	{
+		clsFunc.Form_CheckList_CheckAll(lstCOMB);
+	}
+
+	private void ybHYHUPX6q(object P_0, EventArgs P_1)
+	{
+		clsFunc.Form_CheckList_UnCheckAll(lstCOMB);
+	}
+
+	static frmSelect_CheckList()
+	{
+		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
+	}
+
+	internal static bool EAaHtv6efJbKmXd2h27h()
+	{
+		return O5a33B6eoe74mSqGPNPy == null;
+	}
+
+	internal static frmSelect_CheckList GWwufh6euaCKIXVcM3O9()
+	{
+		return O5a33B6eoe74mSqGPNPy;
+	}
+}

@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="ctk_2024.frmQuickCal" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:ctk_2024" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="frmQuickCal" Width="300" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_MenuItemStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="MainBorder_MouseDown">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Quick Calculator">
+                <!--Unknown connection ID: 3-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_CloseButton}" Click="Cancel_Click" />
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Margin="10">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Label Grid.Row="0" Content="Nhập phép tính, ví dụ (5000/150+2)*2" Foreground="#FF000000" />
+            <TextBox Name="txtSoBiChia" Grid.Row="1" Foreground="#FF000000" Text="5000/150" TextChanged="Input_TextChanged" />
+            <Label Grid.Row="2" VerticalContentAlignment="Center" Content="Kết quả: " Foreground="#FF000000" />
+            <Label Name="lblKetQua" Grid.Row="2" Margin="45,0,0,0" VerticalContentAlignment="Center" Content="35" Foreground="#FF000000">
+              <!--Unknown connection ID: 6-->
+            </Label>
+            <RadioButton Name="radRound_Up" Grid.Row="3" Content="Làm tròn tăng lên (Ví dụ 3.33 = 4)" IsChecked="True" Checked="RoundUp_CheckedChanged" Unchecked="RoundUp_CheckedChanged" />
+            <RadioButton Name="radRound_Nomal" Grid.Row="4" Content="Làm tròn thông thường (Ví dụ 3.33 = 3)" Checked="NormalRound_CheckedChanged" Unchecked="NormalRound_CheckedChanged" />
+            <CheckBox Name="chkAdd1" Grid.Row="5" Margin="-1,0,0,0" Content="Cộng thêm 1" IsChecked="True" Checked="AddOne_CheckedChanged" Unchecked="AddOne_CheckedChanged" />
+          </Grid>
+        </Border>
+        <StackPanel Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+          <Button Height="42" Padding="5" Background="#FFFFFFFF" IsDefault="True" Click="Complete_Click">
+            <StackPanel Orientation="Horizontal">
+              <Image Height="16" Margin="0,0,5,0" Source="/HA_CTK;component/Assets/Images/Button/Accept-16.png" />
+              <TextBlock Text="Hoàn thành" />
+            </StackPanel>
+          </Button>
+          <Button Height="42" Padding="5" IsCancel="True" Click="Cancel_Click">
+            <StackPanel Orientation="Horizontal">
+              <Image Height="16" Margin="0,0,5,0" Source="/HA_CTK;component/Assets/Images/Button/cancel-16.png" />
+              <TextBlock Text="Hủy bỏ" />
+            </StackPanel>
+          </Button>
+          <StackPanel />
+        </StackPanel>
+      </Grid>
+      <!--Unknown connection ID: 1-->
+    </Border>
+  </Grid>
+</Window>

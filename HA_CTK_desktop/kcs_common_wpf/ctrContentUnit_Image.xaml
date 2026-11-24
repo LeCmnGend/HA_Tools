@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UserControl x:Class="kcs_common_wpf.ctrContentUnit_Image" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_common_wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ScrollBarStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Border Padding="10,5" MouseLeftButtonDown="ImageUnit_MouseDown">
+    <Grid>
+      <Image Source="/HA_CTK;component/Assets/Images/Global/logo_wefly_trans.png" />
+    </Grid>
+  </Border>
+</UserControl>

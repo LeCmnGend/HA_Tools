@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="ctk_2024.frmSimplyBeam" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:ctk_2024" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Width="550" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" Closing="Beam_Closing" Loaded="Beam_Loaded">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_MenuItemStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="MainBorder_MouseDown">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thêm dầm đơn giản">
+                <!--Unknown connection ID: 4-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_CloseButton}" Click="Cancel_Click" />
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Margin="10">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <GroupBox Grid.Row="0" Grid.Column="0" Header="Tên cấu kiện">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0" Grid.Column="0" VerticalContentAlignment="Center" Content="Tên cấu kiện" Foreground="#FF000000" />
+                <TextBox Name="txtName" Grid.Row="0" Grid.Column="1" VerticalContentAlignment="Center" BorderThickness="0,0,0,1" Foreground="#FF000000" Text="D-1">
+                  <!--Unknown connection ID: 6-->
+                </TextBox>
+                <Label Grid.Row="1" Grid.Column="0" VerticalContentAlignment="Center" Content="Số lượng" Foreground="#FF000000" />
+                <TextBox Name="txtSoluong" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" BorderThickness="0,0,0,1" Foreground="#FF000000" Text="1">
+                  <!--Unknown connection ID: 7-->
+                </TextBox>
+              </Grid>
+            </GroupBox>
+            <GroupBox Grid.Row="1" Grid.Column="0" Header="Kích thước">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0" Grid.Column="0" VerticalContentAlignment="Center" Content="Chiều dài, L (mm)" Foreground="#FF000000" />
+                <TextBox Name="txtL" Grid.Row="0" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" BorderThickness="0,0,0,1" Foreground="#FF000000" Text="12000">
+                  <!--Unknown connection ID: 8-->
+                </TextBox>
+                <Label Grid.Row="1" Grid.Column="0" VerticalContentAlignment="Center" Content="Chiều rộng, B (mm)" Foreground="#FF000000" />
+                <TextBox Name="txtB" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" BorderThickness="0,0,0,1" Foreground="#FF000000" Text="220" TextChanged="Width_TextChanged" />
+                <Label Grid.Row="2" Grid.Column="0" VerticalContentAlignment="Center" Content="Chiều rộng, H (mm)" Foreground="#FF000000" />
+                <TextBox Name="txtH" Grid.Row="2" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" BorderThickness="0,0,0,1" Foreground="#FF000000" Text="500" TextChanged="Height_TextChanged" />
+              </Grid>
+            </GroupBox>
+            <GroupBox Grid.Row="2" Grid.Column="0" Header="Thép dầm">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0" Grid.ColumnSpan="4" VerticalContentAlignment="Center" Content="Thép dầm, nhóm 1" Foreground="#FF000000" />
+                <Label Grid.Row="1" Grid.Column="0" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="n1" Foreground="#FF000000" />
+                <ComboBox Name="cboMDX_N1" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Background="{StaticResource KCS_TextIconColor}" Foreground="#FF000000" PreviewMouseWheel="ComboBox_PreviewMouseWheel" SelectionChanged="MDX_N1_SelectionChanged" />
+                <Label Grid.Row="1" Grid.Column="2" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="ø1" Foreground="#FF000000" />
+                <ComboBox Name="cboMDX_F1" Grid.Row="1" Grid.Column="3" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Background="{StaticResource KCS_TextIconColor}" Foreground="#FF000000" PreviewMouseWheel="ComboBox_PreviewMouseWheel" SelectionChanged="MDX_F1_SelectionChanged" />
+                <Label Grid.Row="2" Grid.ColumnSpan="4" VerticalContentAlignment="Center" Content="Thép dầm, nhóm 2" Foreground="#FF000000" />
+                <Label Grid.Row="3" Grid.Column="0" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="n2" Foreground="#FF000000" />
+                <ComboBox Name="cboMDX_N2" Grid.Row="3" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Background="{StaticResource KCS_TextIconColor}" Foreground="#FF000000" PreviewMouseWheel="ComboBox_PreviewMouseWheel" SelectionChanged="MDX_N2_SelectionChanged" />
+                <Label Grid.Row="3" Grid.Column="2" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="ø2" Foreground="#FF000000" />
+                <ComboBox Name="cboMDX_F2" Grid.Row="3" Grid.Column="3" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Background="{StaticResource KCS_TextIconColor}" Foreground="#FF000000" PreviewMouseWheel="ComboBox_PreviewMouseWheel" SelectionChanged="MDX_F2_SelectionChanged" />
+                <Label Grid.Row="4" Grid.ColumnSpan="4" VerticalContentAlignment="Center" Content="Đai dầm, nhóm 3" Foreground="#FF000000" />
+                <Label Grid.Row="5" Grid.Column="0" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="ø3" Foreground="#FF000000" />
+                <ComboBox Name="cboMDX_F3" Grid.Row="5" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Background="{StaticResource KCS_TextIconColor}" Foreground="#FF000000" PreviewMouseWheel="ComboBox_PreviewMouseWheel" SelectionChanged="MDX_F3_SelectionChanged" />
+                <Label Grid.Row="5" Grid.Column="2" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="@3" Foreground="#FF000000" />
+                <TextBox Name="txtA3" Grid.Row="5" Grid.Column="3" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Foreground="#FF000000" Text="150" TextChanged="A3_TextChanged" />
+              </Grid>
+            </GroupBox>
+            <Canvas Name="Canvas_Matcat" Grid.RowSpan="3" Grid.Column="1" Width="250" Height="400" Margin="7" Background="#FF000000">
+              <!--Unknown connection ID: 17-->
+            </Canvas>
+          </Grid>
+        </Border>
+        <StackPanel Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+          <Button Height="42" Padding="5" Background="#FFFFFFFF" IsDefault="True" Click="Complete_Click">
+            <StackPanel Orientation="Horizontal">
+              <Image Height="16" Margin="0,0,5,0" Source="/HA_CTK;component/Assets/Images/Button/Accept-16.png" />
+              <TextBlock Text="Hoàn thành" />
+            </StackPanel>
+          </Button>
+          <Button Height="42" Padding="5" IsCancel="True" Click="Cancel_Click">
+            <StackPanel Orientation="Horizontal">
+              <Image Height="16" Margin="0,0,5,0" Source="/HA_CTK;component/Assets/Images/Button/cancel-16.png" />
+              <TextBlock Text="Hủy bỏ" />
+            </StackPanel>
+          </Button>
+          <StackPanel />
+        </StackPanel>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+</Window>

@@ -1,0 +1,175 @@
+using System;
+using System.Diagnostics;
+using System.Runtime.CompilerServices;
+using System.Threading;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+using System.Windows.Markup;
+using Microsoft.VisualBasic.CompilerServices;
+using SbudETorNaD1NcbNFmu;
+using TEgiIpq4XelSMI4I2c7;
+
+namespace kcs_common_wpf;
+
+[DesignerGenerated]
+public partial class ctrTextblock : UserControl, IComponentConnector
+{
+	public delegate void Value_ChangedEventHandler(string xvalue);
+
+	private string CEB3aMVPxd;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	private Value_ChangedEventHandler TVf3CGsUAv;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("lblTextShow")]
+	private TextBlock PjJ3GRQ6h7;
+
+	[CompilerGenerated]
+	[AccessedThroughProperty("txtInput")]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	private TextBox jmi3RqvYfS;
+
+	private bool muL3LKTANv;
+
+	internal static ctrTextblock syDKks6wYM7PiOZ3yRSh;
+
+	public string ShowValue
+	{
+		get
+		{
+			return CEB3aMVPxd;
+		}
+		set
+		{
+			lblTextShow.Text = value;
+			CEB3aMVPxd = value;
+		}
+	}
+
+	internal virtual TextBlock HA_LEGACY_lblTextShow
+	{
+		[CompilerGenerated]
+		get
+		{
+			return PjJ3GRQ6h7;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			PjJ3GRQ6h7 = value;
+		}
+	}
+
+	internal virtual TextBox HA_LEGACY_txtInput
+	{
+		[CompilerGenerated]
+		get
+		{
+			return jmi3RqvYfS;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			jmi3RqvYfS = value;
+		}
+	}
+
+	public event Value_ChangedEventHandler Value_Changed
+	{
+		[CompilerGenerated]
+		add
+		{
+			Value_ChangedEventHandler value_ChangedEventHandler = TVf3CGsUAv;
+			Value_ChangedEventHandler value_ChangedEventHandler2;
+			do
+			{
+				value_ChangedEventHandler2 = value_ChangedEventHandler;
+				Value_ChangedEventHandler value2 = (Value_ChangedEventHandler)Delegate.Combine(value_ChangedEventHandler2, value);
+				value_ChangedEventHandler = Interlocked.CompareExchange(ref TVf3CGsUAv, value2, value_ChangedEventHandler2);
+			}
+			while ((object)value_ChangedEventHandler != value_ChangedEventHandler2);
+		}
+		[CompilerGenerated]
+		remove
+		{
+			Value_ChangedEventHandler value_ChangedEventHandler = TVf3CGsUAv;
+			Value_ChangedEventHandler value_ChangedEventHandler2;
+			do
+			{
+				value_ChangedEventHandler2 = value_ChangedEventHandler;
+				Value_ChangedEventHandler value2 = (Value_ChangedEventHandler)Delegate.Remove(value_ChangedEventHandler2, value);
+				value_ChangedEventHandler = Interlocked.CompareExchange(ref TVf3CGsUAv, value2, value_ChangedEventHandler2);
+			}
+			while ((object)value_ChangedEventHandler != value_ChangedEventHandler2);
+		}
+	}
+
+	public ctrTextblock()
+	{
+		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
+		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
+		// Constructor call supplied by C#.
+
+		InitializeComponent();
+	}
+
+	private void fPN3xHmTH8(object P_0, MouseButtonEventArgs P_1)
+	{
+		lblTextShow.Visibility = Visibility.Hidden;
+		TextBox textBox = txtInput;
+		textBox.Visibility = Visibility.Visible;
+		textBox.Text = lblTextShow.Text;
+		textBox.SelectAll();
+		textBox.Focus();
+		textBox = null;
+	}
+
+	private void ivM3bKyrYi(object P_0, KeyEventArgs P_1)
+	{
+		switch (P_1.Key)
+		{
+		case Key.Escape:
+			lblTextShow.Visibility = Visibility.Visible;
+			txtInput.Visibility = Visibility.Hidden;
+			break;
+		case Key.Return:
+			lblTextShow.Text = txtInput.Text;
+			txtInput.Visibility = Visibility.Hidden;
+			lblTextShow.Visibility = Visibility.Visible;
+			TVf3CGsUAv?.Invoke(lblTextShow.Text);
+			break;
+		}
+	}
+
+	private void Vp7320ZLZP(object P_0, RoutedEventArgs P_1)
+	{
+		lblTextShow.Text = ShowValue;
+	}
+
+	private void iVq33lCIO8(object P_0, RoutedEventArgs P_1)
+	{
+		lblTextShow.Visibility = Visibility.Visible;
+		txtInput.Visibility = Visibility.Hidden;
+	}
+
+	static ctrTextblock()
+	{
+		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
+	}
+
+	internal static bool n510Kv6wndpFX0ywXJja()
+	{
+		return syDKks6wYM7PiOZ3yRSh == null;
+	}
+
+	internal static ctrTextblock OcC36J6wB6jNTNG5yGg9()
+	{
+		return syDKks6wYM7PiOZ3yRSh;
+	}
+}

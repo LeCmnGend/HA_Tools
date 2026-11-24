@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="ctk_2024.frmType" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:ctk_2024" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Width="600" Height="600" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" Closing="Form_Closing">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/HA_CTK;component/Themes/KCS_MenuItemStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="MainBorder_MouseDown">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Chọn loại thống kê">
+                <!--Unknown connection ID: 4-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_CloseButton}" Click="Cancel_Click" />
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Margin="10">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Grid.Row="0" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT1" Width="150" Height="50" Source="/Resources/T1.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT3" Width="150" Height="50" Margin="2,0,0,0" Source="/Resources/T3.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT5" Width="150" Height="50" Margin="2,0,0,0" Source="/Resources/T5.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT7" Width="150" Height="50" Margin="2,0,0,0" Source="/Resources/T7.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="0" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT8" Width="150" Height="50" Margin="2,0,0,0" Source="/Resources/T8.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT11" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T11.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT12" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T12.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT13" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T13.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT14" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T14.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="1" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT15" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T15.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT16" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T16.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT17" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T17.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT19" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T19.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT20" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T20.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="2" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT21" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T21.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT22" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T22.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT23" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T23.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT24" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T24.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT25" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T25.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="3" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT26" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T26.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT27" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T27.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT28" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T28.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT29" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T29.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT30" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T30.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="4" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT31" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T31.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT32" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T32.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT33" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T33.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT34" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T34.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT36" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T36.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="5" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT37" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T37.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT38" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T38.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT39" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T39.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT40" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T40.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT41" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T41.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="6" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT42" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T42.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT43" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T43.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT44" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T44.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT45" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T45.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT46" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T46.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="7" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT47" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T47.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT49" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T49.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT51" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T51.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT52" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T52.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT54" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T54.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="8" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT57" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T57.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="0" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT58" Width="150" Height="50" Margin="0,2,0,0" Source="/Resources/T58.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="1" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT61" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T61.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="2" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT63" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T63.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="3" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT64" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T64.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <Border Grid.Row="9" Grid.Column="4" BorderBrush="#FF000000" BorderThickness="0.5">
+              <Image Name="picT67" Width="150" Height="50" Margin="2,2,0,0" Source="/Resources/T67.bmp" MouseLeftButtonDown="lLd6Vkpqqp" />
+            </Border>
+            <StackPanel Grid.Row="10" Grid.Column="0" Margin="2,2,0,0" Background="#FF000000" />
+          </Grid>
+        </Border>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+</Window>

@@ -1,0 +1,202 @@
+using System.Collections;
+using System.Diagnostics;
+using System.Runtime.CompilerServices;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+using System.Windows.Markup;
+using Microsoft.VisualBasic.CompilerServices;
+using SbudETorNaD1NcbNFmu;
+using TEgiIpq4XelSMI4I2c7;
+
+namespace kcs_common_wpf;
+
+[DesignerGenerated]
+public partial class vSelect_CheckList : Window, IComponentConnector
+{
+	public ArrayList result;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("borMain")]
+	private Border hxbGB24MDT;
+
+	[AccessedThroughProperty("lblForm_Title")]
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	private TextBlock WV6GkeKytd;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("lblContent")]
+	private TextBlock BgfGQIqZyr;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("grpMain")]
+	private GroupBox aHXGpJqiJC;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("ListCheckbox")]
+	private ListView p3kGI9bOcW;
+
+	[CompilerGenerated]
+	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
+	[AccessedThroughProperty("butSelect_All")]
+	private Button YyNGsF6tCD;
+
+	private bool iNHGd540oe;
+
+	private static vSelect_CheckList kaCthN6zqrQrWu6i2WRD;
+
+	internal virtual Border HA_LEGACY_borMain
+	{
+		[CompilerGenerated]
+		get
+		{
+			return hxbGB24MDT;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			hxbGB24MDT = value;
+		}
+	}
+
+	internal virtual TextBlock HA_LEGACY_lblForm_Title
+	{
+		[CompilerGenerated]
+		get
+		{
+			return WV6GkeKytd;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			WV6GkeKytd = value;
+		}
+	}
+
+	internal virtual TextBlock HA_LEGACY_lblContent
+	{
+		[CompilerGenerated]
+		get
+		{
+			return BgfGQIqZyr;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			BgfGQIqZyr = value;
+		}
+	}
+
+	internal virtual GroupBox HA_LEGACY_grpMain
+	{
+		[CompilerGenerated]
+		get
+		{
+			return aHXGpJqiJC;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			aHXGpJqiJC = value;
+		}
+	}
+
+	internal virtual ListView HA_LEGACY_ListCheckbox
+	{
+		[CompilerGenerated]
+		get
+		{
+			return p3kGI9bOcW;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			p3kGI9bOcW = value;
+		}
+	}
+
+	internal virtual Button HA_LEGACY_butSelect_All
+	{
+		[CompilerGenerated]
+		get
+		{
+			return YyNGsF6tCD;
+		}
+		[MethodImpl(MethodImplOptions.Synchronized)]
+		[CompilerGenerated]
+		set
+		{
+			YyNGsF6tCD = value;
+		}
+	}
+
+	public vSelect_CheckList()
+	{
+		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
+		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
+		// Constructor call supplied by C#.
+
+		result = new ArrayList();
+		InitializeComponent();
+	}
+
+	private void fNsGcWs63Y(object P_0, MouseButtonEventArgs P_1)
+	{
+		if (P_1.ChangedButton == MouseButton.Left)
+		{
+			DragMove();
+		}
+	}
+
+	private void FwRGWkBgSq(object P_0, RoutedEventArgs P_1)
+	{
+		foreach (object selectedItem in ListCheckbox.SelectedItems)
+		{
+			object objectValue = RuntimeHelpers.GetObjectValue(selectedItem);
+			result.Add(RuntimeHelpers.GetObjectValue(objectValue));
+		}
+		if (result.Count != 0 || clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(35690)) != clsFunc.ENUM_Dialog_Result.Cancel)
+		{
+			DialogResult = true;
+		}
+	}
+
+	private void X04GY43TYC(object P_0, RoutedEventArgs P_1)
+	{
+		ListCheckbox.SelectedItems.Clear();
+	}
+
+	private void totGnWKf9F(object P_0, RoutedEventArgs P_1)
+	{
+		foreach (object item in (IEnumerable)ListCheckbox.Items)
+		{
+			object objectValue = RuntimeHelpers.GetObjectValue(item);
+			ListCheckbox.SelectedItems.Add(RuntimeHelpers.GetObjectValue(objectValue));
+		}
+	}
+
+	static vSelect_CheckList()
+	{
+		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
+	}
+
+	internal static bool MUS7jn6zoAwGM3XLwaPN()
+	{
+		return kaCthN6zqrQrWu6i2WRD == null;
+	}
+
+	internal static vSelect_CheckList ENoKmr6zfHKfLWS1B9BS()
+	{
+		return kaCthN6zqrQrWu6i2WRD;
+	}
+}

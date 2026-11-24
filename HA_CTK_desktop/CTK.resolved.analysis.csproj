@@ -1,0 +1,455 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>HA_CTK</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>HA_Bootstrap</StartupObject>
+    <UseWPF>True</UseWPF>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net48</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="kcs_common\clsKCS_API.cs" />
+    <Compile Remove="kcs_common\clsFunc_NamePipes.cs" />
+    <Compile Remove="kcs_common\clsFirebase.cs" />
+    <Compile Remove="kcs_common\clsFirebase_KCM.cs" />
+    <Compile Remove="kcs_common\clsFirebase_KPM.cs" />
+    <!-- Archived license/IPC snapshots are evidence only and must not compile. -->
+    <Compile Remove="archive\**\*.cs" />
+    <None Remove="EqLrsC6TQ6japDIUa1.cI5BOT7A1dsOslIMjc" />
+    <None Remove="SpJqY8OyYmIUpxx0mf.xECqZd4Bx9x782aiEh" />
+    <None Remove="u0JtUOFXhqEHOV7Qop.ekTdwmv6S8eblJD5tj" />
+    <None Remove="9oAigBDuS1W3BychLr.rQCVsKZC1HFjRse1uJ" />
+    <EmbeddedResource Include="EqLrsC6TQ6japDIUa1.cI5BOT7A1dsOslIMjc" LogicalName="EqLrsC6TQ6japDIUa1.cI5BOT7A1dsOslIMjc" />
+    <EmbeddedResource Include="SpJqY8OyYmIUpxx0mf.xECqZd4Bx9x782aiEh" LogicalName="SpJqY8OyYmIUpxx0mf.xECqZd4Bx9x782aiEh" />
+    <EmbeddedResource Include="u0JtUOFXhqEHOV7Qop.ekTdwmv6S8eblJD5tj" LogicalName="u0JtUOFXhqEHOV7Qop.ekTdwmv6S8eblJD5tj" />
+    <EmbeddedResource Include="9oAigBDuS1W3BychLr.rQCVsKZC1HFjRse1uJ" LogicalName="9oAigBDuS1W3BychLr.rQCVsKZC1HFjRse1uJ" />
+    <Page Remove="ctk_2024\ctr_Body.xaml" />
+    <Page Remove="ctk_2024\ctr_Header.xaml" />
+    <Page Remove="ctk_2024\ctr_Notification.xaml" />
+    <Page Remove="ctk_2024\frmMain.xaml" />
+    <Page Remove="ctk_2024\frmQuickCal.xaml" />
+    <Page Remove="ctk_2024\frmSimplyBeam.xaml" />
+    <Page Remove="ctk_2024\frmType.xaml" />
+    <Page Remove="ctk_common\ctr_Body.xaml" />
+    <Page Remove="ctk_common\ctr_Header.xaml" />
+    <Page Remove="ctk_common\vExportStatus.xaml" />
+    <Page Remove="ctk_common\vQuickCal.xaml" />
+    <Page Remove="ctk_common\vSetting.xaml" />
+    <Page Remove="ctk_common\vType.xaml" />
+    <Page Remove="kcs_common_wpf\ctrCanvas.xaml" />
+    <Page Remove="kcs_common_wpf\ctrCanvas_v2.xaml" />
+    <Page Remove="kcs_common_wpf\ctrContentUnit_Image.xaml" />
+    <Page Remove="kcs_common_wpf\ctrContentUnit_Text.xaml" />
+    <Page Remove="kcs_common_wpf\ctrRebarBlock.xaml" />
+    <Page Remove="kcs_common_wpf\ctrSearchBox.xaml" />
+    <Page Remove="kcs_common_wpf\ctrTagControl.xaml" />
+    <Page Remove="kcs_common_wpf\ctrTextblock.xaml" />
+    <Page Remove="kcs_common_wpf\ctrToastControl.xaml" />
+    <Page Remove="kcs_common_wpf\Form_Template_Empty.xaml" />
+    <Page Remove="kcs_common_wpf\Form_Templete.xaml" />
+    <Page Remove="kcs_common_wpf\vAbout.xaml" />
+    <Compile Remove="kcs_common_wpf\vAbout.xaml.cs" />
+    <Page Remove="kcs_common_wpf\vContent_Editor.xaml" />
+    <Page Remove="kcs_common_wpf\vInputBox.xaml" />
+    <Page Remove="kcs_common_wpf\vMat_Editor.xaml" />
+    <Page Remove="kcs_common_wpf\vMat_Manager.xaml" />
+    <Page Remove="kcs_common_wpf\vMessageBox.xaml" />
+    <Page Remove="kcs_common_wpf\vNotification.xaml" />
+    <Page Remove="kcs_common_wpf\vProgressBar.xaml" />
+    <Page Remove="kcs_common_wpf\vSelectCombo.xaml" />
+    <Page Remove="kcs_common_wpf\vSelect_CheckList.xaml" />
+    <Page Remove="kcs_common_wpf\vSelect_Date.xaml" />
+    <Page Remove="kcs_common_wpf\vSelect_Rebar.xaml" />
+    <Page Remove="kcs_common_wpf\vSelect_User.xaml" />
+    <Page Remove="kcs_common_wpf\vSelect_Version.xaml" />
+    <Page Remove="kcs_common_wpf\vShow_Image.xaml" />
+    <Page Remove="themes\generic.xaml" />
+    <Page Remove="themes\kcs_borderstyle.xaml" />
+    <Page Remove="themes\kcs_buttonradiostyle.xaml" />
+    <Page Remove="themes\kcs_buttonstyle.xaml" />
+    <Page Remove="themes\kcs_checkboxstyle.xaml" />
+    <Page Remove="themes\kcs_colors.xaml" />
+    <Page Remove="themes\kcs_datagridstyle.xaml" />
+    <Page Remove="themes\kcs_effect.xaml" />
+    <Page Remove="themes\kcs_formtemplete.xaml" />
+    <Page Remove="themes\kcs_labelstyle.xaml" />
+    <Page Remove="themes\kcs_listitemstyle.xaml" />
+    <Page Remove="themes\kcs_menuitemstyle.xaml" />
+    <Page Remove="themes\kcs_scrollbarstyle.xaml" />
+    <Page Remove="themes\kcs_textblockstyle.xaml" />
+    <Page Remove="themes\kcs_textboxstyle.xaml" />
+    <Page Remove="themes\theme_ctk_2024.xaml" />
+    <Page Include="ctk_2024\ctr_Body.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/ctr_body.xaml" />
+    <Page Include="ctk_2024\ctr_Header.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/ctr_header.xaml" />
+    <Page Include="ctk_2024\ctr_Notification.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/ctr_notification.xaml" />
+    <Page Include="ctk_2024\frmMain.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="mainwindow.xaml" />
+    <Page Include="ctk_2024\frmQuickCal.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="frmquickcal.xaml" />
+    <Page Include="ctk_2024\frmSimplyBeam.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="frmsimplybeam.xaml" />
+    <Page Include="ctk_2024\frmType.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="frmtype.xaml" />
+    <Page Include="ctk_common\ctr_Body.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/ctr_body_bf63075e7a9343.xaml" />
+    <Page Include="ctk_common\ctr_Header.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/ctr_header_b37ac5af451044.xaml" />
+    <Page Include="ctk_common\vExportStatus.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/vexportstatus.xaml" />
+    <Page Include="ctk_common\vQuickCal.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/vquickcal.xaml" />
+    <Page Include="ctk_common\vSetting.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/vsetting.xaml" />
+    <Page Include="ctk_common\vType.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="view/vtype.xaml" />
+    <Page Include="kcs_common_wpf\ctrCanvas.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/ctrcanvas.xaml" />
+    <Page Include="kcs_common_wpf\ctrCanvas_v2.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/ctrcanvas_v2.xaml" />
+    <Page Include="kcs_common_wpf\ctrContentUnit_Image.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="func/editor/ctrcontentunit_image.xaml" />
+    <Page Include="kcs_common_wpf\ctrContentUnit_Text.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="func/editor/ctrcontentunit_text.xaml" />
+    <Page Include="kcs_common_wpf\ctrRebarBlock.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/ctrrebarblock.xaml" />
+    <Page Include="kcs_common_wpf\ctrSearchBox.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/ctrsearchbox.xaml" />
+    <Page Include="kcs_common_wpf\ctrTagControl.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/ctrtagcontrol.xaml" />
+    <Page Include="kcs_common_wpf\ctrTextblock.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="controls/ctrtextblock.xaml" />
+    <Page Include="kcs_common_wpf\ctrToastControl.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="func/toastcontrol/ctrtoastcontrol.xaml" />
+    <Page Include="kcs_common_wpf\Form_Template_Empty.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/form_template_empty.xaml" />
+    <Page Include="kcs_common_wpf\Form_Templete.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/form_templete.xaml" />
+    <Page Include="kcs_common_wpf\vContent_Editor.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="func/editor/vcontent_editor.xaml" />
+    <Page Include="kcs_common_wpf\vInputBox.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vinputbox.xaml" />
+    <Page Include="kcs_common_wpf\vMat_Editor.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="func/mat manager/vmat_editor.xaml" />
+    <Page Include="kcs_common_wpf\vMat_Manager.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="func/mat manager/vmat_manager.xaml" />
+    <Page Include="kcs_common_wpf\vMessageBox.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vmessagebox.xaml" />
+    <Page Include="kcs_common_wpf\vNotification.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vnotification.xaml" />
+    <Page Include="kcs_common_wpf\vProgressBar.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vprogressbar.xaml" />
+    <Page Include="kcs_common_wpf\vSelectCombo.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vselectcombo.xaml" />
+    <Page Include="kcs_common_wpf\vSelect_CheckList.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vselect_checklist.xaml" />
+    <Page Include="kcs_common_wpf\vSelect_Date.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vselect_date.xaml" />
+    <Page Include="kcs_common_wpf\vSelect_Rebar.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vselect_rebar.xaml" />
+    <Page Include="kcs_common_wpf\vSelect_User.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vselect_user.xaml" />
+    <Page Include="kcs_common_wpf\vSelect_Version.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vselect_version.xaml" />
+    <Page Include="kcs_common_wpf\vShow_Image.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="views/vshow_image.xaml" />
+    <Page Include="themes\generic.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/generic.xaml" />
+    <Page Include="themes\kcs_borderstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_borderstyle.xaml" />
+    <Page Include="themes\kcs_buttonradiostyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_buttonradiostyle.xaml" />
+    <Page Include="themes\kcs_buttonstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_buttonstyle.xaml" />
+    <Page Include="themes\kcs_checkboxstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_checkboxstyle.xaml" />
+    <Page Include="themes\kcs_colors.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_colors.xaml" />
+    <Page Include="themes\kcs_datagridstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_datagridstyle.xaml" />
+    <Page Include="themes\kcs_effect.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_effect.xaml" />
+    <Page Include="themes\kcs_formtemplete.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_formtemplete.xaml" />
+    <Page Include="themes\kcs_labelstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_labelstyle.xaml" />
+    <Page Include="themes\kcs_listitemstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_listitemstyle.xaml" />
+    <Page Include="themes\kcs_menuitemstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_menuitemstyle.xaml" />
+    <Page Include="themes\kcs_scrollbarstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_scrollbarstyle.xaml" />
+    <Page Include="themes\kcs_textblockstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_textblockstyle.xaml" />
+    <Page Include="themes\kcs_textboxstyle.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/kcs_textboxstyle.xaml" />
+    <Page Include="themes\theme_ctk_2024.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="themes/theme_ctk_2024.xaml" />
+    <Resource Remove="assets\images\button\accept-16.png" />
+    <Resource Remove="assets\images\button\cancel-16.png" />
+    <Resource Remove="assets\images\button\caution-128.png" />
+    <Resource Remove="assets\images\button\caution-32.png" />
+    <Resource Remove="assets\images\button\checkbox-16.png" />
+    <Resource Remove="assets\images\button\close_thin.png" />
+    <Resource Remove="assets\images\button\excel-10-32.png" />
+    <Resource Remove="assets\images\button\info-128.png" />
+    <Resource Remove="assets\images\button\info-32.png" />
+    <Resource Remove="assets\images\button\logo_etabs.png" />
+    <Resource Remove="assets\images\button\magnify-32.png" />
+    <Resource Remove="assets\images\button\no-16.png" />
+    <Resource Remove="assets\images\button\pdf-71-128.png" />
+    <Resource Remove="assets\images\button\question-128.png" />
+    <Resource Remove="assets\images\button\question-32.png" />
+    <Resource Remove="assets\images\button\remove-16.png" />
+    <Resource Remove="assets\images\button\sb_mat_manager.png" />
+    <Resource Remove="assets\images\button\up-arrow.png" />
+    <Resource Remove="assets\images\global\favicon.ico" />
+    <Resource Remove="assets\images\global\icon_kcs.ico" />
+    <Resource Remove="assets\images\global\logo_kcs_cir.png" />
+    <Resource Remove="assets\images\global\logo_kcs_square.png" />
+    <Resource Remove="assets\images\global\logo_wefly_trans.png" />
+    <Resource Remove="readme.html" />
+    <Resource Remove="readme_3a7180b220744a.html" />
+    <Resource Remove="resources\accept-16.png" />
+    <Resource Remove="resources\add-16.png" />
+    <Resource Remove="resources\cad-file.png" />
+    <Resource Remove="resources\cancel-19-16.png" />
+    <Resource Remove="resources\damdongian.png" />
+    <Resource Remove="resources\kcs-logo-20201001.png" />
+    <Resource Remove="resources\l_steel.jpg" />
+    <Resource Remove="resources\l_steel_a097e9a9614846.jpg" />
+    <Resource Remove="resources\remove---16.png" />
+    <Resource Remove="resources\r_steel.jpg" />
+    <Resource Remove="resources\r_steel_dd4f92ed64754c.jpg" />
+    <Resource Remove="resources\t0.bmp" />
+    <Resource Remove="resources\t1.bmp" />
+    <Resource Remove="resources\t11.bmp" />
+    <Resource Remove="resources\t11_5c0a1de7add04a.bmp" />
+    <Resource Remove="resources\t12.bmp" />
+    <Resource Remove="resources\t12_79325506ef434f.bmp" />
+    <Resource Remove="resources\t13.bmp" />
+    <Resource Remove="resources\t13_a4a0064e89334e.bmp" />
+    <Resource Remove="resources\t14.bmp" />
+    <Resource Remove="resources\t14_a3f5c9d1f35744.bmp" />
+    <Resource Remove="resources\t15.bmp" />
+    <Resource Remove="resources\t15_f79e2d2dd2af40.bmp" />
+    <Resource Remove="resources\t16.bmp" />
+    <Resource Remove="resources\t16_7ec8c423b1c243.bmp" />
+    <Resource Remove="resources\t17.bmp" />
+    <Resource Remove="resources\t17_1bc58806dde043.bmp" />
+    <Resource Remove="resources\t19.bmp" />
+    <Resource Remove="resources\t19_1f93fb95466a4f.bmp" />
+    <Resource Remove="resources\t1_5d6cb0356dda4f.bmp" />
+    <Resource Remove="resources\t20.bmp" />
+    <Resource Remove="resources\t20_d42b71b9cb4047.bmp" />
+    <Resource Remove="resources\t21.bmp" />
+    <Resource Remove="resources\t21_24ed31002a9947.bmp" />
+    <Resource Remove="resources\t22.bmp" />
+    <Resource Remove="resources\t22_5847d33f271347.bmp" />
+    <Resource Remove="resources\t23.bmp" />
+    <Resource Remove="resources\t23_f40fcb670bbe46.bmp" />
+    <Resource Remove="resources\t24.bmp" />
+    <Resource Remove="resources\t24_ab6918bd29ed41.bmp" />
+    <Resource Remove="resources\t25.bmp" />
+    <Resource Remove="resources\t25_e2a786edf23747.bmp" />
+    <Resource Remove="resources\t26.bmp" />
+    <Resource Remove="resources\t26_689de605c44c4c.bmp" />
+    <Resource Remove="resources\t27.bmp" />
+    <Resource Remove="resources\t27_bdc565dba9204b.bmp" />
+    <Resource Remove="resources\t28.bmp" />
+    <Resource Remove="resources\t28_5872c749c80444.bmp" />
+    <Resource Remove="resources\t29.bmp" />
+    <Resource Remove="resources\t29_22923c693d7141.bmp" />
+    <Resource Remove="resources\t3.bmp" />
+    <Resource Remove="resources\t30.bmp" />
+    <Resource Remove="resources\t30_1069308c9a8d44.bmp" />
+    <Resource Remove="resources\t31.bmp" />
+    <Resource Remove="resources\t31_5efcebf7b2324d.bmp" />
+    <Resource Remove="resources\t32.bmp" />
+    <Resource Remove="resources\t32_b3c66fbbdab84e.bmp" />
+    <Resource Remove="resources\t33.bmp" />
+    <Resource Remove="resources\t33_27502395bfd44e.bmp" />
+    <Resource Remove="resources\t34.bmp" />
+    <Resource Remove="resources\t34_701084c16cd34c.bmp" />
+    <Resource Remove="resources\t36.bmp" />
+    <Resource Remove="resources\t36_5e4d0114177040.bmp" />
+    <Resource Remove="resources\t37.bmp" />
+    <Resource Remove="resources\t37_2cdaffe54b6d4a.bmp" />
+    <Resource Remove="resources\t38.bmp" />
+    <Resource Remove="resources\t38_239221f670be42.bmp" />
+    <Resource Remove="resources\t39.bmp" />
+    <Resource Remove="resources\t39_9ea0d28eff6146.bmp" />
+    <Resource Remove="resources\t3_f14d2f1cbc5a43.bmp" />
+    <Resource Remove="resources\t40.bmp" />
+    <Resource Remove="resources\t40_6c6420898de145.bmp" />
+    <Resource Remove="resources\t41.bmp" />
+    <Resource Remove="resources\t41_14ae5fbd1cba43.bmp" />
+    <Resource Remove="resources\t42.bmp" />
+    <Resource Remove="resources\t42_1918b16f981e48.bmp" />
+    <Resource Remove="resources\t43.bmp" />
+    <Resource Remove="resources\t43_68d3c70407244d.bmp" />
+    <Resource Remove="resources\t44.bmp" />
+    <Resource Remove="resources\t44_8a0bda43dcab4e.bmp" />
+    <Resource Remove="resources\t45.bmp" />
+    <Resource Remove="resources\t45_76bca21f402546.bmp" />
+    <Resource Remove="resources\t46.bmp" />
+    <Resource Remove="resources\t46_369b5202df1340.bmp" />
+    <Resource Remove="resources\t47.bmp" />
+    <Resource Remove="resources\t47_7470c36030254d.bmp" />
+    <Resource Remove="resources\t49.bmp" />
+    <Resource Remove="resources\t49_19742102cce64d.bmp" />
+    <Resource Remove="resources\t5.bmp" />
+    <Resource Remove="resources\t51.bmp" />
+    <Resource Remove="resources\t51_ea6349abcea441.bmp" />
+    <Resource Remove="resources\t52.bmp" />
+    <Resource Remove="resources\t52_858d229e40f44a.bmp" />
+    <Resource Remove="resources\t54.bmp" />
+    <Resource Remove="resources\t54_afd1abb5821b4a.bmp" />
+    <Resource Remove="resources\t57.bmp" />
+    <Resource Remove="resources\t57_1a200721a87d44.bmp" />
+    <Resource Remove="resources\t58.bmp" />
+    <Resource Remove="resources\t58_c4f1f3c8dd024e.bmp" />
+    <Resource Remove="resources\t59.bmp" />
+    <Resource Remove="resources\t59_39d34dbb71cc4c.bmp" />
+    <Resource Remove="resources\t5_2c8496042a1049.bmp" />
+    <Resource Remove="resources\t61.bmp" />
+    <Resource Remove="resources\t61_550f104f224942.bmp" />
+    <Resource Remove="resources\t63.bmp" />
+    <Resource Remove="resources\t63_2fe2b69ed98945.bmp" />
+    <Resource Remove="resources\t64.bmp" />
+    <Resource Remove="resources\t64_c5138997cc1140.bmp" />
+    <Resource Remove="resources\t67.bmp" />
+    <Resource Remove="resources\t67_67984280c21149.bmp" />
+    <Resource Remove="resources\t7.bmp" />
+    <Resource Remove="resources\t7_fe61877354584c.bmp" />
+    <Resource Remove="resources\t8.bmp" />
+    <Resource Remove="resources\t8_ebc4df1e68cd4b.bmp" />
+    <Resource Remove="resources\weflylogo-180-r.png" />
+    <Resource Remove="resources\windows-table.ico" />
+    <Resource Remove="themes\languages\stringresources.en-us.xaml" />
+    <Resource Remove="themes\languages\stringresources.vi-vn.xaml" />
+    <Resource Include="assets\images\button\accept-16.png" LogicalName="assets/images/button/accept-16.png" />
+    <Resource Include="assets\images\button\cancel-16.png" LogicalName="assets/images/button/cancel-16.png" />
+    <Resource Include="assets\images\button\caution-128.png" LogicalName="assets/images/button/caution-128.png" />
+    <Resource Include="assets\images\button\caution-32.png" LogicalName="assets/images/button/caution-32.png" />
+    <Resource Include="assets\images\button\checkbox-16.png" LogicalName="assets/images/button/checkbox-16.png" />
+    <Resource Include="assets\images\button\close_thin.png" LogicalName="assets/images/button/close_thin.png" />
+    <Resource Include="assets\images\button\excel-10-32.png" LogicalName="assets/images/button/excel-10-32.png" />
+    <Resource Include="assets\images\button\info-128.png" LogicalName="assets/images/button/info-128.png" />
+    <Resource Include="assets\images\button\info-32.png" LogicalName="assets/images/button/info-32.png" />
+    <Resource Include="assets\images\button\logo_etabs.png" LogicalName="assets/images/button/logo_etabs.png" />
+    <Resource Include="assets\images\button\magnify-32.png" LogicalName="assets/images/button/magnify-32.png" />
+    <Resource Include="assets\images\button\no-16.png" LogicalName="assets/images/button/no-16.png" />
+    <Resource Include="assets\images\button\pdf-71-128.png" LogicalName="assets/images/button/pdf-71-128.png" />
+    <Resource Include="assets\images\button\question-128.png" LogicalName="assets/images/button/question-128.png" />
+    <Resource Include="assets\images\button\question-32.png" LogicalName="assets/images/button/question-32.png" />
+    <Resource Include="assets\images\button\remove-16.png" LogicalName="assets/images/button/remove-16.png" />
+    <Resource Include="assets\images\button\sb_mat_manager.png" LogicalName="assets/images/button/sb_mat_manager.png" />
+    <Resource Include="assets\images\button\up-arrow.png" LogicalName="assets/images/button/up-arrow.png" />
+    <Resource Include="assets\images\global\favicon.ico" LogicalName="assets/images/global/favicon.ico" />
+    <Resource Include="assets\images\global\icon_kcs.ico" LogicalName="assets/images/global/icon_kcs.ico" />
+    <Resource Include="assets\images\global\logo_kcs_cir.png" LogicalName="assets/images/global/logo_kcs_cir.png" />
+    <Resource Include="assets\images\global\logo_kcs_square.png" LogicalName="assets/images/global/logo_kcs_square.png" />
+    <Resource Include="assets\images\global\logo_wefly_trans.png" LogicalName="assets/images/global/logo_wefly_trans.png" />
+    <Resource Include="readme.html" LogicalName="readme.html" />
+    <Resource Include="readme_3a7180b220744a.html" LogicalName="readme_3a7180b220744a.html" />
+    <Resource Include="resources\accept-16.png" LogicalName="resources/accept-16.png" />
+    <Resource Include="resources\add-16.png" LogicalName="resources/add-16.png" />
+    <Resource Include="resources\cad-file.png" LogicalName="resources/cad-file.png" />
+    <Resource Include="resources\cancel-19-16.png" LogicalName="resources/cancel-19-16.png" />
+    <Resource Include="resources\damdongian.png" LogicalName="resources/damdongian.png" />
+    <Resource Include="resources\kcs-logo-20201001.png" LogicalName="resources/kcs logo 20201001.png" />
+    <Resource Include="resources\l_steel.jpg" LogicalName="resources/l_steel.jpg" />
+    <Resource Include="resources\l_steel_a097e9a9614846.jpg" LogicalName="resources/l_steel_a097e9a9614846.jpg" />
+    <Resource Include="resources\remove---16.png" LogicalName="resources/remove - 16.png" />
+    <Resource Include="resources\r_steel.jpg" LogicalName="resources/r_steel.jpg" />
+    <Resource Include="resources\r_steel_dd4f92ed64754c.jpg" LogicalName="resources/r_steel_dd4f92ed64754c.jpg" />
+    <Resource Include="resources\t0.bmp" LogicalName="resources/t0.bmp" />
+    <Resource Include="resources\t1.bmp" LogicalName="resources/t1.bmp" />
+    <Resource Include="resources\t11.bmp" LogicalName="resources/t11.bmp" />
+    <Resource Include="resources\t11_5c0a1de7add04a.bmp" LogicalName="resources/t11_5c0a1de7add04a.bmp" />
+    <Resource Include="resources\t12.bmp" LogicalName="resources/t12.bmp" />
+    <Resource Include="resources\t12_79325506ef434f.bmp" LogicalName="resources/t12_79325506ef434f.bmp" />
+    <Resource Include="resources\t13.bmp" LogicalName="resources/t13.bmp" />
+    <Resource Include="resources\t13_a4a0064e89334e.bmp" LogicalName="resources/t13_a4a0064e89334e.bmp" />
+    <Resource Include="resources\t14.bmp" LogicalName="resources/t14.bmp" />
+    <Resource Include="resources\t14_a3f5c9d1f35744.bmp" LogicalName="resources/t14_a3f5c9d1f35744.bmp" />
+    <Resource Include="resources\t15.bmp" LogicalName="resources/t15.bmp" />
+    <Resource Include="resources\t15_f79e2d2dd2af40.bmp" LogicalName="resources/t15_f79e2d2dd2af40.bmp" />
+    <Resource Include="resources\t16.bmp" LogicalName="resources/t16.bmp" />
+    <Resource Include="resources\t16_7ec8c423b1c243.bmp" LogicalName="resources/t16_7ec8c423b1c243.bmp" />
+    <Resource Include="resources\t17.bmp" LogicalName="resources/t17.bmp" />
+    <Resource Include="resources\t17_1bc58806dde043.bmp" LogicalName="resources/t17_1bc58806dde043.bmp" />
+    <Resource Include="resources\t19.bmp" LogicalName="resources/t19.bmp" />
+    <Resource Include="resources\t19_1f93fb95466a4f.bmp" LogicalName="resources/t19_1f93fb95466a4f.bmp" />
+    <Resource Include="resources\t1_5d6cb0356dda4f.bmp" LogicalName="resources/t1_5d6cb0356dda4f.bmp" />
+    <Resource Include="resources\t20.bmp" LogicalName="resources/t20.bmp" />
+    <Resource Include="resources\t20_d42b71b9cb4047.bmp" LogicalName="resources/t20_d42b71b9cb4047.bmp" />
+    <Resource Include="resources\t21.bmp" LogicalName="resources/t21.bmp" />
+    <Resource Include="resources\t21_24ed31002a9947.bmp" LogicalName="resources/t21_24ed31002a9947.bmp" />
+    <Resource Include="resources\t22.bmp" LogicalName="resources/t22.bmp" />
+    <Resource Include="resources\t22_5847d33f271347.bmp" LogicalName="resources/t22_5847d33f271347.bmp" />
+    <Resource Include="resources\t23.bmp" LogicalName="resources/t23.bmp" />
+    <Resource Include="resources\t23_f40fcb670bbe46.bmp" LogicalName="resources/t23_f40fcb670bbe46.bmp" />
+    <Resource Include="resources\t24.bmp" LogicalName="resources/t24.bmp" />
+    <Resource Include="resources\t24_ab6918bd29ed41.bmp" LogicalName="resources/t24_ab6918bd29ed41.bmp" />
+    <Resource Include="resources\t25.bmp" LogicalName="resources/t25.bmp" />
+    <Resource Include="resources\t25_e2a786edf23747.bmp" LogicalName="resources/t25_e2a786edf23747.bmp" />
+    <Resource Include="resources\t26.bmp" LogicalName="resources/t26.bmp" />
+    <Resource Include="resources\t26_689de605c44c4c.bmp" LogicalName="resources/t26_689de605c44c4c.bmp" />
+    <Resource Include="resources\t27.bmp" LogicalName="resources/t27.bmp" />
+    <Resource Include="resources\t27_bdc565dba9204b.bmp" LogicalName="resources/t27_bdc565dba9204b.bmp" />
+    <Resource Include="resources\t28.bmp" LogicalName="resources/t28.bmp" />
+    <Resource Include="resources\t28_5872c749c80444.bmp" LogicalName="resources/t28_5872c749c80444.bmp" />
+    <Resource Include="resources\t29.bmp" LogicalName="resources/t29.bmp" />
+    <Resource Include="resources\t29_22923c693d7141.bmp" LogicalName="resources/t29_22923c693d7141.bmp" />
+    <Resource Include="resources\t3.bmp" LogicalName="resources/t3.bmp" />
+    <Resource Include="resources\t30.bmp" LogicalName="resources/t30.bmp" />
+    <Resource Include="resources\t30_1069308c9a8d44.bmp" LogicalName="resources/t30_1069308c9a8d44.bmp" />
+    <Resource Include="resources\t31.bmp" LogicalName="resources/t31.bmp" />
+    <Resource Include="resources\t31_5efcebf7b2324d.bmp" LogicalName="resources/t31_5efcebf7b2324d.bmp" />
+    <Resource Include="resources\t32.bmp" LogicalName="resources/t32.bmp" />
+    <Resource Include="resources\t32_b3c66fbbdab84e.bmp" LogicalName="resources/t32_b3c66fbbdab84e.bmp" />
+    <Resource Include="resources\t33.bmp" LogicalName="resources/t33.bmp" />
+    <Resource Include="resources\t33_27502395bfd44e.bmp" LogicalName="resources/t33_27502395bfd44e.bmp" />
+    <Resource Include="resources\t34.bmp" LogicalName="resources/t34.bmp" />
+    <Resource Include="resources\t34_701084c16cd34c.bmp" LogicalName="resources/t34_701084c16cd34c.bmp" />
+    <Resource Include="resources\t36.bmp" LogicalName="resources/t36.bmp" />
+    <Resource Include="resources\t36_5e4d0114177040.bmp" LogicalName="resources/t36_5e4d0114177040.bmp" />
+    <Resource Include="resources\t37.bmp" LogicalName="resources/t37.bmp" />
+    <Resource Include="resources\t37_2cdaffe54b6d4a.bmp" LogicalName="resources/t37_2cdaffe54b6d4a.bmp" />
+    <Resource Include="resources\t38.bmp" LogicalName="resources/t38.bmp" />
+    <Resource Include="resources\t38_239221f670be42.bmp" LogicalName="resources/t38_239221f670be42.bmp" />
+    <Resource Include="resources\t39.bmp" LogicalName="resources/t39.bmp" />
+    <Resource Include="resources\t39_9ea0d28eff6146.bmp" LogicalName="resources/t39_9ea0d28eff6146.bmp" />
+    <Resource Include="resources\t3_f14d2f1cbc5a43.bmp" LogicalName="resources/t3_f14d2f1cbc5a43.bmp" />
+    <Resource Include="resources\t40.bmp" LogicalName="resources/t40.bmp" />
+    <Resource Include="resources\t40_6c6420898de145.bmp" LogicalName="resources/t40_6c6420898de145.bmp" />
+    <Resource Include="resources\t41.bmp" LogicalName="resources/t41.bmp" />
+    <Resource Include="resources\t41_14ae5fbd1cba43.bmp" LogicalName="resources/t41_14ae5fbd1cba43.bmp" />
+    <Resource Include="resources\t42.bmp" LogicalName="resources/t42.bmp" />
+    <Resource Include="resources\t42_1918b16f981e48.bmp" LogicalName="resources/t42_1918b16f981e48.bmp" />
+    <Resource Include="resources\t43.bmp" LogicalName="resources/t43.bmp" />
+    <Resource Include="resources\t43_68d3c70407244d.bmp" LogicalName="resources/t43_68d3c70407244d.bmp" />
+    <Resource Include="resources\t44.bmp" LogicalName="resources/t44.bmp" />
+    <Resource Include="resources\t44_8a0bda43dcab4e.bmp" LogicalName="resources/t44_8a0bda43dcab4e.bmp" />
+    <Resource Include="resources\t45.bmp" LogicalName="resources/t45.bmp" />
+    <Resource Include="resources\t45_76bca21f402546.bmp" LogicalName="resources/t45_76bca21f402546.bmp" />
+    <Resource Include="resources\t46.bmp" LogicalName="resources/t46.bmp" />
+    <Resource Include="resources\t46_369b5202df1340.bmp" LogicalName="resources/t46_369b5202df1340.bmp" />
+    <Resource Include="resources\t47.bmp" LogicalName="resources/t47.bmp" />
+    <Resource Include="resources\t47_7470c36030254d.bmp" LogicalName="resources/t47_7470c36030254d.bmp" />
+    <Resource Include="resources\t49.bmp" LogicalName="resources/t49.bmp" />
+    <Resource Include="resources\t49_19742102cce64d.bmp" LogicalName="resources/t49_19742102cce64d.bmp" />
+    <Resource Include="resources\t5.bmp" LogicalName="resources/t5.bmp" />
+    <Resource Include="resources\t51.bmp" LogicalName="resources/t51.bmp" />
+    <Resource Include="resources\t51_ea6349abcea441.bmp" LogicalName="resources/t51_ea6349abcea441.bmp" />
+    <Resource Include="resources\t52.bmp" LogicalName="resources/t52.bmp" />
+    <Resource Include="resources\t52_858d229e40f44a.bmp" LogicalName="resources/t52_858d229e40f44a.bmp" />
+    <Resource Include="resources\t54.bmp" LogicalName="resources/t54.bmp" />
+    <Resource Include="resources\t54_afd1abb5821b4a.bmp" LogicalName="resources/t54_afd1abb5821b4a.bmp" />
+    <Resource Include="resources\t57.bmp" LogicalName="resources/t57.bmp" />
+    <Resource Include="resources\t57_1a200721a87d44.bmp" LogicalName="resources/t57_1a200721a87d44.bmp" />
+    <Resource Include="resources\t58.bmp" LogicalName="resources/t58.bmp" />
+    <Resource Include="resources\t58_c4f1f3c8dd024e.bmp" LogicalName="resources/t58_c4f1f3c8dd024e.bmp" />
+    <Resource Include="resources\t59.bmp" LogicalName="resources/t59.bmp" />
+    <Resource Include="resources\t59_39d34dbb71cc4c.bmp" LogicalName="resources/t59_39d34dbb71cc4c.bmp" />
+    <Resource Include="resources\t5_2c8496042a1049.bmp" LogicalName="resources/t5_2c8496042a1049.bmp" />
+    <Resource Include="resources\t61.bmp" LogicalName="resources/t61.bmp" />
+    <Resource Include="resources\t61_550f104f224942.bmp" LogicalName="resources/t61_550f104f224942.bmp" />
+    <Resource Include="resources\t63.bmp" LogicalName="resources/t63.bmp" />
+    <Resource Include="resources\t63_2fe2b69ed98945.bmp" LogicalName="resources/t63_2fe2b69ed98945.bmp" />
+    <Resource Include="resources\t64.bmp" LogicalName="resources/t64.bmp" />
+    <Resource Include="resources\t64_c5138997cc1140.bmp" LogicalName="resources/t64_c5138997cc1140.bmp" />
+    <Resource Include="resources\t67.bmp" LogicalName="resources/t67.bmp" />
+    <Resource Include="resources\t67_67984280c21149.bmp" LogicalName="resources/t67_67984280c21149.bmp" />
+    <Resource Include="resources\t7.bmp" LogicalName="resources/t7.bmp" />
+    <Resource Include="resources\t7_fe61877354584c.bmp" LogicalName="resources/t7_fe61877354584c.bmp" />
+    <Resource Include="resources\t8.bmp" LogicalName="resources/t8.bmp" />
+    <Resource Include="resources\t8_ebc4df1e68cd4b.bmp" LogicalName="resources/t8_ebc4df1e68cd4b.bmp" />
+    <Resource Include="resources\weflylogo-180-r.png" LogicalName="resources/weflylogo-180-r.png" />
+    <Resource Include="resources\windows-table.ico" LogicalName="resources/windows-table.ico" />
+    <Resource Include="themes\languages\stringresources.en-us.xaml" LogicalName="themes/languages/stringresources.en-us.xaml" />
+    <Resource Include="themes\languages\stringresources.vi-vn.xaml" LogicalName="themes/languages/stringresources.vi-vn.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MaterialDesignThemes.Wpf"><HintPath>lib\MaterialDesignThemes.Wpf.dll</HintPath></Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Core" />
+    <Reference Include="accoremgd"><HintPath>lib\accoremgd.dll</HintPath></Reference>
+    <Reference Include="Acdbmgd"><HintPath>lib\Acdbmgd.dll</HintPath></Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="Renci.SshNet"><HintPath>lib\Renci.SshNet.dll</HintPath></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>lib\Newtonsoft.Json.dll</HintPath></Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="MySql.Data"><HintPath>lib\MySql.Data.dll</HintPath></Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell"><HintPath>lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath></Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="FireSharp"><HintPath>lib\FireSharp.dll</HintPath></Reference>
+    <Reference Include="Acmgd"><HintPath>lib\Acmgd.dll</HintPath></Reference>
+  </ItemGroup>
+  <ItemGroup><Content Include="Form\**\*" CopyToOutputDirectory="PreserveNewest" /><Content Include="HA_Strings.tsv" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+  </ItemGroup>
+</Project>
