@@ -1,0 +1,46 @@
+# Visual Studio user-specific files
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Oo]ut/
+[Bb]uild/
+[Pp]ublish/
+artifacts/
+TestResults/
+*.pdb
+*.obj
+*.ilk
+*.idb
+*.log
+*.cache
+
+# NuGet restore and package output
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Local publish settings, signing certificates, and secrets
+*.pubxml
+*.publishsettings
+*.pfx
+.env
+.env.*
+!.env.example
+
+# Windows-generated files
+Thumbs.db
+Desktop.ini

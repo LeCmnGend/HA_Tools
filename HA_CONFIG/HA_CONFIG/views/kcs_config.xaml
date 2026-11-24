@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="KCS_Inside_2023.KCS_Config" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:KCS_Inside_2023" xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" x:Name="frmKCS_Config" Title="KCS_Config" Width="540" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/KCS Inside;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/KCS Inside;component/Themes/KCS_Effect.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BackGroundMain}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" RenderOptions.BitmapScalingMode="HighQuality" RenderOptions.EdgeMode="Aliased" Source="file:///F:/Resources/HA%20icon.png" />
+              <TextBlock Margin="10,1,0,0" Padding="0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thiết lập chung phần mềm KetcauSoft" />
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" Style="{StaticResource KCS_FlatButtonHover}">
+                <materialDesign:PackIcon Kind="Close" />
+                <!--Unknown connection ID: 4-->
+              </Button>
+            </StackPanel>
+          </Grid>
+          <!--Unknown connection ID: 3-->
+        </Border>
+        <Border Grid.Row="1" Padding="10">
+          <StackPanel>
+            <GroupBox Header="Tổng hợp thống kê cốt thép">
+              <StackPanel>
+                <RadioButton Name="radTHCT_TheoNhomDK" Content="Phân theo nhóm đường kính (Dự toán)">
+                  <!--Unknown connection ID: 5-->
+                </RadioButton>
+                <RadioButton Name="radTHCT_TheoDK" Content="Phân theo từng đường kính">
+                  <!--Unknown connection ID: 6-->
+                </RadioButton>
+                <CheckBox Name="chkTHCT_TongHopTungCauKien" Content="Tổng hợp thép cho từng cấu kiện">
+                  <!--Unknown connection ID: 7-->
+                </CheckBox>
+                <Grid Margin="0,5,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                  </Grid.RowDefinitions>
+                  <TextBlock Grid.Row="0" Grid.Column="0" Text="Mức độ làm tròn khối lượng thống kê" />
+                  <TextBox Name="txtLamtron_TK" Grid.Row="0" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 8-->
+                  </TextBox>
+                  <TextBlock Grid.Row="1" Grid.Column="0" Text="Mức độ làm tròn khối lượng tổng hợp thép" />
+                  <TextBox Name="txtLamtron_THT" Grid.Row="1" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 9-->
+                  </TextBox>
+                  <TextBlock Grid.Row="2" Grid.Column="0" Text="Mức độ hao hụt cốt thép dự kiến (%)" />
+                  <TextBox Name="txtTHT_HaoHutThep" Grid.Row="2" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 10-->
+                  </TextBox>
+                  <TextBlock Grid.Row="3" Grid.Column="0" Text="Tỉ lệ scale bảng thống kê" />
+                  <TextBox Name="txtThongKe_Scale" Grid.Row="3" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 11-->
+                  </TextBox>
+                </Grid>
+              </StackPanel>
+            </GroupBox>
+            <GroupBox Header="Ký hiệu đường kính và khoảng cách cốt thép">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="auto" />
+                  <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="auto" />
+                  <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Ký hiệu đường kính" />
+                <TextBox Name="txtKyHieuThep_DuongKinh" Grid.Row="0" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1" TextAlignment="Left">
+                  <!--Unknown connection ID: 12-->
+                </TextBox>
+                <TextBlock Grid.Row="1" Grid.Column="0" Text="Ký hiệu khoảng cách" />
+                <TextBox Name="txtKyHieuThep_KhoangCach" Grid.Row="1" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1" TextAlignment="Left">
+                  <!--Unknown connection ID: 13-->
+                </TextBox>
+              </Grid>
+            </GroupBox>
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto" />
+                <ColumnDefinition />
+              </Grid.ColumnDefinitions>
+              <GroupBox Header="Cấu tạo">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                    <RowDefinition Height="auto" />
+                  </Grid.RowDefinitions>
+                  <TextBlock Grid.Row="0" Grid.Column="0" Text="Chiều dài nối chồng" />
+                  <TextBox Name="txtDetail_ChieuDaiNoiChong" Grid.Row="0" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 14-->
+                  </TextBox>
+                  <TextBlock Grid.Row="0" Grid.Column="2" Text="x D" />
+                  <TextBlock Grid.Row="1" Grid.Column="0" Text="Khoảng cách 2 đoạn nối" />
+                  <TextBox Name="txtDetail_KhoangCach2DoanNoi" Grid.Row="1" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 15-->
+                  </TextBox>
+                  <TextBlock Grid.Row="1" Grid.Column="2" Text="x D" />
+                  <TextBlock Grid.Row="2" Grid.Column="0" Text="Chiều dài neo mặc định" />
+                  <TextBox Name="txtDetail_ChieuDaiNeo" Grid.Row="2" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 16-->
+                  </TextBox>
+                  <TextBlock Grid.Row="2" Grid.Column="2" Text="x D" />
+                  <TextBlock Grid.Row="3" Grid.Column="0" Text="Abv cốt thép phần thân" />
+                  <TextBox Name="txtDetail_Cover_PhanThan" Grid.Row="3" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 17-->
+                  </TextBox>
+                  <TextBlock Grid.Row="4" Grid.Column="0" Text="Abv cốt thép phần móng" />
+                  <TextBox Name="txtDetail_Cover_PhanMong" Grid.Row="4" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 18-->
+                  </TextBox>
+                  <TextBlock Grid.Row="5" Grid.Column="0" Text="Abv cốt thép sàn" />
+                  <TextBox Name="txtDetail_Cover_San" Grid.Row="5" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 19-->
+                  </TextBox>
+                  <TextBlock Grid.Row="6" Grid.Column="0" Text="Chiều dài bẻ móc cốt đai" />
+                  <TextBox Name="txtDetail_StirrupHook" Grid.Row="6" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                    <!--Unknown connection ID: 20-->
+                  </TextBox>
+                  <TextBlock Grid.Row="6" Grid.Column="2" Text="x D" />
+                </Grid>
+              </GroupBox>
+              <GroupBox Grid.Column="1" Header="Kích thước lớp bê tông lót móng">
+                <StackPanel Orientation="Horizontal">
+                  <Image Margin="0,0,10,0" VerticalAlignment="Top" Source="file:///F:/Resources/Assets/Images/Config/concrete_lean.png" />
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="auto" />
+                      <ColumnDefinition />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="T1" />
+                    <TextBox Name="txtDetail_LotMong_T1" Grid.Row="0" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                      <!--Unknown connection ID: 21-->
+                    </TextBox>
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="T2" />
+                    <TextBox Name="txtDetail_LotMong_T2" Grid.Row="1" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                      <!--Unknown connection ID: 22-->
+                    </TextBox>
+                  </Grid>
+                </StackPanel>
+              </GroupBox>
+            </Grid>
+            <GroupBox Header="Đường kính cốt thép">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="auto" />
+                  <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Sử dụng trong tính toán và triển khai" />
+                <TextBox Name="txtConfig_Fi" Grid.Row="0" Grid.Column="1" Text="6,8,10,12,14,16,18,20,22,25,28,32" TextAlignment="Left">
+                  <!--Unknown connection ID: 23-->
+                </TextBox>
+              </Grid>
+            </GroupBox>
+            <GroupBox Header="Chiều cao chữ">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="auto" />
+                  <ColumnDefinition />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="auto" />
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Chiều cao chữ" />
+                <TextBox Name="txtTextHeight" Grid.Row="0" Grid.Column="1" Width="60" HorizontalAlignment="Left" Text="1">
+                  <!--Unknown connection ID: 24-->
+                </TextBox>
+              </Grid>
+            </GroupBox>
+            <Grid Name="gridConfigManager">
+              <TextBlock Name="lblWarning" Foreground="{StaticResource KCS_DangerColor}" Text="Đăng nhập tài khoản để đồng bộ dữ liệu Online !" Visibility="Hidden">
+                <!--Unknown connection ID: 26-->
+              </TextBlock>
+              <StackPanel Name="strProfile" Orientation="Horizontal">
+                <TextBlock Text="Tên dữ liệu online" />
+                <ComboBox Name="cboProfile" Width="150" Margin="5,0,0,0">
+                  <!--Unknown connection ID: 28-->
+                </ComboBox>
+                <Button Margin="5,0,0,0" VerticalAlignment="Center">
+                  <materialDesign:PackIcon Foreground="{StaticResource KCS_SecondaryTextColor}" Kind="Plus" />
+                  <!--Unknown connection ID: 29-->
+                </Button>
+                <Button Margin="5,0,0,0" VerticalAlignment="Center">
+                  <materialDesign:PackIcon Foreground="{StaticResource KCS_SecondaryTextColor}" Kind="Pencil" />
+                  <!--Unknown connection ID: 30-->
+                </Button>
+                <!--Unknown connection ID: 27-->
+              </StackPanel>
+              <!--Unknown connection ID: 25-->
+            </Grid>
+          </StackPanel>
+        </Border>
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+          <Button Height="42" Padding="5" VerticalContentAlignment="Center" Background="#FFFFFFFF" IsDefault="True">
+            <StackPanel Orientation="Horizontal">
+              <Image Height="16" Margin="0,0,5,0" Source="file:///F:/Resources/Assets/Images/Button/accept-16.png" />
+              <TextBlock Text="Hoàn thành" />
+            </StackPanel>
+            <!--Unknown connection ID: 31-->
+          </Button>
+          <Button Height="42" Padding="5" VerticalContentAlignment="Center" IsCancel="True">
+            <StackPanel Orientation="Horizontal">
+              <Image Height="16" Margin="0,0,5,0" Source="file:///F:/Resources/Assets/Images/Button/cancel-16.png" />
+              <TextBlock Text="Hủy bỏ" />
+            </StackPanel>
+          </Button>
+        </StackPanel>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+  <!--Unknown connection ID: 1-->
+</Window>

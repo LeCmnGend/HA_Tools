@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworks>net10.0-windows;net8.0-windows;net48</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <UseWPF>true</UseWPF>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <RootNamespace>HA_CONFIG</RootNamespace>
+    <AssemblyName>HA_CONFIG</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="HaConfigFile.cs" />
+    <Compile Include="App.xaml.cs" />
+    <Compile Include="MainWindow.xaml.cs" />
+    <ApplicationDefinition Include="App.xaml" />
+    <Page Include="MainWindow.xaml" />
+    <Page Include="Themes\KCS_Colors.xaml" />
+    <Page Include="Themes\KCS_FormTemplete.xaml" />
+    <None Update="views\kcs_config.xaml" />
+    <None Include="Assets\HA_CONFIG\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Deploy HA_CONFIG.exe and runtime assets to F:\Resources after every build.
+       Non-.txt assets are overwritten; .txt files are seeded only when missing, so user-edited config survives rebuilds. -->
+  <PropertyGroup>
+    <HaConfigDeployDir>F:\Resources</HaConfigDeployDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <HaConfigAssetAll Include="Assets\HA_CONFIG\**\*" />
+    <HaConfigAssetSeed Include="Assets\HA_CONFIG\**\*.txt" />
+    <HaConfigAssetOverwrite Include="@(HaConfigAssetAll)" Exclude="@(HaConfigAssetSeed)" />
+    <HaConfigImage Include="Assets\Images\**\*" />
+    <HaConfigLogo Include="..\..\Resources\HA icon.png" />
+  </ItemGroup>
+  <Target Name="DeployHaConfigAssets" AfterTargets="Build">
+    <MakeDir Directories="$(HaConfigDeployDir)" />
+    <MakeDir Directories="@(HaConfigImage->'$(HaConfigDeployDir)\Assets\Images\%(RecursiveDir)')" />
+    <Copy SourceFiles="$(TargetPath)"
+          DestinationFiles="$(HaConfigDeployDir)\$(TargetFileName)"
+          Condition="'$(TargetFramework)' == 'net48'"
+          SkipUnchangedFiles="true" ContinueOnError="true" />
+    <Copy SourceFiles="$(TargetPath).config"
+          DestinationFiles="$(HaConfigDeployDir)\$(TargetFileName).config"
+          Condition="'$(TargetFramework)' == 'net48' and Exists('$(TargetPath).config')"
+          SkipUnchangedFiles="true" ContinueOnError="true" />
+    <Copy SourceFiles="@(HaConfigAssetOverwrite)"
+          DestinationFiles="@(HaConfigAssetOverwrite->'$(HaConfigDeployDir)\%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" ContinueOnError="true" />
+    <Copy SourceFiles="@(HaConfigAssetSeed)"
+          DestinationFiles="@(HaConfigAssetSeed->'$(HaConfigDeployDir)\%(Filename)%(Extension)')"
+          Condition="!Exists('$(HaConfigDeployDir)\%(Filename)%(Extension)')"
+          ContinueOnError="true" />
+    <Copy SourceFiles="@(HaConfigImage)"
+          DestinationFiles="@(HaConfigImage->'$(HaConfigDeployDir)\Assets\Images\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" ContinueOnError="true" />
+    <Copy SourceFiles="@(HaConfigLogo)"
+          DestinationFiles="$(HaConfigDeployDir)\HA icon.png"
+          SkipUnchangedFiles="true" ContinueOnError="true" />
+  </Target>
+  <ItemGroup Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework'">
+    <Reference Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+</Project>
