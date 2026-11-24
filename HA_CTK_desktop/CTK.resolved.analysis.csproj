@@ -451,5 +451,7 @@
   <ItemGroup><Content Include="Form\**\*" CopyToOutputDirectory="PreserveNewest" /><Content Include="HA_Strings.tsv" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
   <ItemGroup>
     <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+    <PackageReference Include="MaterialDesignColors" Version="3.0.0" />
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.39" />
   </ItemGroup>
 </Project>
