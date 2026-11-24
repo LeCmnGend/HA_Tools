@@ -31,9 +31,9 @@ public partial class vProgressBar : Window, IComponentConnector
 	[AccessedThroughProperty("progressBar")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private ProgressBar wiHGvEQyB9;
+	private ProgressBar progressBarField_1146;
 
-	private bool CoyGD8l5Nd;
+	private bool booleanField_1147;
 
 	internal static vProgressBar IPjK3e6zE2U9GuVutop0;
 
@@ -87,13 +87,13 @@ public partial class vProgressBar : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return wiHGvEQyB9;
+			return progressBarField_1146;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			wiHGvEQyB9 = value;
+			progressBarField_1146 = value;
 		}
 	}
 
@@ -106,7 +106,7 @@ public partial class vProgressBar : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void WHKG4a9bLv(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1148(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{

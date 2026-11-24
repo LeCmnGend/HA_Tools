@@ -10,7 +10,7 @@ namespace kcs_common_wpf;
 [DesignerGenerated]
 public partial class ctrContentUnit_Image : UserControl, IComponentConnector
 {
-	private bool stJ3tSKsfb;
+	private bool booleanField_1039;
 
 	internal static ctrContentUnit_Image VG2heV6wxk4x3WFD8xmw;
 

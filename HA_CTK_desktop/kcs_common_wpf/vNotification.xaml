@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Window x:Class="kcs_common_wpf.vNotification" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_common_wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vNotification" Width="300" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" Loaded="FkuCr3welO">
+<Window x:Class="kcs_common_wpf.vNotification" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_common_wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vNotification" Width="300" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" Loaded="generatedMethod_1144">
   <FrameworkElement.Resources>
     <ResourceDictionary>
       <ResourceDictionary.MergedDictionaries>
@@ -29,7 +29,7 @@
             </StackPanel>
           </Grid>
         </Border>
-        <Border Grid.Row="1" Padding="10,5,10,5" PreviewMouseDown="lGYCz0Q8qA">
+        <Border Grid.Row="1" Padding="10,5,10,5" PreviewMouseDown="generatedMethod_1145">
           <Grid>
             <Grid.RowDefinitions>
               <RowDefinition Height="20" />

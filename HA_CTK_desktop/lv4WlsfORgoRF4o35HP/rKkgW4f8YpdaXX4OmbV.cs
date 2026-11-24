@@ -8,46 +8,46 @@ using System.Resources;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace lv4WlsfORgoRF4o35HP;
+namespace GeneratedNamespace_0063;
 
 [Obfuscation(Feature = "EZNRMERM", Exclude = false, StripAfterObfuscation = false)]
-internal class rKkgW4f8YpdaXX4OmbV : ResourceManager
+internal class GeneratedType_0168 : ResourceManager
 {
 	private object laaf4yxqpN;
 
-	private Type aIDflUZgLf;
+	private Type typeField_1362;
 
 	private object wobfyoD2ML;
 
-	private static Dictionary<string, Assembly> pq8fFAaNCM;
+	private static Dictionary<string, Assembly> dictionaryField_1363;
 
 	internal static object fyecT97yEyhEDEwARB8m;
 
-	public rKkgW4f8YpdaXX4OmbV(string P_0, Assembly P_1) : base(P_0, P_1)
+	public GeneratedType_0168(string P_0, Assembly P_1) : base(P_0, P_1)
 	{
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		wobfyoD2ML = new Hashtable();
 		try
 		{
-			aIDflUZgLf = P_1.GetType(P_0);
+			typeField_1362 = P_1.GetType(P_0);
 		}
 		catch
 		{
 		}
 	}
 
-	static rKkgW4f8YpdaXX4OmbV()
+	static GeneratedType_0168()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		pq8fFAaNCM = new Dictionary<string, Assembly>();
+		dictionaryField_1363 = new Dictionary<string, Assembly>();
 		string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(42940);
 		int num = 0;
 		while (true)
 		{
-			Stream manifestResourceStream = typeof(rKkgW4f8YpdaXX4OmbV).Assembly.GetManifestResourceStream(text + num);
+			Stream manifestResourceStream = typeof(GeneratedType_0168).Assembly.GetManifestResourceStream(text + num);
 			num++;
 			if (manifestResourceStream == null)
 			{
@@ -64,7 +64,7 @@ internal class rKkgW4f8YpdaXX4OmbV : ResourceManager
 				string[] manifestResourceNames = assembly.GetManifestResourceNames();
 				foreach (string key in manifestResourceNames)
 				{
-					pq8fFAaNCM[key] = assembly;
+					dictionaryField_1363[key] = assembly;
 				}
 			}
 			catch
@@ -89,20 +89,20 @@ internal class rKkgW4f8YpdaXX4OmbV : ResourceManager
 			}
 			text = GetResourceFileName(P_0);
 			Stream manifestResourceStream = MainAssembly.GetManifestResourceStream(text);
-			if (manifestResourceStream == null && aIDflUZgLf != null)
+			if (manifestResourceStream == null && typeField_1362 != null)
 			{
-				manifestResourceStream = MainAssembly.GetManifestResourceStream(aIDflUZgLf, text);
+				manifestResourceStream = MainAssembly.GetManifestResourceStream(typeField_1362, text);
 			}
 			if (manifestResourceStream == null)
 			{
 				Assembly value = null;
-				pq8fFAaNCM.TryGetValue(text, out value);
+				dictionaryField_1363.TryGetValue(text, out value);
 				if (value != null)
 				{
 					manifestResourceStream = value.GetManifestResourceStream(text);
-					if (manifestResourceStream == null && aIDflUZgLf != null)
+					if (manifestResourceStream == null && typeField_1362 != null)
 					{
-						manifestResourceStream = value.GetManifestResourceStream(aIDflUZgLf, text);
+						manifestResourceStream = value.GetManifestResourceStream(typeField_1362, text);
 					}
 				}
 			}
@@ -135,8 +135,8 @@ internal class rKkgW4f8YpdaXX4OmbV : ResourceManager
 		return fyecT97yEyhEDEwARB8m == null;
 	}
 
-	internal static rKkgW4f8YpdaXX4OmbV felwCr7yUW6suL2MEqxR()
+	internal static GeneratedType_0168 felwCr7yUW6suL2MEqxR()
 	{
-		return (rKkgW4f8YpdaXX4OmbV)fyecT97yEyhEDEwARB8m;
+		return (GeneratedType_0168)fyecT97yEyhEDEwARB8m;
 	}
 }

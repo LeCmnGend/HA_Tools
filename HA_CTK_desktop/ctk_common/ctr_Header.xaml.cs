@@ -17,19 +17,19 @@ public partial class ctr_Header : UserControl, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("ctr_HeaderStyle")]
-	private Border r5YFHCJp9Q;
+	private Border borderField_0247;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lb_caukien")]
-	private Label lyCF8KG6uj;
+	private Label labelField_0248;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lb_SL_caukien")]
-	private Label ur1FOahcYr;
+	private Label labelField_0249;
 
-	private bool XZOF4riRgW;
+	private bool booleanField_0250;
 
 	private static ctr_Header BjTnG26hLZQJB3qT9gVH;
 
@@ -38,13 +38,13 @@ public partial class ctr_Header : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return r5YFHCJp9Q;
+			return borderField_0247;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			r5YFHCJp9Q = value;
+			borderField_0247 = value;
 		}
 	}
 
@@ -53,13 +53,13 @@ public partial class ctr_Header : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lyCF8KG6uj;
+			return labelField_0248;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lyCF8KG6uj = value;
+			labelField_0248 = value;
 		}
 	}
 
@@ -68,13 +68,13 @@ public partial class ctr_Header : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ur1FOahcYr;
+			return labelField_0249;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ur1FOahcYr = value;
+			labelField_0249 = value;
 		}
 	}
 

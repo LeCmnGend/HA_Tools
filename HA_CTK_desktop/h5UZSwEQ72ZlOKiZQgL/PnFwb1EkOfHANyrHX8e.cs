@@ -6,29 +6,29 @@ using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace h5UZSwEQ72ZlOKiZQgL;
+namespace GeneratedNamespace_0048;
 
-internal class PnFwb1EkOfHANyrHX8e
+internal class GeneratedType_0150
 {
-	private object jj7EdZHaVI;
+	private object stringField_1289;
 
-	private object R3mExGQXNr;
+	private object tripleDESCryptoServiceProviderField_1290;
 
 	internal static object tbq5gr7Oz2xBubUajxc9;
 
-	public PnFwb1EkOfHANyrHX8e()
+	public GeneratedType_0150()
 	{
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		jj7EdZHaVI = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15672);
-		R3mExGQXNr = new TripleDESCryptoServiceProvider();
-		((TripleDES)R3mExGQXNr).Key = DG8Ep1SZ5l((string)jj7EdZHaVI, ((SymmetricAlgorithm)R3mExGQXNr).KeySize / 8);
-		((SymmetricAlgorithm)R3mExGQXNr).IV = DG8Ep1SZ5l("", ((SymmetricAlgorithm)R3mExGQXNr).BlockSize / 8);
+		stringField_1289 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15672);
+		tripleDESCryptoServiceProviderField_1290 = new TripleDESCryptoServiceProvider();
+		((TripleDES)tripleDESCryptoServiceProviderField_1290).Key = generatedMethod_1291((string)stringField_1289, ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1290).KeySize / 8);
+		((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1290).IV = generatedMethod_1291("", ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1290).BlockSize / 8);
 	}
 
-	private byte[] DG8Ep1SZ5l(string P_0, int P_1)
+	private byte[] generatedMethod_1291(string P_0, int P_1)
 	{
 		SHA1CryptoServiceProvider sHA1CryptoServiceProvider = new SHA1CryptoServiceProvider();
 		byte[] bytes = Encoding.Unicode.GetBytes(P_0);
@@ -40,7 +40,7 @@ internal class PnFwb1EkOfHANyrHX8e
 	{
 		byte[] bytes = Encoding.Unicode.GetBytes(P_0);
 		MemoryStream memoryStream = new MemoryStream();
-		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)R3mExGQXNr).CreateEncryptor(), CryptoStreamMode.Write);
+		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1290).CreateEncryptor(), CryptoStreamMode.Write);
 		cryptoStream.Write(bytes, 0, bytes.Length);
 		cryptoStream.FlushFinalBlock();
 		return Convert.ToBase64String(memoryStream.ToArray());
@@ -50,13 +50,13 @@ internal class PnFwb1EkOfHANyrHX8e
 	{
 		byte[] array = Convert.FromBase64String(P_0);
 		MemoryStream memoryStream = new MemoryStream();
-		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)R3mExGQXNr).CreateDecryptor(), CryptoStreamMode.Write);
+		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1290).CreateDecryptor(), CryptoStreamMode.Write);
 		cryptoStream.Write(array, 0, array.Length);
 		cryptoStream.FlushFinalBlock();
 		return Encoding.Unicode.GetString(memoryStream.ToArray());
 	}
 
-	static PnFwb1EkOfHANyrHX8e()
+	static GeneratedType_0150()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -66,8 +66,8 @@ internal class PnFwb1EkOfHANyrHX8e
 		return tbq5gr7Oz2xBubUajxc9 == null;
 	}
 
-	internal static PnFwb1EkOfHANyrHX8e p0tTmp746T8hkQtUcBLN()
+	internal static GeneratedType_0150 p0tTmp746T8hkQtUcBLN()
 	{
-		return (PnFwb1EkOfHANyrHX8e)tbq5gr7Oz2xBubUajxc9;
+		return (GeneratedType_0150)tbq5gr7Oz2xBubUajxc9;
 	}
 }

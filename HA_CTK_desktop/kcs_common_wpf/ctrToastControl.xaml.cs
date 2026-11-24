@@ -48,9 +48,9 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 			doubleAnimation.Completed += [SpecialName] (object sender, EventArgs e) =>
 			{
 				((Panel)_0024VB_0024Me.Parent).Children.Remove(_0024VB_0024Me);
-				if (_0024VB_0024Me.Q0oa8hXnJs != null)
+				if (_0024VB_0024Me.actionField_1060 != null)
 				{
-					_0024VB_0024Me.Q0oa8hXnJs();
+					_0024VB_0024Me.actionField_1060();
 				}
 			};
 			_0024VB_0024Me.BeginAnimation(UIElement.OpacityProperty, doubleAnimation);
@@ -72,22 +72,22 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 		}
 	}
 
-	private Action Q0oa8hXnJs;
+	private Action actionField_1060;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borderRoot")]
-	private Border BsraOk4g2N;
+	private Border borderField_1061;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtIcon")]
-	private TextBlock tD4a4kHJR5;
+	private TextBlock textBlockField_1062;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtMessage")]
-	private TextBlock a6ual2uLUl;
+	private TextBlock textBlockField_1063;
 
 	private bool E0uayXPOvv;
 
@@ -98,13 +98,13 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return BsraOk4g2N;
+			return borderField_1061;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			BsraOk4g2N = value;
+			borderField_1061 = value;
 		}
 	}
 
@@ -113,13 +113,13 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return tD4a4kHJR5;
+			return textBlockField_1062;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			tD4a4kHJR5 = value;
+			textBlockField_1062 = value;
 		}
 	}
 
@@ -128,13 +128,13 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return a6ual2uLUl;
+			return textBlockField_1063;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			a6ual2uLUl = value;
+			textBlockField_1063 = value;
 		}
 	}
 
@@ -152,8 +152,8 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 		_Closure_0024__2_002D0 CS_0024_003C_003E8__locals10 = new _Closure_0024__2_002D0();
 		CS_0024_003C_003E8__locals10._0024VB_0024Me = this;
 		txtMessage.Text = message;
-		Q0oa8hXnJs = onClosed;
-		u70aHecQlB((ToastManager.ENUM_ToastType)type);
+		actionField_1060 = onClosed;
+		generatedMethod_1064((ToastManager.ENUM_ToastType)type);
 		DoubleAnimation animation = new DoubleAnimation(0.0, 1.0, TimeSpan.FromMilliseconds(300.0));
 		BeginAnimation(UIElement.OpacityProperty, animation);
 		CS_0024_003C_003E8__locals10._0024VB_0024Local_t = new DispatcherTimer
@@ -167,9 +167,9 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 			doubleAnimation.Completed += [SpecialName] (object sender, EventArgs e) =>
 			{
 				((Panel)CS_0024_003C_003E8__locals10._0024VB_0024Me.Parent).Children.Remove(CS_0024_003C_003E8__locals10._0024VB_0024Me);
-				if (CS_0024_003C_003E8__locals10._0024VB_0024Me.Q0oa8hXnJs != null)
+				if (CS_0024_003C_003E8__locals10._0024VB_0024Me.actionField_1060 != null)
 				{
-					CS_0024_003C_003E8__locals10._0024VB_0024Me.Q0oa8hXnJs();
+					CS_0024_003C_003E8__locals10._0024VB_0024Me.actionField_1060();
 				}
 			};
 			CS_0024_003C_003E8__locals10._0024VB_0024Me.BeginAnimation(UIElement.OpacityProperty, doubleAnimation);
@@ -177,7 +177,7 @@ public partial class ctrToastControl : UserControl, IComponentConnector
 		CS_0024_003C_003E8__locals10._0024VB_0024Local_t.Start();
 	}
 
-	private void u70aHecQlB(ToastManager.ENUM_ToastType P_0)
+	private void generatedMethod_1064(ToastManager.ENUM_ToastType P_0)
 	{
 		switch (P_0)
 		{

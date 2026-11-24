@@ -173,35 +173,35 @@ public class clsSTK
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int rGvpCtWsIw;
+		private int int32Field_0593;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string NrKpGsiWeK;
+		private string stringField_0594;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int utApRYjWQb;
+		private int int32Field_0595;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal B0upLW98dI;
+		private decimal decimalField_0596;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal NX3pSksaB8;
+		private decimal decimalField_0597;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal FpnpVsMK1p;
+		private decimal decimalField_0598;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal cpMpg8uuNG;
+		private decimal decimalField_0599;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal v1mpjS0E6i;
+		private decimal decimalField_0600;
 
 		private static cSTR_SteelLib p6Fome6fYSyqFRGPZLrN;
 
@@ -210,12 +210,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return rGvpCtWsIw;
+				return int32Field_0593;
 			}
 			[CompilerGenerated]
 			set
 			{
-				rGvpCtWsIw = value;
+				int32Field_0593 = value;
 			}
 		}
 
@@ -224,12 +224,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return NrKpGsiWeK;
+				return stringField_0594;
 			}
 			[CompilerGenerated]
 			set
 			{
-				NrKpGsiWeK = value;
+				stringField_0594 = value;
 			}
 		}
 
@@ -238,12 +238,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return utApRYjWQb;
+				return int32Field_0595;
 			}
 			[CompilerGenerated]
 			set
 			{
-				utApRYjWQb = value;
+				int32Field_0595 = value;
 			}
 		}
 
@@ -252,12 +252,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return B0upLW98dI;
+				return decimalField_0596;
 			}
 			[CompilerGenerated]
 			set
 			{
-				B0upLW98dI = value;
+				decimalField_0596 = value;
 			}
 		}
 
@@ -266,12 +266,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return NX3pSksaB8;
+				return decimalField_0597;
 			}
 			[CompilerGenerated]
 			set
 			{
-				NX3pSksaB8 = value;
+				decimalField_0597 = value;
 			}
 		}
 
@@ -280,12 +280,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return FpnpVsMK1p;
+				return decimalField_0598;
 			}
 			[CompilerGenerated]
 			set
 			{
-				FpnpVsMK1p = value;
+				decimalField_0598 = value;
 			}
 		}
 
@@ -294,12 +294,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return cpMpg8uuNG;
+				return decimalField_0599;
 			}
 			[CompilerGenerated]
 			set
 			{
-				cpMpg8uuNG = value;
+				decimalField_0599 = value;
 			}
 		}
 
@@ -308,12 +308,12 @@ public class clsSTK
 			[CompilerGenerated]
 			get
 			{
-				return v1mpjS0E6i;
+				return decimalField_0600;
 			}
 			[CompilerGenerated]
 			set
 			{
-				v1mpjS0E6i = value;
+				decimalField_0600 = value;
 			}
 		}
 
@@ -426,7 +426,7 @@ public class clsSTK
 
 	public static void STK_Add_Element(string xlabel, int Quantity)
 	{
-		STR_Thong_Ke_Info sTR_Thong_Ke_Info = jDrWQrOLQX(xlabel, Quantity);
+		STR_Thong_Ke_Info sTR_Thong_Ke_Info = generatedMethod_0592(xlabel, Quantity);
 		SYS_Data_Array.Add(sTR_Thong_Ke_Info.Get_to_String());
 	}
 
@@ -462,7 +462,7 @@ public class clsSTK
 		SYS_Data_Array.Add(sTR_Thong_Ke_Info.Get_to_String());
 	}
 
-	private static STR_Thong_Ke_Info jDrWQrOLQX(object P_0, int P_1)
+	private static STR_Thong_Ke_Info generatedMethod_0592(object P_0, int P_1)
 	{
 		STR_Thong_Ke_Info result = default;
 		result.A_Symbol = 1;

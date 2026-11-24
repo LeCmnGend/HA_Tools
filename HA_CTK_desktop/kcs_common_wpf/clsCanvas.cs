@@ -21,35 +21,35 @@ public class clsCanvas
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int dlYSgZ9Kps;
+		private int int32Field_0890;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int f2kSjDZMYL;
+		private int int32Field_0891;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private DoubleCollection OX9StJ8L56;
+		private DoubleCollection doubleCollectionField_0892;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private Brush tXmShMZhbH;
+		private Brush brushField_0893;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int KcXSX7lZpH;
+		private int int32Field_0894;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private Brush RZbSE9PTCg;
+		private Brush brushField_0895;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private bool K99Si2LgcW;
+		private bool booleanField_0896;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string XaPSUnPoDl;
+		private string stringField_0897;
 
 		internal static CV_Object_Tag D97Lf776HA7SDY1WMHi2;
 
@@ -58,12 +58,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return dlYSgZ9Kps;
+				return int32Field_0890;
 			}
 			[CompilerGenerated]
 			set
 			{
-				dlYSgZ9Kps = value;
+				int32Field_0890 = value;
 			}
 		}
 
@@ -72,12 +72,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return f2kSjDZMYL;
+				return int32Field_0891;
 			}
 			[CompilerGenerated]
 			set
 			{
-				f2kSjDZMYL = value;
+				int32Field_0891 = value;
 			}
 		}
 
@@ -86,12 +86,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return OX9StJ8L56;
+				return doubleCollectionField_0892;
 			}
 			[CompilerGenerated]
 			set
 			{
-				OX9StJ8L56 = value;
+				doubleCollectionField_0892 = value;
 			}
 		}
 
@@ -100,12 +100,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return tXmShMZhbH;
+				return brushField_0893;
 			}
 			[CompilerGenerated]
 			set
 			{
-				tXmShMZhbH = value;
+				brushField_0893 = value;
 			}
 		}
 
@@ -114,12 +114,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return KcXSX7lZpH;
+				return int32Field_0894;
 			}
 			[CompilerGenerated]
 			set
 			{
-				KcXSX7lZpH = value;
+				int32Field_0894 = value;
 			}
 		}
 
@@ -128,12 +128,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return RZbSE9PTCg;
+				return brushField_0895;
 			}
 			[CompilerGenerated]
 			set
 			{
-				RZbSE9PTCg = value;
+				brushField_0895 = value;
 			}
 		}
 
@@ -142,12 +142,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return K99Si2LgcW;
+				return booleanField_0896;
 			}
 			[CompilerGenerated]
 			set
 			{
-				K99Si2LgcW = value;
+				booleanField_0896 = value;
 			}
 		}
 
@@ -156,12 +156,12 @@ public class clsCanvas
 			[CompilerGenerated]
 			get
 			{
-				return XaPSUnPoDl;
+				return stringField_0897;
 			}
 			[CompilerGenerated]
 			set
 			{
-				XaPSUnPoDl = value;
+				stringField_0897 = value;
 			}
 		}
 
@@ -226,7 +226,7 @@ public class clsCanvas
 
 	public const int SYS_ID_TEXT_Alignment_12_Middle_Center = 12;
 
-	private const decimal uh7xAL7skm = 1.25m;
+	private const decimal decimalField_0889 = 1.25m;
 
 	internal static clsCanvas tpr7Y26reOS7FvTn7jjx;
 
@@ -337,7 +337,7 @@ public class clsCanvas
 		}
 		if (decimal.Compare(anfa, 0m) != 0)
 		{
-			textBlock2.RenderTransform = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))));
+			textBlock2.RenderTransform = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))));
 		}
 		double num = formattedText.Height / 1.25;
 		X1 -= num * Math.Sin(Convert.ToDouble(anfa));

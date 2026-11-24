@@ -18,32 +18,32 @@ public partial class vAbout : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border rlICdDlMRo;
+	private Border borderField_1118;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblForm_Title")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock QExCxZhMO8;
+	private TextBlock textBlockField_1119;
 
 	[AccessedThroughProperty("lblSoftName")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock fYZCbXgAdl;
+	private TextBlock textBlockField_1120;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblSoftFullName")]
-	private TextBlock yDtC2cATOa;
+	private TextBlock textBlockField_1121;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblVersion")]
-	private TextBlock p91C3Ln9BE;
+	private TextBlock textBlockField_1122;
 
 	[AccessedThroughProperty("lblLisenceMode")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock JN8CayFnmH;
+	private TextBlock textBlockField_1123;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -53,12 +53,12 @@ public partial class vAbout : Window, IComponentConnector
 	[AccessedThroughProperty("lblExpdate")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock yV2CGaQdss;
+	private TextBlock textBlockField_1124;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblAuthor")]
-	private TextBlock yqSCRlZkm1;
+	private TextBlock textBlockField_1125;
 
 	private bool FALCLNb9Xr;
 
@@ -69,13 +69,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return rlICdDlMRo;
+			return borderField_1118;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			rlICdDlMRo = value;
+			borderField_1118 = value;
 		}
 	}
 
@@ -84,13 +84,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return QExCxZhMO8;
+			return textBlockField_1119;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			QExCxZhMO8 = value;
+			textBlockField_1119 = value;
 		}
 	}
 
@@ -99,13 +99,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fYZCbXgAdl;
+			return textBlockField_1120;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fYZCbXgAdl = value;
+			textBlockField_1120 = value;
 		}
 	}
 
@@ -114,13 +114,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return yDtC2cATOa;
+			return textBlockField_1121;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			yDtC2cATOa = value;
+			textBlockField_1121 = value;
 		}
 	}
 
@@ -129,13 +129,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return p91C3Ln9BE;
+			return textBlockField_1122;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			p91C3Ln9BE = value;
+			textBlockField_1122 = value;
 		}
 	}
 
@@ -144,13 +144,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return JN8CayFnmH;
+			return textBlockField_1123;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			JN8CayFnmH = value;
+			textBlockField_1123 = value;
 		}
 	}
 
@@ -174,13 +174,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return yV2CGaQdss;
+			return textBlockField_1124;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			yV2CGaQdss = value;
+			textBlockField_1124 = value;
 		}
 	}
 
@@ -189,13 +189,13 @@ public partial class vAbout : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return yqSCRlZkm1;
+			return textBlockField_1125;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			yqSCRlZkm1 = value;
+			textBlockField_1125 = value;
 		}
 	}
 
@@ -221,7 +221,7 @@ public partial class vAbout : Window, IComponentConnector
 		DialogResult = true;
 	}
 
-	private void Ex9CIrcuWj(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1126(object P_0, RoutedEventArgs P_1)
 	{
 		try
 		{
@@ -234,7 +234,7 @@ public partial class vAbout : Window, IComponentConnector
 		}
 	}
 
-	private void og3CsMs5R0(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1127(object P_0, RoutedEventArgs P_1)
 	{
 		try
 		{

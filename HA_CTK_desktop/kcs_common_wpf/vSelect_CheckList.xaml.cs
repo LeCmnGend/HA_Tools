@@ -24,27 +24,27 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 	[AccessedThroughProperty("lblForm_Title")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock WV6GkeKytd;
+	private TextBlock textBlockField_1153;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblContent")]
-	private TextBlock BgfGQIqZyr;
+	private TextBlock textBlockField_1154;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("grpMain")]
-	private GroupBox aHXGpJqiJC;
+	private GroupBox groupBoxField_1155;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("ListCheckbox")]
-	private ListView p3kGI9bOcW;
+	private ListView listViewField_1156;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("butSelect_All")]
-	private Button YyNGsF6tCD;
+	private Button buttonField_1157;
 
 	private bool iNHGd540oe;
 
@@ -70,13 +70,13 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return WV6GkeKytd;
+			return textBlockField_1153;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			WV6GkeKytd = value;
+			textBlockField_1153 = value;
 		}
 	}
 
@@ -85,13 +85,13 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return BgfGQIqZyr;
+			return textBlockField_1154;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			BgfGQIqZyr = value;
+			textBlockField_1154 = value;
 		}
 	}
 
@@ -100,13 +100,13 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return aHXGpJqiJC;
+			return groupBoxField_1155;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			aHXGpJqiJC = value;
+			groupBoxField_1155 = value;
 		}
 	}
 
@@ -115,13 +115,13 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return p3kGI9bOcW;
+			return listViewField_1156;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			p3kGI9bOcW = value;
+			listViewField_1156 = value;
 		}
 	}
 
@@ -130,13 +130,13 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return YyNGsF6tCD;
+			return buttonField_1157;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			YyNGsF6tCD = value;
+			buttonField_1157 = value;
 		}
 	}
 
@@ -150,7 +150,7 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void fNsGcWs63Y(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1158(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -158,7 +158,7 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		}
 	}
 
-	private void FwRGWkBgSq(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1159(object P_0, RoutedEventArgs P_1)
 	{
 		foreach (object selectedItem in ListCheckbox.SelectedItems)
 		{
@@ -176,7 +176,7 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		ListCheckbox.SelectedItems.Clear();
 	}
 
-	private void totGnWKf9F(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1160(object P_0, RoutedEventArgs P_1)
 	{
 		foreach (object item in (IEnumerable)ListCheckbox.Items)
 		{

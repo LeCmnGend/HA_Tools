@@ -7,10 +7,10 @@ using Microsoft.Win32;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
 
-namespace K9TBlY84ScViixGr0sh;
+namespace GeneratedNamespace_0010;
 
 [StandardModule]
-internal sealed class A0rkBo8OFB7fHPOkTJs
+internal sealed class GeneratedType_0007
 {
 	public struct CfM8MdlkWIAXEFnOuB9
 	{
@@ -390,7 +390,6 @@ internal sealed class A0rkBo8OFB7fHPOkTJs
 		openFileDialog.Filter = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4296);
 		openFileDialog.RestoreDirectory = true;
 		bool? flag = openFileDialog.ShowDialog();
-		flag = flag;
 		checked
 		{
 			if (flag == true)
@@ -432,7 +431,7 @@ internal sealed class A0rkBo8OFB7fHPOkTJs
 		}
 	}
 
-	static A0rkBo8OFB7fHPOkTJs()
+	static GeneratedType_0007()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -442,8 +441,8 @@ internal sealed class A0rkBo8OFB7fHPOkTJs
 		return iDQcjI6jIWqSl6MaJeTI == null;
 	}
 
-	internal static A0rkBo8OFB7fHPOkTJs yCpcjv6jdDfIBTlhkEdo()
+	internal static GeneratedType_0007 yCpcjv6jdDfIBTlhkEdo()
 	{
-		return (A0rkBo8OFB7fHPOkTJs)iDQcjI6jIWqSl6MaJeTI;
+		return (GeneratedType_0007)iDQcjI6jIWqSl6MaJeTI;
 	}
 }

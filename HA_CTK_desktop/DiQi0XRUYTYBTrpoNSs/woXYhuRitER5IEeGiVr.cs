@@ -5,7 +5,7 @@ using TEgiIpq4XelSMI4I2c7;
 namespace DiQi0XRUYTYBTrpoNSs;
 
 [StandardModule]
-internal sealed class woXYhuRitER5IEeGiVr
+internal sealed class GeneratedType_0115
 {
 	private static object oBBIHi7TB2n49LSIo9XX;
 
@@ -129,7 +129,7 @@ internal sealed class woXYhuRitER5IEeGiVr
 		return new decimal(Convert.ToDouble(P_0) * 2.8346);
 	}
 
-	static woXYhuRitER5IEeGiVr()
+	static GeneratedType_0115()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -139,8 +139,8 @@ internal sealed class woXYhuRitER5IEeGiVr
 		return oBBIHi7TB2n49LSIo9XX == null;
 	}
 
-	internal static woXYhuRitER5IEeGiVr HaVvn57TQqJrlcnZ1fZB()
+	internal static GeneratedType_0115 HaVvn57TQqJrlcnZ1fZB()
 	{
-		return (woXYhuRitER5IEeGiVr)oBBIHi7TB2n49LSIo9XX;
+		return (GeneratedType_0115)oBBIHi7TB2n49LSIo9XX;
 	}
 }

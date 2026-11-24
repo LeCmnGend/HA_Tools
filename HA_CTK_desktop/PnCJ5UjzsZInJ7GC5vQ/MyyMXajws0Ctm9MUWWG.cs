@@ -6,13 +6,13 @@ using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace PnCJ5UjzsZInJ7GC5vQ;
+namespace GeneratedNamespace_0018;
 
 internal class MyyMXajws0Ctm9MUWWG
 {
 	private object JuetHIV02H;
 
-	private object LsAt8SqgVp;
+	private object tripleDESCryptoServiceProviderField_1250;
 
 	internal static object vawKLP78HiylQsMJeDDB;
 
@@ -23,12 +23,12 @@ internal class MyyMXajws0Ctm9MUWWG
 		// Constructor call supplied by C#.
 
 		JuetHIV02H = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15672);
-		LsAt8SqgVp = new TripleDESCryptoServiceProvider();
-		((TripleDES)LsAt8SqgVp).Key = JqWtTrhScy((string)JuetHIV02H, ((SymmetricAlgorithm)LsAt8SqgVp).KeySize / 8);
-		((SymmetricAlgorithm)LsAt8SqgVp).IV = JqWtTrhScy("", ((SymmetricAlgorithm)LsAt8SqgVp).BlockSize / 8);
+		tripleDESCryptoServiceProviderField_1250 = new TripleDESCryptoServiceProvider();
+		((TripleDES)tripleDESCryptoServiceProviderField_1250).Key = generatedMethod_1251((string)JuetHIV02H, ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1250).KeySize / 8);
+		((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1250).IV = generatedMethod_1251("", ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1250).BlockSize / 8);
 	}
 
-	private byte[] JqWtTrhScy(string P_0, int P_1)
+	private byte[] generatedMethod_1251(string P_0, int P_1)
 	{
 		SHA1CryptoServiceProvider sHA1CryptoServiceProvider = new SHA1CryptoServiceProvider();
 		byte[] bytes = Encoding.Unicode.GetBytes(P_0);
@@ -40,7 +40,7 @@ internal class MyyMXajws0Ctm9MUWWG
 	{
 		byte[] bytes = Encoding.Unicode.GetBytes(P_0);
 		MemoryStream memoryStream = new MemoryStream();
-		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)LsAt8SqgVp).CreateEncryptor(), CryptoStreamMode.Write);
+		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1250).CreateEncryptor(), CryptoStreamMode.Write);
 		cryptoStream.Write(bytes, 0, bytes.Length);
 		cryptoStream.FlushFinalBlock();
 		return Convert.ToBase64String(memoryStream.ToArray());
@@ -50,7 +50,7 @@ internal class MyyMXajws0Ctm9MUWWG
 	{
 		byte[] array = Convert.FromBase64String(P_0);
 		MemoryStream memoryStream = new MemoryStream();
-		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)LsAt8SqgVp).CreateDecryptor(), CryptoStreamMode.Write);
+		CryptoStream cryptoStream = new CryptoStream(memoryStream, ((SymmetricAlgorithm)tripleDESCryptoServiceProviderField_1250).CreateDecryptor(), CryptoStreamMode.Write);
 		cryptoStream.Write(array, 0, array.Length);
 		cryptoStream.FlushFinalBlock();
 		return Encoding.Unicode.GetString(memoryStream.ToArray());

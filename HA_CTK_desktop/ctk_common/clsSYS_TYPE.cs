@@ -4,7 +4,7 @@ using System.Text;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using hBsxTsy13Gw4wSdjQpo;
+using GeneratedNamespace_0049;
 using kcs_common_wpf;
 
 namespace ctk_common;
@@ -77,9 +77,9 @@ public class clsSYS_TYPE
 	{
 		try
 		{
-			if (File.Exists((string)Y4GB6uyeWMjSojHxl5x.ldwyoTEcrE))
+			if (File.Exists((string)GeneratedType_0027.ldwyoTEcrE))
 			{
-				using (StreamReader streamReader = new StreamReader((string)Y4GB6uyeWMjSojHxl5x.ldwyoTEcrE, Encoding.UTF8))
+				using (StreamReader streamReader = new StreamReader((string)GeneratedType_0027.ldwyoTEcrE, Encoding.UTF8))
 				{
 					SYS_Config.isNormalSize = bool.Parse(streamReader.ReadLine());
 					SYS_Config.isTopmot = bool.Parse(streamReader.ReadLine());
@@ -112,7 +112,7 @@ public class clsSYS_TYPE
 	{
 		try
 		{
-			using StreamWriter streamWriter = new StreamWriter((string)Y4GB6uyeWMjSojHxl5x.ldwyoTEcrE, append: false, Encoding.UTF8);
+			using StreamWriter streamWriter = new StreamWriter((string)GeneratedType_0027.ldwyoTEcrE, append: false, Encoding.UTF8);
 			streamWriter.WriteLine(SYS_Config.isNormalSize);
 			streamWriter.WriteLine(SYS_Config.isTopmot);
 			streamWriter.WriteLine(SYS_Config.isRoundUp);

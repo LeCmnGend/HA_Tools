@@ -6,12 +6,12 @@ using Microsoft.VisualBasic.CompilerServices;
 using PrhUVoLzlalykWCqh25;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
-using wPtISiLZN9gRiahG5Z9;
+using GeneratedNamespace_0074;
 
-namespace ecNolyRanM2TI4XXb3x;
+namespace GeneratedNamespace_0042;
 
 [StandardModule]
-internal sealed class m2AsSNR32gnb6OYLeKT
+internal sealed class GeneratedType_0114
 {
 	internal static object j3CwX77TWdace3InEf48;
 
@@ -135,11 +135,11 @@ internal sealed class m2AsSNR32gnb6OYLeKT
 		{
 			if (((ArrayList)P_0).Count != 0)
 			{
-				string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + xU90ORLw7k9VZWtPtbT.aCKSTq6kfi(Conversions.ToString(((ArrayList)P_0)[0]));
+				string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + GeneratedType_0118.aCKSTq6kfi(Conversions.ToString(((ArrayList)P_0)[0]));
 				int num = ((ArrayList)P_0).Count - 1;
 				for (int i = 1; i <= num; i++)
 				{
-					text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9528) + xU90ORLw7k9VZWtPtbT.aCKSTq6kfi(Conversions.ToString(((ArrayList)P_0)[i]));
+					text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9528) + GeneratedType_0118.aCKSTq6kfi(Conversions.ToString(((ArrayList)P_0)[i]));
 				}
 				return text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
 			}
@@ -224,7 +224,7 @@ internal sealed class m2AsSNR32gnb6OYLeKT
 		{
 			arrayList.Add(item.Get_to_String());
 		}
-		return wGK8ASLD0htXieMp4DC.YZHLPMlo6W(arrayList);
+		return GeneratedType_0116.YZHLPMlo6W(arrayList);
 	}
 
 	public static ArrayList TEERX1vM5l(object P_0)
@@ -234,7 +234,7 @@ internal sealed class m2AsSNR32gnb6OYLeKT
 		{
 			try
 			{
-				ArrayList arrayList2 = wGK8ASLD0htXieMp4DC.hgKLKdB9IG(P_0);
+				ArrayList arrayList2 = GeneratedType_0116.hgKLKdB9IG(P_0);
 				foreach (object item in arrayList2)
 				{
 					string xText = Conversions.ToString(item);
@@ -261,7 +261,7 @@ internal sealed class m2AsSNR32gnb6OYLeKT
 		return list;
 	}
 
-	static m2AsSNR32gnb6OYLeKT()
+	static GeneratedType_0114()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -271,8 +271,8 @@ internal sealed class m2AsSNR32gnb6OYLeKT
 		return j3CwX77TWdace3InEf48 == null;
 	}
 
-	internal static m2AsSNR32gnb6OYLeKT HFhOOW7TnST9we79DcxY()
+	internal static GeneratedType_0114 HFhOOW7TnST9we79DcxY()
 	{
-		return (m2AsSNR32gnb6OYLeKT)j3CwX77TWdace3InEf48;
+		return (GeneratedType_0114)j3CwX77TWdace3InEf48;
 	}
 }

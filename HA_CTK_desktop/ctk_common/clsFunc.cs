@@ -2,15 +2,15 @@ using System.Runtime.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
-using uYsOKwyHXenwM5eRgQv;
-using v7ZOVmlo7poK9ErYZcc;
-using x0gS2uyTTiZ7bO5B6Xu;
+using GeneratedNamespace_0070;
+using GeneratedNamespace_0072;
+using GeneratedNamespace_0076;
 
 namespace ctk_common;
 
 public class clsFunc
 {
-	private static vQuickCal rINl1Jqehm;
+	private static vQuickCal generatedField_0208;
 
 	internal static clsFunc yrMJYh6h0IBIF4O78vWJ;
 
@@ -31,12 +31,12 @@ public class clsFunc
 
 	public static decimal Command_view_Cal()
 	{
-		if (rINl1Jqehm == null)
+		if (generatedField_0208 == null)
 		{
-			rINl1Jqehm = new vQuickCal();
+			generatedField_0208 = new vQuickCal();
 		}
-		rINl1Jqehm.ShowDialog();
-		return rINl1Jqehm.Ketqua;
+		generatedField_0208.ShowDialog();
+		return generatedField_0208.Ketqua;
 	}
 
 	public static void Command_view_Setting()
@@ -57,7 +57,7 @@ public class clsFunc
 
 	public static object ThongKe_CTK_net()
 	{
-		return fYblrfy7UBSaMH4maIl.LZXyDRVslT();
+		return GeneratedType_0024.LZXyDRVslT();
 	}
 
 	public static object ADD_THONG_KE(int xID)
@@ -65,10 +65,10 @@ public class clsFunc
 		ctr_Body ctr_Body2 = new ctr_Body();
 		ctr_Body2.Tag = xID;
 		ctr_Body2.ID = xID;
-		ctr_Body2.img_steel.Source = fYblrfy7UBSaMH4maIl.qtYyLwJLhy(string.Format(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(578), clsCTK.TK_List[xID].C_Type));
+		ctr_Body2.img_steel.Source = GeneratedType_0024.qtYyLwJLhy(string.Format(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(578), clsCTK.TK_List[xID].C_Type));
 		ctr_Body2.lb_stt.Content = clsCTK.TK_List[xID].B_Name;
 		ctr_Body2.lb_phi.Content = clsCTK.TK_List[xID].D_Fi;
-		ctr_Body2.lb_chieudai.Content = RuntimeHelpers.GetObjectValue(fYblrfy7UBSaMH4maIl.Calculator(xID));
+		ctr_Body2.lb_chieudai.Content = RuntimeHelpers.GetObjectValue(GeneratedType_0024.Calculator(xID));
 		ctr_Body2.lb_SL.Content = clsCTK.TK_List[xID].E_SL;
 		return ctr_Body2;
 	}
@@ -84,18 +84,18 @@ public class clsFunc
 
 	public static void ShowExportWindow(int xValueMax)
 	{
-		XqF9IjlqPHaU6rQmj2u.M1qlfn4JXJ();
-		XqF9IjlqPHaU6rQmj2u.SRkluD4cj3(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10776), xValueMax);
+		GeneratedType_0020.M1qlfn4JXJ();
+		GeneratedType_0020.SRkluD4cj3(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10776), xValueMax);
 	}
 
 	public static void UpdateExportProgress(double percent, string msg = "")
 	{
-		XqF9IjlqPHaU6rQmj2u.u29lA1cUW2(percent, msg);
+		GeneratedType_0020.u29lA1cUW2(percent, msg);
 	}
 
 	public static void CloseExportWindow()
 	{
-		XqF9IjlqPHaU6rQmj2u.Close();
+		GeneratedType_0020.Close();
 	}
 
 	static clsFunc()

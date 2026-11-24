@@ -18,7 +18,7 @@ public partial class vQuickCal : Window, IComponentConnector
 {
 	public decimal Ketqua;
 
-	private bool TKEFgEr2KH;
+	private bool booleanField_0270;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
@@ -33,22 +33,22 @@ public partial class vQuickCal : Window, IComponentConnector
 	[AccessedThroughProperty("txtSoBiChia")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox XaxFhgSfcM;
+	private TextBox textBoxField_0271;
 
 	[AccessedThroughProperty("lblKetQua")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Label JUxFX9qh4H;
+	private Label labelField_0272;
 
 	[AccessedThroughProperty("radRound_Up")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private RadioButton LbFFEdIDV1;
+	private RadioButton radioButtonField_0273;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("radRound_Nomal")]
-	private RadioButton x83FiXMom1;
+	private RadioButton radioButtonField_0274;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -58,9 +58,9 @@ public partial class vQuickCal : Window, IComponentConnector
 	[AccessedThroughProperty("butOK")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Button Qe0F9Qy8ht;
+	private Button buttonField_0275;
 
-	private bool Y2iFe19bwo;
+	private bool booleanField_0276;
 
 	private static vQuickCal U0q9Pi6hiRgSGQArnbhu;
 
@@ -99,13 +99,13 @@ public partial class vQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return XaxFhgSfcM;
+			return textBoxField_0271;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			XaxFhgSfcM = value;
+			textBoxField_0271 = value;
 		}
 	}
 
@@ -114,13 +114,13 @@ public partial class vQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return JUxFX9qh4H;
+			return labelField_0272;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			JUxFX9qh4H = value;
+			labelField_0272 = value;
 		}
 	}
 
@@ -129,13 +129,13 @@ public partial class vQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return LbFFEdIDV1;
+			return radioButtonField_0273;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			LbFFEdIDV1 = value;
+			radioButtonField_0273 = value;
 		}
 	}
 
@@ -144,13 +144,13 @@ public partial class vQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return x83FiXMom1;
+			return radioButtonField_0274;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			x83FiXMom1 = value;
+			radioButtonField_0274 = value;
 		}
 	}
 
@@ -174,13 +174,13 @@ public partial class vQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Qe0F9Qy8ht;
+			return buttonField_0275;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Qe0F9Qy8ht = value;
+			buttonField_0275 = value;
 		}
 	}
 
@@ -190,14 +190,14 @@ public partial class vQuickCal : Window, IComponentConnector
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		TKEFgEr2KH = true;
+		booleanField_0270 = true;
 		InitializeComponent();
 		Loaded += QuickCal_Loaded;
 	}
 
 	private void QuickCal_Loaded(object P_0, RoutedEventArgs P_1)
 	{
-		TKEFgEr2KH = false;
+		booleanField_0270 = false;
 	}
 
 	private void Cancel_Click(object P_0, RoutedEventArgs P_1)
@@ -248,21 +248,19 @@ public partial class vQuickCal : Window, IComponentConnector
 
 	public void QuickCal()
 	{
-		if (TKEFgEr2KH)
+		if (booleanField_0270)
 		{
 			return;
 		}
 		try
 		{
-			int num = Convert.ToInt32(Math.Ceiling(Convert.ToDecimal(h5wGrHyhGZ05d0KQVtr.NoGyElWS6u(txtSoBiChia.Text))));
+			int num = Convert.ToInt32(Math.Ceiling(Convert.ToDecimal(GeneratedType_0026.NoGyElWS6u(txtSoBiChia.Text))));
 			bool? flag = radRound_Nomal?.IsChecked;
-			flag = flag;
 			if (flag == true)
 			{
-				num = Convert.ToInt32(Math.Round(Convert.ToDecimal(h5wGrHyhGZ05d0KQVtr.NoGyElWS6u(txtSoBiChia.Text))));
+				num = Convert.ToInt32(Math.Round(Convert.ToDecimal(GeneratedType_0026.NoGyElWS6u(txtSoBiChia.Text))));
 			}
 			flag = chkAdd1?.IsChecked;
-			flag = flag;
 			if (flag == true)
 			{
 				num = checked(num + 1);
@@ -279,7 +277,7 @@ public partial class vQuickCal : Window, IComponentConnector
 
 	private void kwMFVEcavI()
 	{
-		TKEFgEr2KH = true;
+		booleanField_0270 = true;
 	}
 
 	static vQuickCal()

@@ -25,12 +25,12 @@ using ctk_common;
 using fiPNYiyXQgtUgXPjpwj;
 using kcs_common;
 using kcs_common_wpf;
-using vUkMyrZmjm855dxOt59;
+using GeneratedNamespace_0073;
 
-namespace uYsOKwyHXenwM5eRgQv;
+namespace GeneratedNamespace_0070;
 
 [StandardModule]
-internal sealed class fYblrfy7UBSaMH4maIl
+internal sealed class GeneratedType_0024
 {
 	private static bool qybyjAHud3;
 
@@ -38,7 +38,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 
 	internal static object eSNOdo6hpWgRpiim58wB;
 
-	static fYblrfy7UBSaMH4maIl()
+	static GeneratedType_0024()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
@@ -319,7 +319,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 	{
 		if (decimal.Compare(P_1, 0m) != 0)
 		{
-			decimal d = Convert.ToDecimal(h5wGrHyhGZ05d0KQVtr.NoGyElWS6u(Conversions.ToString(decimal.Divide(P_0, P_1))));
+			decimal d = Convert.ToDecimal(GeneratedType_0026.NoGyElWS6u(Conversions.ToString(decimal.Divide(P_0, P_1))));
 			int num = Convert.ToInt32(Math.Ceiling(d));
 			if (!ctk_common.clsSYS_TYPE.SYS_Config.isRoundUp)
 			{
@@ -338,24 +338,24 @@ internal sealed class fYblrfy7UBSaMH4maIl
 	public static object LZXyDRVslT()
 	{
 		ctk_common.Helper_KCSConfig.File_Load_KCS_Config();
-		object obj = H1MyNXcBNN();
+		object obj = generatedMethod_0216();
 		List<object> list = new List<object>();
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		if (obj != null && !Operators.ConditionalCompareObjectEqual(NewLateBinding.LateGet(obj, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(11770), new object[0], null, null, null), 0, TextCompare: false))
 		{
-			list = (List<object>)MT1yRR7jXB(RuntimeHelpers.GetObjectValue(obj));
+			list = (List<object>)generatedMethod_0232(RuntimeHelpers.GetObjectValue(obj));
 			if (list != null)
 			{
 				if (list.Count == 1)
 				{
 					clsCTK.SYS_TK_Type = 1;
-					dictionary = (Dictionary<string, string>)CPWy0p1Svh(list);
+					dictionary = (Dictionary<string, string>)generatedMethod_0217(list);
 				}
 				else if (list.Count != 2)
 				{
 					if (list.Count == 3)
 					{
-						dictionary = boJy5dgVbS(list);
+						dictionary = generatedMethod_0219(list);
 					}
 					else if (list.Count == 4)
 					{
@@ -363,12 +363,12 @@ internal sealed class fYblrfy7UBSaMH4maIl
 					}
 					else if (list.Count == 5)
 					{
-						dictionary = (Dictionary<string, string>)TSyyWKoEC3(list);
+						dictionary = (Dictionary<string, string>)generatedMethod_0220(list);
 					}
 				}
 				else
 				{
-					dictionary = (Dictionary<string, string>)GCQyP2dWcU(list);
+					dictionary = (Dictionary<string, string>)generatedMethod_0218(list);
 				}
 				if (qybyjAHud3)
 				{
@@ -434,10 +434,10 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			return false;
 		case 1:
 			clsCTK.SYS_TK_Type = 1;
-			P_1 = (Dictionary<string, string>)CPWy0p1Svh(P_0);
+			P_1 = (Dictionary<string, string>)generatedMethod_0217(P_0);
 			break;
 		case 2:
-			P_1 = (Dictionary<string, string>)GCQyP2dWcU(P_0);
+			P_1 = (Dictionary<string, string>)generatedMethod_0218(P_0);
 			break;
 		case 3:
 			P_1 = (Dictionary<string, string>)dH4yKJMKeb(P_0);
@@ -463,7 +463,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return true;
 	}
 
-	private static List<Entity> H1MyNXcBNN()
+	private static List<Entity> generatedMethod_0216()
 	{
 		//IL_003e: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0043: Unknown result type (might be due to invalid IL or missing references)
@@ -552,7 +552,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return list;
 	}
 
-	private static object CPWy0p1Svh(object P_0)
+	private static object generatedMethod_0217(object P_0)
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = new kcs_common.clsSYS_TYPE.cSTR_Line(Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 1 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 1 }, null, null, null)));
@@ -562,7 +562,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return dictionary;
 	}
 
-	private static object GCQyP2dWcU(object P_0)
+	private static object generatedMethod_0218(object P_0)
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = new kcs_common.clsSYS_TYPE.cSTR_Line(Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 1 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 1 }, null, null, null)));
@@ -788,7 +788,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return dictionary;
 	}
 
-	private static Dictionary<string, string> boJy5dgVbS(object P_0)
+	private static Dictionary<string, string> generatedMethod_0219(object P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = new kcs_common.clsSYS_TYPE.cSTR_Line(Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 1 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 1 }, null, null, null)));
 		kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = new kcs_common.clsSYS_TYPE.cSTR_Line(Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12122), new object[1] { 1 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 1 }, null, null, null)));
@@ -800,19 +800,19 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			{
 				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4184)] = Conversions.ToString(cSTR_Line2.Get_L());
 				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(cSTR_Line.Get_L());
-				return (Dictionary<string, string>)OvUykvx5SU(3, dictionary);
+				return (Dictionary<string, string>)generatedMethod_0222(3, dictionary);
 			}
 			if (decimal.Compare(cSTR_Line.Get_L(), cSTR_Line3.Get_L()) == 0)
 			{
 				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4184)] = Conversions.ToString(cSTR_Line.Get_L());
 				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(cSTR_Line2.Get_L());
-				return (Dictionary<string, string>)OvUykvx5SU(3, dictionary);
+				return (Dictionary<string, string>)generatedMethod_0222(3, dictionary);
 			}
 			if (decimal.Compare(cSTR_Line.Get_L(), cSTR_Line2.Get_L()) == 0)
 			{
 				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4184)] = Conversions.ToString(cSTR_Line.Get_L());
 				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(cSTR_Line3.Get_L());
-				return (Dictionary<string, string>)OvUykvx5SU(3, dictionary);
+				return (Dictionary<string, string>)generatedMethod_0222(3, dictionary);
 			}
 		}
 		kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = default;
@@ -848,10 +848,10 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				{
 					return dictionary;
 				}
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X1, cSTR_Line4.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X2, cSTR_Line4.Y2, cSTR_Point.X, cSTR_Point.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Point.X, cSTR_Point.Y, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				return (Dictionary<string, string>)OvUykvx5SU(39, dictionary);
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X1, cSTR_Line4.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X2, cSTR_Line4.Y2, cSTR_Point.X, cSTR_Point.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Point.X, cSTR_Point.Y, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				return (Dictionary<string, string>)generatedMethod_0222(39, dictionary);
 			}
 			decimal d = decimal.Divide(Math.Max(cSTR_Line4.Get_L(), cSTR_Line5.Get_L()), Math.Min(cSTR_Line4.Get_L(), cSTR_Line5.Get_L()));
 			if (decimal.Compare(d, 2m) > 0)
@@ -870,19 +870,19 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				{
 					return dictionary;
 				}
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(cSTR_Line4.Get_L(), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Min(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X1, cSTR_Line6.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X2, cSTR_Line6.Y2, cSTR_Point.X, cSTR_Point.Y)), Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y))), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X1, cSTR_Line6.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X2, cSTR_Line6.Y2, cSTR_Point.X, cSTR_Point.Y)), Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y))), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				return (Dictionary<string, string>)OvUykvx5SU(52, dictionary);
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(cSTR_Line4.Get_L(), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Min(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X1, cSTR_Line6.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X2, cSTR_Line6.Y2, cSTR_Point.X, cSTR_Point.Y)), Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y))), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X1, cSTR_Line6.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line6.X2, cSTR_Line6.Y2, cSTR_Point.X, cSTR_Point.Y)), Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y))), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				return (Dictionary<string, string>)generatedMethod_0222(52, dictionary);
 			}
 			cSTR_Point = ctk_common.Helper_Math.Return_Giao_Diem_Hai_Doan_Thang(cSTR_Line4, cSTR_Line6);
 			cSTR_Point2 = ctk_common.Helper_Math.Return_Giao_Diem_Hai_Doan_Thang(cSTR_Line5, cSTR_Line6);
 			if (cSTR_Point != null && cSTR_Point2 != null)
 			{
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X1, cSTR_Line4.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X2, cSTR_Line4.Y2, cSTR_Point.X, cSTR_Point.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Point.X, cSTR_Point.Y, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-				return (Dictionary<string, string>)OvUykvx5SU(8, dictionary);
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X1, cSTR_Line4.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X2, cSTR_Line4.Y2, cSTR_Point.X, cSTR_Point.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Point.X, cSTR_Point.Y, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+				return (Dictionary<string, string>)generatedMethod_0222(8, dictionary);
 			}
 			return dictionary;
 		}
@@ -890,7 +890,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			if (cSTR_Line.Check_SongSong(cSTR_Line3))
 			{
-				if (a8oyBNO9KX(cSTR_Line, cSTR_Line2))
+				if (generatedMethod_0221(cSTR_Line, cSTR_Line2))
 				{
 					object Value_ = cSTR_Line;
 					object Value_2 = cSTR_Line3;
@@ -904,7 +904,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			else if (cSTR_Line2.Check_SongSong(cSTR_Line3))
 			{
-				if (a8oyBNO9KX(cSTR_Line2, cSTR_Line))
+				if (generatedMethod_0221(cSTR_Line2, cSTR_Line))
 				{
 					object Value_2 = cSTR_Line2;
 					object Value_ = cSTR_Line3;
@@ -919,7 +919,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		}
 		else
 		{
-			if (a8oyBNO9KX(cSTR_Line, cSTR_Line3))
+			if (generatedMethod_0221(cSTR_Line, cSTR_Line3))
 			{
 				object Value_2 = cSTR_Line;
 				object Value_ = cSTR_Line2;
@@ -1001,9 +1001,9 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			clsCTK.SYS_TK_Type = ((!KFxyQKRHGh(cSTR_Line4, cSTR_Line6, cSTR_Line5)) ? 46 : 16);
 			qybyjAHud3 = true;
-			dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X1, cSTR_Line4.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X2, cSTR_Line4.Y2, cSTR_Point.X, cSTR_Point.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-			dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Point.X, cSTR_Point.Y, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
-			dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+			dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4360)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X1, cSTR_Line4.Y1, cSTR_Point.X, cSTR_Point.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line4.X2, cSTR_Line4.Y2, cSTR_Point.X, cSTR_Point.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+			dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12114)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Point.X, cSTR_Point.Y, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
+			dictionary[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12146)] = Conversions.ToString(GeneratedType_0033.w7FZcvGjgk(Math.Max(ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X1, cSTR_Line5.Y1, cSTR_Point2.X, cSTR_Point2.Y), ctk_common.Helper_Math.Return_Khoang_Cach(cSTR_Line5.X2, cSTR_Line5.Y2, cSTR_Point2.X, cSTR_Point2.Y)), ctk_common.Helper_Math.SYS_MATH_LAM_TRON_SO));
 			return dictionary;
 		}
 		return dictionary;
@@ -1214,7 +1214,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return dictionary;
 	}
 
-	private static object TSyyWKoEC3(object P_0)
+	private static object generatedMethod_0220(object P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line item = new kcs_common.clsSYS_TYPE.cSTR_Line(Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 1 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 0 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 1 }, null, null, null)));
 		kcs_common.clsSYS_TYPE.cSTR_Line item2 = new kcs_common.clsSYS_TYPE.cSTR_Line(Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12070), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12122), new object[1] { 1 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 0 }, null, null, null)), Conversions.ToDecimal(NewLateBinding.LateGet(NewLateBinding.LateIndexGet(P_0, new object[1] { 1 }, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12094), new object[1] { 1 }, null, null, null)));
@@ -1627,7 +1627,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
 		try
 		{
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
@@ -1654,7 +1654,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 							break;
 						}
 					}
-					if (yh1yI6fwUw(list[0]) == 1)
+					if (generatedMethod_0223(list[0]) == 1)
 					{
 						cSTR_Line2 = list[0];
 					}
@@ -1689,7 +1689,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
@@ -1748,7 +1748,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			{
 				List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 				List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 				if (cSTR_Line != null)
 				{
 					list.Remove(cSTR_Line);
@@ -1819,7 +1819,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = list[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[1];
@@ -1833,7 +1833,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				cSTR_Line2 = list[0];
 				cSTR_Line3 = list[1];
 			}
-			if (yh1yI6fwUw(cSTR_Line2) == 1 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null)))
+			if (generatedMethod_0223(cSTR_Line2) == 1 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line2);
@@ -1857,13 +1857,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = gT8yC9eeFp(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0230(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = list[0];
 			if ((cSTR_Line != null) & (cSTR_Line2 != null))
 			{
 				Math.Abs(Math.Round(cSTR_Line.Get_Anfa(), 5));
-				if (yh1yI6fwUw(cSTR_Line) != 1 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
+				if (generatedMethod_0223(cSTR_Line) != 1 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
 				{
 					list2.Add(cSTR_Line);
 					list2.Add(cSTR_Line2);
@@ -1887,13 +1887,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = gT8yC9eeFp(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0230(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = list[0];
 			if ((cSTR_Line != null) & (cSTR_Line2 != null))
 			{
 				Math.Abs(Math.Round(cSTR_Line.Get_Anfa(), 5));
-				if (yh1yI6fwUw(cSTR_Line) != 1 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
+				if (generatedMethod_0223(cSTR_Line) != 1 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
 				{
 					list2.Add(cSTR_Line);
 					list2.Add(cSTR_Line2);
@@ -1917,12 +1917,12 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = Alyy21PisV(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0228(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[0];
-			if (yh1yI6fwUw(cSTR_Line3) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
+			if (generatedMethod_0223(cSTR_Line3) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line3);
@@ -1946,9 +1946,9 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = Alyy21PisV(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0228(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = null;
@@ -1956,7 +1956,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line6 = null;
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if (yh1yI6fwUw(item) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(item), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
+				if (generatedMethod_0223(item) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(item), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
 				{
 					cSTR_Line4 = item;
 					list.Remove(item);
@@ -2011,7 +2011,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			List<kcs_common.clsSYS_TYPE.cSTR_Line> list3 = URjydsXlG3(list);
+			List<kcs_common.clsSYS_TYPE.cSTR_Line> list3 = generatedMethod_0225(list);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = list3[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list3[1];
@@ -2033,7 +2033,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if (yh1yI6fwUw(item) == 3)
+				if (generatedMethod_0223(item) == 3)
 				{
 					cSTR_Line4 = item;
 					list.Remove(cSTR_Line4);
@@ -2042,7 +2042,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item2 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item2) == 1) & (decimal.Compare(cSTR_Line.Get_L(), item2.Get_L()) == 0))
+				if ((generatedMethod_0223(item2) == 1) & (decimal.Compare(cSTR_Line.Get_L(), item2.Get_L()) == 0))
 				{
 					cSTR_Line2 = item2;
 					list.Remove(cSTR_Line2);
@@ -2051,7 +2051,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item3 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item3) == 1) & (decimal.Compare(item3.Get_L(), cSTR_Line.Get_L()) != 0))
+				if ((generatedMethod_0223(item3) == 1) & (decimal.Compare(item3.Get_L(), cSTR_Line.Get_L()) != 0))
 				{
 					cSTR_Line5 = item3;
 					list.Remove(cSTR_Line5);
@@ -2084,15 +2084,15 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = null;
-			if ((yh1yI6fwUw(list[0]) == 3) & (yh1yI6fwUw(list[1]) == 3))
+			if ((generatedMethod_0223(list[0]) == 3) & (generatedMethod_0223(list[1]) == 3))
 			{
-				if (Operators.ConditionalCompareObjectEqual(ckWysU9puu(list[0]), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false))
+				if (Operators.ConditionalCompareObjectEqual(generatedMethod_0224(list[0]), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false))
 				{
 					cSTR_Line3 = list[0];
 					list.Remove(cSTR_Line3);
@@ -2130,15 +2130,15 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = Alyy21PisV(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0228(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = null;
-			cSTR_Line3 = ((yh1yI6fwUw(list[0]) == 1) ? list[0] : list[1]);
+			cSTR_Line3 = ((generatedMethod_0223(list[0]) == 1) ? list[0] : list[1]);
 			list.Remove(cSTR_Line3);
-			if (yh1yI6fwUw(list[0]) == 3)
+			if (generatedMethod_0223(list[0]) == 3)
 			{
 				cSTR_Line4 = list[0];
 			}
@@ -2167,7 +2167,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
@@ -2196,14 +2196,14 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				}
 				foreach (kcs_common.clsSYS_TYPE.cSTR_Line item3 in list.ToList())
 				{
-					if (yh1yI6fwUw(item3) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(item3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
+					if (generatedMethod_0223(item3) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(item3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
 					{
 						cSTR_Line5 = item3;
 						list.Remove(cSTR_Line5);
 						break;
 					}
 				}
-				cSTR_Line6 = Alyy21PisV(list);
+				cSTR_Line6 = generatedMethod_0228(list);
 				list.Remove(cSTR_Line6);
 				cSTR_Line4 = list[0];
 				if ((cSTR_Line != null) & (cSTR_Line4 != null) & (cSTR_Line5 != null) & (cSTR_Line6 != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null))
@@ -2242,7 +2242,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line5 = null;
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if (yh1yI6fwUw(item) == 1)
+				if (generatedMethod_0223(item) == 1)
 				{
 					cSTR_Line5 = item;
 					list.Remove(cSTR_Line5);
@@ -2254,7 +2254,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				double num = double.MinValue;
 				foreach (kcs_common.clsSYS_TYPE.cSTR_Line item2 in list.ToList())
 				{
-					if ((Convert.ToDouble(item2.Get_L()) > num) & (yh1yI6fwUw(item2) == 3))
+					if ((Convert.ToDouble(item2.Get_L()) > num) & (generatedMethod_0223(item2) == 3))
 					{
 						num = Convert.ToDouble(item2.Get_L());
 						cSTR_Line = item2;
@@ -2268,7 +2268,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				}
 				foreach (kcs_common.clsSYS_TYPE.cSTR_Line item3 in list.ToList())
 				{
-					if ((decimal.Compare(item3.Get_L(), cSTR_Line.Get_L()) == 0) & (yh1yI6fwUw(item3) == 3))
+					if ((decimal.Compare(item3.Get_L(), cSTR_Line.Get_L()) == 0) & (generatedMethod_0223(item3) == 3))
 					{
 						cSTR_Line2 = item3;
 						list.Remove(cSTR_Line2);
@@ -2277,7 +2277,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				}
 				foreach (kcs_common.clsSYS_TYPE.cSTR_Line item4 in list.ToList())
 				{
-					if (yh1yI6fwUw(item4) == 3)
+					if (generatedMethod_0223(item4) == 3)
 					{
 						cSTR_Line3 = item4;
 						list.Remove(cSTR_Line3);
@@ -2288,7 +2288,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				{
 					foreach (kcs_common.clsSYS_TYPE.cSTR_Line item5 in list.ToList())
 					{
-						if ((decimal.Compare(cSTR_Line3.Get_L(), item5.Get_L()) == 0) & (yh1yI6fwUw(item5) == 3))
+						if ((decimal.Compare(cSTR_Line3.Get_L(), item5.Get_L()) == 0) & (generatedMethod_0223(item5) == 3))
 						{
 							cSTR_Line4 = item5;
 							list.Remove(cSTR_Line4);
@@ -2325,13 +2325,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			if (cSTR_Line == null)
 			{
 				return null;
 			}
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = Alyy21PisV(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0228(list);
 			if (cSTR_Line2 == null)
 			{
 				return null;
@@ -2341,7 +2341,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = null;
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if (yh1yI6fwUw(item) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(item), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
+				if (generatedMethod_0223(item) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(item), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
 				{
 					cSTR_Line3 = item;
 					list.Remove(item);
@@ -2354,7 +2354,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item2 in list.ToList())
 			{
-				if (yh1yI6fwUw(item2) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(item2), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false))
+				if (generatedMethod_0223(item2) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(item2), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false))
 				{
 					cSTR_Line4 = item2;
 					list.Remove(item2);
@@ -2402,8 +2402,8 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = gT8yC9eeFp(list);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = ygCyG96OeZ(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0230(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0231(list);
 			if ((cSTR_Line == null) | (cSTR_Line2 == null))
 			{
 				return null;
@@ -2416,7 +2416,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = list[1];
-			if ((yh1yI6fwUw(cSTR_Line3) == 3) & (yh1yI6fwUw(cSTR_Line4) == 3))
+			if ((generatedMethod_0223(cSTR_Line3) == 3) & (generatedMethod_0223(cSTR_Line4) == 3))
 			{
 				if (decimal.Compare(cSTR_Line3.Get_L(), cSTR_Line4.Get_L()) == 0)
 				{
@@ -2450,7 +2450,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = null;
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0229(list);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line5 = null;
@@ -2462,7 +2462,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if ((yh1yI6fwUw(item) == 1) & cSTR_Line3.Check_SongSong(item))
+				if ((generatedMethod_0223(item) == 1) & cSTR_Line3.Check_SongSong(item))
 				{
 					cSTR_Line4 = item;
 					list.Remove(cSTR_Line4);
@@ -2477,7 +2477,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item2 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item2) == 3) & cSTR_Line.Check_SongSong(item2))
+				if ((generatedMethod_0223(item2) == 3) & cSTR_Line.Check_SongSong(item2))
 				{
 					cSTR_Line5 = item2;
 					list.Remove(cSTR_Line5);
@@ -2511,7 +2511,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = null;
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0229(list);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = piayaPICPJ(list);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line5 = null;
@@ -2528,7 +2528,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			list.Remove(cSTR_Line4);
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if (yh1yI6fwUw(item) == 1)
+				if (generatedMethod_0223(item) == 1)
 				{
 					cSTR_Line3 = item;
 					list.Remove(cSTR_Line3);
@@ -2537,7 +2537,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item2 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item2) == 2) & cSTR_Line4.Check_SongSong(item2))
+				if ((generatedMethod_0223(item2) == 2) & cSTR_Line4.Check_SongSong(item2))
 				{
 					cSTR_Line5 = item2;
 					list.Remove(cSTR_Line5);
@@ -2546,7 +2546,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item3 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item3) == 3) & (decimal.Compare(item3.Get_L(), cSTR_Line5.Get_L()) == 0))
+				if ((generatedMethod_0223(item3) == 3) & (decimal.Compare(item3.Get_L(), cSTR_Line5.Get_L()) == 0))
 				{
 					cSTR_Line6 = item3;
 					list.Remove(cSTR_Line6);
@@ -2581,13 +2581,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = list[1];
-			cSTR_Line3 = ((yh1yI6fwUw(cSTR_Line3) != 1) ? list[1] : list[0]);
+			cSTR_Line3 = ((generatedMethod_0223(cSTR_Line3) != 1) ? list[1] : list[0]);
 			list.Remove(cSTR_Line3);
 			cSTR_Line4 = list[0];
 			if ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line4 != null) & (cSTR_Line2 != null))
@@ -2617,15 +2617,15 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			{
 				List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 				List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = gT8yC9eeFp(list);
+				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0230(list);
 				list.Remove(cSTR_Line);
-				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = ygCyG96OeZ(list);
+				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0231(list);
 				list.Remove(cSTR_Line2);
 				kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 				int num = list.Count - 1;
 				for (int i = 0; i <= num; i++)
 				{
-					if (yh1yI6fwUw(list[i]) == 3)
+					if (generatedMethod_0223(list[i]) == 3)
 					{
 						cSTR_Line3 = list[i];
 					}
@@ -2660,12 +2660,12 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = gT8yC9eeFp(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0230(list);
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = ygCyG96OeZ(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0231(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[0];
-			if (yh1yI6fwUw(cSTR_Line3) == 1 && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
+			if (generatedMethod_0223(cSTR_Line3) == 1 && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line3);
@@ -2690,7 +2690,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
@@ -2742,7 +2742,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = list[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[1];
@@ -2756,7 +2756,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				cSTR_Line2 = list[0];
 				cSTR_Line3 = list[1];
 			}
-			if (yh1yI6fwUw(cSTR_Line2) == 1 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null)))
+			if (generatedMethod_0223(cSTR_Line2) == 1 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line2);
@@ -2780,7 +2780,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = list[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[1];
@@ -2794,7 +2794,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				cSTR_Line2 = list[1];
 				cSTR_Line3 = list[0];
 			}
-			if (yh1yI6fwUw(cSTR_Line3) == 1 && ((cSTR_Line != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null)))
+			if (generatedMethod_0223(cSTR_Line3) == 1 && ((cSTR_Line != null) & (cSTR_Line2 != null) & (cSTR_Line3 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line2);
@@ -2818,15 +2818,15 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = Alyy21PisV(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0228(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line4 = null;
-			cSTR_Line3 = ((yh1yI6fwUw(list[0]) == 2) ? list[0] : list[1]);
+			cSTR_Line3 = ((generatedMethod_0223(list[0]) == 2) ? list[0] : list[1]);
 			list.Remove(cSTR_Line3);
-			if (yh1yI6fwUw(list[0]) == 3)
+			if (generatedMethod_0223(list[0]) == 3)
 			{
 				cSTR_Line4 = list[0];
 			}
@@ -2855,7 +2855,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = appy3mJC5T(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0229(list);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = new kcs_common.clsSYS_TYPE.cSTR_Line();
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = new kcs_common.clsSYS_TYPE.cSTR_Line();
 			if (cSTR_Line != null)
@@ -2894,9 +2894,9 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			list.Remove(cSTR_Line);
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = ygCyG96OeZ(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = generatedMethod_0231(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = new kcs_common.clsSYS_TYPE.cSTR_Line();
 			cSTR_Line3 = list[0];
@@ -2906,7 +2906,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 				{
 					return null;
 				}
-				if (yh1yI6fwUw(cSTR_Line3) == 2 && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
+				if (generatedMethod_0223(cSTR_Line3) == 2 && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
 				{
 					list2.Add(cSTR_Line);
 					list2.Add(cSTR_Line3);
@@ -2932,7 +2932,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			List<kcs_common.clsSYS_TYPE.cSTR_Line> list3 = URjydsXlG3(list);
+			List<kcs_common.clsSYS_TYPE.cSTR_Line> list3 = generatedMethod_0225(list);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = list3[0];
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = null;
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list3[1];
@@ -2954,7 +2954,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in list.ToList())
 			{
-				if (yh1yI6fwUw(item) == 2)
+				if (generatedMethod_0223(item) == 2)
 				{
 					cSTR_Line4 = item;
 					list.Remove(cSTR_Line4);
@@ -2963,7 +2963,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item2 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item2) == 3) & (decimal.Compare(cSTR_Line.Get_L(), item2.Get_L()) == 0))
+				if ((generatedMethod_0223(item2) == 3) & (decimal.Compare(cSTR_Line.Get_L(), item2.Get_L()) == 0))
 				{
 					cSTR_Line2 = item2;
 					list.Remove(cSTR_Line2);
@@ -2972,7 +2972,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 			}
 			foreach (kcs_common.clsSYS_TYPE.cSTR_Line item3 in list.ToList())
 			{
-				if ((yh1yI6fwUw(item3) == 3) & (decimal.Compare(item3.Get_L(), cSTR_Line.Get_L()) != 0))
+				if ((generatedMethod_0223(item3) == 3) & (decimal.Compare(item3.Get_L(), cSTR_Line.Get_L()) != 0))
 				{
 					cSTR_Line5 = item3;
 					list.Remove(cSTR_Line5);
@@ -3005,10 +3005,10 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = list[0];
-			if (((cSTR_Line != null) & (cSTR_Line2 != null)) && yh1yI6fwUw(cSTR_Line) == 1 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line2), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
+			if (((cSTR_Line != null) & (cSTR_Line2 != null)) && generatedMethod_0223(cSTR_Line) == 1 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line2), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line2);
@@ -3031,12 +3031,12 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[0];
-			if (yh1yI6fwUw(cSTR_Line3) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
+			if (generatedMethod_0223(cSTR_Line3) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12372), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line3);
@@ -3060,12 +3060,12 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = oHCyb4GLa6(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0227(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line3 = list[0];
-			if (yh1yI6fwUw(cSTR_Line3) == 3 && Operators.ConditionalCompareObjectEqual(ckWysU9puu(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
+			if (generatedMethod_0223(cSTR_Line3) == 3 && Operators.ConditionalCompareObjectEqual(generatedMethod_0224(cSTR_Line3), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(12386), TextCompare: false) && ((cSTR_Line != null) & (cSTR_Line3 != null) & (cSTR_Line2 != null)))
 			{
 				list2.Add(cSTR_Line);
 				list2.Add(cSTR_Line3);
@@ -3089,7 +3089,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		{
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list = new List<kcs_common.clsSYS_TYPE.cSTR_Line>(lines);
 			List<kcs_common.clsSYS_TYPE.cSTR_Line> list2 = new List<kcs_common.clsSYS_TYPE.cSTR_Line>();
-			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = gT8yC9eeFp(list);
+			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line = generatedMethod_0230(list);
 			list.Remove(cSTR_Line);
 			kcs_common.clsSYS_TYPE.cSTR_Line cSTR_Line2 = piayaPICPJ(list);
 			list.Remove(cSTR_Line2);
@@ -3117,7 +3117,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return null;
 	}
 
-	private static bool a8oyBNO9KX(object P_0, object P_1)
+	private static bool generatedMethod_0221(object P_0, object P_1)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Point cSTR_Point = new kcs_common.clsSYS_TYPE.cSTR_Point(((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).X1, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).Y1);
 		kcs_common.clsSYS_TYPE.cSTR_Point cSTR_Point2 = new kcs_common.clsSYS_TYPE.cSTR_Point(((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).X2, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).Y2);
@@ -3130,7 +3130,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return true;
 	}
 
-	private static object OvUykvx5SU(int P_0, Dictionary<string, string> P_1)
+	private static object generatedMethod_0222(int P_0, Dictionary<string, string> P_1)
 	{
 		qybyjAHud3 = true;
 		clsCTK.SYS_TK_Type = P_0;
@@ -3165,14 +3165,14 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		Vector2d val = new Vector2d(Convert.ToDouble(decimal.Subtract(((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).X2, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).X1)), Convert.ToDouble(decimal.Subtract(((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).Y2, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).Y1)));
 		Vector2d val2 = new Vector2d(Convert.ToDouble(decimal.Subtract(((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).X2, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).X1)), Convert.ToDouble(decimal.Subtract(((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).Y2, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_1).Y1)));
 		double value = val.X * val2.X + val.Y * val2.Y;
-		if (!bTMux7Z5jBlxogYsuIv.vnMZYSMafS(new decimal(value), 0m))
+		if (!GeneratedType_0033.vnMZYSMafS(new decimal(value), 0m))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private static int yh1yI6fwUw(object P_0)
+	private static int generatedMethod_0223(object P_0)
 	{
 		decimal d = Math.Abs(Math.Round(((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).Get_Anfa(), 5));
 		decimal d2 = new decimal(Math.Abs(Math.Round(0.0, 5)));
@@ -3198,7 +3198,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return 1;
 	}
 
-	private static object ckWysU9puu(object P_0)
+	private static object generatedMethod_0224(object P_0)
 	{
 		string result = "";
 		if (decimal.Compare(((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).Y1, ((kcs_common.clsSYS_TYPE.cSTR_Line)P_0).Y2) >= 0)
@@ -3232,7 +3232,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return result;
 	}
 
-	private static List<kcs_common.clsSYS_TYPE.cSTR_Line> URjydsXlG3(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static List<kcs_common.clsSYS_TYPE.cSTR_Line> generatedMethod_0225(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		if (P_0 != null && P_0.Count != 0)
 		{
@@ -3260,7 +3260,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return null;
 	}
 
-	private static List<kcs_common.clsSYS_TYPE.cSTR_Line> A0VyxTJIjH(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static List<kcs_common.clsSYS_TYPE.cSTR_Line> generatedMethod_0226(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		if (P_0 == null || P_0.Count == 0)
 		{
@@ -3288,13 +3288,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return list;
 	}
 
-	private static kcs_common.clsSYS_TYPE.cSTR_Line oHCyb4GLa6(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static kcs_common.clsSYS_TYPE.cSTR_Line generatedMethod_0227(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line result = null;
-		P_0 = URjydsXlG3(P_0);
+		P_0 = generatedMethod_0225(P_0);
 		foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in P_0)
 		{
-			if (yh1yI6fwUw(item) == 1)
+			if (generatedMethod_0223(item) == 1)
 			{
 				result = item;
 			}
@@ -3302,14 +3302,14 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return result;
 	}
 
-	private static kcs_common.clsSYS_TYPE.cSTR_Line Alyy21PisV(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static kcs_common.clsSYS_TYPE.cSTR_Line generatedMethod_0228(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line result = null;
-		P_0 = A0VyxTJIjH(P_0);
+		P_0 = generatedMethod_0226(P_0);
 		foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in P_0)
 		{
 			Convert.ToDouble(Math.Max(item.X1, item.X2));
-			if (yh1yI6fwUw(item) == 1)
+			if (generatedMethod_0223(item) == 1)
 			{
 				result = item;
 			}
@@ -3317,13 +3317,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return result;
 	}
 
-	private static kcs_common.clsSYS_TYPE.cSTR_Line appy3mJC5T(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static kcs_common.clsSYS_TYPE.cSTR_Line generatedMethod_0229(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line result = null;
-		P_0 = URjydsXlG3(P_0);
+		P_0 = generatedMethod_0225(P_0);
 		foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in P_0)
 		{
-			if (yh1yI6fwUw(item) == 2)
+			if (generatedMethod_0223(item) == 2)
 			{
 				result = item;
 			}
@@ -3334,10 +3334,10 @@ internal sealed class fYblrfy7UBSaMH4maIl
 	private static kcs_common.clsSYS_TYPE.cSTR_Line piayaPICPJ(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line result = null;
-		P_0 = A0VyxTJIjH(P_0);
+		P_0 = generatedMethod_0226(P_0);
 		foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in P_0)
 		{
-			if (yh1yI6fwUw(item) == 2)
+			if (generatedMethod_0223(item) == 2)
 			{
 				result = item;
 			}
@@ -3345,13 +3345,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return result;
 	}
 
-	private static kcs_common.clsSYS_TYPE.cSTR_Line gT8yC9eeFp(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static kcs_common.clsSYS_TYPE.cSTR_Line generatedMethod_0230(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line result = null;
-		P_0 = URjydsXlG3(P_0);
+		P_0 = generatedMethod_0225(P_0);
 		foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in P_0)
 		{
-			if (yh1yI6fwUw(item) == 3)
+			if (generatedMethod_0223(item) == 3)
 			{
 				result = item;
 			}
@@ -3359,13 +3359,13 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return result;
 	}
 
-	private static kcs_common.clsSYS_TYPE.cSTR_Line ygCyG96OeZ(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
+	private static kcs_common.clsSYS_TYPE.cSTR_Line generatedMethod_0231(List<kcs_common.clsSYS_TYPE.cSTR_Line> P_0)
 	{
 		kcs_common.clsSYS_TYPE.cSTR_Line result = null;
-		P_0 = A0VyxTJIjH(P_0);
+		P_0 = generatedMethod_0226(P_0);
 		foreach (kcs_common.clsSYS_TYPE.cSTR_Line item in P_0)
 		{
-			if (yh1yI6fwUw(item) == 3)
+			if (generatedMethod_0223(item) == 3)
 			{
 				result = item;
 			}
@@ -3373,7 +3373,7 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return result;
 	}
 
-	private static object MT1yRR7jXB(object P_0)
+	private static object generatedMethod_0232(object P_0)
 	{
 		//IL_033c: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0342: Expected Obj, but got Unknown
@@ -3716,8 +3716,8 @@ internal sealed class fYblrfy7UBSaMH4maIl
 		return eSNOdo6hpWgRpiim58wB == null;
 	}
 
-	internal static fYblrfy7UBSaMH4maIl OSfbx06hs1pnent8moxu()
+	internal static GeneratedType_0024 OSfbx06hs1pnent8moxu()
 	{
-		return (fYblrfy7UBSaMH4maIl)eSNOdo6hpWgRpiim58wB;
+		return (GeneratedType_0024)eSNOdo6hpWgRpiim58wB;
 	}
 }

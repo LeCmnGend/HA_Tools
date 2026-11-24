@@ -28,27 +28,27 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblForm_Title")]
 	[CompilerGenerated]
-	private TextBlock prdGghAW0g;
+	private TextBlock textBlockField_1167;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("cboFi")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private ComboBox hDvGjn6yU8;
+	private ComboBox comboBoxField_1168;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblInfo")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock JaKGtYD6R6;
+	private TextBlock textBlockField_1169;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtN_A")]
-	private TextBox fA1GhiaVF9;
+	private TextBox textBoxField_1170;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("chkApply_to_All")]
-	private CheckBox Fx8GXxULVK;
+	private CheckBox checkBoxField_1171;
 
 	private bool rb9GEZymYP;
 
@@ -74,13 +74,13 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return prdGghAW0g;
+			return textBlockField_1167;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			prdGghAW0g = value;
+			textBlockField_1167 = value;
 		}
 	}
 
@@ -89,13 +89,13 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return hDvGjn6yU8;
+			return comboBoxField_1168;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			hDvGjn6yU8 = value;
+			comboBoxField_1168 = value;
 		}
 	}
 
@@ -104,13 +104,13 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return JaKGtYD6R6;
+			return textBlockField_1169;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			JaKGtYD6R6 = value;
+			textBlockField_1169 = value;
 		}
 	}
 
@@ -119,13 +119,13 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fA1GhiaVF9;
+			return textBoxField_1170;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fA1GhiaVF9 = value;
+			textBoxField_1170 = value;
 		}
 	}
 
@@ -134,13 +134,13 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Fx8GXxULVK;
+			return checkBoxField_1171;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Fx8GXxULVK = value;
+			checkBoxField_1171 = value;
 		}
 	}
 
@@ -176,7 +176,7 @@ public partial class vSelect_Rebar : Window, IComponentConnector
 		}
 	}
 
-	private void FIxGSvi8Sx(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1173(object P_0, RoutedEventArgs P_1)
 	{
 		if (Check_Input())
 		{

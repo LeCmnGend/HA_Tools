@@ -3,7 +3,7 @@ using System.Collections;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
+using GeneratedNamespace_0032;
 
 namespace kcs_common;
 
@@ -207,7 +207,7 @@ public class clsKCS_DrawingObject
 			clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = cSTR_DrawingObject;
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.Polyline;
 			cSTR_DrawingObject2.layer = xlayer;
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.xdata = XDATA_String;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
 			{
@@ -224,7 +224,7 @@ public class clsKCS_DrawingObject
 			clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = cSTR_DrawingObject;
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.Polygon;
 			cSTR_DrawingObject2.layer = xlayer;
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.is_filled = true;
 			cSTR_DrawingObject2.is_ForSelectObject = is_ForSelectObject;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
@@ -242,7 +242,7 @@ public class clsKCS_DrawingObject
 			clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = cSTR_DrawingObject;
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.Leader;
 			cSTR_DrawingObject2.layer = xlayer;
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.leader_head_type = LeaderHearType;
 			cSTR_DrawingObject2.draw_scale = new decimal(draw_scale);
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
@@ -260,7 +260,7 @@ public class clsKCS_DrawingObject
 			clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = cSTR_DrawingObject;
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.RegionForSelect;
 			cSTR_DrawingObject2.layer = xlayer;
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.is_filled = true;
 			cSTR_DrawingObject2.is_ForSelectObject = true;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
@@ -319,7 +319,7 @@ public class clsKCS_DrawingObject
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.Hatch;
 			cSTR_DrawingObject2.label = hatch_pattern;
 			cSTR_DrawingObject2.layer = xlayer;
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.draw_scale = hatch_scale;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
 			{
@@ -443,7 +443,7 @@ public class clsKCS_DrawingObject
 			clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = cSTR_DrawingObject;
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.Rebar_Type1;
 			cSTR_DrawingObject2.layer = xlayer;
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.xdata = XDATA_String;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
 			{
@@ -460,7 +460,7 @@ public class clsKCS_DrawingObject
 			clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = cSTR_DrawingObject;
 			cSTR_DrawingObject2.type_id = clsSYS_TYPE.KCS_DrawingObjectType.RebarNotes_Type1;
 			cSTR_DrawingObject2.label = xBarInfo.Get_to_String();
-			cSTR_DrawingObject2.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject2.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject2.draw_scale = new decimal(draw_scale);
 			cSTR_DrawingObject2.leader_head_type = LeaderHeadType;
 			cSTR_DrawingObject2.xdata = XDATA_String;

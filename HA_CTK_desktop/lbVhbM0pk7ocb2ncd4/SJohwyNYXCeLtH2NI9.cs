@@ -9,20 +9,20 @@ using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace lbVhbM0pk7ocb2ncd4;
+namespace GeneratedNamespace_0062;
 
 [HideModuleName]
 [StandardModule]
 [GeneratedCode("MyTemplate", "11.0.0.0")]
-internal sealed class SJohwyNYXCeLtH2NI9
+internal sealed class GeneratedType_0000
 {
 	[ComVisible(false)]
 	[EditorBrowsable(EditorBrowsableState.Never)]
-	internal sealed class aeqQJclFAOHI5TVEUQN<FkU6kclvNITNPMQQXAh> where FkU6kclvNITNPMQQXAh : new()
+	internal sealed class GeneratedType_0001<FkU6kclvNITNPMQQXAh> where FkU6kclvNITNPMQQXAh : new()
 	{
 		[CompilerGenerated]
 		[ThreadStatic]
-		private static FkU6kclvNITNPMQQXAh d2elDXewaB;
+		private static FkU6kclvNITNPMQQXAh generatedField_0000;
 
 		internal static object PoZiyn6taT2t9pTZFf9I;
 
@@ -31,17 +31,17 @@ internal sealed class SJohwyNYXCeLtH2NI9
 			[DebuggerHidden]
 			get
 			{
-				if (d2elDXewaB == null)
+				if (generatedField_0000 == null)
 				{
-					d2elDXewaB = new FkU6kclvNITNPMQQXAh();
+					generatedField_0000 = new FkU6kclvNITNPMQQXAh();
 				}
-				return d2elDXewaB;
+				return generatedField_0000;
 			}
 		}
 
 		[EditorBrowsable(EditorBrowsableState.Never)]
 		[DebuggerHidden]
-		public aeqQJclFAOHI5TVEUQN()
+		public GeneratedType_0001()
 		{
 			LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
@@ -49,7 +49,7 @@ internal sealed class SJohwyNYXCeLtH2NI9
 
 		}
 
-		static aeqQJclFAOHI5TVEUQN()
+		static GeneratedType_0001()
 		{
 			LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		}
@@ -65,7 +65,7 @@ internal sealed class SJohwyNYXCeLtH2NI9
 		}
 	}
 
-	static SJohwyNYXCeLtH2NI9()
+	static GeneratedType_0000()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}

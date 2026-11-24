@@ -52,7 +52,6 @@ public class clsFunc
 			vInputBox3.chkOption.Content = checkbox_title;
 		}
 		bool? flag = vInputBox3.ShowDialog();
-		flag = flag;
 		if (flag == true)
 		{
 			result = vInputBox2.result_text;
@@ -70,7 +69,6 @@ public class clsFunc
 		vSelect_Date3.grpMain.Header = message;
 		vSelect_Date3.dpSDate.SelectedDate = default_value;
 		bool? flag = vSelect_Date3.ShowDialog();
-		flag = flag;
 		if (flag != true)
 		{
 			return null;
@@ -286,7 +284,6 @@ public class clsFunc
 		}
 		WPF_Select_Combo_by_Item(vSelectCombo3.cboSelect, default_value);
 		bool? flag = vSelectCombo3.ShowDialog();
-		flag = flag;
 		if (flag == true)
 		{
 			result = clsSYS_VAR.SYS_Dialog_Result_String_1;

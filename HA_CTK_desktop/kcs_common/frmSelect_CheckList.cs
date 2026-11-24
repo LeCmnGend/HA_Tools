@@ -13,7 +13,7 @@ namespace kcs_common;
 [DesignerGenerated]
 public class frmSelect_CheckList : Form
 {
-	private IContainer iLUY8QldGZ;
+	private IContainer iContainerField_0855;
 
 	[AccessedThroughProperty("butOk")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -23,27 +23,27 @@ public class frmSelect_CheckList : Form
 	[AccessedThroughProperty("butCancel")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Button tuuY4KrG7L;
+	private Button buttonField_0856;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("GroupBox1")]
-	private GroupBox RAbYlHCh0h;
+	private GroupBox groupBoxField_0857;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("butCOMB_Clear")]
-	private Button qbbYyaQqtD;
+	private Button buttonField_0858;
 
 	[AccessedThroughProperty("butCOMB_All")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Button PaSYF0ZppZ;
+	private Button buttonField_0859;
 
 	[AccessedThroughProperty("lstCOMB")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private CheckedListBox h1KYvpNwmQ;
+	private CheckedListBox checkedListBoxField_0860;
 
 	private static frmSelect_CheckList O5a33B6eoe74mSqGPNPy;
 
@@ -58,7 +58,7 @@ public class frmSelect_CheckList : Form
 		[CompilerGenerated]
 		set
 		{
-			EventHandler value2 = C3aY6y0WAD;
+			EventHandler value2 = generatedMethod_0862;
 			Button button = UeAYOLTFsf;
 			if (button != null)
 			{
@@ -78,20 +78,20 @@ public class frmSelect_CheckList : Form
 		[CompilerGenerated]
 		get
 		{
-			return tuuY4KrG7L;
+			return buttonField_0856;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			EventHandler value2 = yejYTew9Cy;
-			Button button = tuuY4KrG7L;
+			EventHandler value2 = generatedMethod_0861;
+			Button button = buttonField_0856;
 			if (button != null)
 			{
 				button.Click -= value2;
 			}
-			tuuY4KrG7L = value;
-			button = tuuY4KrG7L;
+			buttonField_0856 = value;
+			button = buttonField_0856;
 			if (button != null)
 			{
 				button.Click += value2;
@@ -104,13 +104,13 @@ public class frmSelect_CheckList : Form
 		[CompilerGenerated]
 		get
 		{
-			return RAbYlHCh0h;
+			return groupBoxField_0857;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			RAbYlHCh0h = value;
+			groupBoxField_0857 = value;
 		}
 	}
 
@@ -119,20 +119,20 @@ public class frmSelect_CheckList : Form
 		[CompilerGenerated]
 		get
 		{
-			return qbbYyaQqtD;
+			return buttonField_0858;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
 			EventHandler value2 = ybHYHUPX6q;
-			Button button = qbbYyaQqtD;
+			Button button = buttonField_0858;
 			if (button != null)
 			{
 				button.Click -= value2;
 			}
-			qbbYyaQqtD = value;
-			button = qbbYyaQqtD;
+			buttonField_0858 = value;
+			button = buttonField_0858;
 			if (button != null)
 			{
 				button.Click += value2;
@@ -145,20 +145,20 @@ public class frmSelect_CheckList : Form
 		[CompilerGenerated]
 		get
 		{
-			return PaSYF0ZppZ;
+			return buttonField_0859;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			EventHandler value2 = RUdY7KxN6P;
-			Button button = PaSYF0ZppZ;
+			EventHandler value2 = generatedMethod_0863;
+			Button button = buttonField_0859;
 			if (button != null)
 			{
 				button.Click -= value2;
 			}
-			PaSYF0ZppZ = value;
-			button = PaSYF0ZppZ;
+			buttonField_0859 = value;
+			button = buttonField_0859;
 			if (button != null)
 			{
 				button.Click += value2;
@@ -171,13 +171,13 @@ public class frmSelect_CheckList : Form
 		[CompilerGenerated]
 		get
 		{
-			return h1KYvpNwmQ;
+			return checkedListBoxField_0860;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			h1KYvpNwmQ = value;
+			checkedListBoxField_0860 = value;
 		}
 	}
 
@@ -195,9 +195,9 @@ public class frmSelect_CheckList : Form
 	{
 		try
 		{
-			if (disposing && iLUY8QldGZ != null)
+			if (disposing && iContainerField_0855 != null)
 			{
-				iLUY8QldGZ.Dispose();
+				iContainerField_0855.Dispose();
 			}
 		}
 		finally
@@ -294,13 +294,13 @@ public class frmSelect_CheckList : Form
 		return false;
 	}
 
-	private void yejYTew9Cy(object P_0, EventArgs P_1)
+	private void generatedMethod_0861(object P_0, EventArgs P_1)
 	{
 		DialogResult = DialogResult.Cancel;
 		Close();
 	}
 
-	private void C3aY6y0WAD(object P_0, EventArgs P_1)
+	private void generatedMethod_0862(object P_0, EventArgs P_1)
 	{
 		if (!Check_Input())
 		{
@@ -316,7 +316,7 @@ public class frmSelect_CheckList : Form
 		Close();
 	}
 
-	private void RUdY7KxN6P(object P_0, EventArgs P_1)
+	private void generatedMethod_0863(object P_0, EventArgs P_1)
 	{
 		clsFunc.Form_CheckList_CheckAll(lstCOMB);
 	}

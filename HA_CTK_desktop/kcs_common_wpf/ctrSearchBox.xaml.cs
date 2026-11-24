@@ -21,18 +21,18 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextChangedEventHandler a4H3kZt11h;
+	private TextChangedEventHandler textChangedEventHandlerField_1021;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextClearEventHandler lD03Q4YXIY;
+	private TextClearEventHandler textClearEventHandlerField_1022;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtSearch")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBox rms3pPqFmI;
+	private TextBox textBoxField_1023;
 
-	private bool I1k3IqvGym;
+	private bool booleanField_1024;
 
 	private static ctrSearchBox ttv98M6wPltxUWryq2SR;
 
@@ -41,13 +41,13 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return rms3pPqFmI;
+			return textBoxField_1023;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			rms3pPqFmI = value;
+			textBoxField_1023 = value;
 		}
 	}
 
@@ -56,26 +56,26 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			TextChangedEventHandler textChangedEventHandler = a4H3kZt11h;
+			TextChangedEventHandler textChangedEventHandler = textChangedEventHandlerField_1021;
 			TextChangedEventHandler textChangedEventHandler2;
 			do
 			{
 				textChangedEventHandler2 = textChangedEventHandler;
 				TextChangedEventHandler value2 = (TextChangedEventHandler)Delegate.Combine(textChangedEventHandler2, value);
-				textChangedEventHandler = Interlocked.CompareExchange(ref a4H3kZt11h, value2, textChangedEventHandler2);
+				textChangedEventHandler = Interlocked.CompareExchange(ref textChangedEventHandlerField_1021, value2, textChangedEventHandler2);
 			}
 			while ((object)textChangedEventHandler != textChangedEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			TextChangedEventHandler textChangedEventHandler = a4H3kZt11h;
+			TextChangedEventHandler textChangedEventHandler = textChangedEventHandlerField_1021;
 			TextChangedEventHandler textChangedEventHandler2;
 			do
 			{
 				textChangedEventHandler2 = textChangedEventHandler;
 				TextChangedEventHandler value2 = (TextChangedEventHandler)Delegate.Remove(textChangedEventHandler2, value);
-				textChangedEventHandler = Interlocked.CompareExchange(ref a4H3kZt11h, value2, textChangedEventHandler2);
+				textChangedEventHandler = Interlocked.CompareExchange(ref textChangedEventHandlerField_1021, value2, textChangedEventHandler2);
 			}
 			while ((object)textChangedEventHandler != textChangedEventHandler2);
 		}
@@ -86,26 +86,26 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			TextClearEventHandler textClearEventHandler = lD03Q4YXIY;
+			TextClearEventHandler textClearEventHandler = textClearEventHandlerField_1022;
 			TextClearEventHandler textClearEventHandler2;
 			do
 			{
 				textClearEventHandler2 = textClearEventHandler;
 				TextClearEventHandler value2 = (TextClearEventHandler)Delegate.Combine(textClearEventHandler2, value);
-				textClearEventHandler = Interlocked.CompareExchange(ref lD03Q4YXIY, value2, textClearEventHandler2);
+				textClearEventHandler = Interlocked.CompareExchange(ref textClearEventHandlerField_1022, value2, textClearEventHandler2);
 			}
 			while ((object)textClearEventHandler != textClearEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			TextClearEventHandler textClearEventHandler = lD03Q4YXIY;
+			TextClearEventHandler textClearEventHandler = textClearEventHandlerField_1022;
 			TextClearEventHandler textClearEventHandler2;
 			do
 			{
 				textClearEventHandler2 = textClearEventHandler;
 				TextClearEventHandler value2 = (TextClearEventHandler)Delegate.Remove(textClearEventHandler2, value);
-				textClearEventHandler = Interlocked.CompareExchange(ref lD03Q4YXIY, value2, textClearEventHandler2);
+				textClearEventHandler = Interlocked.CompareExchange(ref textClearEventHandlerField_1022, value2, textClearEventHandler2);
 			}
 			while ((object)textClearEventHandler != textClearEventHandler2);
 		}
@@ -122,24 +122,24 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 		clsSYS_VAR.SYS_Load_File_Status = false;
 	}
 
-	private void vfm3n842Rt(object P_0, TextChangedEventArgs P_1)
+	private void generatedMethod_1025(object P_0, TextChangedEventArgs P_1)
 	{
 		if (!clsSYS_VAR.SYS_Load_File_Status)
 		{
 			if (Operators.CompareString(txtSearch.Text, "", TextCompare: false) == 0)
 			{
-				lD03Q4YXIY?.Invoke();
+				textClearEventHandlerField_1022?.Invoke();
 			}
-			a4H3kZt11h?.Invoke(txtSearch.Text);
+			textChangedEventHandlerField_1021?.Invoke(txtSearch.Text);
 		}
 	}
 
-	private void jpF3BktlAc(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1026(object P_0, RoutedEventArgs P_1)
 	{
 		clsSYS_VAR.SYS_Load_File_Status = true;
 		txtSearch.Text = "";
 		clsSYS_VAR.SYS_Load_File_Status = false;
-		lD03Q4YXIY?.Invoke();
+		textClearEventHandlerField_1022?.Invoke();
 	}
 
 	public void Set_Value(string xText)

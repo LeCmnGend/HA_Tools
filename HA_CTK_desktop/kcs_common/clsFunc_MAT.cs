@@ -152,11 +152,11 @@ public class clsFunc_MAT
 		}
 	}
 
-	private static string Jp6WH3WXOp;
+	private static string stringField_0540;
 
 	private static string CPGW8SNtRX;
 
-	private static string a9EWOI8DRc;
+	private static string stringField_0541;
 
 	public static DataTable Data_MAT_Betong_Table;
 
@@ -171,9 +171,9 @@ public class clsFunc_MAT
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		Jp6WH3WXOp = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22166);
+		stringField_0540 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22166);
 		CPGW8SNtRX = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22244);
-		a9EWOI8DRc = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22318);
+		stringField_0541 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22318);
 	}
 
 	public clsFunc_MAT()
@@ -184,7 +184,7 @@ public class clsFunc_MAT
 
 	}
 
-	private static void VRxcwE28tC()
+	private static void generatedMethod_0542()
 	{
 		Data_MAT_Betong_Table = new DataTable(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22396));
 		Data_MAT_Betong_Table.Columns.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310), typeof(int));
@@ -219,7 +219,7 @@ public class clsFunc_MAT
 		Data_MAT_Steel_Table.Columns.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22510), typeof(bool));
 	}
 
-	private static void nELczTKrCi()
+	private static void generatedMethod_0543()
 	{
 		DataRow dataRow = Data_MAT_Betong_Table.NewRow();
 		dataRow[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9416)] = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22666);
@@ -242,9 +242,9 @@ public class clsFunc_MAT
 		Data_MAT_Cotthep_Table.Rows.Add(dataRow2);
 	}
 
-	private static bool GWwWTU9ab9()
+	private static bool generatedMethod_0544()
 	{
-		string path = a9EWOI8DRc;
+		string path = stringField_0541;
 		bool result;
 		if (File.Exists(path))
 		{
@@ -305,7 +305,7 @@ public class clsFunc_MAT
 		return result;
 	}
 
-	private static bool O3wW6SuSlu(object P_0)
+	private static bool generatedMethod_0545(object P_0)
 	{
 		bool result;
 		try
@@ -468,7 +468,7 @@ public class clsFunc_MAT
 
 	public static void Khoi_tao_Vat_Lieu()
 	{
-		VRxcwE28tC();
+		generatedMethod_0542();
 		GgbW778GXP();
 	}
 
@@ -476,23 +476,23 @@ public class clsFunc_MAT
 	{
 		Data_MAT_Betong_Table.Clear();
 		Data_MAT_Cotthep_Table.Clear();
-		if (!O3wW6SuSlu(Jp6WH3WXOp))
+		if (!generatedMethod_0545(stringField_0540))
 		{
 			Interaction.MsgBox(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22694), MsgBoxStyle.Information, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15264));
-			nELczTKrCi();
+			generatedMethod_0543();
 		}
 		else
 		{
-			O3wW6SuSlu(CPGW8SNtRX);
+			generatedMethod_0545(CPGW8SNtRX);
 		}
 	}
 
 	public static bool Hieu_Chinh_Vat_Lieu()
 	{
 		bool result;
-		if (!GWwWTU9ab9())
+		if (!generatedMethod_0544())
 		{
-			Interaction.MsgBox(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22770) + a9EWOI8DRc, MsgBoxStyle.Critical, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15264));
+			Interaction.MsgBox(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22770) + stringField_0541, MsgBoxStyle.Critical, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15264));
 			result = false;
 		}
 		else
@@ -509,18 +509,18 @@ public class clsFunc_MAT
 				ProjectData.ClearProjectError();
 				goto IL_00e5;
 			}
-			if (File.Exists(a9EWOI8DRc))
+			if (File.Exists(stringField_0541))
 			{
 				Data_MAT_Betong_Table.Clear();
 				Data_MAT_Cotthep_Table.Clear();
 				Data_MAT_Steel_Table.Clear();
-				if (!O3wW6SuSlu(a9EWOI8DRc))
+				if (!generatedMethod_0545(stringField_0541))
 				{
 					Interaction.MsgBox(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23308), MsgBoxStyle.Critical, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(15264));
 					result = false;
 					goto IL_00e5;
 				}
-				File.Delete(a9EWOI8DRc);
+				File.Delete(stringField_0541);
 			}
 			result = true;
 		}

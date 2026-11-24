@@ -11,7 +11,7 @@ namespace kcs_common_wpf;
 
 public class clsLocator
 {
-	private string y1Vb7IO1Z0;
+	private string stringField_0908;
 
 	internal static clsLocator LOgxwb6wT5JbVme9YuRa;
 
@@ -25,11 +25,11 @@ public class clsLocator
 
 	public void InstallLocator(string path)
 	{
-		y1Vb7IO1Z0 = path;
-		AppDomain.CurrentDomain.AssemblyResolve += VoVb6s7ttM;
+		stringField_0908 = path;
+		AppDomain.CurrentDomain.AssemblyResolve += generatedMethod_0909;
 	}
 
-	private Assembly VoVb6s7ttM(object P_0, ResolveEventArgs P_1)
+	private Assembly generatedMethod_0909(object P_0, ResolveEventArgs P_1)
 	{
 		int num = P_1.Name.IndexOf(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 		if (num > -1)
@@ -38,7 +38,7 @@ public class clsLocator
 			{
 				string text = P_1.Name.Substring(0, num);
 				string empty = string.Empty;
-				empty = y1Vb7IO1Z0 + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10056) + text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32764);
+				empty = stringField_0908 + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10056) + text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32764);
 				if (File.Exists(empty))
 				{
 					return Assembly.LoadFrom(empty);

@@ -5,17 +5,17 @@ using Microsoft.VisualBasic.Devices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace qdOMlSV826WlfSRjoyY;
+namespace GeneratedNamespace_0068;
 
 [EditorBrowsable(EditorBrowsableState.Never)]
 [GeneratedCode("MyTemplate", "11.0.0.0")]
-internal class yCMJPuVH603PxNa5c6O : Computer
+internal class GeneratedType_0122 : Computer
 {
 	private static object vH75dy76wR6hmsplkljC;
 
 	[DebuggerHidden]
 	[EditorBrowsable(EditorBrowsableState.Never)]
-	public yCMJPuVH603PxNa5c6O()
+	public GeneratedType_0122()
 	{
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
@@ -23,7 +23,7 @@ internal class yCMJPuVH603PxNa5c6O : Computer
 
 	}
 
-	static yCMJPuVH603PxNa5c6O()
+	static GeneratedType_0122()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -33,8 +33,8 @@ internal class yCMJPuVH603PxNa5c6O : Computer
 		return vH75dy76wR6hmsplkljC == null;
 	}
 
-	internal static yCMJPuVH603PxNa5c6O rQach977TKeTJX4Ru86S()
+	internal static GeneratedType_0122 rQach977TKeTJX4Ru86S()
 	{
-		return (yCMJPuVH603PxNa5c6O)vH75dy76wR6hmsplkljC;
+		return (GeneratedType_0122)vH75dy76wR6hmsplkljC;
 	}
 }

@@ -5,7 +5,7 @@ using TEgiIpq4XelSMI4I2c7;
 namespace iZIViQEJTSTwxVXOgqE;
 
 [StandardModule]
-internal sealed class zqC0lpEMgIqEuip11eC
+internal sealed class GeneratedType_0154
 {
 	internal static object CkqLvl74WtrhLk12S9LE;
 
@@ -117,7 +117,7 @@ internal sealed class zqC0lpEMgIqEuip11eC
 		return Conversions.ToString(random.Next(100000, 999999));
 	}
 
-	static zqC0lpEMgIqEuip11eC()
+	static GeneratedType_0154()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -127,8 +127,8 @@ internal sealed class zqC0lpEMgIqEuip11eC
 		return CkqLvl74WtrhLk12S9LE == null;
 	}
 
-	internal static zqC0lpEMgIqEuip11eC oQmqtQ74nGLrLem9eR3A()
+	internal static GeneratedType_0154 oQmqtQ74nGLrLem9eR3A()
 	{
-		return (zqC0lpEMgIqEuip11eC)CkqLvl74WtrhLk12S9LE;
+		return (GeneratedType_0154)CkqLvl74WtrhLk12S9LE;
 	}
 }

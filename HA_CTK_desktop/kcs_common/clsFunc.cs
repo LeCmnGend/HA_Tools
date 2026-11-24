@@ -14,11 +14,11 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using Microsoft.WindowsAPICodePack.Dialogs;
 using SbudETorNaD1NcbNFmu;
-using TE9pdPB4B1WevcISRgR;
+using GeneratedNamespace_0024;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
-using ebs0N9nrvDhpM6FPsLn;
-using yH3SaUnp12KUFP86p1J;
+using GeneratedNamespace_0032;
+using GeneratedNamespace_0041;
+using GeneratedNamespace_0081;
 
 namespace kcs_common;
 
@@ -298,12 +298,12 @@ public class clsFunc
 
 	public static ArrayList Return_ValueArray_from_StringEqu(string xText)
 	{
-		return LGV0oZBOdUF8j2dTnFA.w0bBC5yFj0(xText);
+		return GeneratedType_0103.w0bBC5yFj0(xText);
 	}
 
 	public static string Return_StringEqu_from_ValueArray(ArrayList xArray)
 	{
-		return c3hN5mYVF6imYj6Ma66.jBWY9kVra0(xArray);
+		return GeneratedType_0100.jBWY9kVra0(xArray);
 	}
 
 	public static string Get_Select_from_Combo(ArrayList xArray, string default_value, string dialog_title, string inside_title, bool is_disable = false)
@@ -785,7 +785,7 @@ public class clsFunc
 		{
 			file_ext = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25278);
 		}
-		ArrayList arrayList = c3hN5mYVF6imYj6Ma66.fcuYtAL2JY(file_ext, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
+		ArrayList arrayList = GeneratedType_0100.fcuYtAL2JY(file_ext, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 		file_ext = Conversions.ToString(Operators.ConcatenateObject(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25288), arrayList[0]));
 		checked
 		{
@@ -1087,7 +1087,7 @@ public class clsFunc
 
 	public static string Get_Avatar_Name(string user_name)
 	{
-		user_name = LGV0oZBOdUF8j2dTnFA.QMUBYR6mdQ(user_name);
+		user_name = GeneratedType_0103.QMUBYR6mdQ(user_name);
 		string[] array = user_name.Split(' ');
 		if (array.Length > 1)
 		{
@@ -1345,7 +1345,7 @@ public class clsFunc
 				return num;
 			}
 		}
-		return WNCX91nJYrQ6FDodNWk.oEPnzPglY7(X, Grid_Size);
+		return GeneratedType_0102.oEPnzPglY7(X, Grid_Size);
 	}
 
 	public static string Return_Bar_Notes_N_Fi(int N, int Fi)
@@ -1371,7 +1371,7 @@ public class clsFunc
 
 	public static void Compare_Time(ref DateTime dest_time, DateTime source_time)
 	{
-		if (Operators.CompareString(DHKp6InQpVmkIl2LZIK.rWjnsKFB2m(dest_time), DHKp6InQpVmkIl2LZIK.rWjnsKFB2m(source_time), TextCompare: false) < 0)
+		if (Operators.CompareString(GeneratedType_0101.rWjnsKFB2m(dest_time), GeneratedType_0101.rWjnsKFB2m(source_time), TextCompare: false) < 0)
 		{
 			dest_time = source_time;
 		}

@@ -21,7 +21,7 @@ public sealed class Helper_File
 
 		public List<string> xlist;
 
-		private string N1ejfBSaQg;
+		private string stringField_1233;
 
 		private static KCS_File_Object ILDuVp7H2dJa49aip8Fy;
 
@@ -44,7 +44,7 @@ public sealed class Helper_File
 
 			xArray = new ArrayList();
 			xlist = new List<string>();
-			N1ejfBSaQg = _file_name;
+			stringField_1233 = _file_name;
 		}
 
 		public void Add_TableName(string table_name)
@@ -68,12 +68,12 @@ public sealed class Helper_File
 
 		public bool Save()
 		{
-			return Save_File_Ex(N1ejfBSaQg, xlist);
+			return Save_File_Ex(stringField_1233, xlist);
 		}
 
 		public bool Load()
 		{
-			xlist = Load_File_Ex_v2(N1ejfBSaQg);
+			xlist = Load_File_Ex_v2(stringField_1233);
 			if (xlist == null || xlist.Count <= 0)
 			{
 				return false;

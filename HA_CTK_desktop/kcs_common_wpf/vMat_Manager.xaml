@@ -19,7 +19,7 @@
           <RowDefinition Height="*" />
           <RowDefinition Height="60" />
         </Grid.RowDefinitions>
-        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="EH0aiViOwk">
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="generatedMethod_1095">
           <Grid HorizontalAlignment="Stretch">
             <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
               <Image Height="18" Margin="10,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />
@@ -50,13 +50,13 @@
                   <ColumnDefinition />
                 </Grid.ColumnDefinitions>
                 <TextBlock VerticalAlignment="Center" Text="Design Code" />
-                <ComboBox Name="cboDesign_CODE" Grid.Column="1" SelectionChanged="K4pa1sFKHm" />
+                <ComboBox Name="cboDesign_CODE" Grid.Column="1" SelectionChanged="generatedMethod_1098" />
                 <TextBlock Grid.Column="2" Margin="15,0,0,0" VerticalAlignment="Center" Text="Math type" />
-                <ComboBox Name="cboMat_Type" Grid.Column="3" SelectionChanged="K4pa1sFKHm" />
+                <ComboBox Name="cboMat_Type" Grid.Column="3" SelectionChanged="generatedMethod_1098" />
               </Grid>
               <DataGrid Name="gridMain" Grid.Row="1" HorizontalContentAlignment="Center" AutoGenerateColumns="True" CanUserAddRows="False" CanUserDeleteRows="False" CanUserReorderColumns="False" CanUserResizeRows="False" CanUserSortColumns="False" ColumnWidth="*" IsReadOnly="True" RowHeight="25" ScrollViewer.VerticalScrollBarVisibility="Auto" MouseDoubleClick="tlyaUBGpLp" />
               <StackPanel Grid.Row="2" Orientation="Horizontal">
-                <Button Name="butAddMat" Foreground="{StaticResource KCS_TextIconColor}" Style="{StaticResource KCS_SuccessButton}" Click="Oipa9jJoXM">
+                <Button Name="butAddMat" Foreground="{StaticResource KCS_TextIconColor}" Style="{StaticResource KCS_SuccessButton}" Click="generatedMethod_1096">
                   <StackPanel Orientation="Horizontal">
                     <materialDesign:PackIcon FrameworkElement.VerticalAlignment="Center" Kind="Add" />
                     <TextBlock VerticalAlignment="Center" Foreground="{StaticResource KCS_TextIconColor}" Text="New Material" />

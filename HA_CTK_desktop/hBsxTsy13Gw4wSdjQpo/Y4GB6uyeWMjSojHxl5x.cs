@@ -3,10 +3,10 @@ using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using ctk_common;
 
-namespace hBsxTsy13Gw4wSdjQpo;
+namespace GeneratedNamespace_0049;
 
 [StandardModule]
-internal sealed class Y4GB6uyeWMjSojHxl5x
+internal sealed class GeneratedType_0027
 {
 	public static int iKUyqaQPeG;
 
@@ -14,7 +14,7 @@ internal sealed class Y4GB6uyeWMjSojHxl5x
 
 	private static object TCqoqg6h2NaanStEdXF4;
 
-	static Y4GB6uyeWMjSojHxl5x()
+	static GeneratedType_0027()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
@@ -27,8 +27,8 @@ internal sealed class Y4GB6uyeWMjSojHxl5x
 		return TCqoqg6h2NaanStEdXF4 == null;
 	}
 
-	internal static Y4GB6uyeWMjSojHxl5x xvSJAm6has3ROUFlgEGU()
+	internal static GeneratedType_0027 xvSJAm6has3ROUFlgEGU()
 	{
-		return (Y4GB6uyeWMjSojHxl5x)TCqoqg6h2NaanStEdXF4;
+		return (GeneratedType_0027)TCqoqg6h2NaanStEdXF4;
 	}
 }

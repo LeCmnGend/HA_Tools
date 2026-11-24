@@ -2,7 +2,7 @@ using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
 
-namespace x0gS2uyTTiZ7bO5B6Xu;
+namespace GeneratedNamespace_0076;
 
 [StandardModule]
 internal sealed class isrwnNlzfvj1cwLLOAZ

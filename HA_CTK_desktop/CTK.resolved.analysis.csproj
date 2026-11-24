@@ -13,6 +13,8 @@
     <LangVersion>14.0</LangVersion>
     <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
     <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <!-- Decompiled/XAML state is populated at runtime; retain it and suppress only the resulting non-actionable compiler warnings. -->
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0219;CS0414;CS0162</NoWarn>
   </PropertyGroup>
   <PropertyGroup>
     <ApplicationIcon>app.ico</ApplicationIcon>

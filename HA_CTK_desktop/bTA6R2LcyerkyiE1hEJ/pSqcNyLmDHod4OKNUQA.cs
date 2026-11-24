@@ -13,7 +13,7 @@ internal sealed class pSqcNyLmDHod4OKNUQA
 
 	public static string YOQLWn7X7O(DateTime P_0)
 	{
-		return xU90ORLw7k9VZWtPtbT.aCKSTq6kfi(P_0.ToString(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9578)));
+		return GeneratedType_0118.aCKSTq6kfi(P_0.ToString(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9578)));
 	}
 
 	public static string A3uLYhknhj(DateTime P_0)
@@ -23,7 +23,7 @@ internal sealed class pSqcNyLmDHod4OKNUQA
 
 	public static string jLeLnwJar7(DateTime P_0)
 	{
-		return xU90ORLw7k9VZWtPtbT.aCKSTq6kfi(A3uLYhknhj(P_0));
+		return GeneratedType_0118.aCKSTq6kfi(A3uLYhknhj(P_0));
 	}
 
 	public static string WCfLB3SXep(DateTime P_0)
@@ -33,7 +33,7 @@ internal sealed class pSqcNyLmDHod4OKNUQA
 
 	public static string IO7LkyY9Ue(DateTime P_0)
 	{
-		return xU90ORLw7k9VZWtPtbT.aCKSTq6kfi(WCfLB3SXep(P_0));
+		return GeneratedType_0118.aCKSTq6kfi(WCfLB3SXep(P_0));
 	}
 
 	public static string TMlLQnlZqU(DateTime P_0)

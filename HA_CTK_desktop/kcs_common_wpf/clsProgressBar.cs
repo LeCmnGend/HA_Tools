@@ -7,15 +7,15 @@ namespace kcs_common_wpf;
 
 public class clsProgressBar
 {
-	private vProgressBar uN7bHWnccT;
+	private vProgressBar vProgressBarField_0910;
 
-	private decimal JoUb8WACpI;
+	private decimal decimalField_0911;
 
-	private decimal HjcbO5XiTT;
+	private decimal decimalField_0912;
 
-	private string AuOb4nnoLI;
+	private string stringField_0913;
 
-	private bool w7BblQuVHa;
+	private bool booleanField_0914;
 
 	private static clsProgressBar Lrf8fk6wHQn3lh2jEgEE;
 
@@ -23,14 +23,14 @@ public class clsProgressBar
 	{
 		get
 		{
-			return HjcbO5XiTT;
+			return decimalField_0912;
 		}
 		set
 		{
-			HjcbO5XiTT = value;
-			uN7bHWnccT.Dispatcher.Invoke([SpecialName] () =>
+			decimalField_0912 = value;
+			vProgressBarField_0910.Dispatcher.Invoke([SpecialName] () =>
 			{
-				uN7bHWnccT.progressBar.Maximum = Convert.ToDouble(Max_Value);
+				vProgressBarField_0910.progressBar.Maximum = Convert.ToDouble(Max_Value);
 			});
 		}
 	}
@@ -39,14 +39,14 @@ public class clsProgressBar
 	{
 		get
 		{
-			return JoUb8WACpI;
+			return decimalField_0911;
 		}
 		set
 		{
-			JoUb8WACpI = value;
-			uN7bHWnccT.Dispatcher.Invoke([SpecialName] () =>
+			decimalField_0911 = value;
+			vProgressBarField_0910.Dispatcher.Invoke([SpecialName] () =>
 			{
-				uN7bHWnccT.progressBar.Value = Convert.ToDouble(Current_Value);
+				vProgressBarField_0910.progressBar.Value = Convert.ToDouble(Current_Value);
 			});
 		}
 	}
@@ -55,14 +55,14 @@ public class clsProgressBar
 	{
 		get
 		{
-			return AuOb4nnoLI;
+			return stringField_0913;
 		}
 		set
 		{
-			AuOb4nnoLI = value;
-			uN7bHWnccT.Dispatcher.Invoke([SpecialName] () =>
+			stringField_0913 = value;
+			vProgressBarField_0910.Dispatcher.Invoke([SpecialName] () =>
 			{
-				uN7bHWnccT.lblProgress.Text = Progress_Label;
+				vProgressBarField_0910.lblProgress.Text = Progress_Label;
 			});
 		}
 	}
@@ -71,12 +71,12 @@ public class clsProgressBar
 	{
 		get
 		{
-			return w7BblQuVHa;
+			return booleanField_0914;
 		}
 		set
 		{
-			w7BblQuVHa = value;
-			uN7bHWnccT.progressBar.IsIndeterminate = value;
+			booleanField_0914 = value;
+			vProgressBarField_0910.progressBar.IsIndeterminate = value;
 		}
 	}
 
@@ -86,18 +86,18 @@ public class clsProgressBar
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		uN7bHWnccT = new vProgressBar();
-		uN7bHWnccT.lblForm_Title.Text = AppName;
+		vProgressBarField_0910 = new vProgressBar();
+		vProgressBarField_0910.lblForm_Title.Text = AppName;
 	}
 
 	public void Show()
 	{
-		uN7bHWnccT.Show();
+		vProgressBarField_0910.Show();
 	}
 
 	public void Hide()
 	{
-		uN7bHWnccT.Close();
+		vProgressBarField_0910.Close();
 	}
 
 	static clsProgressBar()

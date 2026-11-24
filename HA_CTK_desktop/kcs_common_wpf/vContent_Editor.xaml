@@ -58,8 +58,8 @@
               <!--Unknown connection ID: 5-->
             </ScrollViewer>
             <StackPanel Grid.Column="1">
-              <Button Margin="5" Content="Thêm Text" Style="{StaticResource KCS_SuccessButton}" Click="RtW3qGJGeO" />
-              <Button Margin="5" Content="Thêm Hình ảnh" Style="{StaticResource KCS_SuccessButton}" Click="jVE3oCJtQ7" />
+              <Button Margin="5" Content="Thêm Text" Style="{StaticResource KCS_SuccessButton}" Click="generatedMethod_1055" />
+              <Button Margin="5" Content="Thêm Hình ảnh" Style="{StaticResource KCS_SuccessButton}" Click="generatedMethod_1056" />
               <Button Margin="5" Content="Thêm YouTube" Style="{StaticResource KCS_SuccessButton}" Click="AddYouTube_Click" />
               <Button Margin="5" Content="Xóa" Style="{StaticResource KCS_DangerButton}" Click="Delete_Click" />
             </StackPanel>

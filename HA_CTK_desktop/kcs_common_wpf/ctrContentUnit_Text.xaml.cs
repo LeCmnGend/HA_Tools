@@ -14,7 +14,7 @@ namespace kcs_common_wpf;
 [DesignerGenerated]
 public partial class ctrContentUnit_Text : UserControl, IComponentConnector
 {
-	private clsFunc_Editor.cSTR_ContentUnit_Info lNT3ihO9B0;
+	private clsFunc_Editor.cSTR_ContentUnit_Info generatedField_1041;
 
 	[AccessedThroughProperty("lblShowText")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -26,7 +26,7 @@ public partial class ctrContentUnit_Text : UserControl, IComponentConnector
 	[CompilerGenerated]
 	private TextBox Gsy39abogF;
 
-	private bool pCr3eqnGNk;
+	private bool booleanField_1042;
 
 	internal static ctrContentUnit_Text IAcM3y6w3D2cfJnxwrYQ;
 
@@ -67,17 +67,17 @@ public partial class ctrContentUnit_Text : UserControl, IComponentConnector
 		// Constructor call supplied by C#.
 
 		InitializeComponent();
-		lNT3ihO9B0 = _xobject;
-		lblShowText.Text = lNT3ihO9B0.content;
+		generatedField_1041 = _xobject;
+		lblShowText.Text = generatedField_1041.content;
 		txtEditor.Visibility = Visibility.Hidden;
 	}
 
-	private void k913hx8K9s(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1043(object P_0, MouseButtonEventArgs P_1)
 	{
 		Show_Editor_Ex();
 	}
 
-	private void YUW3Xj5BMk(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1044(object P_0, RoutedEventArgs P_1)
 	{
 		Update_Value();
 	}
@@ -97,10 +97,10 @@ public partial class ctrContentUnit_Text : UserControl, IComponentConnector
 	{
 		lblShowText.Text = txtEditor.Text;
 		txtEditor.Visibility = Visibility.Hidden;
-		lNT3ihO9B0.content = lblShowText.Text;
+		generatedField_1041.content = lblShowText.Text;
 	}
 
-	private void qAc3EyXjt1(object P_0, KeyEventArgs P_1)
+	private void generatedMethod_1045(object P_0, KeyEventArgs P_1)
 	{
 		Key key = P_1.Key;
 		if (key == Key.Return)

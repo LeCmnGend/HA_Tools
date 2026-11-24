@@ -1066,7 +1066,6 @@ internal class LetBIuqOruLeKeHSpX0
 								num5 = (uint)num6;
 								num4 = (uint)((array[num5 + 3] << 24) | (array[num5 + 2] << 16) | (array[num5 + 1] << 8) | array[num5]);
 							}
-							num3 = num3;
 							uint num9 = num3;
 							uint num10 = num3;
 							uint num11 = 1850698335u;

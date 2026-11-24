@@ -21,17 +21,17 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Value_ChangedEventHandler TVf3CGsUAv;
+	private Value_ChangedEventHandler value_ChangedEventHandlerField_1029;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblTextShow")]
-	private TextBlock PjJ3GRQ6h7;
+	private TextBlock textBlockField_1030;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtInput")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBox jmi3RqvYfS;
+	private TextBox textBoxField_1031;
 
 	private bool muL3LKTANv;
 
@@ -55,13 +55,13 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return PjJ3GRQ6h7;
+			return textBlockField_1030;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			PjJ3GRQ6h7 = value;
+			textBlockField_1030 = value;
 		}
 	}
 
@@ -70,13 +70,13 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return jmi3RqvYfS;
+			return textBoxField_1031;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			jmi3RqvYfS = value;
+			textBoxField_1031 = value;
 		}
 	}
 
@@ -85,26 +85,26 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Value_ChangedEventHandler value_ChangedEventHandler = TVf3CGsUAv;
+			Value_ChangedEventHandler value_ChangedEventHandler = value_ChangedEventHandlerField_1029;
 			Value_ChangedEventHandler value_ChangedEventHandler2;
 			do
 			{
 				value_ChangedEventHandler2 = value_ChangedEventHandler;
 				Value_ChangedEventHandler value2 = (Value_ChangedEventHandler)Delegate.Combine(value_ChangedEventHandler2, value);
-				value_ChangedEventHandler = Interlocked.CompareExchange(ref TVf3CGsUAv, value2, value_ChangedEventHandler2);
+				value_ChangedEventHandler = Interlocked.CompareExchange(ref value_ChangedEventHandlerField_1029, value2, value_ChangedEventHandler2);
 			}
 			while ((object)value_ChangedEventHandler != value_ChangedEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Value_ChangedEventHandler value_ChangedEventHandler = TVf3CGsUAv;
+			Value_ChangedEventHandler value_ChangedEventHandler = value_ChangedEventHandlerField_1029;
 			Value_ChangedEventHandler value_ChangedEventHandler2;
 			do
 			{
 				value_ChangedEventHandler2 = value_ChangedEventHandler;
 				Value_ChangedEventHandler value2 = (Value_ChangedEventHandler)Delegate.Remove(value_ChangedEventHandler2, value);
-				value_ChangedEventHandler = Interlocked.CompareExchange(ref TVf3CGsUAv, value2, value_ChangedEventHandler2);
+				value_ChangedEventHandler = Interlocked.CompareExchange(ref value_ChangedEventHandlerField_1029, value2, value_ChangedEventHandler2);
 			}
 			while ((object)value_ChangedEventHandler != value_ChangedEventHandler2);
 		}
@@ -119,7 +119,7 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void fPN3xHmTH8(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1032(object P_0, MouseButtonEventArgs P_1)
 	{
 		lblTextShow.Visibility = Visibility.Hidden;
 		TextBox textBox = txtInput;
@@ -130,7 +130,7 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		textBox = null;
 	}
 
-	private void ivM3bKyrYi(object P_0, KeyEventArgs P_1)
+	private void generatedMethod_1033(object P_0, KeyEventArgs P_1)
 	{
 		switch (P_1.Key)
 		{
@@ -142,7 +142,7 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 			lblTextShow.Text = txtInput.Text;
 			txtInput.Visibility = Visibility.Hidden;
 			lblTextShow.Visibility = Visibility.Visible;
-			TVf3CGsUAv?.Invoke(lblTextShow.Text);
+			value_ChangedEventHandlerField_1029?.Invoke(lblTextShow.Text);
 			break;
 		}
 	}
@@ -152,7 +152,7 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		lblTextShow.Text = ShowValue;
 	}
 
-	private void iVq33lCIO8(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1034(object P_0, RoutedEventArgs P_1)
 	{
 		lblTextShow.Visibility = Visibility.Visible;
 		txtInput.Visibility = Visibility.Hidden;

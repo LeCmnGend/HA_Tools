@@ -7,7 +7,7 @@ using TEgiIpq4XelSMI4I2c7;
 namespace fiPNYiyXQgtUgXPjpwj;
 
 [StandardModule]
-internal sealed class h5wGrHyhGZ05d0KQVtr
+internal sealed class GeneratedType_0026
 {
 	internal static object rX6jZV6hdtj6NHTS0gry;
 
@@ -30,7 +30,7 @@ internal sealed class h5wGrHyhGZ05d0KQVtr
 					break;
 				}
 				string text2 = text.Substring(num2 + 1, num3 - num2 - 1);
-				decimal num4 = jAryiGT3d5(text2);
+				decimal num4 = generatedMethod_0235(text2);
 				string text3 = ((num2 > 0) ? text.Substring(0, num2) : "");
 				string text4 = ((num3 + 1 >= text.Length) ? "" : text.Substring(num3 + 1));
 				StringBuilder stringBuilder = new StringBuilder();
@@ -60,11 +60,11 @@ internal sealed class h5wGrHyhGZ05d0KQVtr
 					break;
 				}
 			}
-			return Conversions.ToString(jAryiGT3d5(text));
+			return Conversions.ToString(generatedMethod_0235(text));
 		}
 	}
 
-	private static decimal jAryiGT3d5(object P_0)
+	private static decimal generatedMethod_0235(object P_0)
 	{
 		string text = ((string)P_0).Replace(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4462), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4492));
 		string[] array = text.Split('+');
@@ -72,12 +72,12 @@ internal sealed class h5wGrHyhGZ05d0KQVtr
 		string[] array2 = array;
 		foreach (string text2 in array2)
 		{
-			num = decimal.Add(num, PWsyUA2qHx(text2));
+			num = decimal.Add(num, generatedMethod_0236(text2));
 		}
 		return num;
 	}
 
-	private static decimal PWsyUA2qHx(object P_0)
+	private static decimal generatedMethod_0236(object P_0)
 	{
 		string[] array = ((string)P_0).Split(new char[1] { '*' });
 		decimal num = Srwy99SQMw(array[0]);
@@ -107,7 +107,7 @@ internal sealed class h5wGrHyhGZ05d0KQVtr
 		}
 	}
 
-	static h5wGrHyhGZ05d0KQVtr()
+	static GeneratedType_0026()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -117,8 +117,8 @@ internal sealed class h5wGrHyhGZ05d0KQVtr
 		return rX6jZV6hdtj6NHTS0gry == null;
 	}
 
-	internal static h5wGrHyhGZ05d0KQVtr TK5jR76hb4FSGg2mkslW()
+	internal static GeneratedType_0026 TK5jR76hb4FSGg2mkslW()
 	{
-		return (h5wGrHyhGZ05d0KQVtr)rX6jZV6hdtj6NHTS0gry;
+		return (GeneratedType_0026)rX6jZV6hdtj6NHTS0gry;
 	}
 }

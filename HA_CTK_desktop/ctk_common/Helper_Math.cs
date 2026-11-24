@@ -6,10 +6,10 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using Y4eFUaZIe1OyhsMYkYZ;
+using GeneratedNamespace_0033;
 using kcs_common;
-using s8eC1CDTeN39l1o0Ntc;
-using vUkMyrZmjm855dxOt59;
+using GeneratedNamespace_0069;
+using GeneratedNamespace_0073;
 
 namespace ctk_common;
 
@@ -62,7 +62,7 @@ public sealed class Helper_Math
 		}
 		if (isWithRound)
 		{
-			return bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
+			return GeneratedType_0033.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
 		}
 		return num;
 	}
@@ -199,7 +199,7 @@ public sealed class Helper_Math
 					num3++;
 					continue;
 				}
-				if (E72K9ZZpf2MZNMUdOQv.MZIZGOLOrZ(arrayList2.Count))
+				if (GeneratedType_0034.MZIZGOLOrZ(arrayList2.Count))
 				{
 					return false;
 				}
@@ -240,13 +240,13 @@ public sealed class Helper_Math
 	public static decimal Return_Khoang_Cach(kcs_common.clsSYS_TYPE.cSTR_Point P1, kcs_common.clsSYS_TYPE.cSTR_Point P2)
 	{
 		decimal num = new decimal(Math.Pow(Math.Pow(Convert.ToDouble(decimal.Subtract(P1.X, P2.X)), 2.0) + Math.Pow(Convert.ToDouble(decimal.Subtract(P1.Y, P2.Y)), 2.0), 0.5));
-		return bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
+		return GeneratedType_0033.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
 	}
 
 	public static decimal Return_Khoang_Cach(decimal X1, decimal Y1, decimal X2, decimal Y2)
 	{
 		decimal num = new decimal(Math.Pow(Math.Pow(Convert.ToDouble(decimal.Subtract(X1, X2)), 2.0) + Math.Pow(Convert.ToDouble(decimal.Subtract(Y1, Y2)), 2.0), 0.5));
-		return bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
+		return GeneratedType_0033.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
 	}
 
 	public static decimal Return_Khoang_Cach_Point_To_Line(decimal X, decimal Y, decimal X1, decimal Y1, decimal X2, decimal Y2, bool is_ABS = true)
@@ -364,8 +364,8 @@ public sealed class Helper_Math
 		{
 			decimal num = decimal.Add(decimal.Multiply(decimal.Divide(Distance_from_P1, d), decimal.Subtract(P2.X, P1.X)), P1.X);
 			decimal num2 = decimal.Add(decimal.Multiply(decimal.Divide(Distance_from_P1, d), decimal.Subtract(P2.Y, P1.Y)), P1.Y);
-			num = bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
-			num2 = bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num2, SYS_MATH_LAM_TRON_SO);
+			num = GeneratedType_0033.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
+			num2 = GeneratedType_0033.w7FZcvGjgk(num2, SYS_MATH_LAM_TRON_SO);
 			return new kcs_common.clsSYS_TYPE.cSTR_Point(num, num2);
 		}
 		return P1;
@@ -405,8 +405,8 @@ public sealed class Helper_Math
 				{
 					decimal num = decimal.Divide(decimal.Subtract(d4, d2), decimal.Subtract(d, d3));
 					decimal num2 = decimal.Add(decimal.Multiply(d, num), d2);
-					num = bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
-					num2 = bTMux7Z5jBlxogYsuIv.w7FZcvGjgk(num2, SYS_MATH_LAM_TRON_SO);
+					num = GeneratedType_0033.w7FZcvGjgk(num, SYS_MATH_LAM_TRON_SO);
+					num2 = GeneratedType_0033.w7FZcvGjgk(num2, SYS_MATH_LAM_TRON_SO);
 					return new kcs_common.clsSYS_TYPE.cSTR_Point(num, num2);
 				}
 				return result;
@@ -468,7 +468,7 @@ public sealed class Helper_Math
 						arrayList3.Add(cSTR_Point);
 						arrayList3.Add(cSTR_Point2);
 						arrayList3.Add(cSTR_Point3);
-						arrayList.Add(KAYvRPvzG04yhnO4VUn.mBqDvD8KKo(arrayList3));
+						arrayList.Add(GeneratedType_0031.mBqDvD8KKo(arrayList3));
 						arrayList2.RemoveAt(1);
 						continue;
 					}
@@ -549,7 +549,7 @@ public sealed class Helper_Math
 				arrayList2.Add(value);
 				arrayList2.Add(list[i]);
 				arrayList2.Add(list[i + 1]);
-				arrayList.Add(KAYvRPvzG04yhnO4VUn.mBqDvD8KKo(arrayList2));
+				arrayList.Add(GeneratedType_0031.mBqDvD8KKo(arrayList2));
 			}
 			return arrayList;
 		}
@@ -689,7 +689,7 @@ public sealed class Helper_Math
 				return num;
 			}
 		}
-		return bTMux7Z5jBlxogYsuIv.vDlZWpFqjv(X, Grid_Size);
+		return GeneratedType_0033.vDlZWpFqjv(X, Grid_Size);
 	}
 
 	internal static bool FVah5q6Xaq0d2vcUkaLo()

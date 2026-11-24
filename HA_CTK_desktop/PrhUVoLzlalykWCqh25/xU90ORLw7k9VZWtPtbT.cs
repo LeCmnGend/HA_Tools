@@ -8,7 +8,7 @@ using TEgiIpq4XelSMI4I2c7;
 namespace PrhUVoLzlalykWCqh25;
 
 [StandardModule]
-internal sealed class xU90ORLw7k9VZWtPtbT
+internal sealed class GeneratedType_0118
 {
 	internal static object z7pjMi7TLkwHeJWmtAGn;
 
@@ -433,7 +433,7 @@ internal sealed class xU90ORLw7k9VZWtPtbT
 		}
 	}
 
-	static xU90ORLw7k9VZWtPtbT()
+	static GeneratedType_0118()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -443,8 +443,8 @@ internal sealed class xU90ORLw7k9VZWtPtbT
 		return z7pjMi7TLkwHeJWmtAGn == null;
 	}
 
-	internal static xU90ORLw7k9VZWtPtbT BO8kuw7TV76CHFLpfWdc()
+	internal static GeneratedType_0118 BO8kuw7TV76CHFLpfWdc()
 	{
-		return (xU90ORLw7k9VZWtPtbT)z7pjMi7TLkwHeJWmtAGn;
+		return (GeneratedType_0118)z7pjMi7TLkwHeJWmtAGn;
 	}
 }

@@ -18,18 +18,18 @@ public partial class ctrRebarBlock : UserControl, IComponentConnector
 {
 	public delegate void Value_ChangedEventHandler(clsSYS_TYPE.STR_BAR_INFO xvalue);
 
-	private clsSYS_TYPE.STR_BAR_INFO WVl3mSCPQx;
+	private clsSYS_TYPE.STR_BAR_INFO sTR_BAR_INFOField_1016;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Value_ChangedEventHandler Ea83cJROpc;
+	private Value_ChangedEventHandler value_ChangedEventHandlerField_1017;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblTextShow")]
 	[CompilerGenerated]
-	private TextBlock YeY3Wq7adG;
+	private TextBlock textBlockField_1018;
 
-	private bool gyU3Y3P1R0;
+	private bool booleanField_1019;
 
 	private static ctrRebarBlock a3UofI6wZWFQ0glFawiu;
 
@@ -38,13 +38,13 @@ public partial class ctrRebarBlock : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return YeY3Wq7adG;
+			return textBlockField_1018;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			YeY3Wq7adG = value;
+			textBlockField_1018 = value;
 		}
 	}
 
@@ -53,26 +53,26 @@ public partial class ctrRebarBlock : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Value_ChangedEventHandler value_ChangedEventHandler = Ea83cJROpc;
+			Value_ChangedEventHandler value_ChangedEventHandler = value_ChangedEventHandlerField_1017;
 			Value_ChangedEventHandler value_ChangedEventHandler2;
 			do
 			{
 				value_ChangedEventHandler2 = value_ChangedEventHandler;
 				Value_ChangedEventHandler value2 = (Value_ChangedEventHandler)Delegate.Combine(value_ChangedEventHandler2, value);
-				value_ChangedEventHandler = Interlocked.CompareExchange(ref Ea83cJROpc, value2, value_ChangedEventHandler2);
+				value_ChangedEventHandler = Interlocked.CompareExchange(ref value_ChangedEventHandlerField_1017, value2, value_ChangedEventHandler2);
 			}
 			while ((object)value_ChangedEventHandler != value_ChangedEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Value_ChangedEventHandler value_ChangedEventHandler = Ea83cJROpc;
+			Value_ChangedEventHandler value_ChangedEventHandler = value_ChangedEventHandlerField_1017;
 			Value_ChangedEventHandler value_ChangedEventHandler2;
 			do
 			{
 				value_ChangedEventHandler2 = value_ChangedEventHandler;
 				Value_ChangedEventHandler value2 = (Value_ChangedEventHandler)Delegate.Remove(value_ChangedEventHandler2, value);
-				value_ChangedEventHandler = Interlocked.CompareExchange(ref Ea83cJROpc, value2, value_ChangedEventHandler2);
+				value_ChangedEventHandler = Interlocked.CompareExchange(ref value_ChangedEventHandlerField_1017, value2, value_ChangedEventHandler2);
 			}
 			while ((object)value_ChangedEventHandler != value_ChangedEventHandler2);
 		}
@@ -89,13 +89,13 @@ public partial class ctrRebarBlock : UserControl, IComponentConnector
 
 	public void Set_Value(clsSYS_TYPE.STR_BAR_INFO xvalue)
 	{
-		WVl3mSCPQx = xvalue;
+		sTR_BAR_INFOField_1016 = xvalue;
 		lblTextShow.Text = xvalue.Get_to_ShowText();
 	}
 
 	public clsSYS_TYPE.STR_BAR_INFO Get_Value()
 	{
-		return WVl3mSCPQx;
+		return sTR_BAR_INFOField_1016;
 	}
 
 	private void RebarBlock_Loaded(object P_0, RoutedEventArgs P_1)
@@ -110,7 +110,7 @@ public partial class ctrRebarBlock : UserControl, IComponentConnector
 		if (!sTR_BAR_INFO.isNull())
 		{
 			Set_Value(sTR_BAR_INFO);
-			Ea83cJROpc?.Invoke(sTR_BAR_INFO);
+			value_ChangedEventHandlerField_1017?.Invoke(sTR_BAR_INFO);
 		}
 	}
 

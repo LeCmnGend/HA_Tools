@@ -5,9 +5,9 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Markup;
-using KN31h48I5mmRZM27pwO;
+using GeneratedNamespace_0011;
 using Microsoft.VisualBasic.CompilerServices;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using ctk_common;
@@ -18,44 +18,44 @@ namespace ctk_2024;
 [DesignerGenerated]
 public partial class frmQuickCal : Window, IComponentConnector
 {
-	private bool RZIr9RXYq;
+	private bool booleanField_0023;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border iYpwTqndT;
+	private Border borderField_0024;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock lMSzZ1WLU;
+	private TextBlock textBlockField_0025;
 
 	[AccessedThroughProperty("txtSoBiChia")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox oYR6TcDTbq;
+	private TextBox textBoxField_0026;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblKetQua")]
 	[CompilerGenerated]
-	private Label xR866obI9M;
+	private Label labelField_0027;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("radRound_Up")]
 	[CompilerGenerated]
-	private RadioButton Enh67RBqgI;
+	private RadioButton radioButtonField_0028;
 
 	[AccessedThroughProperty("radRound_Nomal")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private RadioButton fSO6HoV9GW;
+	private RadioButton radioButtonField_0029;
 
 	[AccessedThroughProperty("chkAdd1")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	private CheckBox Awt68hglcI;
 
-	private bool nTA6O8IUV6;
+	private bool booleanField_0030;
 
 	internal static frmQuickCal oEAMQj6jZJHk2v35oStB;
 
@@ -64,13 +64,13 @@ public partial class frmQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return iYpwTqndT;
+			return borderField_0024;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			iYpwTqndT = value;
+			borderField_0024 = value;
 		}
 	}
 
@@ -79,13 +79,13 @@ public partial class frmQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lMSzZ1WLU;
+			return textBlockField_0025;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lMSzZ1WLU = value;
+			textBlockField_0025 = value;
 		}
 	}
 
@@ -94,13 +94,13 @@ public partial class frmQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return oYR6TcDTbq;
+			return textBoxField_0026;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			oYR6TcDTbq = value;
+			textBoxField_0026 = value;
 		}
 	}
 
@@ -109,13 +109,13 @@ public partial class frmQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return xR866obI9M;
+			return labelField_0027;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			xR866obI9M = value;
+			labelField_0027 = value;
 		}
 	}
 
@@ -124,13 +124,13 @@ public partial class frmQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Enh67RBqgI;
+			return radioButtonField_0028;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Enh67RBqgI = value;
+			radioButtonField_0028 = value;
 		}
 	}
 
@@ -139,13 +139,13 @@ public partial class frmQuickCal : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fSO6HoV9GW;
+			return radioButtonField_0029;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fSO6HoV9GW = value;
+			radioButtonField_0029 = value;
 		}
 	}
 
@@ -170,14 +170,14 @@ public partial class frmQuickCal : Window, IComponentConnector
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		RZIr9RXYq = true;
+		booleanField_0023 = true;
 		InitializeComponent();
 		Loaded += FrmQuickCal_Loaded;
 	}
 
 	private void FrmQuickCal_Loaded(object P_0, RoutedEventArgs P_1)
 	{
-		RZIr9RXYq = false;
+		booleanField_0023 = false;
 	}
 
 	private void Cancel_Click(object P_0, RoutedEventArgs P_1)
@@ -203,7 +203,7 @@ public partial class frmQuickCal : Window, IComponentConnector
 		clsSYS_TYPE.SYS_Config.isAddOne = chkAdd1.IsChecked.Value;
 		clsSYS_TYPE.SYS_Config.isRoundUp = radRound_Up.IsChecked.Value;
 		clsSYS_TYPE.Save_Config();
-		((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtSL.Text = Conversions.ToString(lblKetQua.Content);
+		((frmMain)GeneratedType_0011.MainFormInstance).txtSL.Text = Conversions.ToString(lblKetQua.Content);
 		Visibility = Visibility.Hidden;
 	}
 
@@ -229,21 +229,19 @@ public partial class frmQuickCal : Window, IComponentConnector
 
 	public void QuickCal()
 	{
-		if (RZIr9RXYq)
+		if (booleanField_0023)
 		{
 			return;
 		}
 		try
 		{
-			int num = Convert.ToInt32(Math.Ceiling(MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtSoBiChia.Text)));
+			int num = Convert.ToInt32(Math.Ceiling(GeneratedType_0010.oPD8s2yJoe(txtSoBiChia.Text)));
 			bool? flag = radRound_Nomal?.IsChecked;
-			flag = flag;
 			if (flag == true)
 			{
-				num = Convert.ToInt32(Math.Round(MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtSoBiChia.Text)));
+				num = Convert.ToInt32(Math.Round(GeneratedType_0010.oPD8s2yJoe(txtSoBiChia.Text)));
 			}
 			flag = chkAdd1?.IsChecked;
-			flag = flag;
 			if (flag == true)
 			{
 				num = checked(num + 1);
@@ -258,9 +256,9 @@ public partial class frmQuickCal : Window, IComponentConnector
 		}
 	}
 
-	private void hdxJlaWnA()
+	private void generatedMethod_0037()
 	{
-		RZIr9RXYq = true;
+		booleanField_0023 = true;
 	}
 
 	static frmQuickCal()

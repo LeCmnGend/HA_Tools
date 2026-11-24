@@ -4,14 +4,14 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Runtime.CompilerServices;
-using G1BfxsYuFGHPO8QKVZh;
+using GeneratedNamespace_0006;
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
-using TE9pdPB4B1WevcISRgR;
+using GeneratedNamespace_0024;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
-using ebs0N9nrvDhpM6FPsLn;
+using GeneratedNamespace_0032;
+using GeneratedNamespace_0041;
 
 namespace kcs_common;
 
@@ -189,7 +189,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject cSTR_DrawingObject3 = cSTR_DrawingObject2;
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.Polyline;
 			cSTR_DrawingObject3.layer = xlayer;
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.xdata = XDATA_String;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
 			{
@@ -217,7 +217,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject cSTR_DrawingObject3 = cSTR_DrawingObject2;
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.Polygon;
 			cSTR_DrawingObject3.layer = xlayer;
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.is_filled = true;
 			cSTR_DrawingObject3.is_ForSelectObject = is_ForSelectObject;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
@@ -255,7 +255,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject cSTR_DrawingObject3 = cSTR_DrawingObject2;
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.Leader;
 			cSTR_DrawingObject3.layer = xlayer;
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.leader_head_type = LeaderHearType;
 			cSTR_DrawingObject3.draw_scale = new decimal(draw_scale);
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
@@ -274,7 +274,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject cSTR_DrawingObject3 = cSTR_DrawingObject2;
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.RegionForSelect;
 			cSTR_DrawingObject3.layer = xlayer;
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.is_filled = true;
 			cSTR_DrawingObject3.is_ForSelectObject = true;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
@@ -335,7 +335,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.Hatch;
 			cSTR_DrawingObject3.label = hatch_pattern;
 			cSTR_DrawingObject3.layer = xlayer;
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.draw_scale = hatch_scale;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
 			{
@@ -467,7 +467,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject cSTR_DrawingObject3 = cSTR_DrawingObject2;
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.Rebar_Type1;
 			cSTR_DrawingObject3.layer = xlayer;
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.xdata = XDATA_String;
 			if (Operators.CompareString(indentify_data, "", TextCompare: false) != 0)
 			{
@@ -485,7 +485,7 @@ public class clsSYS_TYPE
 			cSTR_DrawingObject cSTR_DrawingObject3 = cSTR_DrawingObject2;
 			cSTR_DrawingObject3.type_id = KCS_DrawingObjectType.RebarNotes_Type1;
 			cSTR_DrawingObject3.label = xBarInfo.Get_to_String();
-			cSTR_DrawingObject3.coors = c3hN5mYVF6imYj6Ma66.gSpY1JiAeI(point_array);
+			cSTR_DrawingObject3.coors = GeneratedType_0100.gSpY1JiAeI(point_array);
 			cSTR_DrawingObject3.draw_scale = new decimal(draw_scale);
 			cSTR_DrawingObject3.leader_head_type = LeaderHeadType;
 			cSTR_DrawingObject3.xdata = XDATA_String;
@@ -629,7 +629,7 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int ugNptJ7bAm;
+		private int int32Field_0623;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -637,7 +637,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int z0PpXWLivw;
+		private int int32Field_0624;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -649,11 +649,11 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string KCXpUSxC7k;
+		private string stringField_0625;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string Y0bp9RDAM8;
+		private string stringField_0626;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -661,19 +661,19 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal vMGp1Kp1YC;
+		private decimal decimalField_0627;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal q7QpqJ55Mx;
+		private decimal decimalField_0628;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal h08poKv1y9;
+		private decimal decimalField_0629;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal cP6pf8DMmD;
+		private decimal decimalField_0630;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -681,15 +681,15 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal fHdpAZmTg4;
+		private decimal decimalField_0631;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal xtfpMgDIeH;
+		private decimal decimalField_0632;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal LBupJJ9Fe5;
+		private decimal decimalField_0633;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -697,7 +697,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal KcMpw6Q6hl;
+		private decimal decimalField_0634;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -709,19 +709,19 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal ctvI6Q5lQs;
+		private decimal decimalField_0635;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private clsSYS_VAR.KCS_SideValue xPcI7b9uec;
+		private clsSYS_VAR.KCS_SideValue kCS_SideValueField_0636;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private KCS_LeaderHeadType YDoIHf3ivB;
+		private KCS_LeaderHeadType kCS_LeaderHeadTypeField_0637;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal o5RI8ou0cd;
+		private decimal decimalField_0638;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -729,23 +729,23 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string y84I4JfEmw;
+		private string stringField_0639;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private bool rJMIlvm5Gj;
+		private bool booleanField_0640;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal vG8IyvlN21;
+		private decimal decimalField_0641;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private KCS_TextAlignment SfUIFhxuBn;
+		private KCS_TextAlignment kCS_TextAlignmentField_0642;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal sfsIvIwDf1;
+		private decimal decimalField_0643;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -753,7 +753,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal VomIZPnZIi;
+		private decimal decimalField_0644;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -761,31 +761,31 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal KYoI0FcFIH;
+		private decimal decimalField_0645;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal VMdIPUbY2i;
+		private decimal decimalField_0646;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal JtQIKd70A6;
+		private decimal decimalField_0647;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal ebNI5kQLyK;
+		private decimal decimalField_0648;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal g0RIm4uR0j;
+		private decimal decimalField_0649;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private bool P8nIcHtCrX;
+		private bool booleanField_0650;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string V3DIWwTrg8;
+		private string stringField_0651;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -793,7 +793,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_Selection_Status kkgInnGY5c;
+		private ENUM_Selection_Status eNUM_Selection_StatusField_0652;
 
 		internal static cSTR_DrawingObject qEND2C6fGha4HG1SNvJ9;
 
@@ -802,12 +802,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return ugNptJ7bAm;
+				return int32Field_0623;
 			}
 			[CompilerGenerated]
 			set
 			{
-				ugNptJ7bAm = value;
+				int32Field_0623 = value;
 			}
 		}
 
@@ -830,12 +830,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return z0PpXWLivw;
+				return int32Field_0624;
 			}
 			[CompilerGenerated]
 			set
 			{
-				z0PpXWLivw = value;
+				int32Field_0624 = value;
 			}
 		}
 
@@ -872,12 +872,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return KCXpUSxC7k;
+				return stringField_0625;
 			}
 			[CompilerGenerated]
 			set
 			{
-				KCXpUSxC7k = value;
+				stringField_0625 = value;
 			}
 		}
 
@@ -886,12 +886,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Y0bp9RDAM8;
+				return stringField_0626;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Y0bp9RDAM8 = value;
+				stringField_0626 = value;
 			}
 		}
 
@@ -914,12 +914,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return vMGp1Kp1YC;
+				return decimalField_0627;
 			}
 			[CompilerGenerated]
 			set
 			{
-				vMGp1Kp1YC = value;
+				decimalField_0627 = value;
 			}
 		}
 
@@ -928,12 +928,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return q7QpqJ55Mx;
+				return decimalField_0628;
 			}
 			[CompilerGenerated]
 			set
 			{
-				q7QpqJ55Mx = value;
+				decimalField_0628 = value;
 			}
 		}
 
@@ -942,12 +942,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return h08poKv1y9;
+				return decimalField_0629;
 			}
 			[CompilerGenerated]
 			set
 			{
-				h08poKv1y9 = value;
+				decimalField_0629 = value;
 			}
 		}
 
@@ -956,12 +956,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return cP6pf8DMmD;
+				return decimalField_0630;
 			}
 			[CompilerGenerated]
 			set
 			{
-				cP6pf8DMmD = value;
+				decimalField_0630 = value;
 			}
 		}
 
@@ -984,12 +984,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return fHdpAZmTg4;
+				return decimalField_0631;
 			}
 			[CompilerGenerated]
 			set
 			{
-				fHdpAZmTg4 = value;
+				decimalField_0631 = value;
 			}
 		}
 
@@ -998,12 +998,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return xtfpMgDIeH;
+				return decimalField_0632;
 			}
 			[CompilerGenerated]
 			set
 			{
-				xtfpMgDIeH = value;
+				decimalField_0632 = value;
 			}
 		}
 
@@ -1012,12 +1012,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return LBupJJ9Fe5;
+				return decimalField_0633;
 			}
 			[CompilerGenerated]
 			set
 			{
-				LBupJJ9Fe5 = value;
+				decimalField_0633 = value;
 			}
 		}
 
@@ -1040,12 +1040,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return KcMpw6Q6hl;
+				return decimalField_0634;
 			}
 			[CompilerGenerated]
 			set
 			{
-				KcMpw6Q6hl = value;
+				decimalField_0634 = value;
 			}
 		}
 
@@ -1082,12 +1082,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return ctvI6Q5lQs;
+				return decimalField_0635;
 			}
 			[CompilerGenerated]
 			set
 			{
-				ctvI6Q5lQs = value;
+				decimalField_0635 = value;
 			}
 		}
 
@@ -1096,12 +1096,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return xPcI7b9uec;
+				return kCS_SideValueField_0636;
 			}
 			[CompilerGenerated]
 			set
 			{
-				xPcI7b9uec = value;
+				kCS_SideValueField_0636 = value;
 			}
 		}
 
@@ -1110,12 +1110,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return YDoIHf3ivB;
+				return kCS_LeaderHeadTypeField_0637;
 			}
 			[CompilerGenerated]
 			set
 			{
-				YDoIHf3ivB = value;
+				kCS_LeaderHeadTypeField_0637 = value;
 			}
 		}
 
@@ -1124,12 +1124,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return o5RI8ou0cd;
+				return decimalField_0638;
 			}
 			[CompilerGenerated]
 			set
 			{
-				o5RI8ou0cd = value;
+				decimalField_0638 = value;
 			}
 		}
 
@@ -1152,12 +1152,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return y84I4JfEmw;
+				return stringField_0639;
 			}
 			[CompilerGenerated]
 			set
 			{
-				y84I4JfEmw = value;
+				stringField_0639 = value;
 			}
 		}
 
@@ -1166,12 +1166,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return rJMIlvm5Gj;
+				return booleanField_0640;
 			}
 			[CompilerGenerated]
 			set
 			{
-				rJMIlvm5Gj = value;
+				booleanField_0640 = value;
 			}
 		}
 
@@ -1180,12 +1180,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return vG8IyvlN21;
+				return decimalField_0641;
 			}
 			[CompilerGenerated]
 			set
 			{
-				vG8IyvlN21 = value;
+				decimalField_0641 = value;
 			}
 		}
 
@@ -1194,12 +1194,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return SfUIFhxuBn;
+				return kCS_TextAlignmentField_0642;
 			}
 			[CompilerGenerated]
 			set
 			{
-				SfUIFhxuBn = value;
+				kCS_TextAlignmentField_0642 = value;
 			}
 		}
 
@@ -1208,12 +1208,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return sfsIvIwDf1;
+				return decimalField_0643;
 			}
 			[CompilerGenerated]
 			set
 			{
-				sfsIvIwDf1 = value;
+				decimalField_0643 = value;
 			}
 		}
 
@@ -1236,12 +1236,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return VomIZPnZIi;
+				return decimalField_0644;
 			}
 			[CompilerGenerated]
 			set
 			{
-				VomIZPnZIi = value;
+				decimalField_0644 = value;
 			}
 		}
 
@@ -1264,12 +1264,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return KYoI0FcFIH;
+				return decimalField_0645;
 			}
 			[CompilerGenerated]
 			set
 			{
-				KYoI0FcFIH = value;
+				decimalField_0645 = value;
 			}
 		}
 
@@ -1278,12 +1278,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return VMdIPUbY2i;
+				return decimalField_0646;
 			}
 			[CompilerGenerated]
 			set
 			{
-				VMdIPUbY2i = value;
+				decimalField_0646 = value;
 			}
 		}
 
@@ -1292,12 +1292,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return JtQIKd70A6;
+				return decimalField_0647;
 			}
 			[CompilerGenerated]
 			set
 			{
-				JtQIKd70A6 = value;
+				decimalField_0647 = value;
 			}
 		}
 
@@ -1306,12 +1306,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return ebNI5kQLyK;
+				return decimalField_0648;
 			}
 			[CompilerGenerated]
 			set
 			{
-				ebNI5kQLyK = value;
+				decimalField_0648 = value;
 			}
 		}
 
@@ -1320,12 +1320,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return g0RIm4uR0j;
+				return decimalField_0649;
 			}
 			[CompilerGenerated]
 			set
 			{
-				g0RIm4uR0j = value;
+				decimalField_0649 = value;
 			}
 		}
 
@@ -1334,12 +1334,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return P8nIcHtCrX;
+				return booleanField_0650;
 			}
 			[CompilerGenerated]
 			set
 			{
-				P8nIcHtCrX = value;
+				booleanField_0650 = value;
 			}
 		}
 
@@ -1348,12 +1348,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return V3DIWwTrg8;
+				return stringField_0651;
 			}
 			[CompilerGenerated]
 			set
 			{
-				V3DIWwTrg8 = value;
+				stringField_0651 = value;
 			}
 		}
 
@@ -1376,12 +1376,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return kkgInnGY5c;
+				return eNUM_Selection_StatusField_0652;
 			}
 			[CompilerGenerated]
 			set
 			{
-				kkgInnGY5c = value;
+				eNUM_Selection_StatusField_0652 = value;
 			}
 		}
 
@@ -1396,7 +1396,7 @@ public class clsSYS_TYPE
 
 		public string Get_CAD_Layer()
 		{
-			return nfDWjG4L9E(layer);
+			return generatedMethod_0615(layer);
 		}
 
 		public cSTR_Point Get_P1()
@@ -1439,7 +1439,7 @@ public class clsSYS_TYPE
 			case KCS_DrawingObjectType.Polyline:
 			case KCS_DrawingObjectType.Polygon:
 			{
-				ArrayList arrayList = c3hN5mYVF6imYj6Ma66.qFjYqF29pb(coors);
+				ArrayList arrayList = GeneratedType_0100.qFjYqF29pb(coors);
 				if (arrayList.Count == 0)
 				{
 					break;
@@ -1527,7 +1527,7 @@ public class clsSYS_TYPE
 		public KCS_DrawingObjectData Explode_to_Lines()
 		{
 			KCS_DrawingObjectData kCS_DrawingObjectData = new KCS_DrawingObjectData();
-			ArrayList arrayList = c3hN5mYVF6imYj6Ma66.qFjYqF29pb(coors);
+			ArrayList arrayList = GeneratedType_0100.qFjYqF29pb(coors);
 			if (arrayList.Count <= 1)
 			{
 				return kCS_DrawingObjectData;
@@ -1720,15 +1720,15 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int bEfIBnh8oH;
+		private int int32Field_0653;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private KCS_DrawingObjectType3D U50Ik9X5Ev;
+		private KCS_DrawingObjectType3D kCS_DrawingObjectType3DField_0654;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int HTdIQiDlCP;
+		private int int32Field_0655;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -1736,31 +1736,31 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal K86II7tl6M;
+		private decimal decimalField_0656;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal lZ5Is71AOw;
+		private decimal decimalField_0657;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal utuIdAtp7x;
+		private decimal decimalField_0658;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal TKoIxjLClI;
+		private decimal decimalField_0659;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal PqYIbVGY2P;
+		private decimal decimalField_0660;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private List<cSTR_Point> U8LI2W896q;
+		private List<cSTR_Point> listField_0661;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal xtII3t2t43;
+		private decimal decimalField_0662;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -1781,12 +1781,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return bEfIBnh8oH;
+				return int32Field_0653;
 			}
 			[CompilerGenerated]
 			set
 			{
-				bEfIBnh8oH = value;
+				int32Field_0653 = value;
 			}
 		}
 
@@ -1795,12 +1795,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return U50Ik9X5Ev;
+				return kCS_DrawingObjectType3DField_0654;
 			}
 			[CompilerGenerated]
 			set
 			{
-				U50Ik9X5Ev = value;
+				kCS_DrawingObjectType3DField_0654 = value;
 			}
 		}
 
@@ -1809,12 +1809,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return HTdIQiDlCP;
+				return int32Field_0655;
 			}
 			[CompilerGenerated]
 			set
 			{
-				HTdIQiDlCP = value;
+				int32Field_0655 = value;
 			}
 		}
 
@@ -1837,12 +1837,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return K86II7tl6M;
+				return decimalField_0656;
 			}
 			[CompilerGenerated]
 			set
 			{
-				K86II7tl6M = value;
+				decimalField_0656 = value;
 			}
 		}
 
@@ -1851,12 +1851,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return lZ5Is71AOw;
+				return decimalField_0657;
 			}
 			[CompilerGenerated]
 			set
 			{
-				lZ5Is71AOw = value;
+				decimalField_0657 = value;
 			}
 		}
 
@@ -1865,12 +1865,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return utuIdAtp7x;
+				return decimalField_0658;
 			}
 			[CompilerGenerated]
 			set
 			{
-				utuIdAtp7x = value;
+				decimalField_0658 = value;
 			}
 		}
 
@@ -1879,12 +1879,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return TKoIxjLClI;
+				return decimalField_0659;
 			}
 			[CompilerGenerated]
 			set
 			{
-				TKoIxjLClI = value;
+				decimalField_0659 = value;
 			}
 		}
 
@@ -1893,12 +1893,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return PqYIbVGY2P;
+				return decimalField_0660;
 			}
 			[CompilerGenerated]
 			set
 			{
-				PqYIbVGY2P = value;
+				decimalField_0660 = value;
 			}
 		}
 
@@ -1907,12 +1907,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return U8LI2W896q;
+				return listField_0661;
 			}
 			[CompilerGenerated]
 			set
 			{
-				U8LI2W896q = value;
+				listField_0661 = value;
 			}
 		}
 
@@ -1921,12 +1921,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return xtII3t2t43;
+				return decimalField_0662;
 			}
 			[CompilerGenerated]
 			set
 			{
-				xtII3t2t43 = value;
+				decimalField_0662 = value;
 			}
 		}
 
@@ -2147,15 +2147,15 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int MdJIRM2BQf;
+		private int int32Field_0663;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string R3iILSsJqX;
+		private string stringField_0664;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal i3ZISDoN4q;
+		private decimal decimalField_0665;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -2163,7 +2163,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal MEOIgTVoNq;
+		private decimal decimalField_0666;
 
 		private static cSTR_Point cZeZUv6ul9P4YXvvufXW;
 
@@ -2172,12 +2172,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return MdJIRM2BQf;
+				return int32Field_0663;
 			}
 			[CompilerGenerated]
 			set
 			{
-				MdJIRM2BQf = value;
+				int32Field_0663 = value;
 			}
 		}
 
@@ -2186,12 +2186,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return R3iILSsJqX;
+				return stringField_0664;
 			}
 			[CompilerGenerated]
 			set
 			{
-				R3iILSsJqX = value;
+				stringField_0664 = value;
 			}
 		}
 
@@ -2200,12 +2200,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return i3ZISDoN4q;
+				return decimalField_0665;
 			}
 			[CompilerGenerated]
 			set
 			{
-				i3ZISDoN4q = value;
+				decimalField_0665 = value;
 			}
 		}
 
@@ -2228,12 +2228,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return MEOIgTVoNq;
+				return decimalField_0666;
 			}
 			[CompilerGenerated]
 			set
 			{
-				MEOIgTVoNq = value;
+				decimalField_0666 = value;
 			}
 		}
 
@@ -2281,7 +2281,7 @@ public class clsSYS_TYPE
 			{
 				Tolerance = new decimal(1.0 / Math.Pow(10.0, Helper_Math.SYS_MATH_LAM_TRON_SO));
 			}
-			if (!(WNCX91nJYrQ6FDodNWk.hjQBThVfiq(X, P2.X, Tolerance) & WNCX91nJYrQ6FDodNWk.hjQBThVfiq(Y, P2.Y, Tolerance)))
+			if (!(GeneratedType_0102.hjQBThVfiq(X, P2.X, Tolerance) & GeneratedType_0102.hjQBThVfiq(Y, P2.Y, Tolerance)))
 			{
 				return false;
 			}
@@ -2385,15 +2385,15 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int XeTIjy7edv;
+		private int int32Field_0667;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal BEWItFg5SR;
+		private decimal decimalField_0668;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal Da9IhiVI60;
+		private decimal decimalField_0669;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -2410,12 +2410,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return XeTIjy7edv;
+				return int32Field_0667;
 			}
 			[CompilerGenerated]
 			set
 			{
-				XeTIjy7edv = value;
+				int32Field_0667 = value;
 			}
 		}
 
@@ -2424,12 +2424,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return BEWItFg5SR;
+				return decimalField_0668;
 			}
 			[CompilerGenerated]
 			set
 			{
-				BEWItFg5SR = value;
+				decimalField_0668 = value;
 			}
 		}
 
@@ -2438,12 +2438,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Da9IhiVI60;
+				return decimalField_0669;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Da9IhiVI60 = value;
+				decimalField_0669 = value;
 			}
 		}
 
@@ -2626,7 +2626,7 @@ public class clsSYS_TYPE
 		{
 			decimal anfa = Get_Anfa();
 			decimal anfa2 = Line2.Get_Anfa();
-			if (!(WNCX91nJYrQ6FDodNWk.hjQBThVfiq(anfa, anfa2) | WNCX91nJYrQ6FDodNWk.hjQBThVfiq(Math.Abs(decimal.Subtract(anfa, anfa2)), 3.14159265358979m)))
+			if (!(GeneratedType_0102.hjQBThVfiq(anfa, anfa2) | GeneratedType_0102.hjQBThVfiq(Math.Abs(decimal.Subtract(anfa, anfa2)), 3.14159265358979m)))
 			{
 				return false;
 			}
@@ -2639,7 +2639,7 @@ public class clsSYS_TYPE
 			{
 				cSTR_Point cSTR_Point2 = Helper_Math.Return_Doi_He_Toa_Do(Get_P1(), Get_P1(), Get_Anfa());
 				cSTR_Point cSTR_Point3 = Helper_Math.Return_Doi_He_Toa_Do(Line2.Get_P1(), Get_P1(), Get_Anfa());
-				return WNCX91nJYrQ6FDodNWk.hjQBThVfiq(cSTR_Point2.Y, cSTR_Point3.Y);
+				return GeneratedType_0102.hjQBThVfiq(cSTR_Point2.Y, cSTR_Point3.Y);
 			}
 			return false;
 		}
@@ -2701,19 +2701,19 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int E41IiA1s1P;
+		private int int32Field_0670;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string Ar7IUcIs4r;
+		private string stringField_0671;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string hOoI970Lbu;
+		private string stringField_0672;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string MoIIeZS1To;
+		private string stringField_0673;
 
 		internal static cSTR_Layer tT0Kyl6uNW9doeTFTtyU;
 
@@ -2722,12 +2722,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return E41IiA1s1P;
+				return int32Field_0670;
 			}
 			[CompilerGenerated]
 			set
 			{
-				E41IiA1s1P = value;
+				int32Field_0670 = value;
 			}
 		}
 
@@ -2736,12 +2736,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Ar7IUcIs4r;
+				return stringField_0671;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Ar7IUcIs4r = value;
+				stringField_0671 = value;
 			}
 		}
 
@@ -2750,12 +2750,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return hOoI970Lbu;
+				return stringField_0672;
 			}
 			[CompilerGenerated]
 			set
 			{
-				hOoI970Lbu = value;
+				stringField_0672 = value;
 			}
 		}
 
@@ -2764,12 +2764,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return MoIIeZS1To;
+				return stringField_0673;
 			}
 			[CompilerGenerated]
 			set
 			{
-				MoIIeZS1To = value;
+				stringField_0673 = value;
 			}
 		}
 
@@ -2997,7 +2997,7 @@ public class clsSYS_TYPE
 				foreach (string text in array2)
 				{
 					string[] array3 = text.Split(':');
-					string text2 = LGV0oZBOdUF8j2dTnFA.jXBBG88abw(array3, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062));
+					string text2 = GeneratedType_0103.jXBBG88abw(array3, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062));
 					string left = array3[0];
 					if (Operators.CompareString(left, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(16202), TextCompare: false) != 0)
 					{
@@ -3498,7 +3498,7 @@ public class clsSYS_TYPE
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 			// Constructor call supplied by C#.
 
-			UCrWhA0lo9();
+			generatedMethod_0617();
 		}
 
 		public cSTR_MAT_Unit Get_Mat_Info(int mat_id)
@@ -3527,7 +3527,7 @@ public class clsSYS_TYPE
 			_Closure_0024__4_002D0 CS_0024_003C_003E8__locals4 = new _Closure_0024__4_002D0();
 			CS_0024_003C_003E8__locals4._0024VB_0024Local_design_code = design_code;
 			CS_0024_003C_003E8__locals4._0024VB_0024Local_mat_type = mat_type;
-			return c3hN5mYVF6imYj6Ma66.Mm5YekFs4P((from x in WvSWilmroO
+			return GeneratedType_0100.Mm5YekFs4P((from x in WvSWilmroO
 				where (x.code_id == CS_0024_003C_003E8__locals4._0024VB_0024Local_design_code) & (x.type_id == CS_0024_003C_003E8__locals4._0024VB_0024Local_mat_type)
 				select x.label).ToArray());
 		}
@@ -3558,23 +3558,23 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int vrBI1wcIK4;
+		private int int32Field_0678;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_Design_CODE LtEIqWq9XU;
+		private ENUM_Design_CODE eNUM_Design_CODEField_0679;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_MAT_Type NqOIoy4Zc0;
+		private ENUM_MAT_Type eNUM_MAT_TypeField_0680;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string I07IfhKIV4;
+		private string stringField_0681;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal veAIuOhWmq;
+		private decimal decimalField_0682;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -3586,31 +3586,31 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal POrIJeIbFD;
+		private decimal decimalField_0683;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal Yj3IrcFilT;
+		private decimal decimalField_0684;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal IlKIwB25xo;
+		private decimal decimalField_0685;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal P3IIz0T7WB;
+		private decimal decimalField_0686;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal SvqsT8uMpg;
+		private decimal decimalField_0687;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal xWys6ffA9e;
+		private decimal decimalField_0688;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal nu8s7ZanUR;
+		private decimal decimalField_0689;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -3618,7 +3618,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal eY5s8vk85i;
+		private decimal decimalField_0690;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -3631,12 +3631,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return vrBI1wcIK4;
+				return int32Field_0678;
 			}
 			[CompilerGenerated]
 			set
 			{
-				vrBI1wcIK4 = value;
+				int32Field_0678 = value;
 			}
 		}
 
@@ -3645,12 +3645,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return LtEIqWq9XU;
+				return eNUM_Design_CODEField_0679;
 			}
 			[CompilerGenerated]
 			set
 			{
-				LtEIqWq9XU = value;
+				eNUM_Design_CODEField_0679 = value;
 			}
 		}
 
@@ -3659,12 +3659,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return NqOIoy4Zc0;
+				return eNUM_MAT_TypeField_0680;
 			}
 			[CompilerGenerated]
 			set
 			{
-				NqOIoy4Zc0 = value;
+				eNUM_MAT_TypeField_0680 = value;
 			}
 		}
 
@@ -3673,12 +3673,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return I07IfhKIV4;
+				return stringField_0681;
 			}
 			[CompilerGenerated]
 			set
 			{
-				I07IfhKIV4 = value;
+				stringField_0681 = value;
 			}
 		}
 
@@ -3687,12 +3687,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return veAIuOhWmq;
+				return decimalField_0682;
 			}
 			[CompilerGenerated]
 			set
 			{
-				veAIuOhWmq = value;
+				decimalField_0682 = value;
 			}
 		}
 
@@ -3729,12 +3729,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return POrIJeIbFD;
+				return decimalField_0683;
 			}
 			[CompilerGenerated]
 			set
 			{
-				POrIJeIbFD = value;
+				decimalField_0683 = value;
 			}
 		}
 
@@ -3743,12 +3743,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Yj3IrcFilT;
+				return decimalField_0684;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Yj3IrcFilT = value;
+				decimalField_0684 = value;
 			}
 		}
 
@@ -3757,12 +3757,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return IlKIwB25xo;
+				return decimalField_0685;
 			}
 			[CompilerGenerated]
 			set
 			{
-				IlKIwB25xo = value;
+				decimalField_0685 = value;
 			}
 		}
 
@@ -3771,12 +3771,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return P3IIz0T7WB;
+				return decimalField_0686;
 			}
 			[CompilerGenerated]
 			set
 			{
-				P3IIz0T7WB = value;
+				decimalField_0686 = value;
 			}
 		}
 
@@ -3785,12 +3785,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return SvqsT8uMpg;
+				return decimalField_0687;
 			}
 			[CompilerGenerated]
 			set
 			{
-				SvqsT8uMpg = value;
+				decimalField_0687 = value;
 			}
 		}
 
@@ -3799,12 +3799,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return xWys6ffA9e;
+				return decimalField_0688;
 			}
 			[CompilerGenerated]
 			set
 			{
-				xWys6ffA9e = value;
+				decimalField_0688 = value;
 			}
 		}
 
@@ -3813,12 +3813,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return nu8s7ZanUR;
+				return decimalField_0689;
 			}
 			[CompilerGenerated]
 			set
 			{
-				nu8s7ZanUR = value;
+				decimalField_0689 = value;
 			}
 		}
 
@@ -3841,12 +3841,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return eY5s8vk85i;
+				return decimalField_0690;
 			}
 			[CompilerGenerated]
 			set
 			{
-				eY5s8vk85i = value;
+				decimalField_0690 = value;
 			}
 		}
 
@@ -3878,7 +3878,7 @@ public class clsSYS_TYPE
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 			// Constructor call supplied by C#.
 
-			UCrWhA0lo9();
+			generatedMethod_0617();
 			cSTR_MAT_Unit cSTR_MAT_Unit2 = WvSWilmroO.Select_by_ID(mat_id);
 			cSTR_MAT_Unit cSTR_MAT_Unit3 = cSTR_MAT_Unit2;
 			id = cSTR_MAT_Unit3.id;
@@ -4096,19 +4096,19 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int A5ds42avh3;
+		private int int32Field_0691;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string qe9slT1JFh;
+		private string stringField_0692;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_LoadType p2dsydYhAp;
+		private ENUM_LoadType eNUM_LoadTypeField_0693;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal obHsF5RMDK;
+		private decimal decimalField_0694;
 
 		internal static cSTR_LoadCase C1AB7a6AClE2xKTje3Y0;
 
@@ -4117,12 +4117,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return A5ds42avh3;
+				return int32Field_0691;
 			}
 			[CompilerGenerated]
 			set
 			{
-				A5ds42avh3 = value;
+				int32Field_0691 = value;
 			}
 		}
 
@@ -4131,12 +4131,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return qe9slT1JFh;
+				return stringField_0692;
 			}
 			[CompilerGenerated]
 			set
 			{
-				qe9slT1JFh = value;
+				stringField_0692 = value;
 			}
 		}
 
@@ -4145,12 +4145,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return p2dsydYhAp;
+				return eNUM_LoadTypeField_0693;
 			}
 			[CompilerGenerated]
 			set
 			{
-				p2dsydYhAp = value;
+				eNUM_LoadTypeField_0693 = value;
 			}
 		}
 
@@ -4159,12 +4159,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return obHsF5RMDK;
+				return decimalField_0694;
 			}
 			[CompilerGenerated]
 			set
 			{
-				obHsF5RMDK = value;
+				decimalField_0694 = value;
 			}
 		}
 
@@ -4200,23 +4200,23 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string DwWsDglFBh;
+		private string stringField_0695;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string hhVsZBIQwU;
+		private string stringField_0696;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_ComboType DaPsNuup4X;
+		private ENUM_ComboType eNUM_ComboTypeField_0697;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_LoadProperties MOms0dqW67;
+		private ENUM_LoadProperties eNUM_LoadPropertiesField_0698;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal kM3sPeeTf0;
+		private decimal decimalField_0699;
 
 		private static cSTR_LoadCombo JI2bwL6ALILCk4Xodrrl;
 
@@ -4239,12 +4239,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return DwWsDglFBh;
+				return stringField_0695;
 			}
 			[CompilerGenerated]
 			set
 			{
-				DwWsDglFBh = value;
+				stringField_0695 = value;
 			}
 		}
 
@@ -4253,12 +4253,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return hhVsZBIQwU;
+				return stringField_0696;
 			}
 			[CompilerGenerated]
 			set
 			{
-				hhVsZBIQwU = value;
+				stringField_0696 = value;
 			}
 		}
 
@@ -4267,12 +4267,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return DaPsNuup4X;
+				return eNUM_ComboTypeField_0697;
 			}
 			[CompilerGenerated]
 			set
 			{
-				DaPsNuup4X = value;
+				eNUM_ComboTypeField_0697 = value;
 			}
 		}
 
@@ -4281,12 +4281,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return MOms0dqW67;
+				return eNUM_LoadPropertiesField_0698;
 			}
 			[CompilerGenerated]
 			set
 			{
-				MOms0dqW67 = value;
+				eNUM_LoadPropertiesField_0698 = value;
 			}
 		}
 
@@ -4295,12 +4295,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return kM3sPeeTf0;
+				return decimalField_0699;
 			}
 			[CompilerGenerated]
 			set
 			{
-				kM3sPeeTf0 = value;
+				decimalField_0699 = value;
 			}
 		}
 
@@ -4332,27 +4332,27 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int AGhsKxj11t;
+		private int int32Field_0700;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string C49s50b89u;
+		private string stringField_0701;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private bool Lu5smeRtY7;
+		private bool booleanField_0702;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_Direction O7TscOTNdc;
+		private ENUM_Direction eNUM_DirectionField_0703;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal HRHsWo3I33;
+		private decimal decimalField_0704;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal oXxsYrAU62;
+		private decimal decimalField_0705;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -4364,23 +4364,23 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal qWCskxs8bB;
+		private decimal decimalField_0706;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private bool W1ksQft2Yl;
+		private bool booleanField_0707;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int rXnsp6L2dN;
+		private int int32Field_0708;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private bool UYjsI5NUEl;
+		private bool booleanField_0709;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int sOrssyJuFl;
+		private int int32Field_0710;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -4397,12 +4397,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return AGhsKxj11t;
+				return int32Field_0700;
 			}
 			[CompilerGenerated]
 			set
 			{
-				AGhsKxj11t = value;
+				int32Field_0700 = value;
 			}
 		}
 
@@ -4411,12 +4411,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return C49s50b89u;
+				return stringField_0701;
 			}
 			[CompilerGenerated]
 			set
 			{
-				C49s50b89u = value;
+				stringField_0701 = value;
 			}
 		}
 
@@ -4425,12 +4425,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Lu5smeRtY7;
+				return booleanField_0702;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Lu5smeRtY7 = value;
+				booleanField_0702 = value;
 			}
 		}
 
@@ -4439,12 +4439,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return O7TscOTNdc;
+				return eNUM_DirectionField_0703;
 			}
 			[CompilerGenerated]
 			set
 			{
-				O7TscOTNdc = value;
+				eNUM_DirectionField_0703 = value;
 			}
 		}
 
@@ -4453,12 +4453,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return HRHsWo3I33;
+				return decimalField_0704;
 			}
 			[CompilerGenerated]
 			set
 			{
-				HRHsWo3I33 = value;
+				decimalField_0704 = value;
 			}
 		}
 
@@ -4467,12 +4467,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return oXxsYrAU62;
+				return decimalField_0705;
 			}
 			[CompilerGenerated]
 			set
 			{
-				oXxsYrAU62 = value;
+				decimalField_0705 = value;
 			}
 		}
 
@@ -4509,12 +4509,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return qWCskxs8bB;
+				return decimalField_0706;
 			}
 			[CompilerGenerated]
 			set
 			{
-				qWCskxs8bB = value;
+				decimalField_0706 = value;
 			}
 		}
 
@@ -4523,12 +4523,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return W1ksQft2Yl;
+				return booleanField_0707;
 			}
 			[CompilerGenerated]
 			set
 			{
-				W1ksQft2Yl = value;
+				booleanField_0707 = value;
 			}
 		}
 
@@ -4537,12 +4537,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return rXnsp6L2dN;
+				return int32Field_0708;
 			}
 			[CompilerGenerated]
 			set
 			{
-				rXnsp6L2dN = value;
+				int32Field_0708 = value;
 			}
 		}
 
@@ -4551,12 +4551,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return UYjsI5NUEl;
+				return booleanField_0709;
 			}
 			[CompilerGenerated]
 			set
 			{
-				UYjsI5NUEl = value;
+				booleanField_0709 = value;
 			}
 		}
 
@@ -4565,12 +4565,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return sOrssyJuFl;
+				return int32Field_0710;
 			}
 			[CompilerGenerated]
 			set
 			{
-				sOrssyJuFl = value;
+				int32Field_0710 = value;
 			}
 		}
 
@@ -4677,11 +4677,11 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string F8Ss2viLsZ;
+		private string stringField_0715;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string lr5s3wn3Dr;
+		private string stringField_0716;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -4689,15 +4689,15 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal KBOsC2ceX0;
+		private decimal decimalField_0717;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal HXwsGkEEai;
+		private decimal decimalField_0718;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal NXlsRsPHZ2;
+		private decimal decimalField_0719;
 
 		private static cSTR_Point_Connectivity uMx2ej6Aht768y7I3F5h;
 
@@ -4720,12 +4720,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return F8Ss2viLsZ;
+				return stringField_0715;
 			}
 			[CompilerGenerated]
 			set
 			{
-				F8Ss2viLsZ = value;
+				stringField_0715 = value;
 			}
 		}
 
@@ -4734,12 +4734,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return lr5s3wn3Dr;
+				return stringField_0716;
 			}
 			[CompilerGenerated]
 			set
 			{
-				lr5s3wn3Dr = value;
+				stringField_0716 = value;
 			}
 		}
 
@@ -4762,12 +4762,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return KBOsC2ceX0;
+				return decimalField_0717;
 			}
 			[CompilerGenerated]
 			set
 			{
-				KBOsC2ceX0 = value;
+				decimalField_0717 = value;
 			}
 		}
 
@@ -4776,12 +4776,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return HXwsGkEEai;
+				return decimalField_0718;
 			}
 			[CompilerGenerated]
 			set
 			{
-				HXwsGkEEai = value;
+				decimalField_0718 = value;
 			}
 		}
 
@@ -4790,12 +4790,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return NXlsRsPHZ2;
+				return decimalField_0719;
 			}
 			[CompilerGenerated]
 			set
 			{
-				NXlsRsPHZ2 = value;
+				decimalField_0719 = value;
 			}
 		}
 
@@ -4827,11 +4827,11 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int JUHsLJd0K5;
+		private int int32Field_0720;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string sF5sSB0o5F;
+		private string stringField_0721;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -4839,7 +4839,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal E67sg0YklS;
+		private decimal decimalField_0722;
 
 		internal static cSTR_Story oXypiR6AikEFU15MSJyt;
 
@@ -4848,12 +4848,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return JUHsLJd0K5;
+				return int32Field_0720;
 			}
 			[CompilerGenerated]
 			set
 			{
-				JUHsLJd0K5 = value;
+				int32Field_0720 = value;
 			}
 		}
 
@@ -4862,12 +4862,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return sF5sSB0o5F;
+				return stringField_0721;
 			}
 			[CompilerGenerated]
 			set
 			{
-				sF5sSB0o5F = value;
+				stringField_0721 = value;
 			}
 		}
 
@@ -4890,12 +4890,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return E67sg0YklS;
+				return decimalField_0722;
 			}
 			[CompilerGenerated]
 			set
 			{
-				E67sg0YklS = value;
+				decimalField_0722 = value;
 			}
 		}
 
@@ -4961,11 +4961,11 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal TefsXF9wEV;
+		private decimal decimalField_0727;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int N6MsE2fh19;
+		private int int32Field_0728;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -4973,7 +4973,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private bool PqhsUdeW3D;
+		private bool booleanField_0729;
 
 		private static cSTR_Support_Point mXbyNe6AeXVxk9QpdAou;
 
@@ -5024,12 +5024,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return TefsXF9wEV;
+				return decimalField_0727;
 			}
 			[CompilerGenerated]
 			set
 			{
-				TefsXF9wEV = value;
+				decimalField_0727 = value;
 			}
 		}
 
@@ -5038,12 +5038,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return N6MsE2fh19;
+				return int32Field_0728;
 			}
 			[CompilerGenerated]
 			set
 			{
-				N6MsE2fh19 = value;
+				int32Field_0728 = value;
 			}
 		}
 
@@ -5066,12 +5066,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return PqhsUdeW3D;
+				return booleanField_0729;
 			}
 			[CompilerGenerated]
 			set
 			{
-				PqhsUdeW3D = value;
+				booleanField_0729 = value;
 			}
 		}
 
@@ -5103,7 +5103,7 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int zCNs9qC2T2;
+		private int int32Field_0730;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -5115,23 +5115,23 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal v1Bsqrg1b4;
+		private decimal decimalField_0731;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal iZBsoOHDwL;
+		private decimal decimalField_0732;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal CtNsf0F35j;
+		private decimal decimalField_0733;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal UhKsunKx9M;
+		private decimal decimalField_0734;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal iEWsAoWZdV;
+		private decimal decimalField_0735;
 
 		private static cSTR_Support_Force yHF6FA6AoQCJ45GspTN8;
 
@@ -5140,12 +5140,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return zCNs9qC2T2;
+				return int32Field_0730;
 			}
 			[CompilerGenerated]
 			set
 			{
-				zCNs9qC2T2 = value;
+				int32Field_0730 = value;
 			}
 		}
 
@@ -5182,12 +5182,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return v1Bsqrg1b4;
+				return decimalField_0731;
 			}
 			[CompilerGenerated]
 			set
 			{
-				v1Bsqrg1b4 = value;
+				decimalField_0731 = value;
 			}
 		}
 
@@ -5196,12 +5196,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return iZBsoOHDwL;
+				return decimalField_0732;
 			}
 			[CompilerGenerated]
 			set
 			{
-				iZBsoOHDwL = value;
+				decimalField_0732 = value;
 			}
 		}
 
@@ -5210,12 +5210,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return CtNsf0F35j;
+				return decimalField_0733;
 			}
 			[CompilerGenerated]
 			set
 			{
-				CtNsf0F35j = value;
+				decimalField_0733 = value;
 			}
 		}
 
@@ -5224,12 +5224,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return UhKsunKx9M;
+				return decimalField_0734;
 			}
 			[CompilerGenerated]
 			set
 			{
-				UhKsunKx9M = value;
+				decimalField_0734 = value;
 			}
 		}
 
@@ -5238,12 +5238,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return iEWsAoWZdV;
+				return decimalField_0735;
 			}
 			[CompilerGenerated]
 			set
 			{
-				iEWsAoWZdV = value;
+				decimalField_0735 = value;
 			}
 		}
 
@@ -5275,11 +5275,11 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int UxVsM0fwUo;
+		private int int32Field_0736;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string tDmsJdU7Lh;
+		private string stringField_0737;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -5287,27 +5287,27 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_MAT_Type IHkswHaFeP;
+		private ENUM_MAT_Type eNUM_MAT_TypeField_0738;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal VMjszXsRUt;
+		private decimal decimalField_0739;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal UerdTZ0XY6;
+		private decimal decimalField_0740;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal p8Jd6fqjAS;
+		private decimal decimalField_0741;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal zjad7XukMh;
+		private decimal decimalField_0742;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_BoTriThep_Column W3wdHiO4Vj;
+		private ENUM_BoTriThep_Column generatedField_0743;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -5320,12 +5320,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return UxVsM0fwUo;
+				return int32Field_0736;
 			}
 			[CompilerGenerated]
 			set
 			{
-				UxVsM0fwUo = value;
+				int32Field_0736 = value;
 			}
 		}
 
@@ -5334,12 +5334,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return tDmsJdU7Lh;
+				return stringField_0737;
 			}
 			[CompilerGenerated]
 			set
 			{
-				tDmsJdU7Lh = value;
+				stringField_0737 = value;
 			}
 		}
 
@@ -5362,12 +5362,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return IHkswHaFeP;
+				return eNUM_MAT_TypeField_0738;
 			}
 			[CompilerGenerated]
 			set
 			{
-				IHkswHaFeP = value;
+				eNUM_MAT_TypeField_0738 = value;
 			}
 		}
 
@@ -5376,12 +5376,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return VMjszXsRUt;
+				return decimalField_0739;
 			}
 			[CompilerGenerated]
 			set
 			{
-				VMjszXsRUt = value;
+				decimalField_0739 = value;
 			}
 		}
 
@@ -5390,12 +5390,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return UerdTZ0XY6;
+				return decimalField_0740;
 			}
 			[CompilerGenerated]
 			set
 			{
-				UerdTZ0XY6 = value;
+				decimalField_0740 = value;
 			}
 		}
 
@@ -5404,12 +5404,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return p8Jd6fqjAS;
+				return decimalField_0741;
 			}
 			[CompilerGenerated]
 			set
 			{
-				p8Jd6fqjAS = value;
+				decimalField_0741 = value;
 			}
 		}
 
@@ -5418,12 +5418,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return zjad7XukMh;
+				return decimalField_0742;
 			}
 			[CompilerGenerated]
 			set
 			{
-				zjad7XukMh = value;
+				decimalField_0742 = value;
 			}
 		}
 
@@ -5432,12 +5432,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return W3wdHiO4Vj;
+				return generatedField_0743;
 			}
 			[CompilerGenerated]
 			set
 			{
-				W3wdHiO4Vj = value;
+				generatedField_0743 = value;
 			}
 		}
 
@@ -5574,15 +5574,15 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int MKodOD0SsF;
+		private int int32Field_0744;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string dMHd46YwV4;
+		private string stringField_0745;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal fAWdl42jOP;
+		private decimal decimalField_0746;
 
 		internal static cSTR_AreaSection FhgFRY6Ar4fRFFLn6DAK;
 
@@ -5591,12 +5591,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return MKodOD0SsF;
+				return int32Field_0744;
 			}
 			[CompilerGenerated]
 			set
 			{
-				MKodOD0SsF = value;
+				int32Field_0744 = value;
 			}
 		}
 
@@ -5605,12 +5605,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return dMHd46YwV4;
+				return stringField_0745;
 			}
 			[CompilerGenerated]
 			set
 			{
-				dMHd46YwV4 = value;
+				stringField_0745 = value;
 			}
 		}
 
@@ -5619,12 +5619,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return fAWdl42jOP;
+				return decimalField_0746;
 			}
 			[CompilerGenerated]
 			set
 			{
-				fAWdl42jOP = value;
+				decimalField_0746 = value;
 			}
 		}
 
@@ -5660,15 +5660,15 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string w5vdFOt8fp;
+		private string stringField_0747;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string CjVdv1ZBqG;
+		private string stringField_0748;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string PMAdDknq8p;
+		private string stringField_0749;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -5676,7 +5676,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_Frame_Type hPBdNahEnf;
+		private ENUM_Frame_Type eNUM_Frame_TypeField_0750;
 
 		internal static cSTR_FrameAssignment gBxUsN6MTtERHwnG9Isd;
 
@@ -5699,12 +5699,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return w5vdFOt8fp;
+				return stringField_0747;
 			}
 			[CompilerGenerated]
 			set
 			{
-				w5vdFOt8fp = value;
+				stringField_0747 = value;
 			}
 		}
 
@@ -5713,12 +5713,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return CjVdv1ZBqG;
+				return stringField_0748;
 			}
 			[CompilerGenerated]
 			set
 			{
-				CjVdv1ZBqG = value;
+				stringField_0748 = value;
 			}
 		}
 
@@ -5727,12 +5727,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return PMAdDknq8p;
+				return stringField_0749;
 			}
 			[CompilerGenerated]
 			set
 			{
-				PMAdDknq8p = value;
+				stringField_0749 = value;
 			}
 		}
 
@@ -5755,12 +5755,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return hPBdNahEnf;
+				return eNUM_Frame_TypeField_0750;
 			}
 			[CompilerGenerated]
 			set
 			{
-				hPBdNahEnf = value;
+				eNUM_Frame_TypeField_0750 = value;
 			}
 		}
 
@@ -5796,19 +5796,19 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string X0OdP0ufy9;
+		private string stringField_0751;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal yxddKqqSv2;
+		private decimal decimalField_0752;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal Tc2d5TiFsX;
+		private decimal decimalField_0753;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int EGmdmL3q4p;
+		private int int32Field_0754;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -5816,11 +5816,11 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private bool afTdWuh686;
+		private bool booleanField_0755;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string Fm4dYhga0s;
+		private string stringField_0756;
 
 		internal static cSTR_Column KAA0XC6MHaMXiN91f9af;
 
@@ -5843,12 +5843,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return X0OdP0ufy9;
+				return stringField_0751;
 			}
 			[CompilerGenerated]
 			set
 			{
-				X0OdP0ufy9 = value;
+				stringField_0751 = value;
 			}
 		}
 
@@ -5857,12 +5857,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return yxddKqqSv2;
+				return decimalField_0752;
 			}
 			[CompilerGenerated]
 			set
 			{
-				yxddKqqSv2 = value;
+				decimalField_0752 = value;
 			}
 		}
 
@@ -5871,12 +5871,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Tc2d5TiFsX;
+				return decimalField_0753;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Tc2d5TiFsX = value;
+				decimalField_0753 = value;
 			}
 		}
 
@@ -5885,12 +5885,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return EGmdmL3q4p;
+				return int32Field_0754;
 			}
 			[CompilerGenerated]
 			set
 			{
-				EGmdmL3q4p = value;
+				int32Field_0754 = value;
 			}
 		}
 
@@ -5913,12 +5913,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return afTdWuh686;
+				return booleanField_0755;
 			}
 			[CompilerGenerated]
 			set
 			{
-				afTdWuh686 = value;
+				booleanField_0755 = value;
 			}
 		}
 
@@ -5927,12 +5927,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Fm4dYhga0s;
+				return stringField_0756;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Fm4dYhga0s = value;
+				stringField_0756 = value;
 			}
 		}
 
@@ -5968,15 +5968,15 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string sqFdBNm9yR;
+		private string stringField_0757;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string CUOdkGPu9P;
+		private string stringField_0758;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string wn4dQv6lru;
+		private string stringField_0759;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -6007,12 +6007,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return sqFdBNm9yR;
+				return stringField_0757;
 			}
 			[CompilerGenerated]
 			set
 			{
-				sqFdBNm9yR = value;
+				stringField_0757 = value;
 			}
 		}
 
@@ -6021,12 +6021,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return CUOdkGPu9P;
+				return stringField_0758;
 			}
 			[CompilerGenerated]
 			set
 			{
-				CUOdkGPu9P = value;
+				stringField_0758 = value;
 			}
 		}
 
@@ -6035,12 +6035,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return wn4dQv6lru;
+				return stringField_0759;
 			}
 			[CompilerGenerated]
 			set
 			{
-				wn4dQv6lru = value;
+				stringField_0759 = value;
 			}
 		}
 
@@ -6100,7 +6100,7 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int neYdsrkI0b;
+		private int int32Field_0760;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -6108,15 +6108,15 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int v7cdx6Ix6t;
+		private int int32Field_0761;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int z8XdbfttD5;
+		private int int32Field_0762;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal DsGd2JorUO;
+		private decimal decimalField_0763;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -6124,19 +6124,19 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal doKdaT3q1V;
+		private decimal decimalField_0764;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal clodC7Ig4a;
+		private decimal decimalField_0765;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal DmQdGtoP1N;
+		private decimal decimalField_0766;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string cAkdRj2fik;
+		private string stringField_0767;
 
 		private static cSTR_Column_Line bExXPN6MF06Ng2tHMgwL;
 
@@ -6145,12 +6145,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return neYdsrkI0b;
+				return int32Field_0760;
 			}
 			[CompilerGenerated]
 			set
 			{
-				neYdsrkI0b = value;
+				int32Field_0760 = value;
 			}
 		}
 
@@ -6173,12 +6173,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return v7cdx6Ix6t;
+				return int32Field_0761;
 			}
 			[CompilerGenerated]
 			set
 			{
-				v7cdx6Ix6t = value;
+				int32Field_0761 = value;
 			}
 		}
 
@@ -6187,12 +6187,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return z8XdbfttD5;
+				return int32Field_0762;
 			}
 			[CompilerGenerated]
 			set
 			{
-				z8XdbfttD5 = value;
+				int32Field_0762 = value;
 			}
 		}
 
@@ -6201,12 +6201,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return DsGd2JorUO;
+				return decimalField_0763;
 			}
 			[CompilerGenerated]
 			set
 			{
-				DsGd2JorUO = value;
+				decimalField_0763 = value;
 			}
 		}
 
@@ -6229,12 +6229,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return doKdaT3q1V;
+				return decimalField_0764;
 			}
 			[CompilerGenerated]
 			set
 			{
-				doKdaT3q1V = value;
+				decimalField_0764 = value;
 			}
 		}
 
@@ -6243,12 +6243,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return clodC7Ig4a;
+				return decimalField_0765;
 			}
 			[CompilerGenerated]
 			set
 			{
-				clodC7Ig4a = value;
+				decimalField_0765 = value;
 			}
 		}
 
@@ -6257,12 +6257,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return DmQdGtoP1N;
+				return decimalField_0766;
 			}
 			[CompilerGenerated]
 			set
 			{
-				DmQdGtoP1N = value;
+				decimalField_0766 = value;
 			}
 		}
 
@@ -6271,12 +6271,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return cAkdRj2fik;
+				return stringField_0767;
 			}
 			[CompilerGenerated]
 			set
 			{
-				cAkdRj2fik = value;
+				stringField_0767 = value;
 			}
 		}
 
@@ -6316,11 +6316,11 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int dDkdVwJ87I;
+		private int int32Field_0768;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int gBTdgC10cf;
+		private int int32Field_0769;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -6328,19 +6328,19 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal HMndtMwEL8;
+		private decimal decimalField_0770;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal hYsdhDvkyI;
+		private decimal decimalField_0771;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal VaIdXosklk;
+		private decimal decimalField_0772;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal cjVdEdmLQN;
+		private decimal decimalField_0773;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -6348,7 +6348,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal uYfdU5Rp5D;
+		private decimal decimalField_0774;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -6360,7 +6360,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string ApKd1XRrMN;
+		private string stringField_0775;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -6401,12 +6401,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return dDkdVwJ87I;
+				return int32Field_0768;
 			}
 			[CompilerGenerated]
 			set
 			{
-				dDkdVwJ87I = value;
+				int32Field_0768 = value;
 			}
 		}
 
@@ -6415,12 +6415,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return gBTdgC10cf;
+				return int32Field_0769;
 			}
 			[CompilerGenerated]
 			set
 			{
-				gBTdgC10cf = value;
+				int32Field_0769 = value;
 			}
 		}
 
@@ -6443,12 +6443,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return HMndtMwEL8;
+				return decimalField_0770;
 			}
 			[CompilerGenerated]
 			set
 			{
-				HMndtMwEL8 = value;
+				decimalField_0770 = value;
 			}
 		}
 
@@ -6457,12 +6457,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return hYsdhDvkyI;
+				return decimalField_0771;
 			}
 			[CompilerGenerated]
 			set
 			{
-				hYsdhDvkyI = value;
+				decimalField_0771 = value;
 			}
 		}
 
@@ -6471,12 +6471,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return VaIdXosklk;
+				return decimalField_0772;
 			}
 			[CompilerGenerated]
 			set
 			{
-				VaIdXosklk = value;
+				decimalField_0772 = value;
 			}
 		}
 
@@ -6485,12 +6485,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return cjVdEdmLQN;
+				return decimalField_0773;
 			}
 			[CompilerGenerated]
 			set
 			{
-				cjVdEdmLQN = value;
+				decimalField_0773 = value;
 			}
 		}
 
@@ -6513,12 +6513,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return uYfdU5Rp5D;
+				return decimalField_0774;
 			}
 			[CompilerGenerated]
 			set
 			{
-				uYfdU5Rp5D = value;
+				decimalField_0774 = value;
 			}
 		}
 
@@ -6555,12 +6555,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return ApKd1XRrMN;
+				return stringField_0775;
 			}
 			[CompilerGenerated]
 			set
 			{
-				ApKd1XRrMN = value;
+				stringField_0775 = value;
 			}
 		}
 
@@ -6700,27 +6700,27 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int t5sdo3lCbf;
+		private int int32Field_0776;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string GbCdfbKasC;
+		private string stringField_0777;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string qAeduiuBu2;
+		private string stringField_0778;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string YbRdAjGfQ5;
+		private string stringField_0779;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string dnedM0kRim;
+		private string stringField_0780;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string UoJdJH74b5;
+		private string stringField_0781;
 
 		internal static cSTR_Beam_Connectivity iElKxU6Mmqid3h9HCBMf;
 
@@ -6729,12 +6729,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return t5sdo3lCbf;
+				return int32Field_0776;
 			}
 			[CompilerGenerated]
 			set
 			{
-				t5sdo3lCbf = value;
+				int32Field_0776 = value;
 			}
 		}
 
@@ -6743,12 +6743,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return GbCdfbKasC;
+				return stringField_0777;
 			}
 			[CompilerGenerated]
 			set
 			{
-				GbCdfbKasC = value;
+				stringField_0777 = value;
 			}
 		}
 
@@ -6757,12 +6757,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return qAeduiuBu2;
+				return stringField_0778;
 			}
 			[CompilerGenerated]
 			set
 			{
-				qAeduiuBu2 = value;
+				stringField_0778 = value;
 			}
 		}
 
@@ -6771,12 +6771,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return YbRdAjGfQ5;
+				return stringField_0779;
 			}
 			[CompilerGenerated]
 			set
 			{
-				YbRdAjGfQ5 = value;
+				stringField_0779 = value;
 			}
 		}
 
@@ -6785,12 +6785,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return dnedM0kRim;
+				return stringField_0780;
 			}
 			[CompilerGenerated]
 			set
 			{
-				dnedM0kRim = value;
+				stringField_0780 = value;
 			}
 		}
 
@@ -6799,12 +6799,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return UoJdJH74b5;
+				return stringField_0781;
 			}
 			[CompilerGenerated]
 			set
 			{
-				UoJdJH74b5 = value;
+				stringField_0781 = value;
 			}
 		}
 
@@ -6844,7 +6844,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string sYcdzYgbe7;
+		private string stringField_0782;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -6852,19 +6852,19 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string Ff6x6b3AHi;
+		private string stringField_0783;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private cSTR_Point Rj6x7rRL9a;
+		private cSTR_Point cSTR_PointField_0784;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_Support_Type a2pxH4cAxh;
+		private ENUM_Support_Type eNUM_Support_TypeField_0785;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string hMkx857TJc;
+		private string stringField_0786;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -6872,7 +6872,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_Support_Type GZBx4Do0di;
+		private ENUM_Support_Type eNUM_Support_TypeField_0787;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -6913,12 +6913,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return sYcdzYgbe7;
+				return stringField_0782;
 			}
 			[CompilerGenerated]
 			set
 			{
-				sYcdzYgbe7 = value;
+				stringField_0782 = value;
 			}
 		}
 
@@ -6941,12 +6941,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Ff6x6b3AHi;
+				return stringField_0783;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Ff6x6b3AHi = value;
+				stringField_0783 = value;
 			}
 		}
 
@@ -6955,12 +6955,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return Rj6x7rRL9a;
+				return cSTR_PointField_0784;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Rj6x7rRL9a = value;
+				cSTR_PointField_0784 = value;
 			}
 		}
 
@@ -6969,12 +6969,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return a2pxH4cAxh;
+				return eNUM_Support_TypeField_0785;
 			}
 			[CompilerGenerated]
 			set
 			{
-				a2pxH4cAxh = value;
+				eNUM_Support_TypeField_0785 = value;
 			}
 		}
 
@@ -6983,12 +6983,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return hMkx857TJc;
+				return stringField_0786;
 			}
 			[CompilerGenerated]
 			set
 			{
-				hMkx857TJc = value;
+				stringField_0786 = value;
 			}
 		}
 
@@ -7011,12 +7011,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return GZBx4Do0di;
+				return eNUM_Support_TypeField_0787;
 			}
 			[CompilerGenerated]
 			set
 			{
-				GZBx4Do0di = value;
+				eNUM_Support_TypeField_0787 = value;
 			}
 		}
 
@@ -7062,11 +7062,11 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int fdTxyIZ90D;
+		private int int32Field_0788;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string WjCxFQLI1T;
+		private string stringField_0789;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -7074,35 +7074,35 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string OntxDiUxsA;
+		private string stringField_0790;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal ylHxZsW9gb;
+		private decimal decimalField_0791;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal tMZxNheGhr;
+		private decimal decimalField_0792;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal ogQx0bXcVC;
+		private decimal decimalField_0793;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal fdkxPuSg1S;
+		private decimal decimalField_0794;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal JIvxKKl7xJ;
+		private decimal decimalField_0795;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal yuNx5mPrCu;
+		private decimal decimalField_0796;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal d1LxmnnWbG;
+		private decimal decimalField_0797;
 
 		internal static cSTR_Beam_Force Sj8UKf6MkpXsqRw1I44s;
 
@@ -7111,12 +7111,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return fdTxyIZ90D;
+				return int32Field_0788;
 			}
 			[CompilerGenerated]
 			set
 			{
-				fdTxyIZ90D = value;
+				int32Field_0788 = value;
 			}
 		}
 
@@ -7125,12 +7125,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return WjCxFQLI1T;
+				return stringField_0789;
 			}
 			[CompilerGenerated]
 			set
 			{
-				WjCxFQLI1T = value;
+				stringField_0789 = value;
 			}
 		}
 
@@ -7153,12 +7153,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return OntxDiUxsA;
+				return stringField_0790;
 			}
 			[CompilerGenerated]
 			set
 			{
-				OntxDiUxsA = value;
+				stringField_0790 = value;
 			}
 		}
 
@@ -7167,12 +7167,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return ylHxZsW9gb;
+				return decimalField_0791;
 			}
 			[CompilerGenerated]
 			set
 			{
-				ylHxZsW9gb = value;
+				decimalField_0791 = value;
 			}
 		}
 
@@ -7181,12 +7181,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return tMZxNheGhr;
+				return decimalField_0792;
 			}
 			[CompilerGenerated]
 			set
 			{
-				tMZxNheGhr = value;
+				decimalField_0792 = value;
 			}
 		}
 
@@ -7195,12 +7195,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return ogQx0bXcVC;
+				return decimalField_0793;
 			}
 			[CompilerGenerated]
 			set
 			{
-				ogQx0bXcVC = value;
+				decimalField_0793 = value;
 			}
 		}
 
@@ -7209,12 +7209,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return fdkxPuSg1S;
+				return decimalField_0794;
 			}
 			[CompilerGenerated]
 			set
 			{
-				fdkxPuSg1S = value;
+				decimalField_0794 = value;
 			}
 		}
 
@@ -7223,12 +7223,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return JIvxKKl7xJ;
+				return decimalField_0795;
 			}
 			[CompilerGenerated]
 			set
 			{
-				JIvxKKl7xJ = value;
+				decimalField_0795 = value;
 			}
 		}
 
@@ -7237,12 +7237,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return yuNx5mPrCu;
+				return decimalField_0796;
 			}
 			[CompilerGenerated]
 			set
 			{
-				yuNx5mPrCu = value;
+				decimalField_0796 = value;
 			}
 		}
 
@@ -7251,12 +7251,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return d1LxmnnWbG;
+				return decimalField_0797;
 			}
 			[CompilerGenerated]
 			set
 			{
-				d1LxmnnWbG = value;
+				decimalField_0797 = value;
 			}
 		}
 
@@ -7288,19 +7288,19 @@ public class clsSYS_TYPE
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private int GF0xcyt5aX;
+		private int int32Field_0798;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string JPJxWVs56J;
+		private string stringField_0799;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string OF1xY9I6Kn;
+		private string stringField_0800;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string GdExnhBS5o;
+		private string stringField_0801;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -7308,7 +7308,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private ENUM_AREA_Type wP2xk7Xh2V;
+		private ENUM_AREA_Type eNUM_AREA_TypeField_0802;
 
 		internal static cSTR_Area_Assignment amdrYd6MIbql6iC1ppKh;
 
@@ -7317,12 +7317,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return GF0xcyt5aX;
+				return int32Field_0798;
 			}
 			[CompilerGenerated]
 			set
 			{
-				GF0xcyt5aX = value;
+				int32Field_0798 = value;
 			}
 		}
 
@@ -7331,12 +7331,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return JPJxWVs56J;
+				return stringField_0799;
 			}
 			[CompilerGenerated]
 			set
 			{
-				JPJxWVs56J = value;
+				stringField_0799 = value;
 			}
 		}
 
@@ -7345,12 +7345,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return OF1xY9I6Kn;
+				return stringField_0800;
 			}
 			[CompilerGenerated]
 			set
 			{
-				OF1xY9I6Kn = value;
+				stringField_0800 = value;
 			}
 		}
 
@@ -7359,12 +7359,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return GdExnhBS5o;
+				return stringField_0801;
 			}
 			[CompilerGenerated]
 			set
 			{
-				GdExnhBS5o = value;
+				stringField_0801 = value;
 			}
 		}
 
@@ -7387,12 +7387,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return wP2xk7Xh2V;
+				return eNUM_AREA_TypeField_0802;
 			}
 			[CompilerGenerated]
 			set
 			{
-				wP2xk7Xh2V = value;
+				eNUM_AREA_TypeField_0802 = value;
 			}
 		}
 
@@ -7428,11 +7428,11 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string zGixpWt46X;
+		private string stringField_0803;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private List<string> seQxICL8nD;
+		private List<string> listField_0804;
 
 		internal static cSTR_Slab_Connectivity zBlYRS6Mxc7UDyIO4Xhu;
 
@@ -7455,12 +7455,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return zGixpWt46X;
+				return stringField_0803;
 			}
 			[CompilerGenerated]
 			set
 			{
-				zGixpWt46X = value;
+				stringField_0803 = value;
 			}
 		}
 
@@ -7469,12 +7469,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return seQxICL8nD;
+				return listField_0804;
 			}
 			[CompilerGenerated]
 			set
 			{
-				seQxICL8nD = value;
+				listField_0804 = value;
 			}
 		}
 
@@ -7508,7 +7508,7 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int w0uxsCfxc4;
+		private int int32Field_0805;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -7516,7 +7516,7 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string lwKxx7CYbc;
+		private string stringField_0806;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -7524,15 +7524,15 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private List<string> nc8x2E8UGY;
+		private List<string> listField_0807;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private List<cSTR_Point> pXbx3svPRd;
+		private List<cSTR_Point> listField_0808;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int spLxaY45PW;
+		private int int32Field_0809;
 
 		internal static cSTR_Slab_Object SvPDet6M3beTKBgw2VJ5;
 
@@ -7541,12 +7541,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return w0uxsCfxc4;
+				return int32Field_0805;
 			}
 			[CompilerGenerated]
 			set
 			{
-				w0uxsCfxc4 = value;
+				int32Field_0805 = value;
 			}
 		}
 
@@ -7569,12 +7569,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return lwKxx7CYbc;
+				return stringField_0806;
 			}
 			[CompilerGenerated]
 			set
 			{
-				lwKxx7CYbc = value;
+				stringField_0806 = value;
 			}
 		}
 
@@ -7597,12 +7597,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return nc8x2E8UGY;
+				return listField_0807;
 			}
 			[CompilerGenerated]
 			set
 			{
-				nc8x2E8UGY = value;
+				listField_0807 = value;
 			}
 		}
 
@@ -7611,12 +7611,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return pXbx3svPRd;
+				return listField_0808;
 			}
 			[CompilerGenerated]
 			set
 			{
-				pXbx3svPRd = value;
+				listField_0808 = value;
 			}
 		}
 
@@ -7625,12 +7625,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return spLxaY45PW;
+				return int32Field_0809;
 			}
 			[CompilerGenerated]
 			set
 			{
-				spLxaY45PW = value;
+				int32Field_0809 = value;
 			}
 		}
 
@@ -7664,7 +7664,7 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int S0FxCDu2Ye;
+		private int int32Field_0810;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -7672,11 +7672,11 @@ public class clsSYS_TYPE
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string G2vxRIIvh2;
+		private string stringField_0811;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private string YOrxL4XJb6;
+		private string stringField_0812;
 
 		internal static cSTR_Wall_Connectivity jAE5tg6MG0bjAhYIm7Vt;
 
@@ -7685,12 +7685,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return S0FxCDu2Ye;
+				return int32Field_0810;
 			}
 			[CompilerGenerated]
 			set
 			{
-				S0FxCDu2Ye = value;
+				int32Field_0810 = value;
 			}
 		}
 
@@ -7713,12 +7713,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return G2vxRIIvh2;
+				return stringField_0811;
 			}
 			[CompilerGenerated]
 			set
 			{
-				G2vxRIIvh2 = value;
+				stringField_0811 = value;
 			}
 		}
 
@@ -7727,12 +7727,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return YOrxL4XJb6;
+				return stringField_0812;
 			}
 			[CompilerGenerated]
 			set
 			{
-				YOrxL4XJb6 = value;
+				stringField_0812 = value;
 			}
 		}
 
@@ -7764,7 +7764,7 @@ public class clsSYS_TYPE
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int iBBxSvRDd9;
+		private int int32Field_0813;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -7776,7 +7776,7 @@ public class clsSYS_TYPE
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string R0oxjOxsaQ;
+		private string stringField_0814;
 
 		internal static cSTR_Wall_Line tYKByo6MSI5Ct2KsvC3b;
 
@@ -7785,12 +7785,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return iBBxSvRDd9;
+				return int32Field_0813;
 			}
 			[CompilerGenerated]
 			set
 			{
-				iBBxSvRDd9 = value;
+				int32Field_0813 = value;
 			}
 		}
 
@@ -7827,12 +7827,12 @@ public class clsSYS_TYPE
 			[CompilerGenerated]
 			get
 			{
-				return R0oxjOxsaQ;
+				return stringField_0814;
 			}
 			[CompilerGenerated]
 			set
 			{
-				R0oxjOxsaQ = value;
+				stringField_0814 = value;
 			}
 		}
 
@@ -8434,7 +8434,7 @@ public class clsSYS_TYPE
 
 	private static string DSbWUFUE7H;
 
-	private static string CYOW9U3sRP;
+	private static string stringField_0613;
 
 	public static STR_Construction_Info SYS_Construction_Info;
 
@@ -8490,7 +8490,7 @@ public class clsSYS_TYPE
 
 	public const string SYS_TEXT_Support_Type_02_Fix = "Ngàm";
 
-	private static readonly Dictionary<ENUM_BoTriThep_Column, string> p2uWeiL7O4;
+	private static readonly Dictionary<ENUM_BoTriThep_Column, string> dictionaryField_0614;
 
 	internal static clsSYS_TYPE oXUqko6eCLaAYMAdA30o;
 
@@ -8511,7 +8511,7 @@ public class clsSYS_TYPE
 		SYS_TEXT_MAT_Type_Bolt = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(27096);
 		WvSWilmroO = new KCS_Database<cSTR_MAT_Unit>();
 		DSbWUFUE7H = clsSYS_VAR.SYS_Path_COM_vStructure + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(27108);
-		CYOW9U3sRP = clsSYS_VAR.SYS_Path_COM_vStructure + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(27134);
+		stringField_0613 = clsSYS_VAR.SYS_Path_COM_vStructure + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(27134);
 		Data_LoadCase = new KCS_Database<cSTR_LoadCase>();
 		Data_LoadCombo = new KCS_Database<cSTR_LoadCombo>();
 		Data_Grid = new KCS_Database<cSTR_Grid>();
@@ -8535,7 +8535,7 @@ public class clsSYS_TYPE
 		Data_Slab_Object = new KCS_Database<cSTR_Slab_Object>();
 		Data_Wall_Connectivity = new KCS_Database<cSTR_Wall_Connectivity>();
 		Data_Wall_Line = new KCS_Database<cSTR_Wall_Line>();
-		p2uWeiL7O4 = new Dictionary<ENUM_BoTriThep_Column, string>
+		dictionaryField_0614 = new Dictionary<ENUM_BoTriThep_Column, string>
 		{
 			{
 				ENUM_BoTriThep_Column.DEU,
@@ -8560,7 +8560,7 @@ public class clsSYS_TYPE
 
 	}
 
-	private static string nfDWjG4L9E(KCS_DrawingObjectLayer P_0)
+	private static string generatedMethod_0615(KCS_DrawingObjectLayer P_0)
 	{
 		string result = clsSYS_VAR.SYS_L_AXIS;
 		switch (P_0)
@@ -8806,7 +8806,7 @@ public class clsSYS_TYPE
 		return arrayList;
 	}
 
-	private static void dmjWt0tZ84()
+	private static void generatedMethod_0616()
 	{
 		WvSWilmroO.Clear();
 		cSTR_MAT_Unit cSTR_MAT_Unit2 = new cSTR_MAT_Unit();
@@ -8822,9 +8822,9 @@ public class clsSYS_TYPE
 		WvSWilmroO.Add(cSTR_MAT_Unit2);
 	}
 
-	private static void UCrWhA0lo9()
+	private static void generatedMethod_0617()
 	{
-		ArrayList arrayList = Helper_File.Load_File_Ex(DSbWUFUE7H, isWithMsg: false, CYOW9U3sRP);
+		ArrayList arrayList = Helper_File.Load_File_Ex(DSbWUFUE7H, isWithMsg: false, stringField_0613);
 		if (arrayList != null)
 		{
 			WvSWilmroO.Clear();
@@ -8838,7 +8838,7 @@ public class clsSYS_TYPE
 				return;
 			}
 		}
-		dmjWt0tZ84();
+		generatedMethod_0616();
 	}
 
 	private static void h9ZWXLnelt()
@@ -8883,16 +8883,16 @@ public class clsSYS_TYPE
 	{
 		_Closure_0024__130_002D0 CS_0024_003C_003E8__locals2 = new _Closure_0024__130_002D0();
 		CS_0024_003C_003E8__locals2._0024VB_0024Local_xText = xText;
-		return p2uWeiL7O4.FirstOrDefault([SpecialName] (KeyValuePair<ENUM_BoTriThep_Column, string> kvp) => Operators.CompareString(kvp.Value, CS_0024_003C_003E8__locals2._0024VB_0024Local_xText, TextCompare: false) == 0).Key;
+		return dictionaryField_0614.FirstOrDefault([SpecialName] (KeyValuePair<ENUM_BoTriThep_Column, string> kvp) => Operators.CompareString(kvp.Value, CS_0024_003C_003E8__locals2._0024VB_0024Local_xText, TextCompare: false) == 0).Key;
 	}
 
 	public string Return_BotrithepCot_Text_by_ID(ENUM_BoTriThep_Column xID)
 	{
-		if (!p2uWeiL7O4.ContainsKey(xID))
+		if (!dictionaryField_0614.ContainsKey(xID))
 		{
 			return "";
 		}
-		return p2uWeiL7O4[xID];
+		return dictionaryField_0614[xID];
 	}
 
 	public static decimal Get_Grid_Coor_by_ID(int id)
@@ -8939,7 +8939,7 @@ public class clsSYS_TYPE
 		_Closure_0024__137_002D0 CS_0024_003C_003E8__locals4 = new _Closure_0024__137_002D0();
 		CS_0024_003C_003E8__locals4._0024VB_0024Local_dir = dir;
 		CS_0024_003C_003E8__locals4._0024VB_0024Local_ordinate = ordinate;
-		return c3hN5mYVF6imYj6Ma66.Mm5YekFs4P(Data_Grid.GetArrayOf([SpecialName] (cSTR_Grid x) => x.label, [SpecialName] (cSTR_Grid x) => (x.dir == CS_0024_003C_003E8__locals4._0024VB_0024Local_dir) & (decimal.Compare(x.ordinate, new decimal(CS_0024_003C_003E8__locals4._0024VB_0024Local_ordinate)) > 0) & (Operators.CompareString(x.label, "", TextCompare: false) != 0)));
+		return GeneratedType_0100.Mm5YekFs4P(Data_Grid.GetArrayOf([SpecialName] (cSTR_Grid x) => x.label, [SpecialName] (cSTR_Grid x) => (x.dir == CS_0024_003C_003E8__locals4._0024VB_0024Local_dir) & (decimal.Compare(x.ordinate, new decimal(CS_0024_003C_003E8__locals4._0024VB_0024Local_ordinate)) > 0) & (Operators.CompareString(x.label, "", TextCompare: false) != 0)));
 	}
 
 	public static KCS_DrawingObjectData Render_Grid(int draw_scale, bool isForSelect = false)
@@ -9009,7 +9009,7 @@ public class clsSYS_TYPE
 					arrayList2.Add(ordinate5);
 					if (Operators.CompareString(label, "", TextCompare: false) != 0)
 					{
-						SYqWEA0YaH(ref kCS_DrawingObjectData, ordinate5, decimal.Subtract(decimal.Subtract(decimal.Subtract(ordinate3, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), item.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
+						generatedMethod_0618(ref kCS_DrawingObjectData, ordinate5, decimal.Subtract(decimal.Subtract(decimal.Subtract(ordinate3, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), item.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
 						decimal num3 = decimal.Subtract(ordinate3, decimal.Multiply(2m, num));
 						kCS_DrawingObjectData.Add_Line(ordinate5, num3, ordinate5, decimal.Subtract(num3, d), KCS_DrawingObjectLayer.AXIS_CIRCLE);
 					}
@@ -9019,7 +9019,7 @@ public class clsSYS_TYPE
 					arrayList.Add(ordinate5);
 					if (Operators.CompareString(label, "", TextCompare: false) != 0)
 					{
-						SYqWEA0YaH(ref kCS_DrawingObjectData, ordinate5, decimal.Add(decimal.Add(decimal.Add(ordinate4, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), item.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
+						generatedMethod_0618(ref kCS_DrawingObjectData, ordinate5, decimal.Add(decimal.Add(decimal.Add(ordinate4, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), item.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
 						decimal num4 = decimal.Add(ordinate4, decimal.Multiply(2m, num));
 						kCS_DrawingObjectData.Add_Line(ordinate5, num4, ordinate5, decimal.Add(num4, d), KCS_DrawingObjectLayer.AXIS_CIRCLE);
 					}
@@ -9100,7 +9100,7 @@ public class clsSYS_TYPE
 					arrayList3.Add(ordinate6);
 					if (Operators.CompareString(label2, "", TextCompare: false) != 0)
 					{
-						SYqWEA0YaH(ref kCS_DrawingObjectData, decimal.Subtract(decimal.Subtract(decimal.Subtract(ordinate, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), ordinate6, item2.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
+						generatedMethod_0618(ref kCS_DrawingObjectData, decimal.Subtract(decimal.Subtract(decimal.Subtract(ordinate, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), ordinate6, item2.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
 						decimal num9 = decimal.Subtract(ordinate, decimal.Multiply(2m, num));
 						kCS_DrawingObjectData.Add_Line(num9, ordinate6, decimal.Subtract(num9, d), ordinate6, KCS_DrawingObjectLayer.AXIS_CIRCLE);
 					}
@@ -9110,7 +9110,7 @@ public class clsSYS_TYPE
 					arrayList4.Add(ordinate6);
 					if (Operators.CompareString(label2, "", TextCompare: false) != 0)
 					{
-						SYqWEA0YaH(ref kCS_DrawingObjectData, decimal.Add(decimal.Add(decimal.Add(ordinate2, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), ordinate6, item2.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
+						generatedMethod_0618(ref kCS_DrawingObjectData, decimal.Add(decimal.Add(decimal.Add(ordinate2, decimal.Multiply(2m, num)), d), decimal.Multiply(2m, num2)), ordinate6, item2.label, 0m, new decimal(Convert.ToDouble(decimal.Multiply(num2, 4m)) / 2.5), decimal.Multiply(2m, num2));
 						decimal num10 = decimal.Add(ordinate2, decimal.Multiply(2m, num));
 						kCS_DrawingObjectData.Add_Line(num10, ordinate6, decimal.Add(num10, d), ordinate6, KCS_DrawingObjectLayer.AXIS_CIRCLE);
 					}
@@ -9174,7 +9174,7 @@ public class clsSYS_TYPE
 		}
 	}
 
-	private static void SYqWEA0YaH(ref KCS_DrawingObjectData P_0, decimal P_1, decimal P_2, object P_3, decimal P_4, decimal P_5, decimal P_6)
+	private static void generatedMethod_0618(ref KCS_DrawingObjectData P_0, decimal P_1, decimal P_2, object P_3, decimal P_4, decimal P_5, decimal P_6)
 	{
 		P_0.Add_Circle(P_1, P_2, P_6, KCS_DrawingObjectLayer.AXIS_CIRCLE);
 		P_0.Add_Text(P_1, P_2, (string)P_3, P_5, P_4, KCS_TextAlignment.MiddleCenter, "", KCS_DrawingObjectLayer.AXIS_LABEL);

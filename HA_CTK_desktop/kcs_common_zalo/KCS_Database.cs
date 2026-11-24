@@ -132,7 +132,7 @@ public class KCS_Database<T> : List<T>
 		}
 	}
 
-	private int D43VLO0aTu;
+	private int int32Field_1229;
 
 	public string Tablename;
 
@@ -144,7 +144,7 @@ public class KCS_Database<T> : List<T>
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		D43VLO0aTu = 0;
+		int32Field_1229 = 0;
 		Tablename = typeof(T).Name;
 	}
 
@@ -158,16 +158,16 @@ public class KCS_Database<T> : List<T>
 				int num = Conversions.ToInteger(property.GetValue(item));
 				if (num == 0)
 				{
-					D43VLO0aTu++;
-					property.SetValue(item, D43VLO0aTu);
+					int32Field_1229++;
+					property.SetValue(item, int32Field_1229);
 				}
 				else
 				{
-					D43VLO0aTu = Math.Max(D43VLO0aTu, num);
+					int32Field_1229 = Math.Max(int32Field_1229, num);
 				}
 			}
 			base.Add(item);
-			return D43VLO0aTu;
+			return int32Field_1229;
 		}
 	}
 
@@ -243,7 +243,7 @@ public class KCS_Database<T> : List<T>
 	public new void Clear()
 	{
 		base.Clear();
-		D43VLO0aTu = 0;
+		int32Field_1229 = 0;
 	}
 
 	static KCS_Database()

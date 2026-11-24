@@ -8,10 +8,10 @@ using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using ctk_common;
 
-namespace v7ZOVmlo7poK9ErYZcc;
+namespace GeneratedNamespace_0072;
 
 [StandardModule]
-internal sealed class XqF9IjlqPHaU6rQmj2u
+internal sealed class GeneratedType_0020
 {
 	[CompilerGenerated]
 	internal sealed class _Closure_0024__4_002D0
@@ -100,9 +100,9 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 		}
 	}
 
-	private static object wYXlJQbKBh;
+	private static object threadField_0209;
 
-	private static object Ff4lrrPOdm;
+	private static object dispatcherField_0210;
 
 	private static object VBLlwmmtq3;
 
@@ -112,17 +112,17 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 	{
 		if (VBLlwmmtq3 == null)
 		{
-			wYXlJQbKBh = new Thread([SpecialName] () =>
+			threadField_0209 = new Thread([SpecialName] () =>
 			{
 				VBLlwmmtq3 = new vExportStatus();
-				Ff4lrrPOdm = Dispatcher.CurrentDispatcher;
+				dispatcherField_0210 = Dispatcher.CurrentDispatcher;
 				((Window)VBLlwmmtq3).Show();
 				Dispatcher.Run();
 			});
-			((Thread)wYXlJQbKBh).SetApartmentState(ApartmentState.STA);
-			((Thread)wYXlJQbKBh).IsBackground = true;
-			((Thread)wYXlJQbKBh).Start();
-			while (Ff4lrrPOdm == null)
+			((Thread)threadField_0209).SetApartmentState(ApartmentState.STA);
+			((Thread)threadField_0209).IsBackground = true;
+			((Thread)threadField_0209).Start();
+			while (dispatcherField_0210 == null)
 			{
 				Thread.Sleep(10);
 			}
@@ -134,11 +134,11 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 		_Closure_0024__4_002D0 CS_0024_003C_003E8__locals4 = new _Closure_0024__4_002D0();
 		CS_0024_003C_003E8__locals4._0024VB_0024Local_text = (string)P_0;
 		CS_0024_003C_003E8__locals4._0024VB_0024Local_xValueMax = P_1;
-		if (Ff4lrrPOdm == null)
+		if (dispatcherField_0210 == null)
 		{
 			return;
 		}
-		((Dispatcher)Ff4lrrPOdm).Invoke((Action)([SpecialName] () =>
+		((Dispatcher)dispatcherField_0210).Invoke((Action)([SpecialName] () =>
 		{
 			if (VBLlwmmtq3 != null)
 			{
@@ -153,11 +153,11 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 		_Closure_0024__5_002D0 CS_0024_003C_003E8__locals4 = new _Closure_0024__5_002D0();
 		CS_0024_003C_003E8__locals4._0024VB_0024Local_percent = P_0;
 		CS_0024_003C_003E8__locals4._0024VB_0024Local_xText = (string)P_1;
-		if (Ff4lrrPOdm == null)
+		if (dispatcherField_0210 == null)
 		{
 			return;
 		}
-		((Dispatcher)Ff4lrrPOdm).Invoke((Action)([SpecialName] () =>
+		((Dispatcher)dispatcherField_0210).Invoke((Action)([SpecialName] () =>
 		{
 			if (VBLlwmmtq3 != null)
 			{
@@ -170,11 +170,11 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 
 	public static void M1llMcSyWd()
 	{
-		if (Ff4lrrPOdm == null)
+		if (dispatcherField_0210 == null)
 		{
 			return;
 		}
-		((Dispatcher)Ff4lrrPOdm).Invoke((Action)([SpecialName] () =>
+		((Dispatcher)dispatcherField_0210).Invoke((Action)([SpecialName] () =>
 		{
 			if (VBLlwmmtq3 != null)
 			{
@@ -185,11 +185,11 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 
 	public static void Close()
 	{
-		if (Ff4lrrPOdm == null)
+		if (dispatcherField_0210 == null)
 		{
 			return;
 		}
-		((Dispatcher)Ff4lrrPOdm).Invoke((Action)([SpecialName] () =>
+		((Dispatcher)dispatcherField_0210).Invoke((Action)([SpecialName] () =>
 		{
 			if (VBLlwmmtq3 != null)
 			{
@@ -197,11 +197,11 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 			}
 		}));
 		VBLlwmmtq3 = null;
-		Ff4lrrPOdm = null;
-		wYXlJQbKBh = null;
+		dispatcherField_0210 = null;
+		threadField_0209 = null;
 	}
 
-	static XqF9IjlqPHaU6rQmj2u()
+	static GeneratedType_0020()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -211,8 +211,8 @@ internal sealed class XqF9IjlqPHaU6rQmj2u
 		return xktE1J6hWgAnSbkSW42y == null;
 	}
 
-	internal static XqF9IjlqPHaU6rQmj2u HKWMr66hnV13doMKLJ4H()
+	internal static GeneratedType_0020 HKWMr66hnV13doMKLJ4H()
 	{
-		return (XqF9IjlqPHaU6rQmj2u)xktE1J6hWgAnSbkSW42y;
+		return (GeneratedType_0020)xktE1J6hWgAnSbkSW42y;
 	}
 }

@@ -11,12 +11,12 @@
       </ResourceDictionary.MergedDictionaries>
     </ResourceDictionary>
   </FrameworkElement.Resources>
-  <Border Padding="10,5" MouseLeftButtonDown="k913hx8K9s">
+  <Border Padding="10,5" MouseLeftButtonDown="generatedMethod_1043">
     <Grid>
       <TextBlock Name="lblShowText" Text="Nhập nội dung">
         <!--Unknown connection ID: 2-->
       </TextBlock>
-      <TextBox Name="txtEditor" Margin="-5,0" LostFocus="YUW3Xj5BMk" PreviewKeyDown="qAc3EyXjt1" />
+      <TextBox Name="txtEditor" Margin="-5,0" LostFocus="generatedMethod_1044" PreviewKeyDown="generatedMethod_1045" />
     </Grid>
   </Border>
 </UserControl>

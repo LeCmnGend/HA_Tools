@@ -18,11 +18,11 @@ public class clsFunc_NamePipes
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private bool c90pmqE4eG;
+		private bool booleanField_0547;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string Is0pc0lGCr;
+		private string stringField_0548;
 
 		internal static cSTR_NamePipeMessage cqFoyS6oBmTTpwlPdhff;
 
@@ -31,12 +31,12 @@ public class clsFunc_NamePipes
 			[CompilerGenerated]
 			get
 			{
-				return c90pmqE4eG;
+				return booleanField_0547;
 			}
 			[CompilerGenerated]
 			set
 			{
-				c90pmqE4eG = value;
+				booleanField_0547 = value;
 			}
 		}
 
@@ -45,12 +45,12 @@ public class clsFunc_NamePipes
 			[CompilerGenerated]
 			get
 			{
-				return Is0pc0lGCr;
+				return stringField_0548;
 			}
 			[CompilerGenerated]
 			set
 			{
-				Is0pc0lGCr = value;
+				stringField_0548 = value;
 			}
 		}
 
@@ -600,7 +600,7 @@ public class clsFunc_NamePipes
 				using StreamWriter streamWriter = new StreamWriter(namedPipeServerStream, Encoding.UTF8);
 				streamWriter.AutoFlush = true;
 				string namePipes_PipeName_for_Query = Get_NamePipes_PipeName_for_Query();
-				string value = QbEW4LX8mG((await NamePipe_CallPipe(namePipes_PipeName_for_Query)).message);
+				string value = generatedMethod_0546((await NamePipe_CallPipe(namePipes_PipeName_for_Query)).message);
 				await streamWriter.WriteLineAsync(value);
 			}
 			catch (Exception projectError)
@@ -619,7 +619,7 @@ public class clsFunc_NamePipes
 		}
 	}
 
-	private string QbEW4LX8mG(string P_0)
+	private string generatedMethod_0546(string P_0)
 	{
 		return LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23420);
 	}

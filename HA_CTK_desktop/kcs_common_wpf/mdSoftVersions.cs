@@ -6,13 +6,13 @@ namespace kcs_common_wpf;
 
 public class mdSoftVersions
 {
-	private string fTvC8fyx9t;
+	private string stringField_1105;
 
 	private string fwJCOuvdUK;
 
-	private string loXC4ohMsq;
+	private string stringField_1106;
 
-	private bool JhdClcNKlV;
+	private bool booleanField_1107;
 
 	internal static mdSoftVersions nKUIXk6zcAIGrJXmbfwg;
 
@@ -20,11 +20,11 @@ public class mdSoftVersions
 	{
 		get
 		{
-			return fTvC8fyx9t;
+			return stringField_1105;
 		}
 		set
 		{
-			fTvC8fyx9t = value;
+			stringField_1105 = value;
 		}
 	}
 
@@ -44,11 +44,11 @@ public class mdSoftVersions
 	{
 		get
 		{
-			return loXC4ohMsq;
+			return stringField_1106;
 		}
 		set
 		{
-			loXC4ohMsq = value;
+			stringField_1106 = value;
 		}
 	}
 
@@ -56,11 +56,11 @@ public class mdSoftVersions
 	{
 		get
 		{
-			return JhdClcNKlV;
+			return booleanField_1107;
 		}
 		set
 		{
-			JhdClcNKlV = value;
+			booleanField_1107 = value;
 		}
 	}
 

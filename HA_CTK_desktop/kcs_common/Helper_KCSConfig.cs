@@ -4,8 +4,8 @@ using System.IO;
 using System.Text;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
-using xukkiJnceCb8RixJcye;
+using GeneratedNamespace_0032;
+using GeneratedNamespace_0080;
 
 namespace kcs_common;
 
@@ -16,7 +16,7 @@ public sealed class Helper_KCSConfig
 
 	public static void File_Save_KCS_Config()
 	{
-		string value = XQ7YCkTRN2();
+		string value = generatedMethod_0880();
 		if (File.Exists(clsSYS_VAR.File_KCS_Config))
 		{
 			File.Delete(clsSYS_VAR.File_KCS_Config);
@@ -34,23 +34,23 @@ public sealed class Helper_KCSConfig
 			try
 			{
 				string text = streamReader.ReadLine();
-				H0qYGhtvS9(text);
+				generatedMethod_0881(text);
 			}
 			catch (Exception projectError)
 			{
 				ProjectData.SetProjectError(projectError);
-				r0KYRP8fB1();
+				generatedMethod_0882();
 				ProjectData.ClearProjectError();
 			}
 			streamReader.Close();
 		}
 		else
 		{
-			r0KYRP8fB1();
+			generatedMethod_0882();
 		}
 	}
 
-	private static string aD2YIt6suj()
+	private static string generatedMethod_0872()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4500), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopCotThep_Type)));
@@ -69,7 +69,7 @@ public sealed class Helper_KCSConfig
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5518), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_KhoangCach2DoanNoi)));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5602), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_LotMong_T1)));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5670), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_LotMong_T2)));
-		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5738), c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788))));
+		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5738), GeneratedType_0100.dPQYhod9Uh(clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788))));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5794), clsSYS_VAR.SYS_KCS_CONFIG_FILE_STYLE));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5848), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_TEXT_HEIGHT)));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5904), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_TEXT_HEIGHT_MID)));
@@ -84,7 +84,7 @@ public sealed class Helper_KCSConfig
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static void d7YYsxqR1y(object P_0)
+	private static void generatedMethod_0873(object P_0)
 	{
 		ArrayList arrayList = DBCTCHnml0Rnqd9kFvb.haMnYvdSUP(P_0);
 		foreach (object item in arrayList)
@@ -229,7 +229,7 @@ public sealed class Helper_KCSConfig
 			case 250965205u:
 				if (Operators.CompareString(data_tag, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5738), TextCompare: false) == 0)
 				{
-					clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array = c3hN5mYVF6imYj6Ma66.XJnYjDdWBp(data_value, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
+					clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array = GeneratedType_0100.XJnYjDdWBp(data_value, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 				}
 				break;
 			case 234860177u:
@@ -266,7 +266,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static void WuwYdNsOFG(object P_0)
+	private static void generatedMethod_0874(object P_0)
 	{
 		ArrayList arrayList = DBCTCHnml0Rnqd9kFvb.haMnYvdSUP(P_0);
 		foreach (object item in arrayList)
@@ -538,7 +538,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static string v5jYxCONHB()
+	private static string generatedMethod_0875()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(6428), clsSYS_VAR.SYS_L_AXIS));
@@ -587,14 +587,14 @@ public sealed class Helper_KCSConfig
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static string LWjYbKBDrn()
+	private static string generatedMethod_0876()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7816), clsSYS_VAR.SYS_TextStyle));
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static void P1UY23Mloc(object P_0)
+	private static void generatedMethod_0877(object P_0)
 	{
 		ArrayList arrayList = DBCTCHnml0Rnqd9kFvb.haMnYvdSUP(P_0);
 		foreach (object item in arrayList)
@@ -609,7 +609,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static string YLrY3l9uco()
+	private static string generatedMethod_0878()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7846), clsSYS_VAR.SYS_HatchPattern_BetongCotThep));
@@ -617,7 +617,7 @@ public sealed class Helper_KCSConfig
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static void DJPYaB9PWl(object P_0)
+	private static void generatedMethod_0879(object P_0)
 	{
 		ArrayList arrayList = DBCTCHnml0Rnqd9kFvb.haMnYvdSUP(P_0);
 		foreach (object item in arrayList)
@@ -639,22 +639,22 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static string XQ7YCkTRN2()
+	private static string generatedMethod_0880()
 	{
 		string text = "";
 		ArrayList arrayList = new ArrayList();
-		text = aD2YIt6suj();
+		text = generatedMethod_0872();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7966), text));
-		text = v5jYxCONHB();
+		text = generatedMethod_0875();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7982), text));
-		text = LWjYbKBDrn();
+		text = generatedMethod_0876();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7996), text));
-		text = YLrY3l9uco();
+		text = generatedMethod_0878();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8018), text));
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static void H0qYGhtvS9(object P_0)
+	private static void generatedMethod_0881(object P_0)
 	{
 		try
 		{
@@ -670,21 +670,21 @@ public sealed class Helper_KCSConfig
 					{
 						if (Operators.CompareString(data_tag, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7996), TextCompare: false) == 0)
 						{
-							P1UY23Mloc(data_value);
+							generatedMethod_0877(data_value);
 						}
 						else if (Operators.CompareString(data_tag, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8018), TextCompare: false) == 0)
 						{
-							DJPYaB9PWl(data_value);
+							generatedMethod_0879(data_value);
 						}
 					}
 					else
 					{
-						WuwYdNsOFG(data_value);
+						generatedMethod_0874(data_value);
 					}
 				}
 				else
 				{
-					d7YYsxqR1y(data_value);
+					generatedMethod_0873(data_value);
 				}
 			}
 		}
@@ -695,7 +695,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static void r0KYRP8fB1()
+	private static void generatedMethod_0882()
 	{
 		clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopCotThep_Type = clsSYS_VAR.SYS_ID_KCS_CONFIG_TongHopCotThep_01_TheoNhomDuongKinh;
 		clsSYS_VAR.SYS_KCS_CONFIG_BarNote_KyHieuDuongKinh = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8046);

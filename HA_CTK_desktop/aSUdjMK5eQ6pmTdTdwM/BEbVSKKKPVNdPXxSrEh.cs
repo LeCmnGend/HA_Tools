@@ -1,17 +1,17 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using CLij1g5hIOjUIZle13W;
+using GeneratedNamespace_0000;
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
-using iVnwAmKMhSGvke0y5nX;
+using GeneratedNamespace_0051;
 using kcs_common;
 
-namespace aSUdjMK5eQ6pmTdTdwM;
+namespace GeneratedNamespace_0036;
 
 [StandardModule]
-internal sealed class BEbVSKKKPVNdPXxSrEh
+internal sealed class GeneratedType_0055
 {
 	private static object GFqTKr6igKhYv9xatrnJ;
 
@@ -135,11 +135,11 @@ internal sealed class BEbVSKKKPVNdPXxSrEh
 		{
 			if (((ArrayList)P_0).Count != 0)
 			{
-				string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + z9DuiX5txJMJn0bVuAb.VKt5XKBoSf(Conversions.ToString(((ArrayList)P_0)[0]));
+				string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + GeneratedType_0058.VKt5XKBoSf(Conversions.ToString(((ArrayList)P_0)[0]));
 				int num = ((ArrayList)P_0).Count - 1;
 				for (int i = 1; i <= num; i++)
 				{
-					text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9528) + z9DuiX5txJMJn0bVuAb.VKt5XKBoSf(Conversions.ToString(((ArrayList)P_0)[i]));
+					text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9528) + GeneratedType_0058.VKt5XKBoSf(Conversions.ToString(((ArrayList)P_0)[i]));
 				}
 				return text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
 			}
@@ -224,7 +224,7 @@ internal sealed class BEbVSKKKPVNdPXxSrEh
 		{
 			arrayList.Add(item.Get_to_String());
 		}
-		return ij2v47KAAqdoQQV7fZs.zZHKweXV4b(arrayList);
+		return GeneratedType_0056.zZHKweXV4b(arrayList);
 	}
 
 	public static ArrayList ARDKs6lurQ(object P_0)
@@ -236,7 +236,7 @@ internal sealed class BEbVSKKKPVNdPXxSrEh
 		}
 		try
 		{
-			ArrayList arrayList2 = ij2v47KAAqdoQQV7fZs.UrrKzbsxpq(P_0);
+			ArrayList arrayList2 = GeneratedType_0056.UrrKzbsxpq(P_0);
 			foreach (object item in arrayList2)
 			{
 				string xText = Conversions.ToString(item);
@@ -261,7 +261,7 @@ internal sealed class BEbVSKKKPVNdPXxSrEh
 		return list;
 	}
 
-	static BEbVSKKKPVNdPXxSrEh()
+	static GeneratedType_0055()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -271,8 +271,8 @@ internal sealed class BEbVSKKKPVNdPXxSrEh
 		return GFqTKr6igKhYv9xatrnJ == null;
 	}
 
-	internal static BEbVSKKKPVNdPXxSrEh gmXS7E6itVhfxqaeLMP7()
+	internal static GeneratedType_0055 gmXS7E6itVhfxqaeLMP7()
 	{
-		return (BEbVSKKKPVNdPXxSrEh)GFqTKr6igKhYv9xatrnJ;
+		return (GeneratedType_0055)GFqTKr6igKhYv9xatrnJ;
 	}
 }

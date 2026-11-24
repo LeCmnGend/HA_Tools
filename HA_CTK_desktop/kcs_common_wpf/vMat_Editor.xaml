@@ -62,9 +62,9 @@
                   <RowDefinition Height="auto" />
                 </Grid.RowDefinitions>
                 <TextBlock VerticalAlignment="Center" Text="Design Code" />
-                <ComboBox Name="cboDesign_CODE" Grid.Column="1" SelectionChanged="asIaZ6Fhfm" />
+                <ComboBox Name="cboDesign_CODE" Grid.Column="1" SelectionChanged="generatedMethod_1090" />
                 <TextBlock Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Text="Math type" />
-                <ComboBox Name="cboMat_Type" Grid.Row="1" Grid.Column="1" SelectionChanged="asIaZ6Fhfm" />
+                <ComboBox Name="cboMat_Type" Grid.Row="1" Grid.Column="1" SelectionChanged="generatedMethod_1090" />
                 <TextBlock Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Text="Name" />
                 <TextBox Name="txtName" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center">
                   <!--Unknown connection ID: 7-->
@@ -152,7 +152,7 @@
           </GroupBox>
         </Border>
         <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
-          <Button Width="80" Height="36" Padding="5" Content="Confirm" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" Click="Gc5aDxvxWB" />
+          <Button Width="80" Height="36" Padding="5" Content="Confirm" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" Click="generatedMethod_1089" />
           <Button Width="60" Height="36" Margin="5,0,0,0" Padding="5" Content="Cancel" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
         </StackPanel>
       </Grid>

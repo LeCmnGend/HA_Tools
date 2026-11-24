@@ -5,7 +5,7 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace P4bbQjXKlQf3p45aMSL;
+namespace GeneratedNamespace_0017;
 
 [StandardModule]
 internal sealed class wf48wUXPCNGoPVA6yu3

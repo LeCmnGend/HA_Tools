@@ -1,13 +1,13 @@
 using System.Collections;
 using Microsoft.VisualBasic.CompilerServices;
-using Qoyks3OOpWsvPmqKD7H;
+using GeneratedNamespace_0020;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
 
-namespace J3mQTrOXoSOONKUC0LH;
+namespace GeneratedNamespace_0009;
 
 [StandardModule]
-internal sealed class qtZPMTOhXogZmsJATcJ
+internal sealed class GeneratedType_0016
 {
 	private static object s8kC1r6jw7r4vgEuXyc5;
 
@@ -20,7 +20,7 @@ internal sealed class qtZPMTOhXogZmsJATcJ
 			{
 				arrayList.Add(((item == null) ? default(clsSYS_DATA_Tag.STR_DATA_TAG) : ((clsSYS_DATA_Tag.STR_DATA_TAG)item)).Get_to_String());
 			}
-			return y4a547O8eELN4rsbkfB.AajOylPSyx(arrayList, "");
+			return GeneratedType_0015.AajOylPSyx(arrayList, "");
 		}
 		return "";
 	}
@@ -56,7 +56,7 @@ internal sealed class qtZPMTOhXogZmsJATcJ
 				string value = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9566) + text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9572);
 				arrayList.Add(value);
 			}
-			return y4a547O8eELN4rsbkfB.AajOylPSyx(arrayList, "");
+			return GeneratedType_0015.AajOylPSyx(arrayList, "");
 		}
 		return "";
 	}
@@ -87,7 +87,7 @@ internal sealed class qtZPMTOhXogZmsJATcJ
 		return result;
 	}
 
-	static qtZPMTOhXogZmsJATcJ()
+	static GeneratedType_0016()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -97,8 +97,8 @@ internal sealed class qtZPMTOhXogZmsJATcJ
 		return s8kC1r6jw7r4vgEuXyc5 == null;
 	}
 
-	internal static qtZPMTOhXogZmsJATcJ gqQGbN6tTeewioQFv9di()
+	internal static GeneratedType_0016 gqQGbN6tTeewioQFv9di()
 	{
-		return (qtZPMTOhXogZmsJATcJ)s8kC1r6jw7r4vgEuXyc5;
+		return (GeneratedType_0016)s8kC1r6jw7r4vgEuXyc5;
 	}
 }

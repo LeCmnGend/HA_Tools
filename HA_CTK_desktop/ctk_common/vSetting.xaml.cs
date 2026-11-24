@@ -31,12 +31,12 @@ public partial class vSetting : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txt_R_Steel")]
-	private TextBox FBLFmdCxEl;
+	private TextBox textBoxField_0252;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("myImage")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image e0mFcVrF1E;
+	private Image imageField_0253;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -46,12 +46,12 @@ public partial class vSetting : Window, IComponentConnector
 	[CompilerGenerated]
 	[AccessedThroughProperty("btn_Get_N")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Button VawFYQq4cJ;
+	private Button buttonField_0254;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("chk_Dim")]
-	private RadioButton riLFnLyQ8x;
+	private RadioButton radioButtonField_0255;
 
 	[AccessedThroughProperty("chk_Input")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -61,19 +61,19 @@ public partial class vSetting : Window, IComponentConnector
 	[AccessedThroughProperty("butOK")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Button yvFFkGiSjH;
+	private Button buttonField_0256;
 
 	[AccessedThroughProperty("img_L_Steel")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image NP1FQpN1FY;
+	private Image imageField_0257;
 
 	[AccessedThroughProperty("img_R_Steel")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image dwXFplK9L6;
+	private Image imageField_0258;
 
-	private bool OEoFIvfGp2;
+	private bool booleanField_0259;
 
 	private static vSetting OU7DYk6hgBFrwIou2x4g;
 
@@ -127,13 +127,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return FBLFmdCxEl;
+			return textBoxField_0252;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			FBLFmdCxEl = value;
+			textBoxField_0252 = value;
 		}
 	}
 
@@ -142,13 +142,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return e0mFcVrF1E;
+			return imageField_0253;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			e0mFcVrF1E = value;
+			imageField_0253 = value;
 		}
 	}
 
@@ -172,13 +172,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return VawFYQq4cJ;
+			return buttonField_0254;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			VawFYQq4cJ = value;
+			buttonField_0254 = value;
 		}
 	}
 
@@ -187,13 +187,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return riLFnLyQ8x;
+			return radioButtonField_0255;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			riLFnLyQ8x = value;
+			radioButtonField_0255 = value;
 		}
 	}
 
@@ -217,13 +217,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return yvFFkGiSjH;
+			return buttonField_0256;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			yvFFkGiSjH = value;
+			buttonField_0256 = value;
 		}
 	}
 
@@ -232,13 +232,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return NP1FQpN1FY;
+			return imageField_0257;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			NP1FQpN1FY = value;
+			imageField_0257 = value;
 		}
 	}
 
@@ -247,13 +247,13 @@ public partial class vSetting : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return dwXFplK9L6;
+			return imageField_0258;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			dwXFplK9L6 = value;
+			imageField_0258 = value;
 		}
 	}
 
@@ -266,7 +266,7 @@ public partial class vSetting : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void g6YFluDcAm(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0260(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -274,7 +274,7 @@ public partial class vSetting : Window, IComponentConnector
 		}
 	}
 
-	private void PQ0Fyga23y(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0261(object P_0, RoutedEventArgs P_1)
 	{
 		clsSYS_TYPE.SYS_Config.L_Steel = Conversions.ToDecimal(txt_L_Steel.Text);
 		clsSYS_TYPE.SYS_Config.R_Steel = Conversions.ToDecimal(txt_R_Steel.Text);
@@ -288,11 +288,11 @@ public partial class vSetting : Window, IComponentConnector
 		Close();
 	}
 
-	private void pKyFvJkufs(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0262(object P_0, RoutedEventArgs P_1)
 	{
 	}
 
-	private void k3mFDnf2sv(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0263(object P_0, RoutedEventArgs P_1)
 	{
 		clsSYS_TYPE.Load_Config();
 		txt_L_Steel.Text = Conversions.ToString(clsSYS_TYPE.SYS_Config.L_Steel);
@@ -309,7 +309,7 @@ public partial class vSetting : Window, IComponentConnector
 		}
 	}
 
-	private void CicFZ6VRxQ(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0264(object P_0, MouseButtonEventArgs P_1)
 	{
 		img_L_Steel.Visibility = Visibility.Visible;
 		img_R_Steel.Visibility = Visibility.Hidden;
@@ -321,7 +321,7 @@ public partial class vSetting : Window, IComponentConnector
 		img_R_Steel.Visibility = Visibility.Visible;
 	}
 
-	private void AwaF0j8EIw(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0265(object P_0, RoutedEventArgs P_1)
 	{
 		if (!clsSYS_TYPE.SYS_Config.Chk_isSL)
 		{

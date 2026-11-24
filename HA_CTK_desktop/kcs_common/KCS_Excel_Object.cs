@@ -12,13 +12,13 @@ namespace kcs_common;
 
 public class KCS_Excel_Object
 {
-	private object e2KYca804M;
+	private object generatedField_0869;
 
 	private object oJBYW1idla;
 
-	private object wZbYYqMqdt;
+	private object generatedField_0870;
 
-	private CultureInfo QNuYnFNF9E;
+	private CultureInfo cultureInfoField_0871;
 
 	private clsKCS_DATA_Tag_v3.KCS_DATA_Tag_Array ubUYBTemkV;
 
@@ -35,22 +35,22 @@ public class KCS_Excel_Object
 
 	public void Start_Excel()
 	{
-		QNuYnFNF9E = Thread.CurrentThread.CurrentCulture;
+		cultureInfoField_0871 = Thread.CurrentThread.CurrentCulture;
 		Thread.CurrentThread.CurrentCulture = new CultureInfo(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21588));
-		e2KYca804M = RuntimeHelpers.GetObjectValue(Interaction.CreateObject(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21602)));
-		NewLateBinding.LateSet(e2KYca804M, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30686), new object[1] { false }, null, null);
-		NewLateBinding.LateSet(e2KYca804M, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30718), new object[1] { false }, null, null);
+		generatedField_0869 = RuntimeHelpers.GetObjectValue(Interaction.CreateObject(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21602)));
+		NewLateBinding.LateSet(generatedField_0869, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30686), new object[1] { false }, null, null);
+		NewLateBinding.LateSet(generatedField_0869, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(30718), new object[1] { false }, null, null);
 	}
 
 	public void Close_Excel()
 	{
-		e2KYca804M = null;
-		Thread.CurrentThread.CurrentCulture = QNuYnFNF9E;
+		generatedField_0869 = null;
+		Thread.CurrentThread.CurrentCulture = cultureInfoField_0871;
 	}
 
 	public void Open_File(string file_name, int isSetWorkSheet = 1)
 	{
-		object instance = NewLateBinding.LateGet(e2KYca804M, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21640), new object[0], null, null, null);
+		object instance = NewLateBinding.LateGet(generatedField_0869, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21640), new object[0], null, null, null);
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21662);
 		object[] array = new object[1] { file_name };
 		object[] array2 = array;
@@ -67,7 +67,7 @@ public class KCS_Excel_Object
 		{
 			isSetWorkSheet = (int)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array2[0]), typeof(int));
 		}
-		wZbYYqMqdt = RuntimeHelpers.GetObjectValue(obj);
+		generatedField_0870 = RuntimeHelpers.GetObjectValue(obj);
 	}
 
 	public void Close_File(bool isWithSave = true)
@@ -77,7 +77,7 @@ public class KCS_Excel_Object
 			NewLateBinding.LateCall(oJBYW1idla, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21698), new object[0], null, null, null, IgnoreReturn: true);
 		}
 		NewLateBinding.LateCall(oJBYW1idla, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21710), new object[0], null, null, null, IgnoreReturn: true);
-		wZbYYqMqdt = null;
+		generatedField_0870 = null;
 		oJBYW1idla = null;
 	}
 
@@ -94,7 +94,7 @@ public class KCS_Excel_Object
 		{
 			id = (int)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array2[0]), typeof(int));
 		}
-		wZbYYqMqdt = RuntimeHelpers.GetObjectValue(obj);
+		generatedField_0870 = RuntimeHelpers.GetObjectValue(obj);
 	}
 
 	public void Get_Key_List(string Column_Head_Text, string KEY_END_OF_FILE = "KEY_END_OF_FILE")
@@ -130,7 +130,7 @@ public class KCS_Excel_Object
 	public string Get_Cell_Value(string Column_Label, int Row_Num)
 	{
 		string text = Column_Label + Row_Num.ToString().Trim();
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382);
 		object[] array = new object[1] { text };
 		object[] array2 = array;
@@ -146,7 +146,7 @@ public class KCS_Excel_Object
 
 	public object[,] Get_Range_Value(string startCell, int rows, int cols)
 	{
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382);
 		object[] array = new object[1] { startCell };
 		object[] array2 = array;
@@ -177,7 +177,7 @@ public class KCS_Excel_Object
 	public void Set_Cell_Value(string Column_Label, int Row_Num, object tValue)
 	{
 		string text = Column_Label + Conversions.ToString(Row_Num);
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382);
 		object[] array = new object[1] { text };
 		object[] array2 = array;
@@ -194,7 +194,7 @@ public class KCS_Excel_Object
 	public void Set_Cell_Value(int Column_Num, int Row_Num, object tValue)
 	{
 		string text = Conversions.ToString(Strings.Chr(checked(Column_Num + 64))) + Conversions.ToString(Row_Num);
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382);
 		object[] array = new object[1] { text };
 		object[] array2 = array;
@@ -210,7 +210,7 @@ public class KCS_Excel_Object
 
 	public void Set_Range_Value(string startCell, object[,] data)
 	{
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382);
 		object[] array = new object[1] { startCell };
 		object[] array2 = array;
@@ -235,7 +235,7 @@ public class KCS_Excel_Object
 		try
 		{
 			string text = Column_Label + Conversions.ToString(Row_Num);
-			object instance = wZbYYqMqdt;
+			object instance = generatedField_0870;
 			string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382);
 			object[] array = new object[1] { text };
 			object[] array2 = array;
@@ -251,7 +251,7 @@ public class KCS_Excel_Object
 			double num2 = Conversions.ToDouble(NewLateBinding.LateGet(objectValue, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21448), new object[0], null, null, null));
 			double num3 = Conversions.ToDouble(NewLateBinding.LateGet(objectValue, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21458), new object[0], null, null, null));
 			double num4 = Conversions.ToDouble(NewLateBinding.LateGet(objectValue, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21472), new object[0], null, null, null));
-			object instance2 = NewLateBinding.LateGet(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21488), new object[0], null, null, null);
+			object instance2 = NewLateBinding.LateGet(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21488), new object[0], null, null, null);
 			string memberName2 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21504);
 			object[] array5 = new object[7];
 			array5[6] = imagePath;
@@ -310,7 +310,7 @@ public class KCS_Excel_Object
 		bool result;
 		try
 		{
-			object instance = wZbYYqMqdt;
+			object instance = generatedField_0870;
 			string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21724);
 			object[] array = new object[2] { 0, save_file_pdf };
 			object[] array2 = array;
@@ -337,17 +337,17 @@ public class KCS_Excel_Object
 
 	public void Hide_Range(int Row_Start, int Row_End)
 	{
-		NewLateBinding.LateSetComplex(NewLateBinding.LateGet(NewLateBinding.LateGet(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382), new object[1] { LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4112) + Conversions.ToString(Row_Start) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21766) + Conversions.ToString(Row_End) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21774), new object[0], null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21796), new object[1] { true }, null, null, OptimisticSet: false, RValueBase: true);
+		NewLateBinding.LateSetComplex(NewLateBinding.LateGet(NewLateBinding.LateGet(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382), new object[1] { LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4112) + Conversions.ToString(Row_Start) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21766) + Conversions.ToString(Row_End) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21774), new object[0], null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21796), new object[1] { true }, null, null, OptimisticSet: false, RValueBase: true);
 	}
 
 	public void Hide_Cell(int Row_ID)
 	{
-		NewLateBinding.LateSetComplex(NewLateBinding.LateGet(NewLateBinding.LateGet(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382), new object[1] { LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4112) + Conversions.ToString(Row_ID) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21774), new object[0], null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21796), new object[1] { true }, null, null, OptimisticSet: false, RValueBase: true);
+		NewLateBinding.LateSetComplex(NewLateBinding.LateGet(NewLateBinding.LateGet(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382), new object[1] { LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4112) + Conversions.ToString(Row_ID) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21774), new object[0], null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21796), new object[1] { true }, null, null, OptimisticSet: false, RValueBase: true);
 	}
 
 	public void Select_Cell(int Col_ID, int Row_ID)
 	{
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21812);
 		object[] array = new object[2] { Row_ID, Col_ID };
 		object[] array2 = array;
@@ -367,7 +367,7 @@ public class KCS_Excel_Object
 
 	public void Select_Row(int Row_ID)
 	{
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21842);
 		object[] array = new object[1] { Row_ID };
 		object[] array2 = array;
@@ -383,13 +383,13 @@ public class KCS_Excel_Object
 
 	public void PasteTo(string Column_Name, int Row_ID)
 	{
-		NewLateBinding.LateCall(NewLateBinding.LateGet(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382), new object[1] { Column_Name + Conversions.ToString(Row_ID) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21826), new object[0], null, null, null, IgnoreReturn: true);
-		NewLateBinding.LateCall(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21854), new object[0], null, null, null, IgnoreReturn: true);
+		NewLateBinding.LateCall(NewLateBinding.LateGet(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21382), new object[1] { Column_Name + Conversions.ToString(Row_ID) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21826), new object[0], null, null, null, IgnoreReturn: true);
+		NewLateBinding.LateCall(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21854), new object[0], null, null, null, IgnoreReturn: true);
 	}
 
 	public void CopyPaste_Format(int CopyFromRowID, string pasteFromColLabel, string pasteToColLabel, int pasteFromRowID, int pasteToRowID)
 	{
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21842);
 		object[] array = new object[1] { CopyFromRowID };
 		object[] array2 = array;
@@ -401,12 +401,12 @@ public class KCS_Excel_Object
 			CopyFromRowID = (int)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array2[0]), typeof(int));
 		}
 		NewLateBinding.LateCall(instance2, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21868), new object[0], null, null, null, IgnoreReturn: true);
-		NewLateBinding.LateCall(NewLateBinding.LateGet(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21880), new object[1] { pasteFromColLabel + Conversions.ToString(pasteFromRowID) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062) + pasteToColLabel + Conversions.ToString(pasteToRowID) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21894), new object[1] { -4122 }, null, null, null, IgnoreReturn: true);
+		NewLateBinding.LateCall(NewLateBinding.LateGet(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21880), new object[1] { pasteFromColLabel + Conversions.ToString(pasteFromRowID) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062) + pasteToColLabel + Conversions.ToString(pasteToRowID) }, null, null, null), null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21894), new object[1] { -4122 }, null, null, null, IgnoreReturn: true);
 	}
 
 	public void CopyPaste_Range(string copy_rangename, string copyToCell)
 	{
-		object instance = wZbYYqMqdt;
+		object instance = generatedField_0870;
 		string memberName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21880);
 		object[] array = new object[1] { copy_rangename };
 		object[] array2 = array;
@@ -418,13 +418,13 @@ public class KCS_Excel_Object
 			copy_rangename = (string)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array2[0]), typeof(string));
 		}
 		NewLateBinding.LateCall(instance2, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21868), new object[0], null, null, null, IgnoreReturn: true);
-		instance2 = NewLateBinding.LateGet(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21880), array2 = new object[1] { copyToCell }, null, null, array4 = new bool[1] { true });
+		instance2 = NewLateBinding.LateGet(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21880), array2 = new object[1] { copyToCell }, null, null, array4 = new bool[1] { true });
 		if (array4[0])
 		{
 			copyToCell = (string)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array2[0]), typeof(string));
 		}
 		NewLateBinding.LateCall(instance2, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21826), new object[0], null, null, null, IgnoreReturn: true);
-		NewLateBinding.LateCall(wZbYYqMqdt, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21854), new object[0], null, null, null, IgnoreReturn: true);
+		NewLateBinding.LateCall(generatedField_0870, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21854), new object[0], null, null, null, IgnoreReturn: true);
 	}
 
 	static KCS_Excel_Object()

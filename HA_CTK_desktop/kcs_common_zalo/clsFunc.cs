@@ -1,8 +1,8 @@
 using Microsoft.VisualBasic.CompilerServices;
-using P1qktiV0TNrsCjveNfZ;
+using GeneratedNamespace_0016;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using WFj2nyV5Z0IR3PMDaDg;
+using GeneratedNamespace_0028;
 using kcs_common;
 
 namespace kcs_common_zalo;
@@ -39,7 +39,7 @@ public class clsFunc
 
 	public static string Return_Zalo_Reponse_Error(int error_id)
 	{
-		return N0v1PXVNx4Jn3msikbQ.cmhVPaZJ8x(error_id);
+		return GeneratedType_0126.cmhVPaZJ8x(error_id);
 	}
 
 	public static int Zalo_Send_ZNS_OTP(string phone, string otp)

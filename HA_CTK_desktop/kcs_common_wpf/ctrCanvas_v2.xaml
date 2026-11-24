@@ -11,7 +11,7 @@
     </ResourceDictionary>
   </FrameworkElement.Resources>
   <Grid Name="mainGrid">
-    <Canvas Name="mainCanvas" Background="{StaticResource KCS_BGLightColor}" ClipToBounds="True" Focusable="True" LayoutUpdated="Canvas_LayoutUpdated" MouseDown="HEo2Ig9153" MouseMove="nPe2sPP84U" MouseUp="tf32drUXWX" MouseWheel="DvJ2x6QQJH" SizeChanged="Canvas_SizeChanged" />
+    <Canvas Name="mainCanvas" Background="{StaticResource KCS_BGLightColor}" ClipToBounds="True" Focusable="True" LayoutUpdated="Canvas_LayoutUpdated" MouseDown="generatedMethod_1004" MouseMove="generatedMethod_1005" MouseUp="tf32drUXWX" MouseWheel="generatedMethod_1006" SizeChanged="Canvas_SizeChanged" />
     <StackPanel Name="stpInfo" Margin="5,0,0,0" VerticalAlignment="Bottom" Orientation="Horizontal">
       <TextBlock Margin="0" Text="XY: " />
       <TextBlock Name="lblXY" Margin="0" Text="1000 - 1000">

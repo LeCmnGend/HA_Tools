@@ -7,21 +7,21 @@ using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media;
-using K9TBlY84ScViixGr0sh;
-using KN31h48I5mmRZM27pwO;
+using GeneratedNamespace_0010;
+using GeneratedNamespace_0011;
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using Microsoft.Win32;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using Wynmcp8DuswERd6qL1g;
+using GeneratedNamespace_0029;
 using ctk_common;
-using ecgmOxHwE3I4aEbZ3Vp;
+using GeneratedNamespace_0043;
 using jsdd47852XHIEkOFhAq;
 using kcs_common;
 using kcs_common_wpf;
-using uZwUqvp8pbh1h3YQOv;
+using GeneratedNamespace_0071;
 
 namespace ctk_2024;
 
@@ -79,17 +79,17 @@ public partial class frmMain : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	private OpenFileDialog w9ZHcjZSBK;
 
-	private string zg7HWSnRD3;
+	private string stringField_0117;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("borMain")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Border gC1HYRpL2w;
+	private Border borderField_0118;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblForm_Title")]
-	private TextBlock W1mHnb9478;
+	private TextBlock textBlockField_0119;
 
 	[AccessedThroughProperty("chk_option")]
 	[CompilerGenerated]
@@ -99,17 +99,17 @@ public partial class frmMain : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtCK_Name")]
-	private TextBox GSoHk3IK9r;
+	private TextBox textBoxField_0120;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtCK_Num")]
-	private TextBox pZLHQ5fL1x;
+	private TextBox textBoxField_0121;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("L1")]
-	private RowDefinition OkTHps9r1a;
+	private RowDefinition rowDefinitionField_0122;
 
 	[AccessedThroughProperty("L2")]
 	[CompilerGenerated]
@@ -119,52 +119,52 @@ public partial class frmMain : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("L3")]
-	private RowDefinition E53Hs3F8bJ;
+	private RowDefinition rowDefinitionField_0123;
 
 	[AccessedThroughProperty("L4")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private RowDefinition c2BHdB6XZ4;
+	private RowDefinition rowDefinitionField_0124;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("L5")]
-	private RowDefinition aYrHxhfH4c;
+	private RowDefinition rowDefinitionField_0125;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("L6")]
-	private RowDefinition tr1HbDCVu6;
+	private RowDefinition rowDefinitionField_0126;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("L7")]
-	private RowDefinition EkUH2t930N;
+	private RowDefinition rowDefinitionField_0127;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("M")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private RowDefinition fjPH34C4fj;
+	private RowDefinition rowDefinitionField_0128;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("R")]
-	private RowDefinition d3DHa8qJWB;
+	private RowDefinition rowDefinitionField_0129;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("D")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private RowDefinition JcKHCgu3qY;
+	private RowDefinition rowDefinitionField_0130;
 
 	[AccessedThroughProperty("H")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private RowDefinition ysrHGJpUnW;
+	private RowDefinition rowDefinitionField_0131;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picType")]
-	private Image gjiHR5AjSj;
+	private Image imageField_0132;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -174,7 +174,7 @@ public partial class frmMain : Window, IComponentConnector
 	[AccessedThroughProperty("chkPower_Insert")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private CheckBox GGvHSiQjwh;
+	private CheckBox checkBoxField_0133;
 
 	[AccessedThroughProperty("txtFi")]
 	[CompilerGenerated]
@@ -184,27 +184,27 @@ public partial class frmMain : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblSL")]
-	private Label RQuHgpJo2y;
+	private Label labelField_0134;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtSL")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBox AmZHj6fi48;
+	private TextBox textBoxField_0135;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtAo")]
-	private TextBox lNSHt2MNM1;
+	private TextBox textBoxField_0136;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblL1")]
 	[CompilerGenerated]
-	private Label frWHhWv1qZ;
+	private Label labelField_0137;
 
 	[AccessedThroughProperty("txtL1")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox XlfHX9vT7R;
+	private TextBox textBoxField_0138;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -214,17 +214,17 @@ public partial class frmMain : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtL3")]
-	private TextBox E7lHiuUHZK;
+	private TextBox textBoxField_0139;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtL4")]
-	private TextBox Rh5HUKetIL;
+	private TextBox textBoxField_0140;
 
 	[AccessedThroughProperty("txtL5")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox WClH9KqFJk;
+	private TextBox textBoxField_0141;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -239,12 +239,12 @@ public partial class frmMain : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtM")]
-	private TextBox p5XHq3EmT7;
+	private TextBox textBoxField_0142;
 
 	[AccessedThroughProperty("txtR")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox iU4HoHNVeE;
+	private TextBox textBoxField_0143;
 
 	[AccessedThroughProperty("txtD")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -254,17 +254,17 @@ public partial class frmMain : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtH")]
-	private TextBox cxTHu0Z1Vh;
+	private TextBox textBoxField_0144;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("VScrollBar1")]
-	private ScrollViewer dsrHA9xLB6;
+	private ScrollViewer scrollViewerField_0145;
 
 	[AccessedThroughProperty("Stack_ThongKe")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private StackPanel CEqHM87b29;
+	private StackPanel stackPanelField_0146;
 
 	private bool booleanField_0147;
 
@@ -305,13 +305,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return gC1HYRpL2w;
+			return borderField_0118;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			gC1HYRpL2w = value;
+			borderField_0118 = value;
 		}
 	}
 
@@ -320,13 +320,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return W1mHnb9478;
+			return textBlockField_0119;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			W1mHnb9478 = value;
+			textBlockField_0119 = value;
 		}
 	}
 
@@ -350,13 +350,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return GSoHk3IK9r;
+			return textBoxField_0120;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			GSoHk3IK9r = value;
+			textBoxField_0120 = value;
 		}
 	}
 
@@ -365,13 +365,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return pZLHQ5fL1x;
+			return textBoxField_0121;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			pZLHQ5fL1x = value;
+			textBoxField_0121 = value;
 		}
 	}
 
@@ -380,13 +380,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return OkTHps9r1a;
+			return rowDefinitionField_0122;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			OkTHps9r1a = value;
+			rowDefinitionField_0122 = value;
 		}
 	}
 
@@ -410,13 +410,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return E53Hs3F8bJ;
+			return rowDefinitionField_0123;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			E53Hs3F8bJ = value;
+			rowDefinitionField_0123 = value;
 		}
 	}
 
@@ -425,13 +425,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return c2BHdB6XZ4;
+			return rowDefinitionField_0124;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			c2BHdB6XZ4 = value;
+			rowDefinitionField_0124 = value;
 		}
 	}
 
@@ -440,13 +440,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return aYrHxhfH4c;
+			return rowDefinitionField_0125;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			aYrHxhfH4c = value;
+			rowDefinitionField_0125 = value;
 		}
 	}
 
@@ -455,13 +455,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return tr1HbDCVu6;
+			return rowDefinitionField_0126;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			tr1HbDCVu6 = value;
+			rowDefinitionField_0126 = value;
 		}
 	}
 
@@ -470,13 +470,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return EkUH2t930N;
+			return rowDefinitionField_0127;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			EkUH2t930N = value;
+			rowDefinitionField_0127 = value;
 		}
 	}
 
@@ -485,13 +485,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fjPH34C4fj;
+			return rowDefinitionField_0128;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fjPH34C4fj = value;
+			rowDefinitionField_0128 = value;
 		}
 	}
 
@@ -500,13 +500,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return d3DHa8qJWB;
+			return rowDefinitionField_0129;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			d3DHa8qJWB = value;
+			rowDefinitionField_0129 = value;
 		}
 	}
 
@@ -515,13 +515,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return JcKHCgu3qY;
+			return rowDefinitionField_0130;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			JcKHCgu3qY = value;
+			rowDefinitionField_0130 = value;
 		}
 	}
 
@@ -530,13 +530,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ysrHGJpUnW;
+			return rowDefinitionField_0131;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ysrHGJpUnW = value;
+			rowDefinitionField_0131 = value;
 		}
 	}
 
@@ -545,13 +545,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return gjiHR5AjSj;
+			return imageField_0132;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			gjiHR5AjSj = value;
+			imageField_0132 = value;
 		}
 	}
 
@@ -575,13 +575,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return GGvHSiQjwh;
+			return checkBoxField_0133;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			GGvHSiQjwh = value;
+			checkBoxField_0133 = value;
 		}
 	}
 
@@ -605,13 +605,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return RQuHgpJo2y;
+			return labelField_0134;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			RQuHgpJo2y = value;
+			labelField_0134 = value;
 		}
 	}
 
@@ -620,13 +620,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return AmZHj6fi48;
+			return textBoxField_0135;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			AmZHj6fi48 = value;
+			textBoxField_0135 = value;
 		}
 	}
 
@@ -635,13 +635,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lNSHt2MNM1;
+			return textBoxField_0136;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lNSHt2MNM1 = value;
+			textBoxField_0136 = value;
 		}
 	}
 
@@ -650,13 +650,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return frWHhWv1qZ;
+			return labelField_0137;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			frWHhWv1qZ = value;
+			labelField_0137 = value;
 		}
 	}
 
@@ -665,13 +665,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return XlfHX9vT7R;
+			return textBoxField_0138;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			XlfHX9vT7R = value;
+			textBoxField_0138 = value;
 		}
 	}
 
@@ -695,13 +695,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return E7lHiuUHZK;
+			return textBoxField_0139;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			E7lHiuUHZK = value;
+			textBoxField_0139 = value;
 		}
 	}
 
@@ -710,13 +710,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Rh5HUKetIL;
+			return textBoxField_0140;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Rh5HUKetIL = value;
+			textBoxField_0140 = value;
 		}
 	}
 
@@ -725,13 +725,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return WClH9KqFJk;
+			return textBoxField_0141;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			WClH9KqFJk = value;
+			textBoxField_0141 = value;
 		}
 	}
 
@@ -770,13 +770,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return p5XHq3EmT7;
+			return textBoxField_0142;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			p5XHq3EmT7 = value;
+			textBoxField_0142 = value;
 		}
 	}
 
@@ -785,13 +785,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return iU4HoHNVeE;
+			return textBoxField_0143;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			iU4HoHNVeE = value;
+			textBoxField_0143 = value;
 		}
 	}
 
@@ -815,13 +815,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return cxTHu0Z1Vh;
+			return textBoxField_0144;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			cxTHu0Z1Vh = value;
+			textBoxField_0144 = value;
 		}
 	}
 
@@ -830,13 +830,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return dsrHA9xLB6;
+			return scrollViewerField_0145;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			dsrHA9xLB6 = value;
+			scrollViewerField_0145 = value;
 		}
 	}
 
@@ -845,13 +845,13 @@ public partial class frmMain : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return CEqHM87b29;
+			return stackPanelField_0146;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			CEqHM87b29 = value;
+			stackPanelField_0146 = value;
 		}
 	}
 
@@ -863,7 +863,7 @@ public partial class frmMain : Window, IComponentConnector
 
 		SaveFileDialog1 = new SaveFileDialog();
 		OpenFileDialog1 = new OpenFileDialog();
-		zg7HWSnRD3 = "";
+		stringField_0117 = "";
 		InitializeComponent();
 		MenuMaxSize_Click(null, null);
 	}
@@ -880,9 +880,9 @@ public partial class frmMain : Window, IComponentConnector
 	{
 		HA_Bootstrap.Log("frmMain.Loaded: starting configuration");
 		Helper_KCSConfig.File_Load_KCS_Config();
-		gmAoJ48KRWcxGBGbh0c.jaF8c9nfgq();
-		NfenD8QtgjNWFFAWd0.zneI1RV4U();
-		frmSimplyBeam kJs8GttlY = (frmSimplyBeam)JQZITo82hxLwcFvVeUA.SimplyBeamForm;
+		GeneratedType_0009.jaF8c9nfgq();
+		GeneratedType_0004.zneI1RV4U();
+		frmSimplyBeam kJs8GttlY = (frmSimplyBeam)GeneratedType_0011.SimplyBeamForm;
 		kJs8GttlY.cboMDX_F1.SelectedIndex = 3;
 		kJs8GttlY.cboMDX_F2.SelectedIndex = 3;
 		kJs8GttlY.cboMDX_F3.SelectedIndex = 1;
@@ -899,44 +899,44 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void MenuNew_Click(object P_0, RoutedEventArgs P_1)
 	{
-		gmAoJ48KRWcxGBGbh0c.jaF8c9nfgq();
-		NfenD8QtgjNWFFAWd0.zneI1RV4U();
+		GeneratedType_0009.jaF8c9nfgq();
+		GeneratedType_0004.zneI1RV4U();
 	}
 
 	private void MenuOpen_Click(object P_0, RoutedEventArgs P_1)
 	{
-		oUUAyJHrZgwPovFONgH.Q1n865vGIk();
-		NfenD8QtgjNWFFAWd0.zneI1RV4U();
+		GeneratedType_0006.Q1n865vGIk();
+		GeneratedType_0004.zneI1RV4U();
 		Reset_Vscroll();
 	}
 
 	private void MenuSave_Click(object P_0, RoutedEventArgs P_1)
 	{
 		HA_Bootstrap.Log("SAVE clicked");
-		oUUAyJHrZgwPovFONgH.uydHzdxveg();
+		GeneratedType_0006.uydHzdxveg();
 		HA_Bootstrap.Log("SAVE handler returned; starting export");
 		MenuExport_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
 	}
 
 	private void MenuSaveAs_Click(object P_0, RoutedEventArgs P_1)
 	{
-		oUUAyJHrZgwPovFONgH.s4d8ThX9di();
+		GeneratedType_0006.s4d8ThX9di();
 		MenuExport_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
 	}
 
 	private void MenuImport_Click(object P_0, RoutedEventArgs P_1)
 	{
-		A0rkBo8OFB7fHPOkTJs.mEW8Ferl8o();
-		JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
-		if (Operators.ConditionalCompareObjectGreater(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+		GeneratedType_0007.mEW8Ferl8o();
+		GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
+		if (Operators.ConditionalCompareObjectGreater(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 		{
-			JQZITo82hxLwcFvVeUA.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount), 1));
+			GeneratedType_0011.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount), 1));
 		}
 		else
 		{
-			JQZITo82hxLwcFvVeUA.VisibleStartIndex = 1;
+			GeneratedType_0011.VisibleStartIndex = 1;
 		}
-		NfenD8QtgjNWFFAWd0.zneI1RV4U();
+		GeneratedType_0004.zneI1RV4U();
 		Reset_Vscroll();
 	}
 
@@ -956,18 +956,18 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void MenuCopyChenThongKe_Click(object P_0, RoutedEventArgs P_1)
 	{
-		if (!NfenD8QtgjNWFFAWd0.HcRsDLkgD())
+		if (!GeneratedType_0004.HcRsDLkgD())
 		{
 			return;
 		}
 		checked
 		{
-			int num = ((ArrayList)JQZITo82hxLwcFvVeUA.TkNameList).Count - 1;
+			int num = ((ArrayList)GeneratedType_0011.TkNameList).Count - 1;
 			_Closure_0024__20_002D0 obj = default;
 			for (int i = 0; i <= num; i++)
 			{
 				obj = new _Closure_0024__20_002D0(obj);
-				obj._0024VB_0024Local_currentCKName = Conversions.ToString(((ArrayList)JQZITo82hxLwcFvVeUA.TkNameList)[i]);
+				obj._0024VB_0024Local_currentCKName = Conversions.ToString(((ArrayList)GeneratedType_0011.TkNameList)[i]);
 				int num2 = Array.FindIndex(clsCTK.TK_List, obj._Lambda_0024__0);
 				clsCTK.TK_Num++;
 				clsCTK.TK_List = (clsCTK.STR_Thong_Ke_Info[])Utils.CopyArray(clsCTK.TK_List, new clsCTK.STR_Thong_Ke_Info[clsCTK.TK_Num + 1]);
@@ -980,11 +980,11 @@ public partial class frmMain : Window, IComponentConnector
 					clsCTK.TK_List[clsCTK.TK_Num] = clsCTK.TK_List[j];
 				}
 				num2 = clsCTK.TK_Num;
-				if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - JQZITo82hxLwcFvVeUA.VisibleStartIndex, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+				if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - GeneratedType_0011.VisibleStartIndex, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 				{
-					JQZITo82hxLwcFvVeUA.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount), 1));
+					GeneratedType_0011.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount), 1));
 				}
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
+				GeneratedType_0004.zneI1RV4U();
 			}
 		}
 	}
@@ -992,18 +992,18 @@ public partial class frmMain : Window, IComponentConnector
 	private void MenuThemDamDonGian_Click(object P_0, RoutedEventArgs P_1)
 	{
 		Topmost = false;
-		((frmSimplyBeam)JQZITo82hxLwcFvVeUA.SimplyBeamForm).txtName.Text = gmAoJ48KRWcxGBGbh0c.cFQ8klTwkU(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2704));
-		((Window)JQZITo82hxLwcFvVeUA.SimplyBeamForm).ShowDialog();
+		((frmSimplyBeam)GeneratedType_0011.SimplyBeamForm).txtName.Text = GeneratedType_0009.cFQ8klTwkU(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2704));
+		((Window)GeneratedType_0011.SimplyBeamForm).ShowDialog();
 		Topmost = chk_option.IsChecked.Value;
 	}
 
 	private void PicType_MouseLeftButtonDown(object P_0, MouseButtonEventArgs P_1)
 	{
 		Topmost = false;
-		((Window)JQZITo82hxLwcFvVeUA.TypeForm).ShowDialog();
+		((Window)GeneratedType_0011.TypeForm).ShowDialog();
 		Topmost = chk_option.IsChecked.Value;
-		Q1HIfK8vCG91r7FL486.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
-		Q1HIfK8vCG91r7FL486.bVm80okh8a(clsCTK.SYS_TK_Type);
+		GeneratedType_0008.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
+		GeneratedType_0008.bVm80okh8a(clsCTK.SYS_TK_Type);
 		AZ6HKY5340();
 	}
 
@@ -1052,14 +1052,14 @@ public partial class frmMain : Window, IComponentConnector
 						clsCTK.TK_List[clsCTK.TK_Num].A_Symbol = 1;
 						clsCTK.TK_List[clsCTK.TK_Num].B_Name = text;
 						clsCTK.TK_List[clsCTK.TK_Num].E_SL = num;
-						if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - JQZITo82hxLwcFvVeUA.VisibleStartIndex, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+						if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - GeneratedType_0011.VisibleStartIndex, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 						{
-							JQZITo82hxLwcFvVeUA.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount), 1));
+							GeneratedType_0011.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount), 1));
 						}
-						NfenD8QtgjNWFFAWd0.zneI1RV4U();
+						GeneratedType_0004.zneI1RV4U();
 						Reset_Vscroll();
 						txtSH.Text = Conversions.ToString(1);
-						txtCK_Name.Text = gmAoJ48KRWcxGBGbh0c.cFQ8klTwkU(txtCK_Name.Text);
+						txtCK_Name.Text = GeneratedType_0009.cFQ8klTwkU(txtCK_Name.Text);
 						return;
 					}
 					kcs_common_wpf.clsFunc.WPF_MsgBox_Thongbao(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2872));
@@ -1080,7 +1080,7 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void BtnSuaCauKien_Click(object P_0, RoutedEventArgs P_1)
 	{
-		if (clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex].A_Symbol == 2)
+		if (clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].A_Symbol == 2)
 		{
 			return;
 		}
@@ -1090,9 +1090,9 @@ public partial class frmMain : Window, IComponentConnector
 		{
 			if (num >= 1)
 			{
-				clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex].B_Name = text;
-				clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex].E_SL = num;
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
+				clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].B_Name = text;
+				clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].E_SL = num;
+				GeneratedType_0004.zneI1RV4U();
 			}
 			else
 			{
@@ -1109,11 +1109,11 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void BtnXoaCauKien_Click(object P_0, RoutedEventArgs P_1)
 	{
-		if (JQZITo82hxLwcFvVeUA.SelectedTkIndex == 0 || clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex].A_Symbol == 2 || kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2924) + clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex].B_Name.Trim() + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2982)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel)
+		if (GeneratedType_0011.SelectedTkIndex == 0 || clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].A_Symbol == 2 || kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2924) + clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].B_Name.Trim() + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2982)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel)
 		{
 			return;
 		}
-		int num = gmAoJ48KRWcxGBGbh0c.LWl8QQcD68(JQZITo82hxLwcFvVeUA.SelectedTkIndex);
+		int num = GeneratedType_0009.LWl8QQcD68(GeneratedType_0011.SelectedTkIndex);
 		checked
 		{
 			if (num != 0)
@@ -1121,22 +1121,22 @@ public partial class frmMain : Window, IComponentConnector
 				int num2 = clsCTK.TK_Num - num + 1;
 				for (int i = 1; i <= num2; i++)
 				{
-					clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex + i - 1] = clsCTK.TK_List[num + i - 1];
+					clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex + i - 1] = clsCTK.TK_List[num + i - 1];
 				}
-				clsCTK.TK_Num -= num - JQZITo82hxLwcFvVeUA.SelectedTkIndex;
+				clsCTK.TK_Num -= num - GeneratedType_0011.SelectedTkIndex;
 			}
 			else
 			{
-				clsCTK.TK_Num = JQZITo82hxLwcFvVeUA.SelectedTkIndex - 1;
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
+				clsCTK.TK_Num = GeneratedType_0011.SelectedTkIndex - 1;
+				GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
 			}
-			if (Operators.ConditionalCompareObjectLess(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+			if (Operators.ConditionalCompareObjectLess(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 			{
-				JQZITo82hxLwcFvVeUA.VisibleStartIndex = 1;
+				GeneratedType_0011.VisibleStartIndex = 1;
 			}
 			Reset_Vscroll();
-			NfenD8QtgjNWFFAWd0.zneI1RV4U();
-			JQZITo82hxLwcFvVeUA.SelectedTkIndex = 0;
+			GeneratedType_0004.zneI1RV4U();
+			GeneratedType_0011.SelectedTkIndex = 0;
 		}
 	}
 
@@ -1166,17 +1166,17 @@ public partial class frmMain : Window, IComponentConnector
 			text = txtSH.Text;
 			obj = Conversions.ToDouble(txtFi.Text);
 			obj2 = Conversions.ToDouble(txtSL.Text);
-			obj3 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL1.Text);
-			obj4 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL2.Text);
-			obj5 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL3.Text);
-			obj6 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL4.Text);
-			obj7 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL5.Text);
-			obj8 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL6.Text);
-			obj9 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtL7.Text);
-			obj10 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtM.Text);
-			obj11 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtD.Text);
-			obj12 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtR.Text);
-			obj13 = MJM6fi8p255VnAYZl6N.oPD8s2yJoe(txtH.Text);
+			obj3 = GeneratedType_0010.oPD8s2yJoe(txtL1.Text);
+			obj4 = GeneratedType_0010.oPD8s2yJoe(txtL2.Text);
+			obj5 = GeneratedType_0010.oPD8s2yJoe(txtL3.Text);
+			obj6 = GeneratedType_0010.oPD8s2yJoe(txtL4.Text);
+			obj7 = GeneratedType_0010.oPD8s2yJoe(txtL5.Text);
+			obj8 = GeneratedType_0010.oPD8s2yJoe(txtL6.Text);
+			obj9 = GeneratedType_0010.oPD8s2yJoe(txtL7.Text);
+			obj10 = GeneratedType_0010.oPD8s2yJoe(txtM.Text);
+			obj11 = GeneratedType_0010.oPD8s2yJoe(txtD.Text);
+			obj12 = GeneratedType_0010.oPD8s2yJoe(txtR.Text);
+			obj13 = GeneratedType_0010.oPD8s2yJoe(txtH.Text);
 		}
 		catch (Exception projectError)
 		{
@@ -1282,13 +1282,13 @@ public partial class frmMain : Window, IComponentConnector
 										{
 											clsCTK.TK_Num++;
 											clsCTK.TK_List = (clsCTK.STR_Thong_Ke_Info[])Utils.CopyArray(clsCTK.TK_List, new clsCTK.STR_Thong_Ke_Info[clsCTK.TK_Num + 1]);
-											Q1HIfK8vCG91r7FL486.Pqt8NS7rZd(clsCTK.SYS_TK_Type, ref obj, ref obj2, ref obj3, ref obj4, ref obj5, ref obj6, ref obj7, ref obj8, ref obj9, ref obj10, ref obj11, ref obj12, ref obj13);
+											GeneratedType_0008.Pqt8NS7rZd(clsCTK.SYS_TK_Type, ref obj, ref obj2, ref obj3, ref obj4, ref obj5, ref obj6, ref obj7, ref obj8, ref obj9, ref obj10, ref obj11, ref obj12, ref obj13);
 											ctk_common.clsFunc.Replace_TK(clsCTK.TK_Num, text, clsCTK.SYS_TK_Type, RuntimeHelpers.GetObjectValue(obj), RuntimeHelpers.GetObjectValue(obj2), RuntimeHelpers.GetObjectValue(obj3), RuntimeHelpers.GetObjectValue(obj4), RuntimeHelpers.GetObjectValue(obj5), RuntimeHelpers.GetObjectValue(obj6), RuntimeHelpers.GetObjectValue(obj7), RuntimeHelpers.GetObjectValue(obj8), RuntimeHelpers.GetObjectValue(obj9), RuntimeHelpers.GetObjectValue(obj10), RuntimeHelpers.GetObjectValue(obj11), RuntimeHelpers.GetObjectValue(obj12), RuntimeHelpers.GetObjectValue(obj13));
-											if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - JQZITo82hxLwcFvVeUA.VisibleStartIndex, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+											if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - GeneratedType_0011.VisibleStartIndex, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 											{
-												JQZITo82hxLwcFvVeUA.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount), 1));
+												GeneratedType_0011.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount), 1));
 											}
-											NfenD8QtgjNWFFAWd0.zneI1RV4U();
+											GeneratedType_0004.zneI1RV4U();
 											txtSH.Text = Conversions.ToString(Conversion.Val(txtSH.Text) + 1.0);
 											Reset_Vscroll();
 										}
@@ -1337,7 +1337,7 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void BtnSuaThongKe_Click(object P_0, RoutedEventArgs P_1)
 	{
-		if (clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex].A_Symbol == 1)
+		if (clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].A_Symbol == 1)
 		{
 			return;
 		}
@@ -1454,8 +1454,8 @@ public partial class frmMain : Window, IComponentConnector
 							}
 							else
 							{
-								ctk_common.clsFunc.Replace_TK(JQZITo82hxLwcFvVeUA.SelectedTkIndex, text, clsCTK.SYS_TK_Type, RuntimeHelpers.GetObjectValue(obj), RuntimeHelpers.GetObjectValue(obj2), RuntimeHelpers.GetObjectValue(obj3), RuntimeHelpers.GetObjectValue(obj4), RuntimeHelpers.GetObjectValue(obj5), RuntimeHelpers.GetObjectValue(obj6), RuntimeHelpers.GetObjectValue(obj7), RuntimeHelpers.GetObjectValue(obj8), RuntimeHelpers.GetObjectValue(obj9), RuntimeHelpers.GetObjectValue(obj10), RuntimeHelpers.GetObjectValue(obj11), RuntimeHelpers.GetObjectValue(obj12), RuntimeHelpers.GetObjectValue(obj13));
-								NfenD8QtgjNWFFAWd0.zneI1RV4U();
+								ctk_common.clsFunc.Replace_TK(GeneratedType_0011.SelectedTkIndex, text, clsCTK.SYS_TK_Type, RuntimeHelpers.GetObjectValue(obj), RuntimeHelpers.GetObjectValue(obj2), RuntimeHelpers.GetObjectValue(obj3), RuntimeHelpers.GetObjectValue(obj4), RuntimeHelpers.GetObjectValue(obj5), RuntimeHelpers.GetObjectValue(obj6), RuntimeHelpers.GetObjectValue(obj7), RuntimeHelpers.GetObjectValue(obj8), RuntimeHelpers.GetObjectValue(obj9), RuntimeHelpers.GetObjectValue(obj10), RuntimeHelpers.GetObjectValue(obj11), RuntimeHelpers.GetObjectValue(obj12), RuntimeHelpers.GetObjectValue(obj13));
+								GeneratedType_0004.zneI1RV4U();
 							}
 						}
 						else
@@ -1484,15 +1484,15 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void BtnXoaThongKe_Click(object P_0, RoutedEventArgs P_1)
 	{
-		if (JQZITo82hxLwcFvVeUA.SelectedTkIndex == 0 || (JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Count > 1 && kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3492)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel))
+		if (GeneratedType_0011.SelectedTkIndex == 0 || (GeneratedType_0011.SelectedTkIndexes.Count > 1 && kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3492)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel))
 		{
 			return;
 		}
-		JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Sort();
-		JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Reverse();
+		GeneratedType_0011.SelectedTkIndexes.Sort();
+		GeneratedType_0011.SelectedTkIndexes.Reverse();
 		checked
 		{
-			foreach (int item in JQZITo82hxLwcFvVeUA.SelectedTkIndexes)
+			foreach (int item in GeneratedType_0011.SelectedTkIndexes)
 			{
 				if (clsCTK.TK_List[item].A_Symbol == 1)
 				{
@@ -1509,10 +1509,10 @@ public partial class frmMain : Window, IComponentConnector
 							clsCTK.TK_List[i] = clsCTK.TK_List[i + 1];
 						}
 						clsCTK.TK_Num--;
-						JQZITo82hxLwcFvVeUA.SelectedTkIndex = item;
-						if (JQZITo82hxLwcFvVeUA.SelectedTkIndex > clsCTK.TK_Num)
+						GeneratedType_0011.SelectedTkIndex = item;
+						if (GeneratedType_0011.SelectedTkIndex > clsCTK.TK_Num)
 						{
-							JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
+							GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
 						}
 					}
 					else
@@ -1524,26 +1524,26 @@ public partial class frmMain : Window, IComponentConnector
 							clsCTK.TK_List[j] = clsCTK.TK_List[j + 2];
 						}
 						clsCTK.TK_Num -= 2;
-						JQZITo82hxLwcFvVeUA.SelectedTkIndex = item - 1;
-						if (JQZITo82hxLwcFvVeUA.SelectedTkIndex > clsCTK.TK_Num)
+						GeneratedType_0011.SelectedTkIndex = item - 1;
+						if (GeneratedType_0011.SelectedTkIndex > clsCTK.TK_Num)
 						{
-							JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
+							GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
 						}
 					}
 				}
 				else
 				{
 					clsCTK.TK_Num--;
-					JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
+					GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
 				}
 			}
-			if (Conversions.ToBoolean(Operators.OrObject(JQZITo82hxLwcFvVeUA.SelectedTkIndex >= JQZITo82hxLwcFvVeUA.VisibleStartIndex, Operators.CompareObjectLess(JQZITo82hxLwcFvVeUA.SelectedTkIndex, Operators.AddObject(JQZITo82hxLwcFvVeUA.VisibleStartIndex, JQZITo82hxLwcFvVeUA.VisibleRowCount), TextCompare: false))))
+			if (Conversions.ToBoolean(Operators.OrObject(GeneratedType_0011.SelectedTkIndex >= GeneratedType_0011.VisibleStartIndex, Operators.CompareObjectLess(GeneratedType_0011.SelectedTkIndex, Operators.AddObject(GeneratedType_0011.VisibleStartIndex, GeneratedType_0011.VisibleRowCount), TextCompare: false))))
 			{
-				gmAoJ48KRWcxGBGbh0c.JnZ8nJpsoZ();
+				GeneratedType_0009.JnZ8nJpsoZ();
 			}
-			NfenD8QtgjNWFFAWd0.zneI1RV4U();
-			JQZITo82hxLwcFvVeUA.SelectedTkIndex = 0;
-			JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Clear();
+			GeneratedType_0004.zneI1RV4U();
+			GeneratedType_0011.SelectedTkIndex = 0;
+			GeneratedType_0011.SelectedTkIndexes.Clear();
 		}
 	}
 
@@ -1556,9 +1556,9 @@ public partial class frmMain : Window, IComponentConnector
 	{
 		checked
 		{
-			if (!JQZITo82hxLwcFvVeUA.taJ8jB2Jsl)
+			if (!GeneratedType_0011.taJ8jB2Jsl)
 			{
-				int v208EZmNAo = JQZITo82hxLwcFvVeUA.SelectedTkIndex;
+				int v208EZmNAo = GeneratedType_0011.SelectedTkIndex;
 				int tK_Num = clsCTK.TK_Num;
 				for (int i = v208EZmNAo; i <= tK_Num; i++)
 				{
@@ -1566,10 +1566,10 @@ public partial class frmMain : Window, IComponentConnector
 					clsCTK.TK_Hidden_List[clsCTK.TK_Hidden_Num] = clsCTK.TK_List[i];
 				}
 				clsCTK.TK_Num -= clsCTK.TK_Hidden_Num;
-				JQZITo82hxLwcFvVeUA.taJ8jB2Jsl = true;
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
+				GeneratedType_0011.taJ8jB2Jsl = true;
+				GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
 				Reset_Vscroll();
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
+				GeneratedType_0004.zneI1RV4U();
 			}
 			else if (clsCTK.TK_Hidden_Num != 0)
 			{
@@ -1581,19 +1581,19 @@ public partial class frmMain : Window, IComponentConnector
 					clsCTK.TK_List[clsCTK.TK_Num] = clsCTK.TK_Hidden_List[j];
 				}
 				clsCTK.TK_Hidden_Num = 0;
-				JQZITo82hxLwcFvVeUA.taJ8jB2Jsl = false;
-				if (Operators.ConditionalCompareObjectGreater(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+				GeneratedType_0011.taJ8jB2Jsl = false;
+				if (Operators.ConditionalCompareObjectGreater(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 				{
-					JQZITo82hxLwcFvVeUA.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount), 1));
+					GeneratedType_0011.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount), 1));
 				}
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
+				GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
 				Reset_Vscroll();
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
+				GeneratedType_0004.zneI1RV4U();
 			}
 		}
 	}
 
-	private void XnT7upfbiK(UserControl P_0)
+	private void generatedMethod_0168(UserControl P_0)
 	{
 		P_0.Focus();
 	}
@@ -1602,15 +1602,15 @@ public partial class frmMain : Window, IComponentConnector
 	{
 		if (!chkPower_Insert.IsChecked == true)
 		{
-			JQZITo82hxLwcFvVeUA.SelectedTkIndex = 0;
-			JQZITo82hxLwcFvVeUA.rAN8U421FR = 0;
+			GeneratedType_0011.SelectedTkIndex = 0;
+			GeneratedType_0011.rAN8U421FR = 0;
 		}
 	}
 
 	private void BtnTinhNhanhSoLuong_Click(object P_0, RoutedEventArgs P_1)
 	{
 		Topmost = false;
-		((Window)JQZITo82hxLwcFvVeUA.QuickCalForm).ShowDialog();
+		((Window)GeneratedType_0011.QuickCalForm).ShowDialog();
 	}
 
 	private void BtnLayNhanhChieuDai_Click(object P_0, RoutedEventArgs P_1)
@@ -1619,7 +1619,7 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void BtnDiChuyenXuong_Click(object P_0, RoutedEventArgs P_1)
 	{
-		u6BHvFBhLw();
+		generatedMethod_0182();
 	}
 
 	private void BtnDiChuyenLen_Click(object P_0, RoutedEventArgs P_1)
@@ -1627,12 +1627,12 @@ public partial class frmMain : Window, IComponentConnector
 		QTAHFDp2pk();
 	}
 
-	private void OjI7zegdP5(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0173(object P_0, RoutedEventArgs P_1)
 	{
-		aXZHytiH3r();
+		generatedMethod_0181();
 	}
 
-	private void rdeHT81T4q(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0174(object P_0, RoutedEventArgs P_1)
 	{
 		ynWHllUbqr();
 	}
@@ -1706,7 +1706,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 		if (P_1.Key == Key.Return)
 		{
-			if (JQZITo82hxLwcFvVeUA.SelectedTkIndex != 0)
+			if (GeneratedType_0011.SelectedTkIndex != 0)
 			{
 				BtnSuaThongKe_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
 			}
@@ -1730,7 +1730,6 @@ public partial class frmMain : Window, IComponentConnector
 	private void ChkOption_CheckedChanged(object P_0, RoutedEventArgs P_1)
 	{
 		bool? isChecked = chk_option.IsChecked;
-		isChecked = isChecked;
 		if (isChecked != true)
 		{
 			if (!chk_option.IsChecked == true)
@@ -1746,18 +1745,18 @@ public partial class frmMain : Window, IComponentConnector
 
 	private void MenuXuatExcel_Click(object P_0, RoutedEventArgs P_1)
 	{
-		oUUAyJHrZgwPovFONgH.rYW87mC0u1();
+		GeneratedType_0006.rYW87mC0u1();
 	}
 
 	private void VScrollBar1_PreviewMouseDown(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (!Keyboard.IsKeyDown(Key.LeftCtrl) && !Keyboard.IsKeyDown(Key.RightCtrl))
 		{
-			JQZITo82hxLwcFvVeUA.Nxm8t9Zj2G = false;
+			GeneratedType_0011.Nxm8t9Zj2G = false;
 		}
 		else
 		{
-			JQZITo82hxLwcFvVeUA.Nxm8t9Zj2G = true;
+			GeneratedType_0011.Nxm8t9Zj2G = true;
 		}
 	}
 
@@ -1765,39 +1764,39 @@ public partial class frmMain : Window, IComponentConnector
 	{
 		checked
 		{
-			if (clsCTK.TK_List != null && clsCTK.TK_List.Length >= 2 && JQZITo82hxLwcFvVeUA.SelectedTkIndex > 0)
+			if (clsCTK.TK_List != null && clsCTK.TK_List.Length >= 2 && GeneratedType_0011.SelectedTkIndex > 0)
 			{
-				object obj = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex];
-				int v208EZmNAo = JQZITo82hxLwcFvVeUA.SelectedTkIndex;
+				object obj = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex];
+				int v208EZmNAo = GeneratedType_0011.SelectedTkIndex;
 				for (int i = v208EZmNAo; i >= 1; i += -1)
 				{
 					clsCTK.TK_List[i] = clsCTK.TK_List[i - 1];
 				}
 				clsCTK.TK_List[0] = ((obj != null) ? ((clsCTK.STR_Thong_Ke_Info)obj) : default(clsCTK.STR_Thong_Ke_Info));
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex = 0;
-				XnT7upfbiK((UserControl)Stack_ThongKe.Children[JQZITo82hxLwcFvVeUA.SelectedTkIndex]);
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
+				GeneratedType_0011.SelectedTkIndex = 0;
+				generatedMethod_0168((UserControl)Stack_ThongKe.Children[GeneratedType_0011.SelectedTkIndex]);
+				GeneratedType_0004.zneI1RV4U();
 			}
 		}
 	}
 
-	private void aXZHytiH3r()
+	private void generatedMethod_0181()
 	{
 		checked
 		{
 			if (clsCTK.TK_List != null && clsCTK.TK_List.Length >= 2)
 			{
-				object obj = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex];
-				int v208EZmNAo = JQZITo82hxLwcFvVeUA.SelectedTkIndex;
+				object obj = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex];
+				int v208EZmNAo = GeneratedType_0011.SelectedTkIndex;
 				int num = clsCTK.TK_List.Length - 2;
 				for (int i = v208EZmNAo; i <= num; i++)
 				{
 					clsCTK.TK_List[i] = clsCTK.TK_List[i + 1];
 				}
 				clsCTK.TK_List[clsCTK.TK_List.Length - 1] = ((obj == null) ? default(clsCTK.STR_Thong_Ke_Info) : ((clsCTK.STR_Thong_Ke_Info)obj));
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_List.Length - 1;
-				XnT7upfbiK((UserControl)Stack_ThongKe.Children[JQZITo82hxLwcFvVeUA.SelectedTkIndex]);
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
+				GeneratedType_0011.SelectedTkIndex = clsCTK.TK_List.Length - 1;
+				generatedMethod_0168((UserControl)Stack_ThongKe.Children[GeneratedType_0011.SelectedTkIndex]);
+				GeneratedType_0004.zneI1RV4U();
 			}
 		}
 	}
@@ -1807,14 +1806,14 @@ public partial class frmMain : Window, IComponentConnector
 		if (MoveSelectedComponent(-1)) return;
 		checked
 		{
-			if (JQZITo82hxLwcFvVeUA.SelectedTkIndex != 0 && clsCTK.TK_List != null && clsCTK.TK_List.Length >= 2 && !((JQZITo82hxLwcFvVeUA.SelectedTkIndex == 2) | (JQZITo82hxLwcFvVeUA.SelectedTkIndex == 1)))
+			if (GeneratedType_0011.SelectedTkIndex != 0 && clsCTK.TK_List != null && clsCTK.TK_List.Length >= 2 && !((GeneratedType_0011.SelectedTkIndex == 2) | (GeneratedType_0011.SelectedTkIndex == 1)))
 			{
-				object obj = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex];
-				clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex] = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex - 1];
-				clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex - 1] = ((obj == null) ? default(clsCTK.STR_Thong_Ke_Info) : ((clsCTK.STR_Thong_Ke_Info)obj));
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex--;
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
-				UserControl userControl = (UserControl)Stack_ThongKe.Children[JQZITo82hxLwcFvVeUA.SelectedTkIndex - 1];
+				object obj = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex];
+				clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex] = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex - 1];
+				clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex - 1] = ((obj == null) ? default(clsCTK.STR_Thong_Ke_Info) : ((clsCTK.STR_Thong_Ke_Info)obj));
+				GeneratedType_0011.SelectedTkIndex--;
+				GeneratedType_0004.zneI1RV4U();
+				UserControl userControl = (UserControl)Stack_ThongKe.Children[GeneratedType_0011.SelectedTkIndex - 1];
 				Border border = (Border)userControl.FindName(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3560));
 				if (border != null)
 				{
@@ -1824,23 +1823,23 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void u6BHvFBhLw()
+	private void generatedMethod_0182()
 	{
 		if (MoveSelectedComponent(1)) return;
-		if ((clsCTK.TK_Num < 2) | (JQZITo82hxLwcFvVeUA.SelectedTkIndex == 0))
+		if ((clsCTK.TK_Num < 2) | (GeneratedType_0011.SelectedTkIndex == 0))
 		{
 			return;
 		}
-		object obj = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex];
+		object obj = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex];
 		checked
 		{
-			if (!((JQZITo82hxLwcFvVeUA.SelectedTkIndex == clsCTK.TK_Num) | (JQZITo82hxLwcFvVeUA.SelectedTkIndex == 1)))
+			if (!((GeneratedType_0011.SelectedTkIndex == clsCTK.TK_Num) | (GeneratedType_0011.SelectedTkIndex == 1)))
 			{
-				clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex] = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex + 1];
-				clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex + 1] = ((obj != null) ? ((clsCTK.STR_Thong_Ke_Info)obj) : default(clsCTK.STR_Thong_Ke_Info));
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex++;
-				NfenD8QtgjNWFFAWd0.zneI1RV4U();
-				UserControl userControl = (UserControl)Stack_ThongKe.Children[JQZITo82hxLwcFvVeUA.SelectedTkIndex - 1];
+				clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex] = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex + 1];
+				clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex + 1] = ((obj != null) ? ((clsCTK.STR_Thong_Ke_Info)obj) : default(clsCTK.STR_Thong_Ke_Info));
+				GeneratedType_0011.SelectedTkIndex++;
+				GeneratedType_0004.zneI1RV4U();
+				UserControl userControl = (UserControl)Stack_ThongKe.Children[GeneratedType_0011.SelectedTkIndex - 1];
 				Border border = (Border)userControl.FindName(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3560));
 				if (border != null)
 				{
@@ -1852,7 +1851,7 @@ public partial class frmMain : Window, IComponentConnector
 
 	private bool MoveSelectedComponent(int direction)
 	{
-		int selected = JQZITo82hxLwcFvVeUA.SelectedTkIndex;
+		int selected = GeneratedType_0011.SelectedTkIndex;
 		var rows = clsCTK.TK_List;
 		if (rows == null || selected < 1 || selected > clsCTK.TK_Num || selected >= rows.Length || rows[selected].A_Symbol != 1)
 			return false;
@@ -1879,8 +1878,8 @@ public partial class frmMain : Window, IComponentConnector
 		Array.Reverse(rows, start, middle - start);
 		Array.Reverse(rows, middle, end - middle);
 		Array.Reverse(rows, start, end - start);
-		JQZITo82hxLwcFvVeUA.SelectedTkIndex = newSelected;
-		NfenD8QtgjNWFFAWd0.zneI1RV4U();
+		GeneratedType_0011.SelectedTkIndex = newSelected;
+		GeneratedType_0004.zneI1RV4U();
 		UserControl control = (UserControl)Stack_ThongKe.Children[newSelected - 1];
 		Border border = (Border)control.FindName(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3560));
 		if (border != null) border.Background = new SolidColorBrush(Colors.LightGreen);
@@ -1910,8 +1909,8 @@ public partial class frmMain : Window, IComponentConnector
 					num++;
 				}
 			}
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtSH.Text = Conversions.ToString(num);
-			NfenD8QtgjNWFFAWd0.zneI1RV4U();
+			((frmMain)GeneratedType_0011.MainFormInstance).txtSH.Text = Conversions.ToString(num);
+			GeneratedType_0004.zneI1RV4U();
 		}
 	}
 
@@ -1933,7 +1932,7 @@ public partial class frmMain : Window, IComponentConnector
 		Height = SystemParameters.PrimaryScreenHeight - 200.0;
 	}
 
-	private void LUhHPljX2V(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0184(object P_0, RoutedEventArgs P_1)
 	{
 		kcs_common_wpf.clsFunc.WPF_MsgBox_Thongbao(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3666));
 	}
@@ -1953,7 +1952,7 @@ public partial class frmMain : Window, IComponentConnector
 				}
 				else if (!clsSYS_VAR.SYS_Load_File_Status)
 				{
-					txtM.Text = Conversions.ToString(gmAoJ48KRWcxGBGbh0c.abf8YwGBOL(num));
+					txtM.Text = Conversions.ToString(GeneratedType_0009.abf8YwGBOL(num));
 				}
 			}
 		}

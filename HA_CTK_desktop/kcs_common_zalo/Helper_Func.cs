@@ -9,7 +9,7 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
-using wTWZKZjOPEK6y6gJIMb;
+using GeneratedNamespace_0075;
 
 namespace kcs_common_zalo;
 
@@ -64,7 +64,7 @@ public sealed class Helper_Func
 
 	public static string Get_Avatar_Name(string user_name)
 	{
-		user_name = GEPElDj8yVjGDm7jVek.UYXjWOZTtt(user_name);
+		user_name = GeneratedType_0136.UYXjWOZTtt(user_name);
 		string[] array = user_name.Split(' ');
 		if (array.Length <= 1)
 		{

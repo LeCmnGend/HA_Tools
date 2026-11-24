@@ -15,19 +15,19 @@ public partial class vExportStatus : Window, IComponentConnector
 	[AccessedThroughProperty("borMain")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Border Tl4Fs5KFb3;
+	private Border borderField_0266;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("StatusTextBlock")]
-	private TextBlock Q3NFdFhrCU;
+	private TextBlock textBlockField_0267;
 
 	[AccessedThroughProperty("ExportProgressBar")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private ProgressBar J5bFxvph9G;
+	private ProgressBar progressBarField_0268;
 
-	private bool uZkFbSwxgE;
+	private bool booleanField_0269;
 
 	private static vExportStatus FJdtMR6hhIo5rCiNjQBm;
 
@@ -36,13 +36,13 @@ public partial class vExportStatus : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Tl4Fs5KFb3;
+			return borderField_0266;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Tl4Fs5KFb3 = value;
+			borderField_0266 = value;
 		}
 	}
 
@@ -51,13 +51,13 @@ public partial class vExportStatus : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Q3NFdFhrCU;
+			return textBlockField_0267;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Q3NFdFhrCU = value;
+			textBlockField_0267 = value;
 		}
 	}
 
@@ -66,13 +66,13 @@ public partial class vExportStatus : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return J5bFxvph9G;
+			return progressBarField_0268;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			J5bFxvph9G = value;
+			progressBarField_0268 = value;
 		}
 	}
 

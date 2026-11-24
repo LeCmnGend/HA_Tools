@@ -4,10 +4,10 @@ using System.IO;
 using System.Text;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
-using TE9pdPB4B1WevcISRgR;
+using GeneratedNamespace_0024;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
-using xukkiJnceCb8RixJcye;
+using GeneratedNamespace_0032;
+using GeneratedNamespace_0080;
 
 namespace kcs_common;
 
@@ -137,19 +137,19 @@ public class clsKCS_Config
 
 	public static string File_KCS_Config_State;
 
-	private static string oMuWG6oVOf;
+	private static string stringField_0604;
 
 	public static string SYS_File_Style_Default;
 
 	private static string rsSWRsIjpm;
 
-	private static string tmQWL5A6TL;
+	private static string stringField_0605;
 
-	private static string BXvWS9aBGk;
+	private static string stringField_0606;
 
-	private static string zvHWVaQsNa;
+	private static string stringField_0607;
 
-	private static string mwEWg0pWBt;
+	private static string stringField_0608;
 
 	internal static clsKCS_Config oA4eIH6e2KOR82nvthpP;
 
@@ -159,13 +159,13 @@ public class clsKCS_Config
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		File_KCS_Config_State = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26628);
-		oMuWG6oVOf = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26708);
+		stringField_0604 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26708);
 		SYS_File_Style_Default = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26776);
 		rsSWRsIjpm = clsSYS_VAR.SQL_Data_ServerName;
-		tmQWL5A6TL = clsSYS_VAR.SQL_Data_UserName;
-		BXvWS9aBGk = clsSYS_VAR.SQL_Data_Password;
-		zvHWVaQsNa = clsSYS_VAR.SQL_Data_DatabaseName;
-		mwEWg0pWBt = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26842);
+		stringField_0605 = clsSYS_VAR.SQL_Data_UserName;
+		stringField_0606 = clsSYS_VAR.SQL_Data_Password;
+		stringField_0607 = clsSYS_VAR.SQL_Data_DatabaseName;
+		stringField_0608 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26842);
 	}
 
 	public clsKCS_Config()
@@ -273,19 +273,19 @@ public class clsKCS_Config
 
 	public static bool SQL_Config_Profile_Upload(int user_id, string name, string value)
 	{
-		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, tmQWL5A6TL, BXvWS9aBGk, zvHWVaQsNa);
+		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, stringField_0605, stringField_0606, stringField_0607);
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25730), Conversions.ToString(user_id)));
-		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26866), LGV0oZBOdUF8j2dTnFA.PbWBlumxIi(name)));
-		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22040), LGV0oZBOdUF8j2dTnFA.PbWBlumxIi(value)));
-		bool result = clsFunc_SQL.SQL_InsertData(mwEWg0pWBt, arrayList) != 0;
+		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26866), GeneratedType_0103.PbWBlumxIi(name)));
+		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22040), GeneratedType_0103.PbWBlumxIi(value)));
+		bool result = clsFunc_SQL.SQL_InsertData(stringField_0608, arrayList) != 0;
 		clsFunc_SQL.SQL_Connect_Close();
 		return result;
 	}
 
 	public static ArrayList SQL_Config_Profile_Get_Array(int user_id)
 	{
-		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, tmQWL5A6TL, BXvWS9aBGk, zvHWVaQsNa);
+		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, stringField_0605, stringField_0606, stringField_0607);
 		string[] colname_list = new string[3]
 		{
 			LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310),
@@ -293,7 +293,7 @@ public class clsKCS_Config
 			LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22040)
 		};
 		string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26878) + Conversions.ToString(user_id);
-		ArrayList result = clsFunc_SQL.SQL_GetData(mwEWg0pWBt, condition, colname_list);
+		ArrayList result = clsFunc_SQL.SQL_GetData(stringField_0608, condition, colname_list);
 		clsFunc_SQL.SQL_Connect_Close();
 		return result;
 	}
@@ -301,7 +301,7 @@ public class clsKCS_Config
 	public static string SQL_Config_Profile_Get_byID(int profile_id)
 	{
 		string result = "";
-		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, tmQWL5A6TL, BXvWS9aBGk, zvHWVaQsNa);
+		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, stringField_0605, stringField_0606, stringField_0607);
 		string[] colname_list = new string[3]
 		{
 			LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310),
@@ -309,7 +309,7 @@ public class clsKCS_Config
 			LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22040)
 		};
 		string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26914) + Conversions.ToString(profile_id);
-		ArrayList arrayList = clsFunc_SQL.SQL_GetData(mwEWg0pWBt, condition, colname_list);
+		ArrayList arrayList = clsFunc_SQL.SQL_GetData(stringField_0608, condition, colname_list);
 		if (arrayList.Count > 0)
 		{
 			result = Conversions.ToString(arrayList[0]);
@@ -320,23 +320,23 @@ public class clsKCS_Config
 
 	public static bool SQL_Config_Profile_Update(int profile_id, string name, string value)
 	{
-		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, tmQWL5A6TL, BXvWS9aBGk, zvHWVaQsNa);
+		clsFunc_SQL.SQL_Connect_Start(rsSWRsIjpm, stringField_0605, stringField_0606, stringField_0607);
 		ArrayList arrayList = new ArrayList();
 		if (Operators.CompareString(name, "", TextCompare: false) != 0)
 		{
-			arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26866), LGV0oZBOdUF8j2dTnFA.PbWBlumxIi(name)));
+			arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26866), GeneratedType_0103.PbWBlumxIi(name)));
 		}
 		if (Operators.CompareString(value, "", TextCompare: false) != 0)
 		{
-			arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22040), LGV0oZBOdUF8j2dTnFA.PbWBlumxIi(value)));
+			arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22040), GeneratedType_0103.PbWBlumxIi(value)));
 		}
 		string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26914) + Conversions.ToString(profile_id);
-		bool result = clsFunc_SQL.SQL_UpdateData(mwEWg0pWBt, arrayList, condition);
+		bool result = clsFunc_SQL.SQL_UpdateData(stringField_0608, arrayList, condition);
 		clsFunc_SQL.SQL_Connect_Close();
 		return result;
 	}
 
-	private static string f6eWs6aBTA()
+	private static string generatedMethod_0609()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4500), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopCotThep_Type)));
@@ -355,7 +355,7 @@ public class clsKCS_Config
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5518), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_KhoangCach2DoanNoi)));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5602), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_LotMong_T1)));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5670), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_LotMong_T2)));
-		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5738), c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788))));
+		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5738), GeneratedType_0100.dPQYhod9Uh(clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788))));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5794), clsSYS_VAR.SYS_KCS_CONFIG_FILE_STYLE));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5848), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_TEXT_HEIGHT)));
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5904), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_TEXT_HEIGHT_MID)));
@@ -431,7 +431,7 @@ public class clsKCS_Config
 			case 250965205u:
 				if (Operators.CompareString(data_tag, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5738), TextCompare: false) == 0)
 				{
-					clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array = c3hN5mYVF6imYj6Ma66.XJnYjDdWBp(data_value, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
+					clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array = GeneratedType_0100.XJnYjDdWBp(data_value, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 				}
 				break;
 			case 234860177u:
@@ -552,7 +552,7 @@ public class clsKCS_Config
 		}
 	}
 
-	private static void rj1WxKJsDE(object P_0)
+	private static void generatedMethod_0610(object P_0)
 	{
 		ArrayList arrayList = DBCTCHnml0Rnqd9kFvb.haMnYvdSUP(P_0);
 		foreach (object item in arrayList)
@@ -873,14 +873,14 @@ public class clsKCS_Config
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static string thxW2xr8hE()
+	private static string generatedMethod_0611()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7816), clsSYS_VAR.SYS_TextStyle));
 		return DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList);
 	}
 
-	private static void agjW3dsUcQ(object P_0)
+	private static void generatedMethod_0612(object P_0)
 	{
 		ArrayList arrayList = DBCTCHnml0Rnqd9kFvb.haMnYvdSUP(P_0);
 		foreach (object item in arrayList)
@@ -929,11 +929,11 @@ public class clsKCS_Config
 	{
 		string text = "";
 		ArrayList arrayList = new ArrayList();
-		text = f6eWs6aBTA();
+		text = generatedMethod_0609();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7966), text));
 		text = CBJWbRHwXM();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7982), text));
-		text = thxW2xr8hE();
+		text = generatedMethod_0611();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7996), text));
 		text = iQMWapxcVY();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8018), text));
@@ -965,12 +965,12 @@ public class clsKCS_Config
 					}
 					else
 					{
-						agjW3dsUcQ(data_value);
+						generatedMethod_0612(data_value);
 					}
 				}
 				else
 				{
-					rj1WxKJsDE(data_value);
+					generatedMethod_0610(data_value);
 				}
 			}
 		}
@@ -1077,12 +1077,12 @@ public class clsKCS_Config
 
 	public static void File_Save_KCS_Config_oldVersion()
 	{
-		if (File.Exists(oMuWG6oVOf))
+		if (File.Exists(stringField_0604))
 		{
-			File.Delete(oMuWG6oVOf);
+			File.Delete(stringField_0604);
 		}
 		string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26940);
-		StreamWriter streamWriter = new StreamWriter(oMuWG6oVOf, append: true, Encoding.UTF8);
+		StreamWriter streamWriter = new StreamWriter(stringField_0604, append: true, Encoding.UTF8);
 		string text2 = "";
 		text2 = Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopCotThep_Type);
 		text2 = text2 + text + clsSYS_VAR.SYS_KCS_CONFIG_BarNote_KyHieuDuongKinh;
@@ -1094,7 +1094,7 @@ public class clsKCS_Config
 		text2 = text2 + text + Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_Cover_PhanThan);
 		text2 = text2 + text + Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_StirrupDoanBeMoc);
 		text2 = text2 + text + Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopTungCauKien);
-		text2 = text2 + text + c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
+		text2 = text2 + text + GeneratedType_0100.dPQYhod9Uh(clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 		text2 = text2 + text + Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_Cover_PhanMong);
 		text2 = text2 + text + Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_KhoangCach2DoanNoi);
 		text2 = text2 + text + Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_Detail_LotMong_T1);
@@ -1156,10 +1156,10 @@ public class clsKCS_Config
 
 	public static void File_Load_KCS_Config_oldVersion()
 	{
-		if (File.Exists(oMuWG6oVOf))
+		if (File.Exists(stringField_0604))
 		{
 			string value = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26940);
-			StreamReader streamReader = new StreamReader(oMuWG6oVOf, detectEncodingFromByteOrderMarks: true);
+			StreamReader streamReader = new StreamReader(stringField_0604, detectEncodingFromByteOrderMarks: true);
 			try
 			{
 				string text = streamReader.ReadLine();
@@ -1210,7 +1210,7 @@ public class clsKCS_Config
 				Return_Value = text2;
 				clsFunc.Return_Value_from_Array(xText11, ref xIndex, ref Return_Value);
 				text2 = Conversions.ToString(Return_Value);
-				clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array = c3hN5mYVF6imYj6Ma66.XJnYjDdWBp(text2, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
+				clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array = GeneratedType_0100.XJnYjDdWBp(text2, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 				string[] xText12 = array;
 				Return_Value = clsSYS_VAR.SYS_KCS_CONFIG_Detail_Cover_PhanMong;
 				clsFunc.Return_Value_from_Array(xText12, ref xIndex, ref Return_Value);

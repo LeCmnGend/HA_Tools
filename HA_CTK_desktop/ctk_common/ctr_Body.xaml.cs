@@ -19,43 +19,43 @@ public partial class ctr_Body : UserControl, IComponentConnector
 
 	public int ID;
 
-	private int ymXyuYSRcG;
+	private int int32Field_0237;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Control_MouseDoubleClickEventHandler BwcyAIhTpv;
+	private Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandlerField_0238;
 
 	[AccessedThroughProperty("ctr_BodyStyle")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Border GMbyM9gHJW;
+	private Border borderField_0239;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lb_stt")]
-	private Label bORyJL0uDv;
+	private Label labelField_0240;
 
 	[AccessedThroughProperty("img_steel")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image o16yr38rkP;
+	private Image imageField_0241;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lb_phi")]
-	private Label Nf3ywJMP6G;
+	private Label labelField_0242;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lb_chieudai")]
-	private Label bPyyz7yA7E;
+	private Label labelField_0243;
 
 	[AccessedThroughProperty("lb_SL")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Label FVxFT4QZL2;
+	private Label labelField_0244;
 
-	private bool EJeF6soO0U;
+	private bool booleanField_0245;
 
 	private static ctr_Body db7SCx6hCBsViOE9gE57;
 
@@ -64,13 +64,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return GMbyM9gHJW;
+			return borderField_0239;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			GMbyM9gHJW = value;
+			borderField_0239 = value;
 		}
 	}
 
@@ -79,13 +79,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return bORyJL0uDv;
+			return labelField_0240;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			bORyJL0uDv = value;
+			labelField_0240 = value;
 		}
 	}
 
@@ -94,13 +94,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return o16yr38rkP;
+			return imageField_0241;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			o16yr38rkP = value;
+			imageField_0241 = value;
 		}
 	}
 
@@ -109,13 +109,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Nf3ywJMP6G;
+			return labelField_0242;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Nf3ywJMP6G = value;
+			labelField_0242 = value;
 		}
 	}
 
@@ -124,13 +124,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return bPyyz7yA7E;
+			return labelField_0243;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			bPyyz7yA7E = value;
+			labelField_0243 = value;
 		}
 	}
 
@@ -139,13 +139,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return FVxFT4QZL2;
+			return labelField_0244;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			FVxFT4QZL2 = value;
+			labelField_0244 = value;
 		}
 	}
 
@@ -154,26 +154,26 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandler = BwcyAIhTpv;
+			Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandler = control_MouseDoubleClickEventHandlerField_0238;
 			Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandler2;
 			do
 			{
 				control_MouseDoubleClickEventHandler2 = control_MouseDoubleClickEventHandler;
 				Control_MouseDoubleClickEventHandler value2 = (Control_MouseDoubleClickEventHandler)Delegate.Combine(control_MouseDoubleClickEventHandler2, value);
-				control_MouseDoubleClickEventHandler = Interlocked.CompareExchange(ref BwcyAIhTpv, value2, control_MouseDoubleClickEventHandler2);
+				control_MouseDoubleClickEventHandler = Interlocked.CompareExchange(ref control_MouseDoubleClickEventHandlerField_0238, value2, control_MouseDoubleClickEventHandler2);
 			}
 			while ((object)control_MouseDoubleClickEventHandler != control_MouseDoubleClickEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandler = BwcyAIhTpv;
+			Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandler = control_MouseDoubleClickEventHandlerField_0238;
 			Control_MouseDoubleClickEventHandler control_MouseDoubleClickEventHandler2;
 			do
 			{
 				control_MouseDoubleClickEventHandler2 = control_MouseDoubleClickEventHandler;
 				Control_MouseDoubleClickEventHandler value2 = (Control_MouseDoubleClickEventHandler)Delegate.Remove(control_MouseDoubleClickEventHandler2, value);
-				control_MouseDoubleClickEventHandler = Interlocked.CompareExchange(ref BwcyAIhTpv, value2, control_MouseDoubleClickEventHandler2);
+				control_MouseDoubleClickEventHandler = Interlocked.CompareExchange(ref control_MouseDoubleClickEventHandlerField_0238, value2, control_MouseDoubleClickEventHandler2);
 			}
 			while ((object)control_MouseDoubleClickEventHandler != control_MouseDoubleClickEventHandler2);
 		}
@@ -185,7 +185,7 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		ymXyuYSRcG = 0;
+		int32Field_0237 = 0;
 		InitializeComponent();
 	}
 

@@ -6,7 +6,7 @@ using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media;
 using Microsoft.VisualBasic.CompilerServices;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using jsdd47852XHIEkOFhAq;
@@ -18,17 +18,17 @@ public partial class ctr_Body : UserControl, IComponentConnector
 {
 	public int ID;
 
-	private int NgX3yyd6v;
+	private int int32Field_0009;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("ctr_BodyStyle")]
 	[CompilerGenerated]
-	private Border gcTapXJsB;
+	private Border borderField_0010;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lb_stt")]
-	private Label e6JCtSuCK;
+	private Label labelField_0011;
 
 	[AccessedThroughProperty("img_steel")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -38,7 +38,7 @@ public partial class ctr_Body : UserControl, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lb_phi")]
-	private Label tDuRm0f3L;
+	private Label labelField_0012;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lb_chieudai")]
@@ -48,9 +48,9 @@ public partial class ctr_Body : UserControl, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lb_SL")]
-	private Label I9wSMPkwl;
+	private Label labelField_0013;
 
-	private bool p7cVFtfyA;
+	private bool booleanField_0014;
 
 	private static ctr_Body GvdhRU6jT8ihf9Kvy1q6;
 
@@ -59,13 +59,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return gcTapXJsB;
+			return borderField_0010;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			gcTapXJsB = value;
+			borderField_0010 = value;
 		}
 	}
 
@@ -74,13 +74,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return e6JCtSuCK;
+			return labelField_0011;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			e6JCtSuCK = value;
+			labelField_0011 = value;
 		}
 	}
 
@@ -104,13 +104,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return tDuRm0f3L;
+			return labelField_0012;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			tDuRm0f3L = value;
+			labelField_0012 = value;
 		}
 	}
 
@@ -134,13 +134,13 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return I9wSMPkwl;
+			return labelField_0013;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			I9wSMPkwl = value;
+			labelField_0013 = value;
 		}
 	}
 
@@ -150,16 +150,16 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		NgX3yyd6v = 0;
+		int32Field_0009 = 0;
 		InitializeComponent();
 	}
 
-	private void sWT2oLLOM(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0015(object P_0, MouseButtonEventArgs P_1)
 	{
-		if (!JQZITo82hxLwcFvVeUA.Nxm8t9Zj2G)
+		if (!GeneratedType_0011.Nxm8t9Zj2G)
 		{
-			JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Clear();
-			foreach (UIElement child in ((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).Stack_ThongKe.Children)
+			GeneratedType_0011.SelectedTkIndexes.Clear();
+			foreach (UIElement child in ((frmMain)GeneratedType_0011.MainFormInstance).Stack_ThongKe.Children)
 			{
 				if (child is UserControl userControl)
 				{
@@ -173,35 +173,35 @@ public partial class ctr_Body : UserControl, IComponentConnector
 					}
 				}
 			}
-			JQZITo82hxLwcFvVeUA.SelectedTkIndex = ID;
+			GeneratedType_0011.SelectedTkIndex = ID;
 			ctr_BodyStyle.Background = new SolidColorBrush(Colors.LightGreen);
-			JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Add(JQZITo82hxLwcFvVeUA.SelectedTkIndex);
+			GeneratedType_0011.SelectedTkIndexes.Add(GeneratedType_0011.SelectedTkIndex);
 		}
 		else
 		{
 			checked
 			{
-				NgX3yyd6v++;
-				JQZITo82hxLwcFvVeUA.SelectedTkIndex = ID;
+				int32Field_0009++;
+				GeneratedType_0011.SelectedTkIndex = ID;
 			}
-			if (NgX3yyd6v % 2 == 1)
+			if (int32Field_0009 % 2 == 1)
 			{
 				ctr_BodyStyle.Background = new SolidColorBrush(Colors.LightGreen);
-				JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Add(JQZITo82hxLwcFvVeUA.SelectedTkIndex);
+				GeneratedType_0011.SelectedTkIndexes.Add(GeneratedType_0011.SelectedTkIndex);
 			}
 			else
 			{
 				ctr_BodyStyle.Background = new SolidColorBrush(Colors.White);
-				JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Remove(JQZITo82hxLwcFvVeUA.SelectedTkIndex);
+				GeneratedType_0011.SelectedTkIndexes.Remove(GeneratedType_0011.SelectedTkIndex);
 			}
 		}
-		gmAoJ48KRWcxGBGbh0c.JnZ8nJpsoZ();
+		GeneratedType_0009.JnZ8nJpsoZ();
 	}
 
 	public void Deselect()
 	{
 		ctr_BodyStyle.Background = new SolidColorBrush(Colors.White);
-		JQZITo82hxLwcFvVeUA.SelectedTkIndexes.Remove(JQZITo82hxLwcFvVeUA.SelectedTkIndex);
+		GeneratedType_0011.SelectedTkIndexes.Remove(GeneratedType_0011.SelectedTkIndex);
 	}
 
 	static ctr_Body()

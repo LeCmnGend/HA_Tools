@@ -17,7 +17,7 @@
           <RowDefinition Height="26" />
           <RowDefinition Height="*" />
         </Grid.RowDefinitions>
-        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="EnMRZJY9Rv">
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0" MouseDown="generatedMethod_1195">
           <Grid HorizontalAlignment="Stretch">
             <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
               <Image Height="18" Margin="10,0,0,0" Source="/HA_CTK;component/Assets/Images/Global/favicon.ico" />

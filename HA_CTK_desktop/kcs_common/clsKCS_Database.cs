@@ -9,7 +9,7 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using yH3SaUnp12KUFP86p1J;
+using GeneratedNamespace_0081;
 
 namespace kcs_common;
 
@@ -93,7 +93,7 @@ public class clsKCS_Database
 
 	private Type wPlWKYXTFY;
 
-	private bool eC3W5bldKS;
+	private bool booleanField_0584;
 
 	private static clsKCS_Database sFY5Ts69zgcENRRtU4KB;
 
@@ -127,10 +127,10 @@ public class clsKCS_Database
 
 	public int Add_Row(object xvalue)
 	{
-		while (eC3W5bldKS)
+		while (booleanField_0584)
 		{
 		}
-		eC3W5bldKS = true;
+		booleanField_0584 = true;
 		PropertyInfo[] properties = wPlWKYXTFY.GetProperties();
 		DataRow dataRow = xTable.NewRow();
 		PropertyInfo[] array = properties;
@@ -162,20 +162,20 @@ public class clsKCS_Database
 			}
 			else
 			{
-				dataRow[name] = DHKp6InQpVmkIl2LZIK.rWjnsKFB2m(Conversions.ToDate(objectValue));
+				dataRow[name] = GeneratedType_0101.rWjnsKFB2m(Conversions.ToDate(objectValue));
 			}
 		}
 		xTable.Rows.Add(dataRow);
-		eC3W5bldKS = false;
+		booleanField_0584 = false;
 		return Conversions.ToInteger(dataRow[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310)]);
 	}
 
 	public ArrayList Select_Row(string condition, string orderBy = "")
 	{
-		while (eC3W5bldKS)
+		while (booleanField_0584)
 		{
 		}
-		eC3W5bldKS = true;
+		booleanField_0584 = true;
 		ArrayList arrayList = new ArrayList();
 		DataRow[] array = xTable.Select(condition, orderBy);
 		DataRow[] array2 = array;
@@ -240,7 +240,7 @@ public class clsKCS_Database
 			}
 			arrayList.Add(RuntimeHelpers.GetObjectValue(objectValue));
 		}
-		eC3W5bldKS = false;
+		booleanField_0584 = false;
 		return arrayList;
 	}
 
@@ -281,10 +281,10 @@ public class clsKCS_Database
 
 	public void Update_Row(object xvalue)
 	{
-		while (eC3W5bldKS)
+		while (booleanField_0584)
 		{
 		}
-		eC3W5bldKS = true;
+		booleanField_0584 = true;
 		try
 		{
 			PropertyInfo property = wPlWKYXTFY.GetProperty(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310));
@@ -300,7 +300,7 @@ public class clsKCS_Database
 				object objectValue = RuntimeHelpers.GetObjectValue(runtimeProperty.GetValue(RuntimeHelpers.GetObjectValue(xvalue)));
 				if (Operators.CompareString(Strings.UCase(runtimeProperty.PropertyType.Name), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23928), TextCompare: false) == 0)
 				{
-					array[0][name] = DHKp6InQpVmkIl2LZIK.rWjnsKFB2m(Conversions.ToDate(objectValue));
+					array[0][name] = GeneratedType_0101.rWjnsKFB2m(Conversions.ToDate(objectValue));
 				}
 				else
 				{
@@ -313,22 +313,22 @@ public class clsKCS_Database
 			ProjectData.SetProjectError(projectError);
 			ProjectData.ClearProjectError();
 		}
-		eC3W5bldKS = false;
+		booleanField_0584 = false;
 	}
 
 	public void Delete_Row(string condition)
 	{
-		while (eC3W5bldKS)
+		while (booleanField_0584)
 		{
 		}
-		eC3W5bldKS = true;
+		booleanField_0584 = true;
 		DataRow[] array = xTable.Select(condition);
 		DataRow[] array2 = array;
 		foreach (DataRow dataRow in array2)
 		{
 			dataRow.Delete();
 		}
-		eC3W5bldKS = false;
+		booleanField_0584 = false;
 	}
 
 	public void Delete_by_ID(int id)
@@ -338,21 +338,21 @@ public class clsKCS_Database
 
 	public void Clear()
 	{
-		while (eC3W5bldKS)
+		while (booleanField_0584)
 		{
 		}
-		eC3W5bldKS = true;
+		booleanField_0584 = true;
 		xTable.Clear();
 		xTable.Columns[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310)].AutoIncrementStep = -1L;
 		xTable.Columns[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310)].AutoIncrementSeed = -1L;
 		xTable.Columns[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310)].AutoIncrementStep = 1L;
 		xTable.Columns[LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310)].AutoIncrementSeed = 1L;
-		eC3W5bldKS = false;
+		booleanField_0584 = false;
 	}
 
 	public int RowCount()
 	{
-		while (eC3W5bldKS)
+		while (booleanField_0584)
 		{
 		}
 		return xTable.Rows.Count;

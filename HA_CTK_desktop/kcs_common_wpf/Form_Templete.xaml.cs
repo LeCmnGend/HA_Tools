@@ -46,7 +46,7 @@ public partial class Form_Templete : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void hbgCni3Ib6(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1117(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{

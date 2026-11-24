@@ -6,9 +6,9 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using Newtonsoft.Json.Linq;
 using SbudETorNaD1NcbNFmu;
-using TE9pdPB4B1WevcISRgR;
+using GeneratedNamespace_0024;
 using TEgiIpq4XelSMI4I2c7;
-using yH3SaUnp12KUFP86p1J;
+using GeneratedNamespace_0081;
 
 namespace kcs_common;
 
@@ -16,7 +16,7 @@ public class clsKCS_DATA_Tag_v2
 {
 	public class KCS_DATA_Tag_Value
 	{
-		private string JCjp3JcbGj;
+		private string stringField_0589;
 
 		private string znfpaj4N3h;
 
@@ -26,11 +26,11 @@ public class clsKCS_DATA_Tag_v2
 		{
 			get
 			{
-				return JCjp3JcbGj;
+				return stringField_0589;
 			}
 			set
 			{
-				JCjp3JcbGj = value;
+				stringField_0589 = value;
 			}
 		}
 
@@ -68,7 +68,7 @@ public class clsKCS_DATA_Tag_v2
 		public string Get_to_String()
 		{
 			string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(19904) + data_tag + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062) + data_value + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(19910);
-			return LGV0oZBOdUF8j2dTnFA.K7fBDfGvFE(text);
+			return GeneratedType_0103.K7fBDfGvFE(text);
 		}
 
 		public void Set_from_String(string xText)
@@ -82,9 +82,9 @@ public class clsKCS_DATA_Tag_v2
 				xText = Strings.Left(xText, checked(Strings.Len(xText) - 1));
 			}
 			string[] array = xText.Split(':');
-			string text = GI3WmTHVU3(array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062));
+			string text = generatedMethod_0587(array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062));
 			data_tag = array[0];
-			data_value = LGV0oZBOdUF8j2dTnFA.MT7BZmk5eY(text);
+			data_value = GeneratedType_0103.MT7BZmk5eY(text);
 		}
 
 		static KCS_DATA_Tag_Value()
@@ -477,7 +477,7 @@ public class clsKCS_DATA_Tag_v2
 			{
 				arrayList.Add(item.Get_to_String());
 			}
-			return OFPWcN85Dc(arrayList, "");
+			return generatedMethod_0588(arrayList, "");
 		}
 		return "";
 	}
@@ -546,7 +546,7 @@ public class clsKCS_DATA_Tag_v2
 			string value = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9566) + text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9572);
 			arrayList.Add(value);
 		}
-		return OFPWcN85Dc(arrayList, "");
+		return generatedMethod_0588(arrayList, "");
 	}
 
 	public static string DataTag_GetValueByTag(string xText, string TagName)
@@ -593,7 +593,7 @@ public class clsKCS_DATA_Tag_v2
 		{
 			string name = propertyInfo.Name;
 			object objectValue = RuntimeHelpers.GetObjectValue(propertyInfo.GetValue(RuntimeHelpers.GetObjectValue(xvalue)));
-			string new_value = ((Operators.CompareString(Strings.UCase(propertyInfo.PropertyType.Name), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23928), TextCompare: false) != 0) ? Conversions.ToString(objectValue) : DHKp6InQpVmkIl2LZIK.rWjnsKFB2m(Conversions.ToDate(objectValue)));
+			string new_value = ((Operators.CompareString(Strings.UCase(propertyInfo.PropertyType.Name), LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23928), TextCompare: false) != 0) ? Conversions.ToString(objectValue) : GeneratedType_0101.rWjnsKFB2m(Conversions.ToDate(objectValue)));
 			kCS_DATA_Tag_Object.Add(name, new_value);
 		}
 		return kCS_DATA_Tag_Object;
@@ -633,7 +633,7 @@ public class clsKCS_DATA_Tag_v2
 									}
 									else
 									{
-										propertyInfo.SetValue(val, LGV0oZBOdUF8j2dTnFA.umaBxDSX5i(Conversions.ToString(obj)));
+										propertyInfo.SetValue(val, GeneratedType_0103.umaBxDSX5i(Conversions.ToString(obj)));
 									}
 								}
 								else if (obj != null && !Operators.ConditionalCompareObjectEqual(obj, "", TextCompare: false))
@@ -746,7 +746,7 @@ public class clsKCS_DATA_Tag_v2
 		return val;
 	}
 
-	private static string GI3WmTHVU3(object P_0, object P_1)
+	private static string generatedMethod_0587(object P_0, object P_1)
 	{
 		string text = "";
 		if (((Array)P_0).Length <= 1)
@@ -768,7 +768,7 @@ public class clsKCS_DATA_Tag_v2
 		}
 	}
 
-	private static string OFPWcN85Dc(object P_0, object P_1, bool P_2 = false)
+	private static string generatedMethod_0588(object P_0, object P_1, bool P_2 = false)
 	{
 		if (((ArrayList)P_0).Count == 0)
 		{

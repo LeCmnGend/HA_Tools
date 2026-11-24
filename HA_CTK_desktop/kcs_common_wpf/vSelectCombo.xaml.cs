@@ -17,7 +17,7 @@ public partial class vSelectCombo : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border oLfG0HsubC;
+	private Border borderField_1149;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -27,12 +27,12 @@ public partial class vSelectCombo : Window, IComponentConnector
 	[AccessedThroughProperty("grpMain")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private GroupBox lPdGKqCI6u;
+	private GroupBox groupBoxField_1150;
 
 	[AccessedThroughProperty("cboSelect")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private ComboBox PH6G55wfGf;
+	private ComboBox comboBoxField_1151;
 
 	private bool SVMGmo05Do;
 
@@ -43,13 +43,13 @@ public partial class vSelectCombo : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return oLfG0HsubC;
+			return borderField_1149;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			oLfG0HsubC = value;
+			borderField_1149 = value;
 		}
 	}
 
@@ -73,13 +73,13 @@ public partial class vSelectCombo : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lPdGKqCI6u;
+			return groupBoxField_1150;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lPdGKqCI6u = value;
+			groupBoxField_1150 = value;
 		}
 	}
 
@@ -88,13 +88,13 @@ public partial class vSelectCombo : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return PH6G55wfGf;
+			return comboBoxField_1151;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			PH6G55wfGf = value;
+			comboBoxField_1151 = value;
 		}
 	}
 
@@ -107,7 +107,7 @@ public partial class vSelectCombo : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void wDoGZ855kQ(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1152(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{

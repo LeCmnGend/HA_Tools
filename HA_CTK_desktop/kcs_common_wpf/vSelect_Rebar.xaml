@@ -66,7 +66,7 @@
           </StackPanel>
         </Border>
         <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
-          <Button Width="80" Height="36" Padding="5" Content="Hoàn thành" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" Click="FIxGSvi8Sx" />
+          <Button Width="80" Height="36" Padding="5" Content="Hoàn thành" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" Click="generatedMethod_1173" />
           <Button Width="60" Height="36" Margin="2,0,0,0" Padding="5" Content="Hủy bỏ" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
         </StackPanel>
       </Grid>

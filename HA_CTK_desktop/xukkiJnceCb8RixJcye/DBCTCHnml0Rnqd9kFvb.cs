@@ -1,10 +1,10 @@
 using System.Collections;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
+using GeneratedNamespace_0032;
 using kcs_common;
 
-namespace xukkiJnceCb8RixJcye;
+namespace GeneratedNamespace_0080;
 
 [StandardModule]
 internal sealed class DBCTCHnml0Rnqd9kFvb
@@ -20,7 +20,7 @@ internal sealed class DBCTCHnml0Rnqd9kFvb
 			{
 				arrayList.Add(((item == null) ? default(clsSYS_DATA_Tag.STR_DATA_TAG) : ((clsSYS_DATA_Tag.STR_DATA_TAG)item)).Get_to_String());
 			}
-			return c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(arrayList, "");
+			return GeneratedType_0100.dPQYhod9Uh(arrayList, "");
 		}
 		return "";
 	}
@@ -58,7 +58,7 @@ internal sealed class DBCTCHnml0Rnqd9kFvb
 			string value = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9566) + text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9572);
 			arrayList.Add(value);
 		}
-		return c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(arrayList, "");
+		return GeneratedType_0100.dPQYhod9Uh(arrayList, "");
 	}
 
 	public static ArrayList jwXnBt5D4i(object P_0)

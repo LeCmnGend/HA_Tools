@@ -6,13 +6,13 @@ namespace kcs_common_wpf;
 
 public class mdUserList
 {
-	private int USdCy3PsaQ;
+	private int int32Field_1108;
 
-	private string pwGCF6YcdR;
+	private string stringField_1109;
 
-	private string jbZCvIcEtH;
+	private string stringField_1110;
 
-	private string aryCDb0MXy;
+	private string stringField_1111;
 
 	private string BDeCZpdryW;
 
@@ -22,11 +22,11 @@ public class mdUserList
 	{
 		get
 		{
-			return USdCy3PsaQ;
+			return int32Field_1108;
 		}
 		set
 		{
-			USdCy3PsaQ = value;
+			int32Field_1108 = value;
 		}
 	}
 
@@ -34,11 +34,11 @@ public class mdUserList
 	{
 		get
 		{
-			return pwGCF6YcdR;
+			return stringField_1109;
 		}
 		set
 		{
-			pwGCF6YcdR = value;
+			stringField_1109 = value;
 		}
 	}
 
@@ -46,11 +46,11 @@ public class mdUserList
 	{
 		get
 		{
-			return jbZCvIcEtH;
+			return stringField_1110;
 		}
 		set
 		{
-			jbZCvIcEtH = value;
+			stringField_1110 = value;
 		}
 	}
 
@@ -58,11 +58,11 @@ public class mdUserList
 	{
 		get
 		{
-			return aryCDb0MXy;
+			return stringField_1111;
 		}
 		set
 		{
-			aryCDb0MXy = value;
+			stringField_1111 = value;
 		}
 	}
 
@@ -87,7 +87,7 @@ public class mdUserList
 		id = _id;
 		name = _name;
 		name_avatar = Helper_Func.Get_Avatar_Name(name);
-		slug = xU90ORLw7k9VZWtPtbT.fo4S0K7ya4(name);
+		slug = GeneratedType_0118.fo4S0K7ya4(name);
 		image = _image;
 	}
 

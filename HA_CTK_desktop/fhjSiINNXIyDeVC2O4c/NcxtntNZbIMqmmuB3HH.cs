@@ -9,12 +9,12 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.ApplicationServices;
 using Microsoft.VisualBasic.CompilerServices;
 using Microsoft.VisualBasic.MyServices.Internal;
-using R9sjGKNDjRZkN46tXya;
+using GeneratedNamespace_0021;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using pnUERbNFKhG0HrUw3wv;
+using GeneratedNamespace_0065;
 
-namespace fhjSiINNXIyDeVC2O4c;
+namespace GeneratedNamespace_0046;
 
 [StandardModule]
 [GeneratedCode("MyTemplate", "11.0.0.0")]
@@ -23,7 +23,7 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 {
 	[MyGroupCollection("System.Web.Services.Protocols.SoapHttpClientProtocol", "Create__Instance__", "Dispose__Instance__", "")]
 	[EditorBrowsable(EditorBrowsableState.Never)]
-	internal sealed class GFEj01mYAbA8KNaNC87
+	internal sealed class GeneratedType_0038
 	{
 		private static object kd5vff6UYRM7OnoxDWmi;
 
@@ -43,9 +43,9 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 
 		[DebuggerHidden]
 		[EditorBrowsable(EditorBrowsableState.Never)]
-		internal Type aVEmnnMpPE()
+		internal Type generatedMethod_0345()
 		{
-			return typeof(GFEj01mYAbA8KNaNC87);
+			return typeof(GeneratedType_0038);
 		}
 
 		[DebuggerHidden]
@@ -73,7 +73,7 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 
 		[EditorBrowsable(EditorBrowsableState.Never)]
 		[DebuggerHidden]
-		public GFEj01mYAbA8KNaNC87()
+		public GeneratedType_0038()
 		{
 			LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
@@ -81,7 +81,7 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 
 		}
 
-		static GFEj01mYAbA8KNaNC87()
+		static GeneratedType_0038()
 		{
 			LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		}
@@ -91,17 +91,17 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 			return kd5vff6UYRM7OnoxDWmi == null;
 		}
 
-		internal static GFEj01mYAbA8KNaNC87 DEQK9U6UBp91qSEJTx09()
+		internal static GeneratedType_0038 DEQK9U6UBp91qSEJTx09()
 		{
-			return (GFEj01mYAbA8KNaNC87)kd5vff6UYRM7OnoxDWmi;
+			return (GeneratedType_0038)kd5vff6UYRM7OnoxDWmi;
 		}
 	}
 
 	[ComVisible(false)]
 	[EditorBrowsable(EditorBrowsableState.Never)]
-	internal sealed class Ufvwe8msqHNq2UNq3bd<qTyTbSmdVmtd9dqqt11> where qTyTbSmdVmtd9dqqt11 : new()
+	internal sealed class GeneratedType_0039<qTyTbSmdVmtd9dqqt11> where qTyTbSmdVmtd9dqqt11 : new()
 	{
-		private readonly ContextValue<qTyTbSmdVmtd9dqqt11> JmCmxrAh8E;
+		private readonly ContextValue<qTyTbSmdVmtd9dqqt11> contextValueField_0348;
 
 		internal static object aFsbD66Uk2ErY8JIluk3;
 
@@ -110,11 +110,11 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 			[DebuggerHidden]
 			get
 			{
-				qTyTbSmdVmtd9dqqt11 val = JmCmxrAh8E.Value;
+				qTyTbSmdVmtd9dqqt11 val = contextValueField_0348.Value;
 				if (val == null)
 				{
 					val = new qTyTbSmdVmtd9dqqt11();
-					JmCmxrAh8E.Value = val;
+					contextValueField_0348.Value = val;
 				}
 				return val;
 			}
@@ -122,16 +122,16 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 
 		[DebuggerHidden]
 		[EditorBrowsable(EditorBrowsableState.Never)]
-		public Ufvwe8msqHNq2UNq3bd()
+		public GeneratedType_0039()
 		{
 			LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 			// Constructor call supplied by C#.
 
-			JmCmxrAh8E = new ContextValue<qTyTbSmdVmtd9dqqt11>();
+			contextValueField_0348 = new ContextValue<qTyTbSmdVmtd9dqqt11>();
 		}
 
-		static Ufvwe8msqHNq2UNq3bd()
+		static GeneratedType_0039()
 		{
 			LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		}
@@ -147,28 +147,28 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 		}
 	}
 
-	private static readonly Ufvwe8msqHNq2UNq3bd<rNKUAwNv0itN0hVSNNr> LPyN0fpOIh;
+	private static readonly GeneratedType_0039<GeneratedType_0037> generatedField_0342;
 
-	private static readonly Ufvwe8msqHNq2UNq3bd<Sysu3mNynPx7k20x3Rn> euJNPckvkt;
+	private static readonly GeneratedType_0039<GeneratedType_0036> euJNPckvkt;
 
-	private static readonly Ufvwe8msqHNq2UNq3bd<User> EgcNK4UPtU;
+	private static readonly GeneratedType_0039<User> generatedField_0343;
 
-	private static readonly Ufvwe8msqHNq2UNq3bd<GFEj01mYAbA8KNaNC87> cVlN58S1wo;
+	private static readonly GeneratedType_0039<GeneratedType_0038> generatedField_0344;
 
 	private static object HhTgPf6EnatTrcZIhXAO;
 
 	[HelpKeyword("My.Computer")]
-	internal static rNKUAwNv0itN0hVSNNr Computer
+	internal static GeneratedType_0037 Computer
 	{
 		[DebuggerHidden]
 		get
 		{
-			return LPyN0fpOIh.GetInstance;
+			return generatedField_0342.GetInstance;
 		}
 	}
 
 	[HelpKeyword("My.Application")]
-	internal static Sysu3mNynPx7k20x3Rn Application
+	internal static GeneratedType_0036 Application
 	{
 		[DebuggerHidden]
 		get
@@ -183,17 +183,17 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 		[DebuggerHidden]
 		get
 		{
-			return EgcNK4UPtU.GetInstance;
+			return generatedField_0343.GetInstance;
 		}
 	}
 
 	[HelpKeyword("My.WebServices")]
-	internal static GFEj01mYAbA8KNaNC87 WebServices
+	internal static GeneratedType_0038 WebServices
 	{
 		[DebuggerHidden]
 		get
 		{
-			return cVlN58S1wo.GetInstance;
+			return generatedField_0344.GetInstance;
 		}
 	}
 
@@ -202,10 +202,10 @@ internal sealed class NcxtntNZbIMqmmuB3HH
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		LPyN0fpOIh = new Ufvwe8msqHNq2UNq3bd<rNKUAwNv0itN0hVSNNr>();
-		euJNPckvkt = new Ufvwe8msqHNq2UNq3bd<Sysu3mNynPx7k20x3Rn>();
-		EgcNK4UPtU = new Ufvwe8msqHNq2UNq3bd<User>();
-		cVlN58S1wo = new Ufvwe8msqHNq2UNq3bd<GFEj01mYAbA8KNaNC87>();
+		generatedField_0342 = new GeneratedType_0039<GeneratedType_0037>();
+		euJNPckvkt = new GeneratedType_0039<GeneratedType_0036>();
+		generatedField_0343 = new GeneratedType_0039<User>();
+		generatedField_0344 = new GeneratedType_0039<GeneratedType_0038>();
 	}
 
 	internal static bool VGG8Oy6EBCn6fsRAUsEo()

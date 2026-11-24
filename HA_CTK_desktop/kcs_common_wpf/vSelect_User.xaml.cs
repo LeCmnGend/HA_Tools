@@ -10,7 +10,7 @@ using Microsoft.VisualBasic.CompilerServices;
 using PrhUVoLzlalykWCqh25;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using ecNolyRanM2TI4XXb3x;
+using GeneratedNamespace_0042;
 using kcs_common;
 
 namespace kcs_common_wpf;
@@ -24,12 +24,12 @@ public partial class vSelect_User : Window, IComponentConnector
 
 	public bool isWithName;
 
-	private clsKCS_Database yxMGf9DUF2;
+	private clsKCS_Database clsKCS_DatabaseField_1174;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border awpGu9hfpG;
+	private Border borderField_1175;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
@@ -39,34 +39,34 @@ public partial class vSelect_User : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("gridName")]
-	private Grid EitGMcAiPx;
+	private Grid gridField_1176;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtName")]
-	private TextBox XsdGJMa1nD;
+	private TextBox textBoxField_1177;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblTextHint")]
-	private TextBlock FY0GrPvuxQ;
+	private TextBlock textBlockField_1178;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtSearch")]
-	private TextBox nv5GwuyHpj;
+	private TextBox textBoxField_1179;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lstSearchList")]
-	private ListView hAmGzOpyHr;
+	private ListView listViewField_1180;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lstSelectedList")]
-	private ListView pUjRTbDIxo;
+	private ListView listViewField_1181;
 
-	private bool sqtR6yNZe3;
+	private bool booleanField_1182;
 
 	private static vSelect_User H6IO6F6zzIRElyxkBv4l;
 
@@ -75,13 +75,13 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return awpGu9hfpG;
+			return borderField_1175;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			awpGu9hfpG = value;
+			borderField_1175 = value;
 		}
 	}
 
@@ -105,13 +105,13 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return EitGMcAiPx;
+			return gridField_1176;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			EitGMcAiPx = value;
+			gridField_1176 = value;
 		}
 	}
 
@@ -120,20 +120,20 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return XsdGJMa1nD;
+			return textBoxField_1177;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
 			TextChangedEventHandler value2 = Search_TextChanged;
-			TextBox textBox = XsdGJMa1nD;
+			TextBox textBox = textBoxField_1177;
 			if (textBox != null)
 			{
 				textBox.TextChanged -= value2;
 			}
-			XsdGJMa1nD = value;
-			textBox = XsdGJMa1nD;
+			textBoxField_1177 = value;
+			textBox = textBoxField_1177;
 			if (textBox != null)
 			{
 				textBox.TextChanged += value2;
@@ -146,13 +146,13 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return FY0GrPvuxQ;
+			return textBlockField_1178;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			FY0GrPvuxQ = value;
+			textBlockField_1178 = value;
 		}
 	}
 
@@ -161,13 +161,13 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return nv5GwuyHpj;
+			return textBoxField_1179;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			nv5GwuyHpj = value;
+			textBoxField_1179 = value;
 		}
 	}
 
@@ -176,13 +176,13 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return hAmGzOpyHr;
+			return listViewField_1180;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			hAmGzOpyHr = value;
+			listViewField_1180 = value;
 		}
 	}
 
@@ -191,13 +191,13 @@ public partial class vSelect_User : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return pUjRTbDIxo;
+			return listViewField_1181;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			pUjRTbDIxo = value;
+			listViewField_1181 = value;
 		}
 	}
 
@@ -208,16 +208,16 @@ public partial class vSelect_User : Window, IComponentConnector
 		// Constructor call supplied by C#.
 
 		result_selected_ids = new ArrayList();
-		yxMGf9DUF2 = new clsKCS_Database(typeof(mdUserList));
+		clsKCS_DatabaseField_1174 = new clsKCS_Database(typeof(mdUserList));
 		InitializeComponent();
-		yxMGf9DUF2.Clear();
+		clsKCS_DatabaseField_1174.Clear();
 		foreach (clsKCS_DATA_Tag_v2.KCS_DATA_Tag_Object item in user_array.object_array)
 		{
 			int id = Conversions.ToInteger(item.Get_Value_by_Tag(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9310)));
 			string name = item.Get_Value_by_Tag(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(26866));
 			string image = item.Get_Value_by_Tag(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36102));
 			mdUserList xvalue = new mdUserList(id, name, image);
-			yxMGf9DUF2.Add_Row(xvalue);
+			clsKCS_DatabaseField_1174.Add_Row(xvalue);
 		}
 		result_selected_ids.AddRange(selected_id);
 		Relist_Search_List("");
@@ -256,7 +256,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		}
 	}
 
-	private void po7G9WAqQv(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1183(object P_0, SelectionChangedEventArgs P_1)
 	{
 		if (clsSYS_VAR.SYS_Load_File_Status)
 		{
@@ -282,7 +282,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		Relist_Selected_List();
 	}
 
-	private void Xv3GejNdjF(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1184(object P_0, SelectionChangedEventArgs P_1)
 	{
 		if (clsSYS_VAR.SYS_Load_File_Status)
 		{
@@ -322,7 +322,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		clsSYS_VAR.SYS_Load_File_Status = false;
 	}
 
-	private void R3mG1jBy16(object P_0, TextChangedEventArgs P_1)
+	private void generatedMethod_1185(object P_0, TextChangedEventArgs P_1)
 	{
 		Relist_Search_List(txtSearch.Text);
 	}
@@ -333,8 +333,8 @@ public partial class vSelect_User : Window, IComponentConnector
 
 	public void Relist_Search_List(string search_string)
 	{
-		string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36198) + xU90ORLw7k9VZWtPtbT.fo4S0K7ya4(search_string) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36226);
-		ArrayList arrayList = yxMGf9DUF2.Select_Row(condition, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36234));
+		string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36198) + GeneratedType_0118.fo4S0K7ya4(search_string) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36226);
+		ArrayList arrayList = clsKCS_DatabaseField_1174.Select_Row(condition, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36234));
 		clsSYS_VAR.SYS_Load_File_Status = true;
 		MainViewModel.vmMain.User_SearchList.Clear();
 		foreach (mdUserList item in arrayList)
@@ -360,8 +360,8 @@ public partial class vSelect_User : Window, IComponentConnector
 		MainViewModel.vmMain.User_SelectedList.Clear();
 		if (result_selected_ids.Count != 0)
 		{
-			string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36256) + m2AsSNR32gnb6OYLeKT.FBdRSDMUuu(result_selected_ids);
-			ArrayList arrayList = yxMGf9DUF2.Select_Row(condition);
+			string condition = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(36256) + GeneratedType_0114.FBdRSDMUuu(result_selected_ids);
+			ArrayList arrayList = clsKCS_DatabaseField_1174.Select_Row(condition);
 			foreach (mdUserList item in arrayList)
 			{
 				_ = item.id;

@@ -4,24 +4,24 @@ using System.Runtime.CompilerServices;
 using System.Windows;
 using System.Windows.Media.Imaging;
 using Microsoft.VisualBasic.CompilerServices;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using TEgiIpq4XelSMI4I2c7;
 using ctk_2024;
 using jsdd47852XHIEkOFhAq;
 using kcs_common;
 using kcs_common_wpf;
 
-namespace uZwUqvp8pbh1h3YQOv;
+namespace GeneratedNamespace_0071;
 
 [StandardModule]
-internal sealed class NfenD8QtgjNWFFAWd0
+internal sealed class GeneratedType_0004
 {
 	private static object r6pAkt6gAPXpadBOcN5w;
 
 	public static void zneI1RV4U()
 	{
 		int num = 1;
-		frmMain aTl8ac74eT = (frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance;
+		frmMain aTl8ac74eT = (frmMain)GeneratedType_0011.MainFormInstance;
 		aTl8ac74eT.Stack_ThongKe.Children.Clear();
 		int tK_Num = clsCTK.TK_Num;
 		checked
@@ -43,7 +43,7 @@ internal sealed class NfenD8QtgjNWFFAWd0
 					{
 						ctr_Body ctr_Body2 = new ctr_Body();
 						ctr_Body2.ID = num;
-						ctr_Body2.img_steel.Source = mKXd2VgkY(string.Format(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(578), clsCTK.TK_List[i].C_Type));
+						ctr_Body2.img_steel.Source = generatedMethod_0008(string.Format(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(578), clsCTK.TK_List[i].C_Type));
 						ctr_Body2.lb_stt.Content = clsCTK.TK_List[i].B_Name;
 						ctr_Body2.lb_phi.Content = clsCTK.TK_List[i].D_Fi;
 						ctr_Body2.lb_chieudai.Content = RuntimeHelpers.GetObjectValue(Calculator(i));
@@ -53,14 +53,14 @@ internal sealed class NfenD8QtgjNWFFAWd0
 					}
 				}
 			}
-			if (JQZITo82hxLwcFvVeUA.taJ8jB2Jsl)
+			if (GeneratedType_0011.taJ8jB2Jsl)
 			{
 				ctr_Notification element = new ctr_Notification();
 				if (aTl8ac74eT.Stack_ThongKe.Children.Count == 0)
 				{
 					return;
 				}
-				int v208EZmNAo = JQZITo82hxLwcFvVeUA.SelectedTkIndex;
+				int v208EZmNAo = GeneratedType_0011.SelectedTkIndex;
 				if (v208EZmNAo <= aTl8ac74eT.Stack_ThongKe.Children.Count)
 				{
 					aTl8ac74eT.Stack_ThongKe.Children.Insert(v208EZmNAo, element);
@@ -76,31 +76,31 @@ internal sealed class NfenD8QtgjNWFFAWd0
 
 	public static bool HcRsDLkgD()
 	{
-		((ArrayList)JQZITo82hxLwcFvVeUA.TkNameList).Clear();
+		((ArrayList)GeneratedType_0011.TkNameList).Clear();
 		int tK_Num = clsCTK.TK_Num;
 		for (int i = 0; i <= tK_Num; i = checked(i + 1))
 		{
 			if (clsCTK.TK_List[i].A_Symbol == 1)
 			{
-				((ArrayList)JQZITo82hxLwcFvVeUA.TkNameList).Add((object)clsCTK.TK_List[i].B_Name.Trim());
+				((ArrayList)GeneratedType_0011.TkNameList).Add((object)clsCTK.TK_List[i].B_Name.Trim());
 			}
 		}
-		if (((ArrayList)JQZITo82hxLwcFvVeUA.TkNameList).Count == 0)
+		if (((ArrayList)GeneratedType_0011.TkNameList).Count == 0)
 		{
 			kcs_common_wpf.clsFunc.WPF_MsgBox_Thongbao(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(590));
 			return false;
 		}
 		ArrayList selected_items = new ArrayList();
-		ArrayList arrayList = kcs_common_wpf.clsFunc.WPF_Get_Select_from_CheckListBox((ArrayList)JQZITo82hxLwcFvVeUA.TkNameList, selected_items, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(656));
+		ArrayList arrayList = kcs_common_wpf.clsFunc.WPF_Get_Select_from_CheckListBox((ArrayList)GeneratedType_0011.TkNameList, selected_items, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(656));
 		if (arrayList == null || arrayList.Count == 0)
 		{
 			return false;
 		}
-		JQZITo82hxLwcFvVeUA.TkNameList = arrayList;
+		GeneratedType_0011.TkNameList = arrayList;
 		return true;
 	}
 
-	private static BitmapImage mKXd2VgkY(object P_0)
+	private static BitmapImage generatedMethod_0008(object P_0)
 	{
 		BitmapImage result;
 		try
@@ -300,11 +300,11 @@ internal sealed class NfenD8QtgjNWFFAWd0
 			break;
 		}
 		}
-		num6 = Conversions.ToDecimal(gmAoJ48KRWcxGBGbh0c.k0H8WghQSB(num6, num));
+		num6 = Conversions.ToDecimal(GeneratedType_0009.k0H8WghQSB(num6, num));
 		return Math.Round(num6);
 	}
 
-	static NfenD8QtgjNWFFAWd0()
+	static GeneratedType_0004()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -314,8 +314,8 @@ internal sealed class NfenD8QtgjNWFFAWd0
 		return r6pAkt6gAPXpadBOcN5w == null;
 	}
 
-	internal static NfenD8QtgjNWFFAWd0 RQhUmu6gJygiyRAKOtRw()
+	internal static GeneratedType_0004 RQhUmu6gJygiyRAKOtRw()
 	{
-		return (NfenD8QtgjNWFFAWd0)r6pAkt6gAPXpadBOcN5w;
+		return (GeneratedType_0004)r6pAkt6gAPXpadBOcN5w;
 	}
 }

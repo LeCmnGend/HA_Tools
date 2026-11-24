@@ -17,9 +17,9 @@ public class ToastManager
 		Error
 	}
 
-	private static Dictionary<Window, Grid> LeEawg1c9c;
+	private static Dictionary<Window, Grid> dictionaryField_1099;
 
-	private static Dictionary<Window, StackPanel> x1Nazy1IT9;
+	private static Dictionary<Window, StackPanel> dictionaryField_1100;
 
 	private static ToastManager Pt2hMn6zvk3mdLwhvGts;
 
@@ -28,8 +28,8 @@ public class ToastManager
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		LeEawg1c9c = new Dictionary<Window, Grid>();
-		x1Nazy1IT9 = new Dictionary<Window, StackPanel>();
+		dictionaryField_1099 = new Dictionary<Window, Grid>();
+		dictionaryField_1100 = new Dictionary<Window, StackPanel>();
 	}
 
 	public ToastManager()
@@ -42,11 +42,11 @@ public class ToastManager
 
 	public static void Show(Window window, string message, ENUM_ToastType type = ENUM_ToastType.Info, int offsetY = 0, int durationSeconds = 3, Action onClosed = null)
 	{
-		Grid grid = qL6arhas6I(window);
+		Grid grid = generatedMethod_1101(window);
 		ctrToastControl ctrToastControl2 = new ctrToastControl();
 		ctrToastControl2.HorizontalAlignment = HorizontalAlignment.Right;
 		ctrToastControl2.Margin = new Thickness(0.0, offsetY, 0.0, 0.0);
-		if (!x1Nazy1IT9.TryGetValue(window, out var value))
+		if (!dictionaryField_1100.TryGetValue(window, out var value))
 		{
 			value = new StackPanel
 			{
@@ -55,15 +55,15 @@ public class ToastManager
 				Margin = new Thickness(0.0, 5.0, 5.0, 0.0)
 			};
 			grid.Children.Add(value);
-			x1Nazy1IT9[window] = value;
+			dictionaryField_1100[window] = value;
 		}
 		value.Children.Add(ctrToastControl2);
 		ctrToastControl2.Show(message, (int)type, (ENUM_ToastType)durationSeconds, onClosed);
 	}
 
-	private static Grid qL6arhas6I(object P_0)
+	private static Grid generatedMethod_1101(object P_0)
 	{
-		if (!LeEawg1c9c.ContainsKey((Window)P_0))
+		if (!dictionaryField_1099.ContainsKey((Window)P_0))
 		{
 			UIElement uIElement = ((ContentControl)P_0).Content as UIElement;
 			((ContentControl)P_0).Content = null;
@@ -73,10 +73,10 @@ public class ToastManager
 				grid.Children.Add(uIElement);
 			}
 			((ContentControl)P_0).Content = grid;
-			LeEawg1c9c[(Window)P_0] = grid;
+			dictionaryField_1099[(Window)P_0] = grid;
 			return grid;
 		}
-		return LeEawg1c9c[(Window)P_0];
+		return dictionaryField_1099[(Window)P_0];
 	}
 
 	internal static bool bhdsWw6zDP4InjvpC5nC()

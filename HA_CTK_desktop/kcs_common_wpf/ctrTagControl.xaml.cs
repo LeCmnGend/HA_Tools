@@ -9,9 +9,9 @@ namespace kcs_common_wpf;
 [DesignerGenerated]
 public partial class ctrTagControl : UserControl, IComponentConnector
 {
-	private string rmI3s9DUvq;
+	private string stringField_1027;
 
-	private bool alT3dBqhsT;
+	private bool booleanField_1028;
 
 	internal static ctrTagControl YAn4kR6wmDOEMGoExPdg;
 
@@ -19,11 +19,11 @@ public partial class ctrTagControl : UserControl, IComponentConnector
 	{
 		get
 		{
-			return rmI3s9DUvq;
+			return stringField_1027;
 		}
 		set
 		{
-			rmI3s9DUvq = value;
+			stringField_1027 = value;
 		}
 	}
 

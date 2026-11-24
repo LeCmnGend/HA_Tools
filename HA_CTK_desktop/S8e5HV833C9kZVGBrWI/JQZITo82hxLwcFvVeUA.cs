@@ -7,10 +7,10 @@ using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using ctk_2024;
 
-namespace S8e5HV833C9kZVGBrWI;
+namespace GeneratedNamespace_0022;
 
 [StandardModule]
-internal sealed class JQZITo82hxLwcFvVeUA
+internal sealed class GeneratedType_0011
 {
 	public static object MainFormInstance;
 
@@ -46,7 +46,7 @@ internal sealed class JQZITo82hxLwcFvVeUA
 
 	internal static object b9fe9h6jSqogIx1tpFX6;
 
-	static JQZITo82hxLwcFvVeUA()
+	static GeneratedType_0011()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
@@ -67,8 +67,8 @@ internal sealed class JQZITo82hxLwcFvVeUA
 		return b9fe9h6jSqogIx1tpFX6 == null;
 	}
 
-	internal static JQZITo82hxLwcFvVeUA S8wCOm6jg0EIgFua2eWT()
+	internal static GeneratedType_0011 S8wCOm6jg0EIgFua2eWT()
 	{
-		return (JQZITo82hxLwcFvVeUA)b9fe9h6jSqogIx1tpFX6;
+		return (GeneratedType_0011)b9fe9h6jSqogIx1tpFX6;
 	}
 }

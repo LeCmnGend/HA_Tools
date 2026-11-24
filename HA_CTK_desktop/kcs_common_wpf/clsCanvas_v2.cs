@@ -113,11 +113,11 @@ public class clsCanvas_v2
 
 	public static STR_Canvas_Tag SYS_CANVAS_LAYER_CheckGray;
 
-	private static decimal yyHxMMRoE6;
+	private static decimal decimalField_0898;
 
-	private static decimal sAmxJTxAYu;
+	private static decimal decimalField_0899;
 
-	private static decimal OdwxrY4NlF;
+	private static decimal decimalField_0900;
 
 	private static decimal COVxwHfnfi;
 
@@ -217,9 +217,9 @@ public class clsCanvas_v2
 		SYS_CANVAS_LAYER_CheckGray = default;
 		SYS_CANVAS_LAYER_CheckGray.border_color = Brushes.DimGray;
 		SYS_CANVAS_LAYER_CheckGray.border_thickness = 3;
-		yyHxMMRoE6 = 1.25m;
-		sAmxJTxAYu = 0.18m;
-		OdwxrY4NlF = 0.62m;
+		decimalField_0898 = 1.25m;
+		decimalField_0899 = 0.18m;
+		decimalField_0900 = 0.62m;
 		COVxwHfnfi = 0.2m;
 	}
 
@@ -340,8 +340,8 @@ public class clsCanvas_v2
 			textBlock2.TextDecorations = TextDecorations.Underline;
 		}
 		FormattedText formattedText = new FormattedText(content, CultureInfo.CurrentCulture, FlowDirection.LeftToRight, new Typeface(new FontFamily(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25604)), FontStyles.Normal, FontWeights.Normal, FontStretches.Normal), height, Brushes.Black, new NumberSubstitution(), VisualTreeHelper.GetDpi(new TextBlock()).PixelsPerDip);
-		yyHxMMRoE6 = 1.22m;
-		sAmxJTxAYu = 0.18m;
+		decimalField_0898 = 1.22m;
+		decimalField_0899 = 0.18m;
 		COVxwHfnfi = 0.2m;
 		double num = formattedText.Width;
 		double height2 = formattedText.Height;
@@ -356,53 +356,53 @@ public class clsCanvas_v2
 		{
 		case clsSYS_TYPE.KCS_TextAlignment.TopCenter:
 			X1 -= num / 2.0;
-			Y1 -= height2 * Convert.ToDouble(sAmxJTxAYu);
+			Y1 -= height2 * Convert.ToDouble(decimalField_0899);
 			if (decimal.Compare(anfa, 0m) != 0)
 			{
-				RotateTransform value5 = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))), num / 2.0, height2 * Convert.ToDouble(sAmxJTxAYu));
+				RotateTransform value5 = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))), num / 2.0, height2 * Convert.ToDouble(decimalField_0899));
 				transformGroup.Children.Add(value5);
 			}
 			break;
 		case clsSYS_TYPE.KCS_TextAlignment.TopLeft:
-			Y1 -= height2 * Convert.ToDouble(sAmxJTxAYu);
+			Y1 -= height2 * Convert.ToDouble(decimalField_0899);
 			if (decimal.Compare(anfa, 0m) != 0)
 			{
-				RotateTransform value7 = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))), 0.0, height2 * Convert.ToDouble(sAmxJTxAYu));
+				RotateTransform value7 = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))), 0.0, height2 * Convert.ToDouble(decimalField_0899));
 				transformGroup.Children.Add(value7);
 			}
 			break;
 		case clsSYS_TYPE.KCS_TextAlignment.MiddleCenter:
 			X1 -= num / 2.0;
-			Y1 -= height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, decimal.Divide(OdwxrY4NlF, 2m)));
+			Y1 -= height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimal.Divide(decimalField_0900, 2m)));
 			if (decimal.Compare(anfa, 0m) != 0)
 			{
-				RotateTransform value3 = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))), num / 2.0, height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, decimal.Divide(OdwxrY4NlF, 2m))));
+				RotateTransform value3 = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))), num / 2.0, height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimal.Divide(decimalField_0900, 2m))));
 				transformGroup.Children.Add(value3);
 			}
 			break;
 		case clsSYS_TYPE.KCS_TextAlignment.BottomLeft:
-			Y1 -= height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, OdwxrY4NlF));
+			Y1 -= height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimalField_0900));
 			if (decimal.Compare(anfa, 0m) != 0)
 			{
-				RotateTransform value6 = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))), 0.0, height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, OdwxrY4NlF)));
+				RotateTransform value6 = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))), 0.0, height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimalField_0900)));
 				transformGroup.Children.Add(value6);
 			}
 			break;
 		case clsSYS_TYPE.KCS_TextAlignment.BottomCenter:
 			X1 -= num / 2.0;
-			Y1 -= height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, OdwxrY4NlF));
+			Y1 -= height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimalField_0900));
 			if (decimal.Compare(anfa, 0m) != 0)
 			{
-				RotateTransform value4 = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))), num / 2.0, height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, OdwxrY4NlF)));
+				RotateTransform value4 = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))), num / 2.0, height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimalField_0900)));
 				transformGroup.Children.Add(value4);
 			}
 			break;
 		case clsSYS_TYPE.KCS_TextAlignment.BottomRight:
 			X1 -= num;
-			Y1 -= height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, OdwxrY4NlF));
+			Y1 -= height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimalField_0900));
 			if (decimal.Compare(anfa, 0m) != 0)
 			{
-				RotateTransform value2 = new RotateTransform(Convert.ToDouble(decimal.Negate(woXYhuRitER5IEeGiVr.Q8nLFvINNX(anfa))), num, height2 * Convert.ToDouble(decimal.Add(sAmxJTxAYu, OdwxrY4NlF)));
+				RotateTransform value2 = new RotateTransform(Convert.ToDouble(decimal.Negate(GeneratedType_0115.Q8nLFvINNX(anfa))), num, height2 * Convert.ToDouble(decimal.Add(decimalField_0899, decimalField_0900)));
 				transformGroup.Children.Add(value2);
 			}
 			break;
@@ -506,13 +506,13 @@ public class clsCanvas_v2
 		{
 			num = startAngle;
 			num2 = endAngle;
-			d = woXYhuRitER5IEeGiVr.ouyLy3fM2P(num);
-			d2 = woXYhuRitER5IEeGiVr.ouyLy3fM2P(num2);
+			d = GeneratedType_0115.ouyLy3fM2P(num);
+			d2 = GeneratedType_0115.ouyLy3fM2P(num2);
 		}
 		else
 		{
-			num = woXYhuRitER5IEeGiVr.ouyLy3fM2P(startAngle);
-			num2 = woXYhuRitER5IEeGiVr.ouyLy3fM2P(endAngle);
+			num = GeneratedType_0115.ouyLy3fM2P(startAngle);
+			num2 = GeneratedType_0115.ouyLy3fM2P(endAngle);
 			d = startAngle;
 			d2 = endAngle;
 		}

@@ -13,15 +13,15 @@ public class clsFunc_GRAPH
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal O7kS9NAXQo;
+		private decimal decimalField_0902;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal gqZSePwwM6;
+		private decimal decimalField_0903;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal skiS1l8ZjN;
+		private decimal decimalField_0904;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -29,15 +29,15 @@ public class clsFunc_GRAPH
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal lYjSoN4ICH;
+		private decimal decimalField_0905;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal j3RSfpIMEl;
+		private decimal decimalField_0906;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal NFbSuABLM8;
+		private decimal decimalField_0907;
 
 		internal static cSTR_Graph_2D bvnSG276ZmncVuwkylgL;
 
@@ -46,12 +46,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return O7kS9NAXQo;
+				return decimalField_0902;
 			}
 			[CompilerGenerated]
 			set
 			{
-				O7kS9NAXQo = value;
+				decimalField_0902 = value;
 			}
 		}
 
@@ -60,12 +60,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return gqZSePwwM6;
+				return decimalField_0903;
 			}
 			[CompilerGenerated]
 			set
 			{
-				gqZSePwwM6 = value;
+				decimalField_0903 = value;
 			}
 		}
 
@@ -74,12 +74,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return skiS1l8ZjN;
+				return decimalField_0904;
 			}
 			[CompilerGenerated]
 			set
 			{
-				skiS1l8ZjN = value;
+				decimalField_0904 = value;
 			}
 		}
 
@@ -102,12 +102,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return lYjSoN4ICH;
+				return decimalField_0905;
 			}
 			[CompilerGenerated]
 			set
 			{
-				lYjSoN4ICH = value;
+				decimalField_0905 = value;
 			}
 		}
 
@@ -116,12 +116,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return j3RSfpIMEl;
+				return decimalField_0906;
 			}
 			[CompilerGenerated]
 			set
 			{
-				j3RSfpIMEl = value;
+				decimalField_0906 = value;
 			}
 		}
 
@@ -130,12 +130,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return NFbSuABLM8;
+				return decimalField_0907;
 			}
 			[CompilerGenerated]
 			set
 			{
-				NFbSuABLM8 = value;
+				decimalField_0907 = value;
 			}
 		}
 
@@ -256,7 +256,7 @@ public class clsFunc_GRAPH
 
 	private const decimal guixzpHbte = 0.9m;
 
-	private const decimal zZcbTlXLFO = 50m;
+	private const decimal decimalField_0901 = 50m;
 
 	public const decimal SYS_CONST_SEL_Delta = 10m;
 

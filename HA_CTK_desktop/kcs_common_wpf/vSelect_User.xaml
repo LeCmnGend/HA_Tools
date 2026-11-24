@@ -61,7 +61,7 @@
                     <ColumnDefinition Width="24" />
                   </Grid.ColumnDefinitions>
                   <Image Height="20" RenderOptions.BitmapScalingMode="Fant" RenderOptions.EdgeMode="Aliased" Source="/HA_CTK;component/Assets/Images/Button/magnify-32.png" Stretch="Uniform" />
-                  <TextBox Name="txtSearch" Grid.Column="1" Margin="0,2,0,0" Background="#00FFFFFF" BorderThickness="0" FontSize="11" TextChanged="R3mG1jBy16" />
+                  <TextBox Name="txtSearch" Grid.Column="1" Margin="0,2,0,0" Background="#00FFFFFF" BorderThickness="0" FontSize="11" TextChanged="generatedMethod_1185" />
                   <TextBlock Grid.Column="1" VerticalAlignment="Center" Background="#00FFFFFF" FontSize="11" Foreground="#FFA9A9A9" IsHitTestVisible="False" Text="Tìm kiếm">
                     <FrameworkElement.Style>
                       <Style TargetType="{x:Type TextBlock}">
@@ -82,8 +82,8 @@
                   <ColumnDefinition Width="*" />
                   <ColumnDefinition Width="200" />
                 </Grid.ColumnDefinitions>
-                <ListView Name="lstSearchList" BorderThickness="0" ItemContainerStyle="{StaticResource KCS_ChatSearchPeople_ItemStyle}" SelectionMode="Multiple" ItemsSource="{Binding User_SearchList}" SelectionChanged="po7G9WAqQv" />
-                <ListView Name="lstSelectedList" Grid.Column="1" BorderThickness="0" ItemContainerStyle="{StaticResource KCS_ChatSearchPeopleSelected_ItemStyle}" ItemsSource="{Binding User_SelectedList}" SelectionChanged="Xv3GejNdjF" />
+                <ListView Name="lstSearchList" BorderThickness="0" ItemContainerStyle="{StaticResource KCS_ChatSearchPeople_ItemStyle}" SelectionMode="Multiple" ItemsSource="{Binding User_SearchList}" SelectionChanged="generatedMethod_1183" />
+                <ListView Name="lstSelectedList" Grid.Column="1" BorderThickness="0" ItemContainerStyle="{StaticResource KCS_ChatSearchPeopleSelected_ItemStyle}" ItemsSource="{Binding User_SelectedList}" SelectionChanged="generatedMethod_1184" />
               </Grid>
             </StackPanel>
           </GroupBox>

@@ -12,10 +12,10 @@ using System.Windows.Media;
 using System.Windows.Shapes;
 using DiQi0XRUYTYBTrpoNSs;
 using Microsoft.VisualBasic.CompilerServices;
-using OHPSVyLq9rKDD6tVBWg;
+using GeneratedNamespace_0014;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using ecNolyRanM2TI4XXb3x;
+using GeneratedNamespace_0042;
 using kcs_common;
 
 namespace kcs_common_wpf;
@@ -41,47 +41,47 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 
 	private clsSYS_TYPE.ENUM_MouseEvent T1ibGGOAxy;
 
-	private int RVXbR1mUGf;
+	private int int32Field_0920;
 
-	private int W8UbLRb5rg;
+	private int int32Field_0921;
 
-	private int h09bSdf0bl;
+	private int int32Field_0922;
 
-	private int Wh7bVp8qTY;
+	private int int32Field_0923;
 
 	private int OGQbgBIahN;
 
 	private int AAVbj782x3;
 
-	private clsFunc_GRAPH.cSTR_Graph_2D JdXbtFpfJD;
+	private clsFunc_GRAPH.cSTR_Graph_2D generatedField_0924;
 
 	private clsKCS_DrawingObject.clsKCS_DrawingObjectData PpqbhkP1TL;
 
-	private clsKCS_DrawingObject.clsKCS_DrawingObjectData DRHbXdbA6S;
+	private clsKCS_DrawingObject.clsKCS_DrawingObjectData clsKCS_DrawingObjectDataField_0925;
 
-	private Rectangle VwbbExupHa;
+	private Rectangle rectangleField_0926;
 
-	private int xaEbid5ij6;
+	private int int32Field_0927;
 
-	private int bIybUnxDXG;
+	private int int32Field_0928;
 
-	private Line kCZb9oFuva;
+	private Line lineField_0929;
 
-	private Rectangle XJjbe0V1RO;
+	private Rectangle rectangleField_0930;
 
-	private Ellipse hnLb1IGiCX;
+	private Ellipse ellipseField_0931;
 
-	private TextBlock F3bbqF1INY;
+	private TextBlock textBlockField_0932;
 
 	private TextBlock EfvboayGVB;
 
-	private int PmbbfX5GyU;
+	private int int32Field_0933;
 
-	private Point MhAbuPcw1g;
+	private Point pointField_0934;
 
-	private object WvQbAMDsim;
+	private object generatedField_0935;
 
-	private Point BIBbMk3hif;
+	private Point pointField_0936;
 
 	private Point PDSbJNlkIX;
 
@@ -105,27 +105,27 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Object_SelectedEventHandler HnN26t0T7u;
+	private Object_SelectedEventHandler object_SelectedEventHandlerField_0938;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Canvas_MouseMid_MoveEventHandler iDG27FkPfW;
+	private Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandlerField_0939;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Canvas_MouseMid_UpEventHandler T4o2HZnAde;
+	private Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandlerField_0940;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Canvas_MouseLeft_MoveEventHandler QpU28H8nKr;
+	private Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandlerField_0941;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Canvas_MouseLeft_UpEventHandler ajK2OjwfB2;
+	private Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandlerField_0942;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Canvas_Draw_CompleteEventHandler ExX24b8Xba;
+	private Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandlerField_0943;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -135,17 +135,17 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	[AccessedThroughProperty("mainCanvas")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Canvas RPo2ys6yLL;
+	private Canvas canvasField_0944;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("stpInfo")]
-	private StackPanel D3g2F9B0yK;
+	private StackPanel stackPanelField_0945;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblXY")]
-	private TextBlock ny02vKXyj4;
+	private TextBlock textBlockField_0946;
 
 	private bool PUZ2DsUUZN;
 
@@ -179,11 +179,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		get
 		{
-			return RVXbR1mUGf;
+			return int32Field_0920;
 		}
 		set
 		{
-			RVXbR1mUGf = value;
+			int32Field_0920 = value;
 		}
 	}
 
@@ -203,11 +203,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		get
 		{
-			return W8UbLRb5rg;
+			return int32Field_0921;
 		}
 		set
 		{
-			W8UbLRb5rg = value;
+			int32Field_0921 = value;
 		}
 	}
 
@@ -227,11 +227,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		get
 		{
-			return Wh7bVp8qTY;
+			return int32Field_0923;
 		}
 		set
 		{
-			Wh7bVp8qTY = value;
+			int32Field_0923 = value;
 		}
 	}
 
@@ -251,11 +251,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		get
 		{
-			return h09bSdf0bl;
+			return int32Field_0922;
 		}
 		set
 		{
-			h09bSdf0bl = value;
+			int32Field_0922 = value;
 		}
 	}
 
@@ -279,13 +279,13 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return RPo2ys6yLL;
+			return canvasField_0944;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			RPo2ys6yLL = value;
+			canvasField_0944 = value;
 		}
 	}
 
@@ -294,13 +294,13 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return D3g2F9B0yK;
+			return stackPanelField_0945;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			D3g2F9B0yK = value;
+			stackPanelField_0945 = value;
 		}
 	}
 
@@ -309,13 +309,13 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ny02vKXyj4;
+			return textBlockField_0946;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ny02vKXyj4 = value;
+			textBlockField_0946 = value;
 		}
 	}
 
@@ -324,26 +324,26 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Object_SelectedEventHandler object_SelectedEventHandler = HnN26t0T7u;
+			Object_SelectedEventHandler object_SelectedEventHandler = object_SelectedEventHandlerField_0938;
 			Object_SelectedEventHandler object_SelectedEventHandler2;
 			do
 			{
 				object_SelectedEventHandler2 = object_SelectedEventHandler;
 				Object_SelectedEventHandler value2 = (Object_SelectedEventHandler)Delegate.Combine(object_SelectedEventHandler2, value);
-				object_SelectedEventHandler = Interlocked.CompareExchange(ref HnN26t0T7u, value2, object_SelectedEventHandler2);
+				object_SelectedEventHandler = Interlocked.CompareExchange(ref object_SelectedEventHandlerField_0938, value2, object_SelectedEventHandler2);
 			}
 			while ((object)object_SelectedEventHandler != object_SelectedEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Object_SelectedEventHandler object_SelectedEventHandler = HnN26t0T7u;
+			Object_SelectedEventHandler object_SelectedEventHandler = object_SelectedEventHandlerField_0938;
 			Object_SelectedEventHandler object_SelectedEventHandler2;
 			do
 			{
 				object_SelectedEventHandler2 = object_SelectedEventHandler;
 				Object_SelectedEventHandler value2 = (Object_SelectedEventHandler)Delegate.Remove(object_SelectedEventHandler2, value);
-				object_SelectedEventHandler = Interlocked.CompareExchange(ref HnN26t0T7u, value2, object_SelectedEventHandler2);
+				object_SelectedEventHandler = Interlocked.CompareExchange(ref object_SelectedEventHandlerField_0938, value2, object_SelectedEventHandler2);
 			}
 			while ((object)object_SelectedEventHandler != object_SelectedEventHandler2);
 		}
@@ -354,26 +354,26 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandler = iDG27FkPfW;
+			Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandler = canvas_MouseMid_MoveEventHandlerField_0939;
 			Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandler2;
 			do
 			{
 				canvas_MouseMid_MoveEventHandler2 = canvas_MouseMid_MoveEventHandler;
 				Canvas_MouseMid_MoveEventHandler value2 = (Canvas_MouseMid_MoveEventHandler)Delegate.Combine(canvas_MouseMid_MoveEventHandler2, value);
-				canvas_MouseMid_MoveEventHandler = Interlocked.CompareExchange(ref iDG27FkPfW, value2, canvas_MouseMid_MoveEventHandler2);
+				canvas_MouseMid_MoveEventHandler = Interlocked.CompareExchange(ref canvas_MouseMid_MoveEventHandlerField_0939, value2, canvas_MouseMid_MoveEventHandler2);
 			}
 			while ((object)canvas_MouseMid_MoveEventHandler != canvas_MouseMid_MoveEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandler = iDG27FkPfW;
+			Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandler = canvas_MouseMid_MoveEventHandlerField_0939;
 			Canvas_MouseMid_MoveEventHandler canvas_MouseMid_MoveEventHandler2;
 			do
 			{
 				canvas_MouseMid_MoveEventHandler2 = canvas_MouseMid_MoveEventHandler;
 				Canvas_MouseMid_MoveEventHandler value2 = (Canvas_MouseMid_MoveEventHandler)Delegate.Remove(canvas_MouseMid_MoveEventHandler2, value);
-				canvas_MouseMid_MoveEventHandler = Interlocked.CompareExchange(ref iDG27FkPfW, value2, canvas_MouseMid_MoveEventHandler2);
+				canvas_MouseMid_MoveEventHandler = Interlocked.CompareExchange(ref canvas_MouseMid_MoveEventHandlerField_0939, value2, canvas_MouseMid_MoveEventHandler2);
 			}
 			while ((object)canvas_MouseMid_MoveEventHandler != canvas_MouseMid_MoveEventHandler2);
 		}
@@ -384,26 +384,26 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandler = T4o2HZnAde;
+			Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandler = canvas_MouseMid_UpEventHandlerField_0940;
 			Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandler2;
 			do
 			{
 				canvas_MouseMid_UpEventHandler2 = canvas_MouseMid_UpEventHandler;
 				Canvas_MouseMid_UpEventHandler value2 = (Canvas_MouseMid_UpEventHandler)Delegate.Combine(canvas_MouseMid_UpEventHandler2, value);
-				canvas_MouseMid_UpEventHandler = Interlocked.CompareExchange(ref T4o2HZnAde, value2, canvas_MouseMid_UpEventHandler2);
+				canvas_MouseMid_UpEventHandler = Interlocked.CompareExchange(ref canvas_MouseMid_UpEventHandlerField_0940, value2, canvas_MouseMid_UpEventHandler2);
 			}
 			while ((object)canvas_MouseMid_UpEventHandler != canvas_MouseMid_UpEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandler = T4o2HZnAde;
+			Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandler = canvas_MouseMid_UpEventHandlerField_0940;
 			Canvas_MouseMid_UpEventHandler canvas_MouseMid_UpEventHandler2;
 			do
 			{
 				canvas_MouseMid_UpEventHandler2 = canvas_MouseMid_UpEventHandler;
 				Canvas_MouseMid_UpEventHandler value2 = (Canvas_MouseMid_UpEventHandler)Delegate.Remove(canvas_MouseMid_UpEventHandler2, value);
-				canvas_MouseMid_UpEventHandler = Interlocked.CompareExchange(ref T4o2HZnAde, value2, canvas_MouseMid_UpEventHandler2);
+				canvas_MouseMid_UpEventHandler = Interlocked.CompareExchange(ref canvas_MouseMid_UpEventHandlerField_0940, value2, canvas_MouseMid_UpEventHandler2);
 			}
 			while ((object)canvas_MouseMid_UpEventHandler != canvas_MouseMid_UpEventHandler2);
 		}
@@ -414,26 +414,26 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandler = QpU28H8nKr;
+			Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandler = canvas_MouseLeft_MoveEventHandlerField_0941;
 			Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandler2;
 			do
 			{
 				canvas_MouseLeft_MoveEventHandler2 = canvas_MouseLeft_MoveEventHandler;
 				Canvas_MouseLeft_MoveEventHandler value2 = (Canvas_MouseLeft_MoveEventHandler)Delegate.Combine(canvas_MouseLeft_MoveEventHandler2, value);
-				canvas_MouseLeft_MoveEventHandler = Interlocked.CompareExchange(ref QpU28H8nKr, value2, canvas_MouseLeft_MoveEventHandler2);
+				canvas_MouseLeft_MoveEventHandler = Interlocked.CompareExchange(ref canvas_MouseLeft_MoveEventHandlerField_0941, value2, canvas_MouseLeft_MoveEventHandler2);
 			}
 			while ((object)canvas_MouseLeft_MoveEventHandler != canvas_MouseLeft_MoveEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandler = QpU28H8nKr;
+			Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandler = canvas_MouseLeft_MoveEventHandlerField_0941;
 			Canvas_MouseLeft_MoveEventHandler canvas_MouseLeft_MoveEventHandler2;
 			do
 			{
 				canvas_MouseLeft_MoveEventHandler2 = canvas_MouseLeft_MoveEventHandler;
 				Canvas_MouseLeft_MoveEventHandler value2 = (Canvas_MouseLeft_MoveEventHandler)Delegate.Remove(canvas_MouseLeft_MoveEventHandler2, value);
-				canvas_MouseLeft_MoveEventHandler = Interlocked.CompareExchange(ref QpU28H8nKr, value2, canvas_MouseLeft_MoveEventHandler2);
+				canvas_MouseLeft_MoveEventHandler = Interlocked.CompareExchange(ref canvas_MouseLeft_MoveEventHandlerField_0941, value2, canvas_MouseLeft_MoveEventHandler2);
 			}
 			while ((object)canvas_MouseLeft_MoveEventHandler != canvas_MouseLeft_MoveEventHandler2);
 		}
@@ -444,26 +444,26 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandler = ajK2OjwfB2;
+			Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandler = canvas_MouseLeft_UpEventHandlerField_0942;
 			Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandler2;
 			do
 			{
 				canvas_MouseLeft_UpEventHandler2 = canvas_MouseLeft_UpEventHandler;
 				Canvas_MouseLeft_UpEventHandler value2 = (Canvas_MouseLeft_UpEventHandler)Delegate.Combine(canvas_MouseLeft_UpEventHandler2, value);
-				canvas_MouseLeft_UpEventHandler = Interlocked.CompareExchange(ref ajK2OjwfB2, value2, canvas_MouseLeft_UpEventHandler2);
+				canvas_MouseLeft_UpEventHandler = Interlocked.CompareExchange(ref canvas_MouseLeft_UpEventHandlerField_0942, value2, canvas_MouseLeft_UpEventHandler2);
 			}
 			while ((object)canvas_MouseLeft_UpEventHandler != canvas_MouseLeft_UpEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandler = ajK2OjwfB2;
+			Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandler = canvas_MouseLeft_UpEventHandlerField_0942;
 			Canvas_MouseLeft_UpEventHandler canvas_MouseLeft_UpEventHandler2;
 			do
 			{
 				canvas_MouseLeft_UpEventHandler2 = canvas_MouseLeft_UpEventHandler;
 				Canvas_MouseLeft_UpEventHandler value2 = (Canvas_MouseLeft_UpEventHandler)Delegate.Remove(canvas_MouseLeft_UpEventHandler2, value);
-				canvas_MouseLeft_UpEventHandler = Interlocked.CompareExchange(ref ajK2OjwfB2, value2, canvas_MouseLeft_UpEventHandler2);
+				canvas_MouseLeft_UpEventHandler = Interlocked.CompareExchange(ref canvas_MouseLeft_UpEventHandlerField_0942, value2, canvas_MouseLeft_UpEventHandler2);
 			}
 			while ((object)canvas_MouseLeft_UpEventHandler != canvas_MouseLeft_UpEventHandler2);
 		}
@@ -474,59 +474,59 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		[CompilerGenerated]
 		add
 		{
-			Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandler = ExX24b8Xba;
+			Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandler = canvas_Draw_CompleteEventHandlerField_0943;
 			Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandler2;
 			do
 			{
 				canvas_Draw_CompleteEventHandler2 = canvas_Draw_CompleteEventHandler;
 				Canvas_Draw_CompleteEventHandler value2 = (Canvas_Draw_CompleteEventHandler)Delegate.Combine(canvas_Draw_CompleteEventHandler2, value);
-				canvas_Draw_CompleteEventHandler = Interlocked.CompareExchange(ref ExX24b8Xba, value2, canvas_Draw_CompleteEventHandler2);
+				canvas_Draw_CompleteEventHandler = Interlocked.CompareExchange(ref canvas_Draw_CompleteEventHandlerField_0943, value2, canvas_Draw_CompleteEventHandler2);
 			}
 			while ((object)canvas_Draw_CompleteEventHandler != canvas_Draw_CompleteEventHandler2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandler = ExX24b8Xba;
+			Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandler = canvas_Draw_CompleteEventHandlerField_0943;
 			Canvas_Draw_CompleteEventHandler canvas_Draw_CompleteEventHandler2;
 			do
 			{
 				canvas_Draw_CompleteEventHandler2 = canvas_Draw_CompleteEventHandler;
 				Canvas_Draw_CompleteEventHandler value2 = (Canvas_Draw_CompleteEventHandler)Delegate.Remove(canvas_Draw_CompleteEventHandler2, value);
-				canvas_Draw_CompleteEventHandler = Interlocked.CompareExchange(ref ExX24b8Xba, value2, canvas_Draw_CompleteEventHandler2);
+				canvas_Draw_CompleteEventHandler = Interlocked.CompareExchange(ref canvas_Draw_CompleteEventHandlerField_0943, value2, canvas_Draw_CompleteEventHandler2);
 			}
 			while ((object)canvas_Draw_CompleteEventHandler != canvas_Draw_CompleteEventHandler2);
 		}
 	}
 
-	private void Dyqby8X5gu()
+	private void generatedMethod_0947()
 	{
 		backgroundWorkerField_0937 = new BackgroundWorker();
-		backgroundWorkerField_0937.DoWork += sSNbFK4wNm;
+		backgroundWorkerField_0937.DoWork += generatedMethod_0948;
 		backgroundWorkerField_0937.RunWorkerCompleted += RenderWorkerCompleted;
 	}
 
-	private void sSNbFK4wNm(object P_0, DoWorkEventArgs P_1)
+	private void generatedMethod_0948(object P_0, DoWorkEventArgs P_1)
 	{
-		Dispatcher.Invoke(BGgbDPj4SQ);
+		Dispatcher.Invoke(generatedMethod_0949);
 	}
 
 	private void RenderWorkerCompleted(object P_0, RunWorkerCompletedEventArgs P_1)
 	{
 	}
 
-	private void BGgbDPj4SQ()
+	private void generatedMethod_0949()
 	{
 		mainCanvas.Children.Clear();
-		DRHbXdbA6S.Clear();
-		sODbNC4rTC(PpqbhkP1TL);
-		sODbNC4rTC(DRHbXdbA6S);
-		fFPb0WGb8e();
-		mainCanvas.Children.Add(VwbbExupHa);
-		mainCanvas.Children.Add(kCZb9oFuva);
-		mainCanvas.Children.Add(hnLb1IGiCX);
-		mainCanvas.Children.Add(XJjbe0V1RO);
-		mainCanvas.Children.Add(F3bbqF1INY);
+		clsKCS_DrawingObjectDataField_0925.Clear();
+		generatedMethod_0951(PpqbhkP1TL);
+		generatedMethod_0951(clsKCS_DrawingObjectDataField_0925);
+		generatedMethod_0952();
+		mainCanvas.Children.Add(rectangleField_0926);
+		mainCanvas.Children.Add(lineField_0929);
+		mainCanvas.Children.Add(ellipseField_0931);
+		mainCanvas.Children.Add(rectangleField_0930);
+		mainCanvas.Children.Add(textBlockField_0932);
 		mainCanvas.Children.Add(EfvboayGVB);
 	}
 
@@ -536,11 +536,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		JdXbtFpfJD = new clsFunc_GRAPH.cSTR_Graph_2D();
+		generatedField_0924 = new clsFunc_GRAPH.cSTR_Graph_2D();
 		PpqbhkP1TL = new clsKCS_DrawingObject.clsKCS_DrawingObjectData();
-		DRHbXdbA6S = new clsKCS_DrawingObject.clsKCS_DrawingObjectData();
-		xaEbid5ij6 = 12;
-		PmbbfX5GyU = 6;
+		clsKCS_DrawingObjectDataField_0925 = new clsKCS_DrawingObject.clsKCS_DrawingObjectData();
+		int32Field_0927 = 12;
+		int32Field_0933 = 6;
 		SYS_PickedPoint_Array = new ArrayList();
 		SYS_SELECTED_LIST = new ArrayList();
 		JWobwPZCLs = new ArrayList();
@@ -549,29 +549,29 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		SYS_PREVIEW_LIST = new ArrayList();
 		SYS_HIT_RESULT_LIST = new ArrayList();
 		InitializeComponent();
-		Dyqby8X5gu();
+		generatedMethod_0947();
 		Helper_KCSConfig.File_Load_KCS_Config();
 		Draw_Space_Border = 100;
 		PointSnap_Delta = 20;
 		TempLine_Offset = 40;
-		VwbbExupHa = new Rectangle();
-		VwbbExupHa.StrokeThickness = 2.0;
-		VwbbExupHa.Stroke = Brushes.Red;
-		VwbbExupHa.Width = xaEbid5ij6;
-		VwbbExupHa.Height = xaEbid5ij6;
-		VwbbExupHa.Visibility = Visibility.Hidden;
-		VwbbExupHa.VerticalAlignment = VerticalAlignment.Top;
-		VwbbExupHa.HorizontalAlignment = HorizontalAlignment.Left;
-		kCZb9oFuva = new Line();
-		kCZb9oFuva.X1 = 10.0;
-		kCZb9oFuva.Y1 = 10.0;
-		kCZb9oFuva.X2 = 100.0;
-		kCZb9oFuva.Y2 = 200.0;
-		kCZb9oFuva.StrokeThickness = 2.0;
-		kCZb9oFuva.Stroke = Brushes.Red;
-		kCZb9oFuva.Visibility = Visibility.Hidden;
-		XJjbe0V1RO = new Rectangle();
-		Rectangle xJjbe0V1RO = XJjbe0V1RO;
+		rectangleField_0926 = new Rectangle();
+		rectangleField_0926.StrokeThickness = 2.0;
+		rectangleField_0926.Stroke = Brushes.Red;
+		rectangleField_0926.Width = int32Field_0927;
+		rectangleField_0926.Height = int32Field_0927;
+		rectangleField_0926.Visibility = Visibility.Hidden;
+		rectangleField_0926.VerticalAlignment = VerticalAlignment.Top;
+		rectangleField_0926.HorizontalAlignment = HorizontalAlignment.Left;
+		lineField_0929 = new Line();
+		lineField_0929.X1 = 10.0;
+		lineField_0929.Y1 = 10.0;
+		lineField_0929.X2 = 100.0;
+		lineField_0929.Y2 = 200.0;
+		lineField_0929.StrokeThickness = 2.0;
+		lineField_0929.Stroke = Brushes.Red;
+		lineField_0929.Visibility = Visibility.Hidden;
+		rectangleField_0930 = new Rectangle();
+		Rectangle xJjbe0V1RO = rectangleField_0930;
 		xJjbe0V1RO.Width = 100.0;
 		xJjbe0V1RO.Height = 100.0;
 		xJjbe0V1RO.StrokeThickness = 2.0;
@@ -579,16 +579,16 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		xJjbe0V1RO.Fill = new SolidColorBrush(Color.FromArgb(32, byte.MaxValue, 0, 0));
 		xJjbe0V1RO.Visibility = Visibility.Hidden;
 		xJjbe0V1RO = null;
-		hnLb1IGiCX = new Ellipse();
-		Ellipse ellipse = hnLb1IGiCX;
-		ellipse.Width = PmbbfX5GyU;
-		ellipse.Height = PmbbfX5GyU;
+		ellipseField_0931 = new Ellipse();
+		Ellipse ellipse = ellipseField_0931;
+		ellipse.Width = int32Field_0933;
+		ellipse.Height = int32Field_0933;
 		ellipse.StrokeThickness = 2.0;
 		ellipse.Stroke = Brushes.Red;
 		ellipse.Fill = Brushes.DarkRed;
 		ellipse.Visibility = Visibility.Hidden;
 		ellipse = null;
-		F3bbqF1INY = new TextBlock
+		textBlockField_0932 = new TextBlock
 		{
 			FontSize = 12.0,
 			FontFamily = new FontFamily(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25604)),
@@ -613,10 +613,10 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		JWobwPZCLs.Clear();
 		bwcbzOJbkO.Clear();
 		SYS_PickedPoint_Array.Clear();
-		kCZb9oFuva.Visibility = Visibility.Hidden;
-		hnLb1IGiCX.Visibility = Visibility.Hidden;
-		XJjbe0V1RO.Visibility = Visibility.Hidden;
-		F3bbqF1INY.Visibility = Visibility.Hidden;
+		lineField_0929.Visibility = Visibility.Hidden;
+		ellipseField_0931.Visibility = Visibility.Hidden;
+		rectangleField_0930.Visibility = Visibility.Hidden;
+		textBlockField_0932.Visibility = Visibility.Hidden;
 		EfvboayGVB.Visibility = Visibility.Hidden;
 		Draw_Model();
 	}
@@ -631,7 +631,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		mainCanvas.Background = xbrush;
 	}
 
-	private void yvVbZEniv5(clsSYS_TYPE.cSTR_DrawingObject P_0, ref decimal P_1, ref decimal P_2, ref decimal P_3, ref decimal P_4, bool P_5 = false)
+	private void generatedMethod_0950(clsSYS_TYPE.cSTR_DrawingObject P_0, ref decimal P_1, ref decimal P_2, ref decimal P_3, ref decimal P_4, bool P_5 = false)
 	{
 		switch (P_0.type_id)
 		{
@@ -662,7 +662,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		case clsSYS_TYPE.KCS_DrawingObjectType.Polyline:
 		case clsSYS_TYPE.KCS_DrawingObjectType.Polygon:
 		{
-			ArrayList arrayList = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(P_0.coors);
+			ArrayList arrayList = GeneratedType_0114.TEERX1vM5l(P_0.coors);
 			{
 				IEnumerator enumerator = arrayList.GetEnumerator();
 				try
@@ -775,7 +775,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	public void Zoom_Extent()
 	{
 		mainCanvas.UpdateLayout();
-		JdXbtFpfJD = new clsFunc_GRAPH.cSTR_Graph_2D(new decimal(mainCanvas.ActualWidth), new decimal(mainCanvas.ActualHeight));
+		generatedField_0924 = new clsFunc_GRAPH.cSTR_Graph_2D(new decimal(mainCanvas.ActualWidth), new decimal(mainCanvas.ActualHeight));
 		if (PpqbhkP1TL.Count() == 0)
 		{
 			return;
@@ -785,12 +785,12 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		decimal xmax = default;
 		decimal ymin = default;
 		decimal ymax = default;
-		yvVbZEniv5(cSTR_DrawingObject, ref xmin, ref xmax, ref ymin, ref ymax, true);
+		generatedMethod_0950(cSTR_DrawingObject, ref xmin, ref xmax, ref ymin, ref ymax, true);
 		foreach (clsSYS_TYPE.cSTR_DrawingObject item in PpqbhkP1TL.Select_All())
 		{
-			yvVbZEniv5(item, ref xmin, ref xmax, ref ymin, ref ymax);
+			generatedMethod_0950(item, ref xmin, ref xmax, ref ymin, ref ymax);
 		}
-		JdXbtFpfJD.Zoom_Extent_Ex(xmin, xmax, ymin, ymax, Draw_Space_Border);
+		generatedField_0924.Zoom_Extent_Ex(xmin, xmax, ymin, ymax, Draw_Space_Border);
 		Draw_Model();
 	}
 
@@ -802,7 +802,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		}
 	}
 
-	private void sODbNC4rTC(clsKCS_DrawingObject.clsKCS_DrawingObjectData P_0)
+	private void generatedMethod_0951(clsKCS_DrawingObject.clsKCS_DrawingObjectData P_0)
 	{
 		if (P_0.Count() == 0)
 		{
@@ -812,12 +812,12 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		ArrayList arrayList = P_0.Select_Row(xQuery, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32796));
 		foreach (clsSYS_TYPE.cSTR_DrawingObject item in arrayList)
 		{
-			ArrayList arrayList2 = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(item.coors);
+			ArrayList arrayList2 = GeneratedType_0114.TEERX1vM5l(item.coors);
 			ArrayList arrayList3 = new ArrayList();
 			foreach (clsSYS_TYPE.cSTR_Point item2 in arrayList2)
 			{
-				decimal x = JdXbtFpfJD.Doi_Toa_Do_X(item2.X);
-				decimal y = JdXbtFpfJD.Doi_Toa_Do_Y(item2.Y);
+				decimal x = generatedField_0924.Doi_Toa_Do_X(item2.X);
+				decimal y = generatedField_0924.Doi_Toa_Do_Y(item2.Y);
 				arrayList3.Add(new clsSYS_TYPE.cSTR_Point(x, y));
 			}
 			clsCanvas_v2.STR_Canvas_Tag xtag = clsCanvas_v2.Get_CanvasTag_by_Layer(item.layer);
@@ -831,10 +831,10 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		bool isBold = default;
 		foreach (clsSYS_TYPE.cSTR_DrawingObject item3 in P_0.Select_Row(xQuery))
 		{
-			decimal num = JdXbtFpfJD.Doi_Toa_Do_X(item3.x1);
-			decimal num2 = JdXbtFpfJD.Doi_Toa_Do_Y(item3.y1);
-			decimal num3 = JdXbtFpfJD.Doi_Toa_Do_X(item3.x2);
-			decimal num4 = JdXbtFpfJD.Doi_Toa_Do_Y(item3.y2);
+			decimal num = generatedField_0924.Doi_Toa_Do_X(item3.x1);
+			decimal num2 = generatedField_0924.Doi_Toa_Do_Y(item3.y1);
+			decimal num3 = generatedField_0924.Doi_Toa_Do_X(item3.x2);
+			decimal num4 = generatedField_0924.Doi_Toa_Do_Y(item3.y2);
 			clsCanvas_v2.STR_Canvas_Tag xtag2 = clsCanvas_v2.Get_CanvasTag_by_Layer(item3.layer);
 			xtag2.xdata = item3.indentify_data;
 			xtag2.is_ForSelectObject = item3.is_ForSelectObject;
@@ -845,35 +845,35 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 				break;
 			case clsSYS_TYPE.KCS_DrawingObjectType.Polyline:
 			{
-				ArrayList arrayList6 = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(item3.coors);
+				ArrayList arrayList6 = GeneratedType_0114.TEERX1vM5l(item3.coors);
 				ArrayList arrayList7 = new ArrayList();
 				foreach (clsSYS_TYPE.cSTR_Point item4 in arrayList6)
 				{
-					arrayList7.Add(h4gbsZC8MZ(item4));
+					arrayList7.Add(generatedMethod_0959(item4));
 				}
 				clsCanvas_v2.Canvas_Add_Polyline(mainCanvas, arrayList7, item3.is_closed, xtag2);
 				break;
 			}
 			case clsSYS_TYPE.KCS_DrawingObjectType.Polygon:
 			{
-				ArrayList arrayList4 = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(item3.coors);
+				ArrayList arrayList4 = GeneratedType_0114.TEERX1vM5l(item3.coors);
 				ArrayList arrayList5 = new ArrayList();
 				foreach (clsSYS_TYPE.cSTR_Point item5 in arrayList4)
 				{
-					arrayList5.Add(h4gbsZC8MZ(item5));
+					arrayList5.Add(generatedMethod_0959(item5));
 				}
 				clsCanvas_v2.Canvas_Add_Polygon(mainCanvas, arrayList5, xtag2, item3.is_filled);
 				break;
 			}
 			case clsSYS_TYPE.KCS_DrawingObjectType.Circle:
 			{
-				decimal value5 = decimal.Multiply(JdXbtFpfJD.Scale, item3.r);
+				decimal value5 = decimal.Multiply(generatedField_0924.Scale, item3.r);
 				clsCanvas_v2.Canvas_Add_Circle(mainCanvas, Convert.ToDouble(num), Convert.ToDouble(num2), Convert.ToDouble(value5), xtag2, item3.is_filled);
 				break;
 			}
 			case clsSYS_TYPE.KCS_DrawingObjectType.ARC:
 			{
-				decimal value9 = decimal.Multiply(JdXbtFpfJD.Scale, item3.r);
+				decimal value9 = decimal.Multiply(generatedField_0924.Scale, item3.r);
 				clsCanvas_v2.Canvas_Add_ARC(mainCanvas, Convert.ToDouble(num), Convert.ToDouble(num2), Convert.ToDouble(value9), item3.startAngle, item3.endAngle, xtag2);
 				break;
 			}
@@ -899,7 +899,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			case clsSYS_TYPE.KCS_DrawingObjectType.Text:
 			{
 				string label2 = item3.label;
-				decimal value8 = decimal.Multiply(JdXbtFpfJD.Scale, woXYhuRitER5IEeGiVr.PIMRuFSqh3(item3.text_height));
+				decimal value8 = decimal.Multiply(generatedField_0924.Scale, GeneratedType_0115.PIMRuFSqh3(item3.text_height));
 				if (item3.text_style == clsSYS_TYPE.ENUM_FontStyle.Bold)
 				{
 					isBold = true;
@@ -917,12 +917,12 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 				clsSYS_TYPE.cSTR_Point p = new clsSYS_TYPE.cSTR_Point(decimal.Add(item3.x1, d), item3.y1);
 				clsSYS_TYPE.cSTR_Point cSTR_Point4 = Helper_Math.Return_Xoay_Diem(p, item3.Get_P1(), 0.785398163397448m);
 				clsSYS_TYPE.cSTR_Point cSTR_Point5 = Helper_Math.Return_Xoay_Diem(p, item3.Get_P1(), 3.92699081698724m);
-				clsCanvas_v2.Canvas_Add_Line(mainCanvas, h4gbsZC8MZ(cSTR_Point4), h4gbsZC8MZ(cSTR_Point5), xtag2);
+				clsCanvas_v2.Canvas_Add_Line(mainCanvas, generatedMethod_0959(cSTR_Point4), generatedMethod_0959(cSTR_Point5), xtag2);
 				break;
 			}
 			case clsSYS_TYPE.KCS_DrawingObjectType.Leader:
 			{
-				ArrayList pArray = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(item3.coors);
+				ArrayList pArray = GeneratedType_0114.TEERX1vM5l(item3.coors);
 				Render_Unit_Leader(pArray, item3.leader_head_type, item3.draw_scale);
 				break;
 			}
@@ -932,14 +932,14 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			case clsSYS_TYPE.KCS_DrawingObjectType.Stirrup_Round:
 			{
 				xtag2 = clsCanvas_v2.SYS_CANVAS_LAYER_Stirrup;
-				decimal value7 = decimal.Multiply(JdXbtFpfJD.Scale, new decimal(clsSYS_VAR.SYS_KCS_CONFIG_Bar_BendingRadius));
+				decimal value7 = decimal.Multiply(generatedField_0924.Scale, new decimal(clsSYS_VAR.SYS_KCS_CONFIG_Bar_BendingRadius));
 				clsCanvas_v2.Canvas_Add_Rectangle(mainCanvas, Convert.ToDouble(num), Convert.ToDouble(num2), Convert.ToDouble(num3), Convert.ToDouble(num4), xtag2, isFilled: false, Convert.ToDouble(value7), Convert.ToDouble(value7));
 				break;
 			}
 			case clsSYS_TYPE.KCS_DrawingObjectType.Rebar_Node:
 			{
 				xtag2 = clsCanvas_v2.SYS_CANVAS_LAYER_Steel;
-				decimal value6 = decimal.Multiply(JdXbtFpfJD.Scale, 10m);
+				decimal value6 = decimal.Multiply(generatedField_0924.Scale, 10m);
 				clsCanvas_v2.Canvas_Add_Circle(mainCanvas, Convert.ToDouble(num), Convert.ToDouble(num2), Convert.ToDouble(value6), xtag2, isFilled: true);
 				break;
 			}
@@ -992,7 +992,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		}
 	}
 
-	private void fFPb0WGb8e()
+	private void generatedMethod_0952()
 	{
 		foreach (object child in mainCanvas.Children)
 		{
@@ -1022,15 +1022,15 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		checked
 		{
-			int num = (int)Math.Round(Convert.ToDouble(P_0.X) - (double)xaEbid5ij6 / 2.0);
-			int num2 = (int)Math.Round(Convert.ToDouble(P_0.Y) - (double)xaEbid5ij6 / 2.0);
-			Canvas.SetLeft(VwbbExupHa, num);
-			Canvas.SetTop(VwbbExupHa, num2);
-			VwbbExupHa.Visibility = Visibility.Visible;
+			int num = (int)Math.Round(Convert.ToDouble(P_0.X) - (double)int32Field_0927 / 2.0);
+			int num2 = (int)Math.Round(Convert.ToDouble(P_0.Y) - (double)int32Field_0927 / 2.0);
+			Canvas.SetLeft(rectangleField_0926, num);
+			Canvas.SetTop(rectangleField_0926, num2);
+			rectangleField_0926.Visibility = Visibility.Visible;
 		}
 	}
 
-	private void WVFbK895Kr(clsSYS_TYPE.cSTR_Point P_0)
+	private void generatedMethod_0953(clsSYS_TYPE.cSTR_Point P_0)
 	{
 		clsSYS_TYPE.cSTR_Point cSTR_Point = (clsSYS_TYPE.cSTR_Point)SYS_PickedPoint_Array[0];
 		decimal x = cSTR_Point.X;
@@ -1048,34 +1048,34 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			x2 = cSTR_Point3.X;
 			y2 = cSTR_Point3.Y;
 		}
-		kCZb9oFuva.X1 = Convert.ToDouble(JdXbtFpfJD.Doi_Toa_Do_X(x));
-		kCZb9oFuva.Y1 = Convert.ToDouble(JdXbtFpfJD.Doi_Toa_Do_Y(y));
-		kCZb9oFuva.X2 = Convert.ToDouble(JdXbtFpfJD.Doi_Toa_Do_X(x2));
-		kCZb9oFuva.Y2 = Convert.ToDouble(JdXbtFpfJD.Doi_Toa_Do_Y(y2));
-		kCZb9oFuva.Visibility = Visibility.Visible;
+		lineField_0929.X1 = Convert.ToDouble(generatedField_0924.Doi_Toa_Do_X(x));
+		lineField_0929.Y1 = Convert.ToDouble(generatedField_0924.Doi_Toa_Do_Y(y));
+		lineField_0929.X2 = Convert.ToDouble(generatedField_0924.Doi_Toa_Do_X(x2));
+		lineField_0929.Y2 = Convert.ToDouble(generatedField_0924.Doi_Toa_Do_Y(y2));
+		lineField_0929.Visibility = Visibility.Visible;
 	}
 
-	private void xM2b5utuvA(clsSYS_TYPE.cSTR_Point P_0, clsSYS_TYPE.cSTR_Point P_1, bool P_2 = false)
+	private void generatedMethod_0954(clsSYS_TYPE.cSTR_Point P_0, clsSYS_TYPE.cSTR_Point P_1, bool P_2 = false)
 	{
-		clsSYS_TYPE.cSTR_Point cSTR_Point = h4gbsZC8MZ(P_0);
-		clsSYS_TYPE.cSTR_Point cSTR_Point2 = h4gbsZC8MZ(P_1);
+		clsSYS_TYPE.cSTR_Point cSTR_Point = generatedMethod_0959(P_0);
+		clsSYS_TYPE.cSTR_Point cSTR_Point2 = generatedMethod_0959(P_1);
 		int num = Convert.ToInt32(Math.Min(cSTR_Point.X, cSTR_Point2.X));
 		int num2 = Convert.ToInt32(Math.Min(cSTR_Point.Y, cSTR_Point2.Y));
-		XJjbe0V1RO.Width = Convert.ToDouble(Math.Abs(decimal.Subtract(cSTR_Point.X, cSTR_Point2.X)));
-		XJjbe0V1RO.Height = Convert.ToDouble(Math.Abs(decimal.Subtract(cSTR_Point.Y, cSTR_Point2.Y)));
-		Canvas.SetLeft(XJjbe0V1RO, num);
-		Canvas.SetTop(XJjbe0V1RO, num2);
-		XJjbe0V1RO.Visibility = Visibility.Visible;
+		rectangleField_0930.Width = Convert.ToDouble(Math.Abs(decimal.Subtract(cSTR_Point.X, cSTR_Point2.X)));
+		rectangleField_0930.Height = Convert.ToDouble(Math.Abs(decimal.Subtract(cSTR_Point.Y, cSTR_Point2.Y)));
+		Canvas.SetLeft(rectangleField_0930, num);
+		Canvas.SetTop(rectangleField_0930, num2);
+		rectangleField_0930.Visibility = Visibility.Visible;
 		if (P_2)
 		{
-			F3bbqF1INY.Text = Conversions.ToString(XJjbe0V1RO.Width / Convert.ToDouble(JdXbtFpfJD.Scale));
-			clsSYS_TYPE.cSTR_Point cSTR_Point3 = clsCanvas_v2.Canvas_Get_TextSize(F3bbqF1INY);
+			textBlockField_0932.Text = Conversions.ToString(rectangleField_0930.Width / Convert.ToDouble(generatedField_0924.Scale));
+			clsSYS_TYPE.cSTR_Point cSTR_Point3 = clsCanvas_v2.Canvas_Get_TextSize(textBlockField_0932);
 			num = Convert.ToInt32(decimal.Subtract(decimal.Add(decimal.Divide(cSTR_Point.X, 2m), decimal.Divide(cSTR_Point2.X, 2m)), decimal.Divide(cSTR_Point3.X, 2m)));
 			num2 = Convert.ToInt32(Math.Min(cSTR_Point.Y, cSTR_Point2.Y));
-			Canvas.SetLeft(F3bbqF1INY, num);
-			Canvas.SetTop(F3bbqF1INY, num2);
-			F3bbqF1INY.Visibility = Visibility.Visible;
-			EfvboayGVB.Text = Conversions.ToString(XJjbe0V1RO.Height / Convert.ToDouble(JdXbtFpfJD.Scale));
+			Canvas.SetLeft(textBlockField_0932, num);
+			Canvas.SetTop(textBlockField_0932, num2);
+			textBlockField_0932.Visibility = Visibility.Visible;
+			EfvboayGVB.Text = Conversions.ToString(rectangleField_0930.Height / Convert.ToDouble(generatedField_0924.Scale));
 			cSTR_Point3 = clsCanvas_v2.Canvas_Get_TextSize(EfvboayGVB);
 			num = Convert.ToInt32(decimal.Subtract(Math.Max(cSTR_Point.X, cSTR_Point2.X), 15m));
 			num2 = Convert.ToInt32(decimal.Add(decimal.Add(decimal.Divide(cSTR_Point.Y, 2m), decimal.Divide(cSTR_Point2.Y, 2m)), decimal.Divide(cSTR_Point3.X, 2m)));
@@ -1091,23 +1091,23 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		{
 			int num = (int)Math.Round(Math.Min(P_0.X, P_1.X));
 			int num2 = (int)Math.Round(Math.Min(P_0.Y, P_1.Y));
-			XJjbe0V1RO.Width = Math.Abs(P_0.X - P_1.X);
-			XJjbe0V1RO.Height = Math.Abs(P_0.Y - P_1.Y);
-			Canvas.SetLeft(XJjbe0V1RO, num);
-			Canvas.SetTop(XJjbe0V1RO, num2);
-			XJjbe0V1RO.Visibility = Visibility.Visible;
+			rectangleField_0930.Width = Math.Abs(P_0.X - P_1.X);
+			rectangleField_0930.Height = Math.Abs(P_0.Y - P_1.Y);
+			Canvas.SetLeft(rectangleField_0930, num);
+			Canvas.SetTop(rectangleField_0930, num2);
+			rectangleField_0930.Visibility = Visibility.Visible;
 		}
 	}
 
-	private void liVbcL8jJL(clsSYS_TYPE.cSTR_Point P_0)
+	private void generatedMethod_0955(clsSYS_TYPE.cSTR_Point P_0)
 	{
 		checked
 		{
-			int num = (int)Math.Round(Convert.ToDouble(JdXbtFpfJD.Doi_Toa_Do_X(decimal.Add(P_0.X, new decimal(DrawPoint_Dx)))) - (double)PmbbfX5GyU / 2.0);
-			int num2 = (int)Math.Round(Convert.ToDouble(JdXbtFpfJD.Doi_Toa_Do_Y(decimal.Add(P_0.Y, new decimal(DrawPoint_Dy)))) - (double)PmbbfX5GyU / 2.0);
-			Canvas.SetLeft(hnLb1IGiCX, num);
-			Canvas.SetTop(hnLb1IGiCX, num2);
-			hnLb1IGiCX.Visibility = Visibility.Visible;
+			int num = (int)Math.Round(Convert.ToDouble(generatedField_0924.Doi_Toa_Do_X(decimal.Add(P_0.X, new decimal(DrawPoint_Dx)))) - (double)int32Field_0933 / 2.0);
+			int num2 = (int)Math.Round(Convert.ToDouble(generatedField_0924.Doi_Toa_Do_Y(decimal.Add(P_0.Y, new decimal(DrawPoint_Dy)))) - (double)int32Field_0933 / 2.0);
+			Canvas.SetLeft(ellipseField_0931, num);
+			Canvas.SetTop(ellipseField_0931, num2);
+			ellipseField_0931.Visibility = Visibility.Visible;
 		}
 	}
 
@@ -1115,7 +1115,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 	}
 
-	private void c2PbYKZ1k3(clsSYS_TYPE.cSTR_Point P_0)
+	private void generatedMethod_0957(clsSYS_TYPE.cSTR_Point P_0)
 	{
 		lblXY.Text = string.Format(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32880), Math.Round(P_0.X, 1), Math.Round(P_0.Y, 1));
 	}
@@ -1130,18 +1130,18 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		switch (P_1.ChangedButton)
 		{
 		case MouseButton.Left:
-			if (bIybUnxDXG <= 0)
+			if (int32Field_0928 <= 0)
 			{
-				clsSYS_TYPE.cSTR_Point value = FnwbdVvRfn(PDSbJNlkIX);
+				clsSYS_TYPE.cSTR_Point value = generatedMethod_0960(PDSbJNlkIX);
 				if (Snap_Size > 0)
 				{
-					value = eC3bbfErGG(PDSbJNlkIX);
+					value = generatedMethod_0961(PDSbJNlkIX);
 				}
 				SYS_PickedPoint_Array.Add(value);
 			}
 			else
 			{
-				clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject = (clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_by_ID(bIybUnxDXG);
+				clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject = (clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_by_ID(int32Field_0928);
 				SYS_PickedPoint_Array.Add(cSTR_DrawingObject.Get_P1());
 			}
 			switch (Mouse_Event)
@@ -1150,16 +1150,16 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			case clsSYS_TYPE.ENUM_MouseEvent.Draw_Rec:
 				if (SYS_PickedPoint_Array.Count >= 2)
 				{
-					ExX24b8Xba?.Invoke(Mouse_Event, SYS_PickedPoint_Array);
+					canvas_Draw_CompleteEventHandlerField_0943?.Invoke(Mouse_Event, SYS_PickedPoint_Array);
 					SYS_PickedPoint_Array.Clear();
-					kCZb9oFuva.Visibility = Visibility.Hidden;
-					XJjbe0V1RO.Visibility = Visibility.Hidden;
-					F3bbqF1INY.Visibility = Visibility.Hidden;
+					lineField_0929.Visibility = Visibility.Hidden;
+					rectangleField_0930.Visibility = Visibility.Hidden;
+					textBlockField_0932.Visibility = Visibility.Hidden;
 					EfvboayGVB.Visibility = Visibility.Hidden;
 				}
 				break;
 			case clsSYS_TYPE.ENUM_MouseEvent.Draw_Point:
-				ExX24b8Xba?.Invoke(Mouse_Event, SYS_PickedPoint_Array);
+				canvas_Draw_CompleteEventHandlerField_0943?.Invoke(Mouse_Event, SYS_PickedPoint_Array);
 				SYS_PickedPoint_Array.Clear();
 				break;
 			}
@@ -1167,26 +1167,26 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		case MouseButton.Middle:
 			if (P_1.ClickCount != 2)
 			{
-				MhAbuPcw1g.X = Convert.ToDouble(JdXbtFpfJD.Bx);
-				MhAbuPcw1g.Y = Convert.ToDouble(JdXbtFpfJD.By);
+				pointField_0934.X = Convert.ToDouble(generatedField_0924.Bx);
+				pointField_0934.Y = Convert.ToDouble(generatedField_0924.By);
 				break;
 			}
 			mainCanvas.UpdateLayout();
-			JdXbtFpfJD.Pic_Height = new decimal(mainCanvas.ActualHeight);
-			JdXbtFpfJD.Pic_Width = new decimal(mainCanvas.ActualWidth);
+			generatedField_0924.Pic_Height = new decimal(mainCanvas.ActualHeight);
+			generatedField_0924.Pic_Width = new decimal(mainCanvas.ActualWidth);
 			Zoom_Extent();
 			break;
 		case MouseButton.Right:
 			SYS_PickedPoint_Array.Clear();
-			kCZb9oFuva.Visibility = Visibility.Hidden;
-			XJjbe0V1RO.Visibility = Visibility.Hidden;
+			lineField_0929.Visibility = Visibility.Hidden;
+			rectangleField_0930.Visibility = Visibility.Hidden;
 			break;
 		}
 	}
 
 	private void jwjbkQcWSc(object P_0, MouseEventArgs P_1)
 	{
-		BIBbMk3hif = P_1.GetPosition(mainCanvas);
+		pointField_0936 = P_1.GetPosition(mainCanvas);
 		if (P_1.MiddleButton != MouseButtonState.Pressed)
 		{
 			if (P_1.LeftButton != MouseButtonState.Pressed)
@@ -1194,73 +1194,73 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 				switch (Mouse_Event)
 				{
 				case clsSYS_TYPE.ENUM_MouseEvent.Select:
-					Selection_Preview(BIBbMk3hif, BIBbMk3hif);
+					Selection_Preview(pointField_0936, pointField_0936);
 					if (SYS_PREVIEW_LIST.Count <= 0)
 					{
-						if (WvQbAMDsim != null)
+						if (generatedField_0935 != null)
 						{
-							WvQbAMDsim = null;
+							generatedField_0935 = null;
 							Draw_Model();
 						}
 					}
-					else if ((WvQbAMDsim == null) | (WvQbAMDsim != SYS_PREVIEW_LIST[0]))
+					else if ((generatedField_0935 == null) | (generatedField_0935 != SYS_PREVIEW_LIST[0]))
 					{
-						WvQbAMDsim = RuntimeHelpers.GetObjectValue(SYS_PREVIEW_LIST[0]);
+						generatedField_0935 = RuntimeHelpers.GetObjectValue(SYS_PREVIEW_LIST[0]);
 					}
 					break;
 				case clsSYS_TYPE.ENUM_MouseEvent.Draw_Point:
 				{
-					bIybUnxDXG = xcKbxsvMve(BIBbMk3hif);
+					int32Field_0928 = xcKbxsvMve(pointField_0936);
 					clsSYS_TYPE.cSTR_Point cSTR_Point2;
-					if (bIybUnxDXG > 0)
+					if (int32Field_0928 > 0)
 					{
-						clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = (clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_by_ID(bIybUnxDXG);
+						clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject2 = (clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_by_ID(int32Field_0928);
 						cSTR_Point2 = cSTR_DrawingObject2.Get_P1();
-						RJPbPvcomH(h4gbsZC8MZ(cSTR_Point2));
+						RJPbPvcomH(generatedMethod_0959(cSTR_Point2));
 					}
 					else
 					{
-						VwbbExupHa.Visibility = Visibility.Hidden;
-						cSTR_Point2 = FnwbdVvRfn(BIBbMk3hif);
+						rectangleField_0926.Visibility = Visibility.Hidden;
+						cSTR_Point2 = generatedMethod_0960(pointField_0936);
 					}
-					liVbcL8jJL(cSTR_Point2);
+					generatedMethod_0955(cSTR_Point2);
 					break;
 				}
 				case clsSYS_TYPE.ENUM_MouseEvent.Draw_Line:
 				case clsSYS_TYPE.ENUM_MouseEvent.Draw_Rec:
 				{
-					bIybUnxDXG = xcKbxsvMve(BIBbMk3hif);
+					int32Field_0928 = xcKbxsvMve(pointField_0936);
 					clsSYS_TYPE.cSTR_Point cSTR_Point;
-					if (bIybUnxDXG > 0)
+					if (int32Field_0928 > 0)
 					{
-						clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject = (clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_by_ID(bIybUnxDXG);
+						clsSYS_TYPE.cSTR_DrawingObject cSTR_DrawingObject = (clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_by_ID(int32Field_0928);
 						cSTR_Point = cSTR_DrawingObject.Get_P1();
-						RJPbPvcomH(h4gbsZC8MZ(cSTR_Point));
-						hnLb1IGiCX.Visibility = Visibility.Hidden;
-						c2PbYKZ1k3(cSTR_Point);
+						RJPbPvcomH(generatedMethod_0959(cSTR_Point));
+						ellipseField_0931.Visibility = Visibility.Hidden;
+						generatedMethod_0957(cSTR_Point);
 					}
 					else if (Snap_Size <= 0)
 					{
-						VwbbExupHa.Visibility = Visibility.Hidden;
-						cSTR_Point = FnwbdVvRfn(BIBbMk3hif);
-						c2PbYKZ1k3(cSTR_Point);
+						rectangleField_0926.Visibility = Visibility.Hidden;
+						cSTR_Point = generatedMethod_0960(pointField_0936);
+						generatedMethod_0957(cSTR_Point);
 					}
 					else
 					{
-						VwbbExupHa.Visibility = Visibility.Hidden;
-						cSTR_Point = eC3bbfErGG(BIBbMk3hif);
-						liVbcL8jJL(cSTR_Point);
-						c2PbYKZ1k3(cSTR_Point);
+						rectangleField_0926.Visibility = Visibility.Hidden;
+						cSTR_Point = generatedMethod_0961(pointField_0936);
+						generatedMethod_0955(cSTR_Point);
+						generatedMethod_0957(cSTR_Point);
 					}
 					if (SYS_PickedPoint_Array.Count == 1)
 					{
 						if (Mouse_Event == clsSYS_TYPE.ENUM_MouseEvent.Draw_Line)
 						{
-							WVFbK895Kr(cSTR_Point);
+							generatedMethod_0953(cSTR_Point);
 						}
 						else
 						{
-							xM2b5utuvA((clsSYS_TYPE.cSTR_Point)SYS_PickedPoint_Array[0], cSTR_Point, true);
+							generatedMethod_0954((clsSYS_TYPE.cSTR_Point)SYS_PickedPoint_Array[0], cSTR_Point, true);
 						}
 					}
 					break;
@@ -1275,18 +1275,18 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 				switch (Mouse_Event)
 				{
 				case clsSYS_TYPE.ENUM_MouseEvent.Drag:
-					QpU28H8nKr?.Invoke(PDSbJNlkIX, BIBbMk3hif, JdXbtFpfJD.Scale);
+					canvas_MouseLeft_MoveEventHandlerField_0941?.Invoke(PDSbJNlkIX, pointField_0936, generatedField_0924.Scale);
 					break;
 				case clsSYS_TYPE.ENUM_MouseEvent.Select:
-					XGMbmEjcKQ(PDSbJNlkIX, BIBbMk3hif);
-					Selection_Preview(PDSbJNlkIX, BIBbMk3hif);
+					XGMbmEjcKQ(PDSbJNlkIX, pointField_0936);
+					Selection_Preview(PDSbJNlkIX, pointField_0936);
 					break;
 				}
 			}
 		}
 		else
 		{
-			JdXbtFpfJD.Move(MhAbuPcw1g, BIBbMk3hif, PDSbJNlkIX);
+			generatedField_0924.Move(pointField_0934, pointField_0936, PDSbJNlkIX);
 			Draw_Model();
 		}
 	}
@@ -1300,11 +1300,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			{
 			case clsSYS_TYPE.ENUM_MouseEvent.Select:
 				Selection_Pick(PDSbJNlkIX, P68br94HBB);
-				fFPb0WGb8e();
-				XJjbe0V1RO.Visibility = Visibility.Hidden;
+				generatedMethod_0952();
+				rectangleField_0930.Visibility = Visibility.Hidden;
 				break;
 			case clsSYS_TYPE.ENUM_MouseEvent.Drag:
-				ajK2OjwfB2?.Invoke(PDSbJNlkIX, P68br94HBB, JdXbtFpfJD.Scale);
+				canvas_MouseLeft_UpEventHandlerField_0942?.Invoke(PDSbJNlkIX, P68br94HBB, generatedField_0924.Scale);
 				break;
 			case clsSYS_TYPE.ENUM_MouseEvent.Pick:
 			case clsSYS_TYPE.ENUM_MouseEvent.Draw_Point:
@@ -1320,11 +1320,11 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		{
 			if (P_1.Delta <= 0)
 			{
-				JdXbtFpfJD.Zoom_Out(BIBbMk3hif);
+				generatedField_0924.Zoom_Out(pointField_0936);
 			}
 			else
 			{
-				JdXbtFpfJD.Zoom_In(BIBbMk3hif);
+				generatedField_0924.Zoom_In(pointField_0936);
 			}
 			Draw_Model();
 		}
@@ -1338,7 +1338,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		if (SYS_PREVIEW_LIST.Count > 0)
 		{
-			WvQbAMDsim = RuntimeHelpers.GetObjectValue(SYS_PREVIEW_LIST[0]);
+			generatedField_0935 = RuntimeHelpers.GetObjectValue(SYS_PREVIEW_LIST[0]);
 		}
 		SYS_PREVIEW_LIST.Clear();
 		SYS_HIT_RESULT_LIST.Clear();
@@ -1456,19 +1456,19 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 					SYS_SELECTED_LIST.Clear();
 				}
 				SYS_SELECTED_LIST.Add(sTR_Canvas_Tag.xdata);
-				JWobwPZCLs = McVb2kxDa3();
+				JWobwPZCLs = generatedMethod_0962();
 				bwcbzOJbkO = AM5b3ryuqc();
 				if (!isMultiSelect)
 				{
-					HnN26t0T7u?.Invoke(SYS_SELECTED_LIST);
+					object_SelectedEventHandlerField_0938?.Invoke(SYS_SELECTED_LIST);
 				}
 			}
 			else if (flag)
 			{
 				SYS_SELECTED_LIST.Remove(sTR_Canvas_Tag.xdata);
-				JWobwPZCLs = McVb2kxDa3();
+				JWobwPZCLs = generatedMethod_0962();
 				bwcbzOJbkO = AM5b3ryuqc();
-				HnN26t0T7u?.Invoke(SYS_SELECTED_LIST);
+				object_SelectedEventHandlerField_0938?.Invoke(SYS_SELECTED_LIST);
 			}
 			if (flag)
 			{
@@ -1477,7 +1477,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		}
 		if (SYS_SELECTED_LIST.Count > 0)
 		{
-			HnN26t0T7u?.Invoke(SYS_SELECTED_LIST);
+			object_SelectedEventHandlerField_0938?.Invoke(SYS_SELECTED_LIST);
 		}
 	}
 
@@ -1499,36 +1499,36 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		return HitTestResultBehavior.Continue;
 	}
 
-	private clsSYS_TYPE.cSTR_Point h4gbsZC8MZ(clsSYS_TYPE.cSTR_Point P_0)
+	private clsSYS_TYPE.cSTR_Point generatedMethod_0959(clsSYS_TYPE.cSTR_Point P_0)
 	{
-		return new clsSYS_TYPE.cSTR_Point(JdXbtFpfJD.Doi_Toa_Do_X(P_0.X), JdXbtFpfJD.Doi_Toa_Do_Y(P_0.Y));
+		return new clsSYS_TYPE.cSTR_Point(generatedField_0924.Doi_Toa_Do_X(P_0.X), generatedField_0924.Doi_Toa_Do_Y(P_0.Y));
 	}
 
-	private clsSYS_TYPE.cSTR_Point FnwbdVvRfn(Point P_0)
+	private clsSYS_TYPE.cSTR_Point generatedMethod_0960(Point P_0)
 	{
-		return new clsSYS_TYPE.cSTR_Point(JdXbtFpfJD.Doi_Toa_Do_X_Nguoc(new decimal(P_0.X)), JdXbtFpfJD.Doi_Toa_Do_Y_Nguoc(new decimal(P_0.Y)));
+		return new clsSYS_TYPE.cSTR_Point(generatedField_0924.Doi_Toa_Do_X_Nguoc(new decimal(P_0.X)), generatedField_0924.Doi_Toa_Do_Y_Nguoc(new decimal(P_0.Y)));
 	}
 
 	private int xcKbxsvMve(Point P_0)
 	{
-		clsSYS_TYPE.cSTR_Point cSTR_Point = FnwbdVvRfn(P_0);
+		clsSYS_TYPE.cSTR_Point cSTR_Point = generatedMethod_0960(P_0);
 		string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32776) + Conversions.ToString(27);
-		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32944) + Conversions.ToString(decimal.Subtract(cSTR_Point.X, decimal.Divide(new decimal(PointSnap_Delta), JdXbtFpfJD.Scale)));
-		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32964) + Conversions.ToString(decimal.Add(cSTR_Point.X, decimal.Divide(new decimal(PointSnap_Delta), JdXbtFpfJD.Scale)));
-		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32984) + Conversions.ToString(decimal.Subtract(cSTR_Point.Y, decimal.Divide(new decimal(PointSnap_Delta), JdXbtFpfJD.Scale)));
-		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(33004) + Conversions.ToString(decimal.Add(cSTR_Point.Y, decimal.Divide(new decimal(PointSnap_Delta), JdXbtFpfJD.Scale)));
+		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32944) + Conversions.ToString(decimal.Subtract(cSTR_Point.X, decimal.Divide(new decimal(PointSnap_Delta), generatedField_0924.Scale)));
+		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32964) + Conversions.ToString(decimal.Add(cSTR_Point.X, decimal.Divide(new decimal(PointSnap_Delta), generatedField_0924.Scale)));
+		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32984) + Conversions.ToString(decimal.Subtract(cSTR_Point.Y, decimal.Divide(new decimal(PointSnap_Delta), generatedField_0924.Scale)));
+		text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(33004) + Conversions.ToString(decimal.Add(cSTR_Point.Y, decimal.Divide(new decimal(PointSnap_Delta), generatedField_0924.Scale)));
 		return ((clsSYS_TYPE.cSTR_DrawingObject)PpqbhkP1TL.Select_Row_First(text))?.id ?? 0;
 	}
 
-	private clsSYS_TYPE.cSTR_Point eC3bbfErGG(Point P_0)
+	private clsSYS_TYPE.cSTR_Point generatedMethod_0961(Point P_0)
 	{
-		clsSYS_TYPE.cSTR_Point cSTR_Point = FnwbdVvRfn(P_0);
-		decimal x = new decimal(a7qdXqL1cWwf62j7cfS.eVDLf4lZbf(cSTR_Point.X, Snap_Size, false));
-		decimal y = new decimal(a7qdXqL1cWwf62j7cfS.eVDLf4lZbf(cSTR_Point.Y, Snap_Size, false));
+		clsSYS_TYPE.cSTR_Point cSTR_Point = generatedMethod_0960(P_0);
+		decimal x = new decimal(GeneratedType_0117.eVDLf4lZbf(cSTR_Point.X, Snap_Size, false));
+		decimal y = new decimal(GeneratedType_0117.eVDLf4lZbf(cSTR_Point.Y, Snap_Size, false));
 		return new clsSYS_TYPE.cSTR_Point(x, y);
 	}
 
-	private ArrayList McVb2kxDa3()
+	private ArrayList generatedMethod_0962()
 	{
 		ArrayList arrayList = new ArrayList();
 		foreach (object item in SYS_SELECTED_LIST)
@@ -1579,12 +1579,12 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			clsSYS_TYPE.cSTR_Point cSTR_Point8 = Helper_Math.Return_Offset_Point(cSTR_Line, cSTR_Point6, new decimal(-num));
 			clsCanvas_v2.STR_Canvas_Tag xtag = clsCanvas_v2.Get_CanvasTag_by_Layer(xobject.layer);
 			ArrayList arrayList = new ArrayList();
-			arrayList.Add(h4gbsZC8MZ(cSTR_Point3));
-			arrayList.Add(h4gbsZC8MZ(cSTR_Point5));
-			arrayList.Add(h4gbsZC8MZ(cSTR_Point7));
-			arrayList.Add(h4gbsZC8MZ(cSTR_Point8));
-			arrayList.Add(h4gbsZC8MZ(cSTR_Point6));
-			arrayList.Add(h4gbsZC8MZ(cSTR_Point4));
+			arrayList.Add(generatedMethod_0959(cSTR_Point3));
+			arrayList.Add(generatedMethod_0959(cSTR_Point5));
+			arrayList.Add(generatedMethod_0959(cSTR_Point7));
+			arrayList.Add(generatedMethod_0959(cSTR_Point8));
+			arrayList.Add(generatedMethod_0959(cSTR_Point6));
+			arrayList.Add(generatedMethod_0959(cSTR_Point4));
 			clsCanvas_v2.Canvas_Add_Polyline(mainCanvas, arrayList, isClosed: false, xtag);
 		}
 	}
@@ -1604,20 +1604,20 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		clsSYS_TYPE.cSTR_Point p = new clsSYS_TYPE.cSTR_Point(x, y);
 		clsSYS_TYPE.cSTR_Point cSTR_Point = new clsSYS_TYPE.cSTR_Point(x2, y2);
 		clsSYS_TYPE.cSTR_Line cSTR_Line = Helper_Math.Return_Offset_Line(p, cSTR_Point, decimal.Multiply(dim_foot, d));
-		DRHbXdbA6S.Add_Line(cSTR_Line, xobject.layer);
+		clsKCS_DrawingObjectDataField_0925.Add_Line(cSTR_Line, xobject.layer);
 		clsSYS_TYPE.cSTR_Point p2 = Helper_Math.Return_Point_In_Line(p, cSTR_Line.Get_P1(), decimal.Add(dim_foot, num));
 		clsSYS_TYPE.cSTR_Point p3 = Helper_Math.Return_Point_In_Line(cSTR_Point, cSTR_Line.Get_P2(), decimal.Add(dim_foot, num));
-		DRHbXdbA6S.Add_Line(p, p2, xobject.layer);
-		DRHbXdbA6S.Add_Line(cSTR_Point, p3, xobject.layer);
+		clsKCS_DrawingObjectDataField_0925.Add_Line(p, p2, xobject.layer);
+		clsKCS_DrawingObjectDataField_0925.Add_Line(cSTR_Point, p3, xobject.layer);
 		decimal d2 = num;
 		clsSYS_TYPE.cSTR_Point p4 = new clsSYS_TYPE.cSTR_Point(decimal.Add(cSTR_Line.X1, d2), cSTR_Line.Y1);
 		clsSYS_TYPE.cSTR_Point p5 = Helper_Math.Return_Xoay_Diem(p4, cSTR_Line.Get_P1(), new decimal(Convert.ToDouble(cSTR_Line.Get_Anfa()) + Math.PI / 4.0));
 		clsSYS_TYPE.cSTR_Point p6 = Helper_Math.Return_Xoay_Diem(p4, cSTR_Line.Get_P1(), new decimal(Convert.ToDouble(cSTR_Line.Get_Anfa()) + 3.9269908169872414));
-		DRHbXdbA6S.Add_Line(p5, p6, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
+		clsKCS_DrawingObjectDataField_0925.Add_Line(p5, p6, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
 		clsSYS_TYPE.cSTR_Point p7 = new clsSYS_TYPE.cSTR_Point(decimal.Add(cSTR_Line.X2, d2), cSTR_Line.Y2);
 		clsSYS_TYPE.cSTR_Point p8 = Helper_Math.Return_Xoay_Diem(p7, cSTR_Line.Get_P2(), new decimal(Convert.ToDouble(cSTR_Line.Get_Anfa()) + Math.PI / 4.0));
 		clsSYS_TYPE.cSTR_Point p9 = Helper_Math.Return_Xoay_Diem(p7, cSTR_Line.Get_P2(), new decimal(Convert.ToDouble(cSTR_Line.Get_Anfa()) + 3.9269908169872414));
-		DRHbXdbA6S.Add_Line(p8, p9, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
+		clsKCS_DrawingObjectDataField_0925.Add_Line(p8, p9, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
 		int num2 = Convert.ToInt32(Helper_Math.Return_Khoang_Cach(xobject.x1, xobject.y1, xobject.x2, xobject.y2));
 		if (Operators.CompareString(xobject.label, "", TextCompare: false) != 0)
 		{
@@ -1625,18 +1625,18 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		}
 		clsSYS_TYPE.cSTR_Point midPoint = cSTR_Line.Get_MidPoint();
 		clsSYS_TYPE.cSTR_Point cSTR_Point2 = Helper_Math.Return_Offset_Point(cSTR_Line.Get_Anfa(), midPoint, delta);
-		DRHbXdbA6S.Add_Text(cSTR_Point2.X, cSTR_Point2.Y, Conversions.ToString(num2), text_height, cSTR_Line.Get_Anfa(), clsSYS_TYPE.KCS_TextAlignment.BottomCenter);
+		clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point2.X, cSTR_Point2.Y, Conversions.ToString(num2), text_height, cSTR_Line.Get_Anfa(), clsSYS_TYPE.KCS_TextAlignment.BottomCenter);
 	}
 
 	public void Render_Unit_Rebar_Type1(clsSYS_TYPE.cSTR_DrawingObject xobject)
 	{
-		ArrayList arrayList = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(xobject.coors);
+		ArrayList arrayList = GeneratedType_0114.TEERX1vM5l(xobject.coors);
 		if (arrayList.Count < 2)
 		{
 			return;
 		}
 		ArrayList arrayList2 = new ArrayList();
-		arrayList2.Add(h4gbsZC8MZ((clsSYS_TYPE.cSTR_Point)arrayList[0]));
+		arrayList2.Add(generatedMethod_0959((clsSYS_TYPE.cSTR_Point)arrayList[0]));
 		checked
 		{
 			if (arrayList.Count != 2)
@@ -1649,14 +1649,14 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 					clsSYS_TYPE.cSTR_Point p3 = (clsSYS_TYPE.cSTR_Point)arrayList[i + 1];
 					clsSYS_TYPE.cSTR_Point cSTR_Point = Helper_Math.Return_Point_In_Line(p2, p, 15m);
 					clsSYS_TYPE.cSTR_Point cSTR_Point2 = Helper_Math.Return_Point_In_Line(p2, p3, 15m);
-					arrayList2.Add(h4gbsZC8MZ(cSTR_Point));
-					arrayList2.Add(h4gbsZC8MZ(cSTR_Point2));
+					arrayList2.Add(generatedMethod_0959(cSTR_Point));
+					arrayList2.Add(generatedMethod_0959(cSTR_Point2));
 				}
-				arrayList2.Add(h4gbsZC8MZ((clsSYS_TYPE.cSTR_Point)arrayList[arrayList.Count - 1]));
+				arrayList2.Add(generatedMethod_0959((clsSYS_TYPE.cSTR_Point)arrayList[arrayList.Count - 1]));
 			}
 			else
 			{
-				arrayList2.Add(h4gbsZC8MZ((clsSYS_TYPE.cSTR_Point)arrayList[1]));
+				arrayList2.Add(generatedMethod_0959((clsSYS_TYPE.cSTR_Point)arrayList[1]));
 			}
 			clsCanvas_v2.STR_Canvas_Tag xtag = clsCanvas_v2.Get_CanvasTag_by_Layer(xobject.layer);
 			clsCanvas_v2.Canvas_Add_Polyline(mainCanvas, arrayList2, isClosed: false, xtag);
@@ -1667,7 +1667,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 	{
 		int num = Convert.ToInt32(xobject.draw_scale);
 		clsSYS_TYPE.STR_BAR_INFO sTR_BAR_INFO = new clsSYS_TYPE.STR_BAR_INFO(xobject.label);
-		ArrayList arrayList = m2AsSNR32gnb6OYLeKT.TEERX1vM5l(xobject.coors);
+		ArrayList arrayList = GeneratedType_0114.TEERX1vM5l(xobject.coors);
 		clsSYS_TYPE.cSTR_Point cSTR_Point = (clsSYS_TYPE.cSTR_Point)arrayList[0];
 		clsSYS_TYPE.cSTR_Point cSTR_Point2 = (clsSYS_TYPE.cSTR_Point)arrayList[1];
 		clsSYS_TYPE.cSTR_Line cSTR_Line = new clsSYS_TYPE.cSTR_Line(cSTR_Point, cSTR_Point2);
@@ -1681,10 +1681,10 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		clsSYS_TYPE.cSTR_Point p_source = Helper_Math.Return_Point_In_Line(cSTR_Point, cSTR_Point2, Math.Abs(num2));
 		clsSYS_TYPE.cSTR_Point cSTR_Point3 = Helper_Math.Return_Offset_Point(cSTR_Line, p_source, num2);
 		decimal num3 = Helper_KCSConfig.Get_TextHeight(num);
-		DRHbXdbA6S.Add_Text(cSTR_Point3.X, cSTR_Point3.Y, sTR_BAR_INFO.Get_to_ShowText(), num3, cSTR_Line.Get_Anfa(), text_alignment);
+		clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point3.X, cSTR_Point3.Y, sTR_BAR_INFO.Get_to_ShowText(), num3, cSTR_Line.Get_Anfa(), text_alignment);
 		clsSYS_TYPE.cSTR_Point cSTR_Point4 = Helper_Math.Return_Point_In_Line(cSTR_Point, cSTR_Point2, decimal.Negate(num3));
-		DRHbXdbA6S.Add_Text(cSTR_Point4.X, cSTR_Point4.Y, sTR_BAR_INFO.SH, num3, cSTR_Line.Get_Anfa(), clsSYS_TYPE.KCS_TextAlignment.MiddleCenter);
-		DRHbXdbA6S.Add_Circle(cSTR_Point4.X, cSTR_Point4.Y, num3, clsSYS_TYPE.KCS_DrawingObjectLayer.SOTHEP_CIRCLE);
+		clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point4.X, cSTR_Point4.Y, sTR_BAR_INFO.SH, num3, cSTR_Line.Get_Anfa(), clsSYS_TYPE.KCS_TextAlignment.MiddleCenter);
+		clsKCS_DrawingObjectDataField_0925.Add_Circle(cSTR_Point4.X, cSTR_Point4.Y, num3, clsSYS_TYPE.KCS_DrawingObjectLayer.SOTHEP_CIRCLE);
 		Render_Unit_Leader(arrayList, xobject.leader_head_type, new decimal(num));
 	}
 
@@ -1696,7 +1696,7 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 		{
 			clsSYS_TYPE.cSTR_Point p = (clsSYS_TYPE.cSTR_Point)pArray[pArray.Count - 2];
 			clsSYS_TYPE.cSTR_Point cSTR_Point = (clsSYS_TYPE.cSTR_Point)pArray[pArray.Count - 1];
-			DRHbXdbA6S.Add_Polyline(pArray, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
+			clsKCS_DrawingObjectDataField_0925.Add_Polyline(pArray, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
 			switch (LeaderHeadType)
 			{
 			case clsSYS_TYPE.KCS_LeaderHeadType.Arrow:
@@ -1705,13 +1705,13 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 				clsSYS_TYPE.cSTR_Point p_source = Helper_Math.Return_Point_In_Line(cSTR_Point, p, num);
 				clsSYS_TYPE.cSTR_Point p2 = Helper_Math.Return_Offset_Point(new clsSYS_TYPE.cSTR_Line(cSTR_Point, p), p_source, decimal.Divide(num, 3m));
 				clsSYS_TYPE.cSTR_Point cSTR_Point2 = Helper_Math.Return_Offset_Point(new clsSYS_TYPE.cSTR_Line(cSTR_Point, p), p_source, decimal.Divide(decimal.Negate(num), 3m));
-				DRHbXdbA6S.Add_Line(p2, cSTR_Point, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
-				DRHbXdbA6S.Add_Line(cSTR_Point2, cSTR_Point, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
-				DRHbXdbA6S.Add_Line(p2, cSTR_Point2, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
+				clsKCS_DrawingObjectDataField_0925.Add_Line(p2, cSTR_Point, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
+				clsKCS_DrawingObjectDataField_0925.Add_Line(cSTR_Point2, cSTR_Point, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
+				clsKCS_DrawingObjectDataField_0925.Add_Line(p2, cSTR_Point2, clsSYS_TYPE.KCS_DrawingObjectLayer.CHI);
 				break;
 			}
 			case clsSYS_TYPE.KCS_LeaderHeadType.Stick:
-				DRHbXdbA6S.Add_Stick(cSTR_Point.X, cSTR_Point.Y, Convert.ToInt32(draw_scale));
+				clsKCS_DrawingObjectDataField_0925.Add_Stick(cSTR_Point.X, cSTR_Point.Y, Convert.ToInt32(draw_scale));
 				break;
 			}
 		}
@@ -1735,18 +1735,18 @@ public partial class ctrCanvas : UserControl, IComponentConnector
 			clsSYS_TYPE.cSTR_Line cSTR_Line = new clsSYS_TYPE.cSTR_Line(p, p2);
 			clsSYS_TYPE.cSTR_Point cSTR_Point = Helper_Math.Return_Offset_Point(cSTR_Line, p_source, delta);
 			clsSYS_TYPE.cSTR_Point cSTR_Point2 = Helper_Math.Return_Offset_Point(cSTR_Line, p_source2, delta);
-			DRHbXdbA6S.Add_Line(p3, p, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
-			DRHbXdbA6S.Add_Line(p4, p2, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
+			clsKCS_DrawingObjectDataField_0925.Add_Line(p3, p, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
+			clsKCS_DrawingObjectDataField_0925.Add_Line(p4, p2, clsSYS_TYPE.KCS_DrawingObjectLayer.DIM_STICK);
 			decimal anfa = cSTR_Line.Get_Anfa();
 			if (!(Convert.ToDouble(anfa) < Math.PI / 4.0))
 			{
-				DRHbXdbA6S.Add_Text(cSTR_Point.X, cSTR_Point.Y, label, text_height, new decimal(Convert.ToDouble(anfa) + Math.PI / 2.0), clsSYS_TYPE.KCS_TextAlignment.MiddleRight);
-				DRHbXdbA6S.Add_Text(cSTR_Point2.X, cSTR_Point2.Y, label, text_height, new decimal(Convert.ToDouble(anfa) + Math.PI / 2.0), clsSYS_TYPE.KCS_TextAlignment.MiddleRight);
+				clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point.X, cSTR_Point.Y, label, text_height, new decimal(Convert.ToDouble(anfa) + Math.PI / 2.0), clsSYS_TYPE.KCS_TextAlignment.MiddleRight);
+				clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point2.X, cSTR_Point2.Y, label, text_height, new decimal(Convert.ToDouble(anfa) + Math.PI / 2.0), clsSYS_TYPE.KCS_TextAlignment.MiddleRight);
 			}
 			else
 			{
-				DRHbXdbA6S.Add_Text(cSTR_Point.X, cSTR_Point.Y, label, text_height, anfa, clsSYS_TYPE.KCS_TextAlignment.BottomCenter);
-				DRHbXdbA6S.Add_Text(cSTR_Point2.X, cSTR_Point2.Y, label, text_height, anfa, clsSYS_TYPE.KCS_TextAlignment.BottomCenter);
+				clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point.X, cSTR_Point.Y, label, text_height, anfa, clsSYS_TYPE.KCS_TextAlignment.BottomCenter);
+				clsKCS_DrawingObjectDataField_0925.Add_Text(cSTR_Point2.X, cSTR_Point2.Y, label, text_height, anfa, clsSYS_TYPE.KCS_TextAlignment.BottomCenter);
 			}
 		}
 	}

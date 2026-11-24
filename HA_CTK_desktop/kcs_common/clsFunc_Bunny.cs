@@ -88,7 +88,7 @@ public class clsFunc_Bunny
 
 	public static SftpClient SYS_Bunny_Client;
 
-	private static string cBccqoc7Sy;
+	private static string stringField_0424;
 
 	internal static clsFunc_Bunny N732Bx69sqYFn5fiNmAv;
 
@@ -97,7 +97,7 @@ public class clsFunc_Bunny
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		cBccqoc7Sy = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21214);
+		stringField_0424 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(21214);
 	}
 
 	public clsFunc_Bunny()
@@ -168,7 +168,7 @@ public class clsFunc_Bunny
 		long num = clsFunc.Get_FileSize(local_path);
 		if ((double)num < 100000000.0)
 		{
-			text2 = cBccqoc7Sy + Path.GetFileName(local_path);
+			text2 = stringField_0424 + Path.GetFileName(local_path);
 			File.Copy(local_path, text2, overwrite: true);
 		}
 		bool result;

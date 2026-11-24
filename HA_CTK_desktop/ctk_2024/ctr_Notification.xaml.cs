@@ -14,14 +14,14 @@ public partial class ctr_Notification : UserControl, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("ctr_HeaderStyle")]
-	private Border bdsEu4G7R;
+	private Border borderField_0019;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("lb_Notification")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Label yXAiU9OqU;
+	private Label labelField_0020;
 
-	private bool HLvUKK88N;
+	private bool booleanField_0021;
 
 	private static ctr_Notification duPRIu6j4wXroEtc6NTx;
 
@@ -30,13 +30,13 @@ public partial class ctr_Notification : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return bdsEu4G7R;
+			return borderField_0019;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			bdsEu4G7R = value;
+			borderField_0019 = value;
 		}
 	}
 
@@ -45,13 +45,13 @@ public partial class ctr_Notification : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return yXAiU9OqU;
+			return labelField_0020;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			yXAiU9OqU = value;
+			labelField_0020 = value;
 		}
 	}
 

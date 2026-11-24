@@ -1,24 +1,24 @@
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
-using TlF2SSgQNpdCYswSU11;
-using VPiv7uVWdM91CLARjxp;
+using GeneratedNamespace_0025;
+using GeneratedNamespace_0027;
 using kcs_common;
 using kcs_common_zalo;
 
-namespace WFj2nyV5Z0IR3PMDaDg;
+namespace GeneratedNamespace_0028;
 
 [StandardModule]
-internal sealed class wOvVKHVK9wSmgmJ5SDt
+internal sealed class GeneratedType_0127
 {
 	private static object C0kyYI77c33JCNrnLbOu;
 
 	public static string LhTVmjQIBm()
 	{
-		string new_value = kcs_common_zalo.Helper_Func.md5(sXRmdRgkHvPMPsmoPp7.lF8gdLScgG(DateAndTime.Today) + clsSYS_VAR.SYS_Protect_Key_v3);
+		string new_value = kcs_common_zalo.Helper_Func.md5(GeneratedType_0134.lF8gdLScgG(DateAndTime.Today) + clsSYS_VAR.SYS_Protect_Key_v3);
 		clsKCS_DATA_Tag_v2.KCS_DATA_Tag_Object kCS_DATA_Tag_Object = new clsKCS_DATA_Tag_v2.KCS_DATA_Tag_Object();
 		kCS_DATA_Tag_Object.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(19580), new_value);
-		string text = clsFunc_Net.Http_Post_Command((string)qiWkVvVcoXdv5Ba9jEt.itMVnyHVLg, kCS_DATA_Tag_Object);
+		string text = clsFunc_Net.Http_Post_Command((string)GeneratedType_0128.itMVnyHVLg, kCS_DATA_Tag_Object);
 		if (Operators.CompareString(text, "", TextCompare: false) == 0)
 		{
 			return "";
@@ -30,7 +30,7 @@ internal sealed class wOvVKHVK9wSmgmJ5SDt
 		return clsFunc_JSON.Return_JSON_data_from_result(text);
 	}
 
-	static wOvVKHVK9wSmgmJ5SDt()
+	static GeneratedType_0127()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -40,8 +40,8 @@ internal sealed class wOvVKHVK9wSmgmJ5SDt
 		return C0kyYI77c33JCNrnLbOu == null;
 	}
 
-	internal static wOvVKHVK9wSmgmJ5SDt opQP9v77YcvNscQGlR7V()
+	internal static GeneratedType_0127 opQP9v77YcvNscQGlR7V()
 	{
-		return (wOvVKHVK9wSmgmJ5SDt)C0kyYI77c33JCNrnLbOu;
+		return (GeneratedType_0127)C0kyYI77c33JCNrnLbOu;
 	}
 }

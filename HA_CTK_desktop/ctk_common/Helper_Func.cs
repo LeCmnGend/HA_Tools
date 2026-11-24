@@ -8,7 +8,7 @@ using System.Text;
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
-using Y4eFUaZIe1OyhsMYkYZ;
+using GeneratedNamespace_0033;
 using kcs_common;
 
 namespace ctk_common;
@@ -18,7 +18,7 @@ public sealed class Helper_Func
 {
 	private static Helper_Func dxdCBh6XG2tp7paihIKv;
 
-	private static byte[] V0wNHihQDM(object P_0)
+	private static byte[] generatedMethod_0341(object P_0)
 	{
 		MD5CryptoServiceProvider mD5CryptoServiceProvider = new MD5CryptoServiceProvider();
 		UTF8Encoding uTF8Encoding = new UTF8Encoding();
@@ -27,7 +27,7 @@ public sealed class Helper_Func
 
 	public static string md5(string data)
 	{
-		return BitConverter.ToString(V0wNHihQDM(data)).Replace(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4462), "").ToLower();
+		return BitConverter.ToString(generatedMethod_0341(data)).Replace(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4462), "").ToLower();
 	}
 
 	public static void Trao_Doi_Gia_Tri(ref object Value_1, ref object Value_2)
@@ -64,7 +64,7 @@ public sealed class Helper_Func
 
 	public static string Get_Avatar_Name(string user_name)
 	{
-		user_name = E72K9ZZpf2MZNMUdOQv.YMGZjMjKPW(user_name);
+		user_name = GeneratedType_0034.YMGZjMjKPW(user_name);
 		string[] array = user_name.Split(' ');
 		if (array.Length > 1)
 		{

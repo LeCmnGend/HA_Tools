@@ -18,37 +18,37 @@ public partial class frmType : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border QNH6g21A9k;
+	private Border borderField_0067;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock Pb36jJrvQH;
+	private TextBlock textBlockField_0068;
 
 	[AccessedThroughProperty("picT1")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image gbF6tP0p0e;
+	private Image imageField_0069;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT3")]
 	[CompilerGenerated]
-	private Image noT6haIQvv;
+	private Image imageField_0070;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT5")]
-	private Image Tt06XAa2fw;
+	private Image imageField_0071;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT7")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image qjq6EipL1g;
+	private Image imageField_0072;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT8")]
-	private Image fDC6iMV2rL;
+	private Image imageField_0073;
 
 	[AccessedThroughProperty("picT11")]
 	[CompilerGenerated]
@@ -58,7 +58,7 @@ public partial class frmType : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT12")]
-	private Image w7O69J0n9P;
+	private Image imageField_0074;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -68,7 +68,7 @@ public partial class frmType : Window, IComponentConnector
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT14")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image uWa61cDpfB;
+	private Image imageField_0075;
 
 	[AccessedThroughProperty("picT15")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -78,77 +78,77 @@ public partial class frmType : Window, IComponentConnector
 	[AccessedThroughProperty("picT16")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image ifs6oC8DtL;
+	private Image imageField_0076;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT17")]
-	private Image YON6f2O3C7;
+	private Image imageField_0077;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT19")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image SVN6uOn4Sd;
+	private Image imageField_0078;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT20")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image Ht56ACu0VL;
+	private Image imageField_0079;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT21")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image hOM6MWguGF;
+	private Image imageField_0080;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT22")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image T9P6JG6iNW;
+	private Image imageField_0081;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT23")]
-	private Image fc66rxFiiH;
+	private Image imageField_0082;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT24")]
 	[CompilerGenerated]
-	private Image sJF6wUO4Cs;
+	private Image imageField_0083;
 
 	[AccessedThroughProperty("picT25")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image jov6zMnOVp;
+	private Image imageField_0084;
 
 	[AccessedThroughProperty("picT26")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image TJJ7TL3mRR;
+	private Image imageField_0085;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT27")]
-	private Image jMy76H1B6v;
+	private Image imageField_0086;
 
 	[AccessedThroughProperty("picT28")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image IRW77k4Yko;
+	private Image imageField_0087;
 
 	[AccessedThroughProperty("picT29")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image I9L7H8kKYq;
+	private Image imageField_0088;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT30")]
-	private Image X3h78RimVH;
+	private Image imageField_0089;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT31")]
-	private Image GvG7OySLxW;
+	private Image imageField_0090;
 
 	[AccessedThroughProperty("picT32")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -158,7 +158,7 @@ public partial class frmType : Window, IComponentConnector
 	[AccessedThroughProperty("picT33")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image ihn7l5YuFu;
+	private Image imageField_0091;
 
 	[AccessedThroughProperty("picT34")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -173,7 +173,7 @@ public partial class frmType : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT37")]
-	private Image pwb7vm74uY;
+	private Image imageField_0092;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
@@ -183,32 +183,32 @@ public partial class frmType : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT39")]
-	private Image XK17Z5nZhf;
+	private Image imageField_0093;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT40")]
-	private Image vug7NjsZ39;
+	private Image imageField_0094;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT41")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image gpB70LnqZc;
+	private Image imageField_0095;
 
 	[AccessedThroughProperty("picT42")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image hWu7PFOEnd;
+	private Image imageField_0096;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT43")]
 	[CompilerGenerated]
-	private Image pMk7Kf6XC9;
+	private Image imageField_0097;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("picT44")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image neM75Y6rv0;
+	private Image imageField_0098;
 
 	[AccessedThroughProperty("picT45")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -218,64 +218,64 @@ public partial class frmType : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT46")]
 	[CompilerGenerated]
-	private Image SaG7c57KK1;
+	private Image imageField_0099;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT47")]
-	private Image sB97Wkl1pa;
+	private Image imageField_0100;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT49")]
-	private Image boQ7YDrg5g;
+	private Image imageField_0101;
 
 	[AccessedThroughProperty("picT51")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image QYa7ni77sp;
+	private Image imageField_0102;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT52")]
-	private Image LbL7BMhd7J;
+	private Image imageField_0103;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT54")]
-	private Image DDn7k5y07j;
+	private Image imageField_0104;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT57")]
-	private Image I9B7Qqjs4Z;
+	private Image imageField_0105;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT58")]
 	[CompilerGenerated]
-	private Image RLv7pJIbNY;
+	private Image imageField_0106;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT61")]
-	private Image M4k7I7TuXK;
+	private Image imageField_0107;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("picT63")]
-	private Image IOl7sA1Es3;
+	private Image imageField_0108;
 
 	[AccessedThroughProperty("picT64")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Image BGF7d8Hg6t;
+	private Image imageField_0109;
 
 	[AccessedThroughProperty("picT67")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Image HtD7xbkJde;
+	private Image imageField_0110;
 
-	private bool JmP7bqEZGC;
+	private bool booleanField_0111;
 
 	internal static frmType pPrnxx6jmGw7MWwZtbs3;
 
@@ -284,13 +284,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return QNH6g21A9k;
+			return borderField_0067;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			QNH6g21A9k = value;
+			borderField_0067 = value;
 		}
 	}
 
@@ -299,13 +299,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Pb36jJrvQH;
+			return textBlockField_0068;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Pb36jJrvQH = value;
+			textBlockField_0068 = value;
 		}
 	}
 
@@ -314,13 +314,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return gbF6tP0p0e;
+			return imageField_0069;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			gbF6tP0p0e = value;
+			imageField_0069 = value;
 		}
 	}
 
@@ -329,13 +329,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return noT6haIQvv;
+			return imageField_0070;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			noT6haIQvv = value;
+			imageField_0070 = value;
 		}
 	}
 
@@ -344,13 +344,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Tt06XAa2fw;
+			return imageField_0071;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Tt06XAa2fw = value;
+			imageField_0071 = value;
 		}
 	}
 
@@ -359,13 +359,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return qjq6EipL1g;
+			return imageField_0072;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			qjq6EipL1g = value;
+			imageField_0072 = value;
 		}
 	}
 
@@ -374,13 +374,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fDC6iMV2rL;
+			return imageField_0073;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fDC6iMV2rL = value;
+			imageField_0073 = value;
 		}
 	}
 
@@ -404,13 +404,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return w7O69J0n9P;
+			return imageField_0074;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			w7O69J0n9P = value;
+			imageField_0074 = value;
 		}
 	}
 
@@ -434,13 +434,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return uWa61cDpfB;
+			return imageField_0075;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			uWa61cDpfB = value;
+			imageField_0075 = value;
 		}
 	}
 
@@ -464,13 +464,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ifs6oC8DtL;
+			return imageField_0076;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ifs6oC8DtL = value;
+			imageField_0076 = value;
 		}
 	}
 
@@ -479,13 +479,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return YON6f2O3C7;
+			return imageField_0077;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			YON6f2O3C7 = value;
+			imageField_0077 = value;
 		}
 	}
 
@@ -494,13 +494,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return SVN6uOn4Sd;
+			return imageField_0078;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			SVN6uOn4Sd = value;
+			imageField_0078 = value;
 		}
 	}
 
@@ -509,13 +509,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Ht56ACu0VL;
+			return imageField_0079;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Ht56ACu0VL = value;
+			imageField_0079 = value;
 		}
 	}
 
@@ -524,13 +524,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return hOM6MWguGF;
+			return imageField_0080;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			hOM6MWguGF = value;
+			imageField_0080 = value;
 		}
 	}
 
@@ -539,13 +539,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return T9P6JG6iNW;
+			return imageField_0081;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			T9P6JG6iNW = value;
+			imageField_0081 = value;
 		}
 	}
 
@@ -554,13 +554,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fc66rxFiiH;
+			return imageField_0082;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fc66rxFiiH = value;
+			imageField_0082 = value;
 		}
 	}
 
@@ -569,13 +569,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return sJF6wUO4Cs;
+			return imageField_0083;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			sJF6wUO4Cs = value;
+			imageField_0083 = value;
 		}
 	}
 
@@ -584,13 +584,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return jov6zMnOVp;
+			return imageField_0084;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			jov6zMnOVp = value;
+			imageField_0084 = value;
 		}
 	}
 
@@ -599,13 +599,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return TJJ7TL3mRR;
+			return imageField_0085;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			TJJ7TL3mRR = value;
+			imageField_0085 = value;
 		}
 	}
 
@@ -614,13 +614,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return jMy76H1B6v;
+			return imageField_0086;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			jMy76H1B6v = value;
+			imageField_0086 = value;
 		}
 	}
 
@@ -629,13 +629,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return IRW77k4Yko;
+			return imageField_0087;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			IRW77k4Yko = value;
+			imageField_0087 = value;
 		}
 	}
 
@@ -644,13 +644,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return I9L7H8kKYq;
+			return imageField_0088;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			I9L7H8kKYq = value;
+			imageField_0088 = value;
 		}
 	}
 
@@ -659,13 +659,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return X3h78RimVH;
+			return imageField_0089;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			X3h78RimVH = value;
+			imageField_0089 = value;
 		}
 	}
 
@@ -674,13 +674,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return GvG7OySLxW;
+			return imageField_0090;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			GvG7OySLxW = value;
+			imageField_0090 = value;
 		}
 	}
 
@@ -704,13 +704,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ihn7l5YuFu;
+			return imageField_0091;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ihn7l5YuFu = value;
+			imageField_0091 = value;
 		}
 	}
 
@@ -749,13 +749,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return pwb7vm74uY;
+			return imageField_0092;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			pwb7vm74uY = value;
+			imageField_0092 = value;
 		}
 	}
 
@@ -779,13 +779,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return XK17Z5nZhf;
+			return imageField_0093;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			XK17Z5nZhf = value;
+			imageField_0093 = value;
 		}
 	}
 
@@ -794,13 +794,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return vug7NjsZ39;
+			return imageField_0094;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			vug7NjsZ39 = value;
+			imageField_0094 = value;
 		}
 	}
 
@@ -809,13 +809,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return gpB70LnqZc;
+			return imageField_0095;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			gpB70LnqZc = value;
+			imageField_0095 = value;
 		}
 	}
 
@@ -824,13 +824,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return hWu7PFOEnd;
+			return imageField_0096;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			hWu7PFOEnd = value;
+			imageField_0096 = value;
 		}
 	}
 
@@ -839,13 +839,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return pMk7Kf6XC9;
+			return imageField_0097;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			pMk7Kf6XC9 = value;
+			imageField_0097 = value;
 		}
 	}
 
@@ -854,13 +854,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return neM75Y6rv0;
+			return imageField_0098;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			neM75Y6rv0 = value;
+			imageField_0098 = value;
 		}
 	}
 
@@ -884,13 +884,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return SaG7c57KK1;
+			return imageField_0099;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			SaG7c57KK1 = value;
+			imageField_0099 = value;
 		}
 	}
 
@@ -899,13 +899,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return sB97Wkl1pa;
+			return imageField_0100;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			sB97Wkl1pa = value;
+			imageField_0100 = value;
 		}
 	}
 
@@ -914,13 +914,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return boQ7YDrg5g;
+			return imageField_0101;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			boQ7YDrg5g = value;
+			imageField_0101 = value;
 		}
 	}
 
@@ -929,13 +929,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return QYa7ni77sp;
+			return imageField_0102;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			QYa7ni77sp = value;
+			imageField_0102 = value;
 		}
 	}
 
@@ -944,13 +944,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return LbL7BMhd7J;
+			return imageField_0103;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			LbL7BMhd7J = value;
+			imageField_0103 = value;
 		}
 	}
 
@@ -959,13 +959,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return DDn7k5y07j;
+			return imageField_0104;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			DDn7k5y07j = value;
+			imageField_0104 = value;
 		}
 	}
 
@@ -974,13 +974,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return I9B7Qqjs4Z;
+			return imageField_0105;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			I9B7Qqjs4Z = value;
+			imageField_0105 = value;
 		}
 	}
 
@@ -989,13 +989,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return RLv7pJIbNY;
+			return imageField_0106;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			RLv7pJIbNY = value;
+			imageField_0106 = value;
 		}
 	}
 
@@ -1004,13 +1004,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return M4k7I7TuXK;
+			return imageField_0107;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			M4k7I7TuXK = value;
+			imageField_0107 = value;
 		}
 	}
 
@@ -1019,13 +1019,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return IOl7sA1Es3;
+			return imageField_0108;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			IOl7sA1Es3 = value;
+			imageField_0108 = value;
 		}
 	}
 
@@ -1034,13 +1034,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return BGF7d8Hg6t;
+			return imageField_0109;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			BGF7d8Hg6t = value;
+			imageField_0109 = value;
 		}
 	}
 
@@ -1049,13 +1049,13 @@ public partial class frmType : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return HtD7xbkJde;
+			return imageField_0110;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			HtD7xbkJde = value;
+			imageField_0110 = value;
 		}
 	}
 
@@ -1087,7 +1087,7 @@ public partial class frmType : Window, IComponentConnector
 		Visibility = Visibility.Hidden;
 	}
 
-	private void lLd6Vkpqqp(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0115(object P_0, MouseButtonEventArgs P_1)
 	{
 		Image image = (Image)P_0;
 		string name = image.Name;

@@ -13,11 +13,11 @@ public class clsFunc_GRAPH
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal MsvpDNE5G0;
+		private decimal decimalField_0536;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-		private decimal rAJpZssQ9c;
+		private decimal decimalField_0537;
 
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -25,7 +25,7 @@ public class clsFunc_GRAPH
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal IEop0HkVEv;
+		private decimal decimalField_0538;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -37,7 +37,7 @@ public class clsFunc_GRAPH
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private decimal hRQp5TOnMK;
+		private decimal decimalField_0539;
 
 		private static cSTR_Graph_2D RYioVN6oDVSMndX0p2n0;
 
@@ -46,12 +46,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return MsvpDNE5G0;
+				return decimalField_0536;
 			}
 			[CompilerGenerated]
 			set
 			{
-				MsvpDNE5G0 = value;
+				decimalField_0536 = value;
 			}
 		}
 
@@ -60,12 +60,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return rAJpZssQ9c;
+				return decimalField_0537;
 			}
 			[CompilerGenerated]
 			set
 			{
-				rAJpZssQ9c = value;
+				decimalField_0537 = value;
 			}
 		}
 
@@ -88,12 +88,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return IEop0HkVEv;
+				return decimalField_0538;
 			}
 			[CompilerGenerated]
 			set
 			{
-				IEop0HkVEv = value;
+				decimalField_0538 = value;
 			}
 		}
 
@@ -130,12 +130,12 @@ public class clsFunc_GRAPH
 			[CompilerGenerated]
 			get
 			{
-				return hRQp5TOnMK;
+				return decimalField_0539;
 			}
 			[CompilerGenerated]
 			set
 			{
-				hRQp5TOnMK = value;
+				decimalField_0539 = value;
 			}
 		}
 
@@ -245,9 +245,9 @@ public class clsFunc_GRAPH
 		}
 	}
 
-	private const decimal gJscJaNZ1E = 0.9m;
+	private const decimal decimalField_0534 = 0.9m;
 
-	private const decimal cECcrVlDcw = 50m;
+	private const decimal decimalField_0535 = 50m;
 
 	public const decimal SYS_CONST_SEL_Delta = 10m;
 

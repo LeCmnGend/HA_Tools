@@ -24,19 +24,19 @@ public partial class vSelect_Date : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblForm_Title")]
-	private TextBlock GIKG34Zo1R;
+	private TextBlock textBlockField_1161;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("grpMain")]
-	private GroupBox F79GaHnnhD;
+	private GroupBox groupBoxField_1162;
 
 	[AccessedThroughProperty("dpSDate")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private DatePicker Fw1GCK9v1e;
+	private DatePicker datePickerField_1163;
 
-	private bool LJpGGSb4di;
+	private bool booleanField_1164;
 
 	internal static vSelect_Date ccO3u86zuq4Mn3WPbskC;
 
@@ -60,13 +60,13 @@ public partial class vSelect_Date : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return GIKG34Zo1R;
+			return textBlockField_1161;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			GIKG34Zo1R = value;
+			textBlockField_1161 = value;
 		}
 	}
 
@@ -75,13 +75,13 @@ public partial class vSelect_Date : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return F79GaHnnhD;
+			return groupBoxField_1162;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			F79GaHnnhD = value;
+			groupBoxField_1162 = value;
 		}
 	}
 
@@ -90,13 +90,13 @@ public partial class vSelect_Date : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Fw1GCK9v1e;
+			return datePickerField_1163;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Fw1GCK9v1e = value;
+			datePickerField_1163 = value;
 		}
 	}
 
@@ -109,7 +109,7 @@ public partial class vSelect_Date : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void p7yGxYw3v8(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1165(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -117,7 +117,7 @@ public partial class vSelect_Date : Window, IComponentConnector
 		}
 	}
 
-	private void U1rGbejVOh(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1166(object P_0, RoutedEventArgs P_1)
 	{
 		result = dpSDate.SelectedDate.Value;
 		DialogResult = true;

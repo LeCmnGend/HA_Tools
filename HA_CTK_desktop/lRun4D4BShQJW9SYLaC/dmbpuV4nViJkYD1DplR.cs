@@ -3,10 +3,10 @@ using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
 using ctk_2024;
 
-namespace lRun4D4BShQJW9SYLaC;
+namespace GeneratedNamespace_0060;
 
 [StandardModule]
-internal sealed class dmbpuV4nViJkYD1DplR
+internal sealed class GeneratedType_0017
 {
 	internal static object jGTGKR6t8pT5Pdum5OuD;
 
@@ -52,7 +52,7 @@ internal sealed class dmbpuV4nViJkYD1DplR
 		return Conversions.ToString(Math.Round(decimal.Multiply(P_0, 100m), 1)) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9984);
 	}
 
-	static dmbpuV4nViJkYD1DplR()
+	static GeneratedType_0017()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -62,8 +62,8 @@ internal sealed class dmbpuV4nViJkYD1DplR
 		return jGTGKR6t8pT5Pdum5OuD == null;
 	}
 
-	internal static dmbpuV4nViJkYD1DplR FGroHX6t4H7Qt0fvjs4Z()
+	internal static GeneratedType_0017 FGroHX6t4H7Qt0fvjs4Z()
 	{
-		return (dmbpuV4nViJkYD1DplR)jGTGKR6t8pT5Pdum5OuD;
+		return (GeneratedType_0017)jGTGKR6t8pT5Pdum5OuD;
 	}
 }

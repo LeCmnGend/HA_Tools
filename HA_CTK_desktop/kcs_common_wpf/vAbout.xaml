@@ -68,14 +68,14 @@
                   </TextBlock>
                   <!--Unknown connection ID: 8-->
                 </StackPanel>
-                <Button Margin="0,2,0,5" Content="https://ketcausoft.com" Style="{StaticResource KCS_LinkButton}" Click="Ex9CIrcuWj" />
+                <Button Margin="0,2,0,5" Content="https://ketcausoft.com" Style="{StaticResource KCS_LinkButton}" Click="generatedMethod_1126" />
               </StackPanel>
               <Image Grid.Row="1" Width="66" HorizontalAlignment="Left" VerticalAlignment="Top" RenderOptions.BitmapScalingMode="HighQuality" RenderOptions.EdgeMode="Aliased" Source="/HA_CTK;component/Assets/Images/Global/logo_wefly_trans.png" Stretch="Uniform" />
               <Border Grid.Row="1" Grid.Column="1" Margin="0,0,10,0" BorderBrush="{StaticResource KCS_BGLightColor}" BorderThickness="0,1,0,1">
                 <StackPanel>
                   <TextBlock Foreground="{StaticResource KCS_TextSecondaryColor}" Text="Phát hành bởi: " />
                   <TextBlock FontSize="12" FontWeight="Bold" Text="Công ty CP Kết Cấu WEFLY" />
-                  <Button Content="https://wefly-str.com" Style="{StaticResource KCS_LinkButton}" Click="og3CsMs5R0" />
+                  <Button Content="https://wefly-str.com" Style="{StaticResource KCS_LinkButton}" Click="generatedMethod_1127" />
                   <TextBlock Margin="0,8,0,0" Foreground="{StaticResource KCS_TextSecondaryColor}" Text="Tác giả: " />
                   <TextBlock Name="lblAuthor" Margin="0,0,0,20" FontSize="12" FontWeight="Bold" Text="Hồ Việt Hùng">
                     <!--Unknown connection ID: 12-->

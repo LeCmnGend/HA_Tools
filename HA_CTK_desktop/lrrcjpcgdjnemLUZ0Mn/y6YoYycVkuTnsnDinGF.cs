@@ -8,11 +8,11 @@ namespace lrrcjpcgdjnemLUZ0Mn;
 
 [EditorBrowsable(EditorBrowsableState.Never)]
 [GeneratedCode("MyTemplate", "11.0.0.0")]
-internal class y6YoYycVkuTnsnDinGF : ApplicationBase
+internal class GeneratedType_0061 : ApplicationBase
 {
 	private static object novtvr69l93yJJEDOiuQ;
 
-	public y6YoYycVkuTnsnDinGF()
+	public GeneratedType_0061()
 	{
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
@@ -20,7 +20,7 @@ internal class y6YoYycVkuTnsnDinGF : ApplicationBase
 
 	}
 
-	static y6YoYycVkuTnsnDinGF()
+	static GeneratedType_0061()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -30,8 +30,8 @@ internal class y6YoYycVkuTnsnDinGF : ApplicationBase
 		return novtvr69l93yJJEDOiuQ == null;
 	}
 
-	internal static y6YoYycVkuTnsnDinGF f858aY69FvAlyKJSNqEH()
+	internal static GeneratedType_0061 f858aY69FvAlyKJSNqEH()
 	{
-		return (y6YoYycVkuTnsnDinGF)novtvr69l93yJJEDOiuQ;
+		return (GeneratedType_0061)novtvr69l93yJJEDOiuQ;
 	}
 }

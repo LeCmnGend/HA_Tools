@@ -7,7 +7,7 @@ using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media.Animation;
 using System.Windows.Threading;
-using GOr9g8C0Kfk9MHqdDXX;
+using GeneratedNamespace_0007;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
@@ -17,17 +17,17 @@ namespace kcs_common_wpf;
 [DesignerGenerated]
 public partial class vNotification : Window, IComponentConnector
 {
-	private DispatcherTimer rtsGT1K2ht;
+	private DispatcherTimer dispatcherTimerField_1140;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border j5OG6YeAlN;
+	private Border borderField_1141;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblApp_title")]
-	private TextBlock lDkG7opcHg;
+	private TextBlock textBlockField_1142;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -37,7 +37,7 @@ public partial class vNotification : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtMessage_Content")]
-	private TextBlock P8rG8pnsUW;
+	private TextBlock textBlockField_1143;
 
 	private bool P65GOJlqTJ;
 
@@ -48,13 +48,13 @@ public partial class vNotification : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return j5OG6YeAlN;
+			return borderField_1141;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			j5OG6YeAlN = value;
+			borderField_1141 = value;
 		}
 	}
 
@@ -63,13 +63,13 @@ public partial class vNotification : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lDkG7opcHg;
+			return textBlockField_1142;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lDkG7opcHg = value;
+			textBlockField_1142 = value;
 		}
 	}
 
@@ -93,13 +93,13 @@ public partial class vNotification : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return P8rG8pnsUW;
+			return textBlockField_1143;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			P8rG8pnsUW = value;
+			textBlockField_1143 = value;
 		}
 	}
 
@@ -112,16 +112,16 @@ public partial class vNotification : Window, IComponentConnector
 		InitializeComponent();
 		Topmost = true;
 		ShowInTaskbar = false;
-		rtsGT1K2ht = new DispatcherTimer();
-		rtsGT1K2ht.Interval = TimeSpan.FromSeconds(10.0);
-		rtsGT1K2ht.Stop();
-		rtsGT1K2ht.Tick += objTimer_Tick;
+		dispatcherTimerField_1140 = new DispatcherTimer();
+		dispatcherTimerField_1140.Interval = TimeSpan.FromSeconds(10.0);
+		dispatcherTimerField_1140.Stop();
+		dispatcherTimerField_1140.Tick += objTimer_Tick;
 		lblApp_title.Text = app_title;
 		txtMessage_Title.Text = message_title;
 		txtMessage_Content.Text = message_content;
 	}
 
-	private void FkuCr3welO(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1144(object P_0, RoutedEventArgs P_1)
 	{
 		DoubleAnimation doubleAnimation = new DoubleAnimation();
 		doubleAnimation.From = SystemParameters.WorkArea.Height;
@@ -133,7 +133,7 @@ public partial class vNotification : Window, IComponentConnector
 		doubleAnimation2.Duration = TimeSpan.FromSeconds(0.5);
 		BeginAnimation(Window.TopProperty, doubleAnimation);
 		BeginAnimation(Window.LeftProperty, doubleAnimation2);
-		rtsGT1K2ht.Start();
+		dispatcherTimerField_1140.Start();
 	}
 
 	private void V7UCwTsps3(object P_0, RoutedEventArgs P_1)
@@ -146,9 +146,9 @@ public partial class vNotification : Window, IComponentConnector
 		Close();
 	}
 
-	private void lGYCz0Q8qA(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1145(object P_0, MouseButtonEventArgs P_1)
 	{
-		Window window = hB1GyQCNEy99sbnMNHZ.ijCCPgNjdo();
+		Window window = GeneratedType_0110.ijCCPgNjdo();
 		Window window2 = window;
 		window2.WindowState = WindowState.Normal;
 		window2.Activate();

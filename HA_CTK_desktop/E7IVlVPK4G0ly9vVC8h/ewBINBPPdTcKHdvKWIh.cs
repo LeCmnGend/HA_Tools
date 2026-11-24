@@ -1,7 +1,7 @@
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace E7IVlVPK4G0ly9vVC8h;
+namespace GeneratedNamespace_0002;
 
 [StandardModule]
 internal sealed class ewBINBPPdTcKHdvKWIh

@@ -17,7 +17,7 @@ public class KCS_ProjectManager_Signal_Data
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private string GeHWwONhMZ;
+	private string stringField_0854;
 
 	internal static KCS_ProjectManager_Signal_Data xSPf896eec0cEbalGAOL;
 
@@ -54,12 +54,12 @@ public class KCS_ProjectManager_Signal_Data
 		[CompilerGenerated]
 		get
 		{
-			return GeHWwONhMZ;
+			return stringField_0854;
 		}
 		[CompilerGenerated]
 		set
 		{
-			GeHWwONhMZ = value;
+			stringField_0854 = value;
 		}
 	}
 

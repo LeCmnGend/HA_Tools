@@ -19,7 +19,7 @@ public partial class vMat_Manager : Window, IComponentConnector
 	[AccessedThroughProperty("borMain")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Border vNcaqbgC3j;
+	private Border borderField_1091;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -44,9 +44,9 @@ public partial class vMat_Manager : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("butAddMat")]
-	private Button IkXaMQKX26;
+	private Button buttonField_1092;
 
-	private bool Dx6aJZ76b4;
+	private bool booleanField_1093;
 
 	private static vMat_Manager vhNCcv6zlo9CVAknI20E;
 
@@ -55,13 +55,13 @@ public partial class vMat_Manager : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return vNcaqbgC3j;
+			return borderField_1091;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			vNcaqbgC3j = value;
+			borderField_1091 = value;
 		}
 	}
 
@@ -130,13 +130,13 @@ public partial class vMat_Manager : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return IkXaMQKX26;
+			return buttonField_1092;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			IkXaMQKX26 = value;
+			buttonField_1092 = value;
 		}
 	}
 
@@ -156,7 +156,7 @@ public partial class vMat_Manager : Window, IComponentConnector
 	{
 	}
 
-	private void EH0aiViOwk(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1095(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -174,7 +174,7 @@ public partial class vMat_Manager : Window, IComponentConnector
 		}
 	}
 
-	private void Oipa9jJoXM(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1096(object P_0, RoutedEventArgs P_1)
 	{
 		vMat_Editor vMat_Editor2 = new vMat_Editor(clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem)), clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem)));
 		if (!vMat_Editor2.ShowDialog() != true)
@@ -187,7 +187,7 @@ public partial class vMat_Manager : Window, IComponentConnector
 	{
 	}
 
-	private void K4pa1sFKHm(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1098(object P_0, SelectionChangedEventArgs P_1)
 	{
 		clsSYS_TYPE.ENUM_Design_CODE design_code = clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem));
 		clsSYS_TYPE.ENUM_MAT_Type mat_type = clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem));

@@ -11,19 +11,19 @@ using Microsoft.VisualBasic.CompilerServices;
 using Microsoft.VisualBasic.MyServices.Internal;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using dpW1sBV79e6asCA4Xp6;
-using qdOMlSV826WlfSRjoyY;
+using GeneratedNamespace_0039;
+using GeneratedNamespace_0068;
 
-namespace oxwBETV4KKSbF2a9KZy;
+namespace GeneratedNamespace_0064;
 
 [StandardModule]
 [HideModuleName]
 [GeneratedCode("MyTemplate", "11.0.0.0")]
-internal sealed class yf1FupVO5W1uIgchD0H
+internal sealed class GeneratedType_0123
 {
 	[MyGroupCollection("System.Web.Services.Protocols.SoapHttpClientProtocol", "Create__Instance__", "Dispose__Instance__", "")]
 	[EditorBrowsable(EditorBrowsableState.Never)]
-	internal sealed class YZwjK3jhmFlqntWQVjF
+	internal sealed class GeneratedType_0124
 	{
 		private static object Xu1CFF7H5K0MCDn7KwEL;
 
@@ -43,9 +43,9 @@ internal sealed class yf1FupVO5W1uIgchD0H
 
 		[EditorBrowsable(EditorBrowsableState.Never)]
 		[DebuggerHidden]
-		internal Type zKHjXKjr7L()
+		internal Type generatedMethod_1214()
 		{
-			return typeof(YZwjK3jhmFlqntWQVjF);
+			return typeof(GeneratedType_0124);
 		}
 
 		[DebuggerHidden]
@@ -73,7 +73,7 @@ internal sealed class yf1FupVO5W1uIgchD0H
 
 		[DebuggerHidden]
 		[EditorBrowsable(EditorBrowsableState.Never)]
-		public YZwjK3jhmFlqntWQVjF()
+		public GeneratedType_0124()
 		{
 			LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
@@ -81,7 +81,7 @@ internal sealed class yf1FupVO5W1uIgchD0H
 
 		}
 
-		static YZwjK3jhmFlqntWQVjF()
+		static GeneratedType_0124()
 		{
 			LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		}
@@ -91,17 +91,17 @@ internal sealed class yf1FupVO5W1uIgchD0H
 			return Xu1CFF7H5K0MCDn7KwEL == null;
 		}
 
-		internal static YZwjK3jhmFlqntWQVjF QuWZmG7HcS6ecEK7UfkG()
+		internal static GeneratedType_0124 QuWZmG7HcS6ecEK7UfkG()
 		{
-			return (YZwjK3jhmFlqntWQVjF)Xu1CFF7H5K0MCDn7KwEL;
+			return (GeneratedType_0124)Xu1CFF7H5K0MCDn7KwEL;
 		}
 	}
 
 	[ComVisible(false)]
 	[EditorBrowsable(EditorBrowsableState.Never)]
-	internal sealed class To3OxDj1vImYUxRc9vq<jnGrpqjqMjXND3ExqEX> where jnGrpqjqMjXND3ExqEX : new()
+	internal sealed class GeneratedType_0125<jnGrpqjqMjXND3ExqEX> where jnGrpqjqMjXND3ExqEX : new()
 	{
-		private readonly ContextValue<jnGrpqjqMjXND3ExqEX> p1ZjoMx5Dn;
+		private readonly ContextValue<jnGrpqjqMjXND3ExqEX> contextValueField_1217;
 
 		internal static object AaEOyO7HWUwojX4Xnio2;
 
@@ -110,11 +110,11 @@ internal sealed class yf1FupVO5W1uIgchD0H
 			[DebuggerHidden]
 			get
 			{
-				jnGrpqjqMjXND3ExqEX val = p1ZjoMx5Dn.Value;
+				jnGrpqjqMjXND3ExqEX val = contextValueField_1217.Value;
 				if (val == null)
 				{
 					val = new jnGrpqjqMjXND3ExqEX();
-					p1ZjoMx5Dn.Value = val;
+					contextValueField_1217.Value = val;
 				}
 				return val;
 			}
@@ -122,16 +122,16 @@ internal sealed class yf1FupVO5W1uIgchD0H
 
 		[EditorBrowsable(EditorBrowsableState.Never)]
 		[DebuggerHidden]
-		public To3OxDj1vImYUxRc9vq()
+		public GeneratedType_0125()
 		{
 			LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 			v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 			// Constructor call supplied by C#.
 
-			p1ZjoMx5Dn = new ContextValue<jnGrpqjqMjXND3ExqEX>();
+			contextValueField_1217 = new ContextValue<jnGrpqjqMjXND3ExqEX>();
 		}
 
-		static To3OxDj1vImYUxRc9vq()
+		static GeneratedType_0125()
 		{
 			LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		}
@@ -147,33 +147,33 @@ internal sealed class yf1FupVO5W1uIgchD0H
 		}
 	}
 
-	private static readonly To3OxDj1vImYUxRc9vq<yCMJPuVH603PxNa5c6O> Q4fVl1NHQR;
+	private static readonly GeneratedType_0125<GeneratedType_0122> generatedField_1210;
 
-	private static readonly To3OxDj1vImYUxRc9vq<eAbbHLV6SadVBXYj5NT> r9RVy4OFuR;
+	private static readonly GeneratedType_0125<GeneratedType_0121> generatedField_1211;
 
-	private static readonly To3OxDj1vImYUxRc9vq<User> kRbVF4okY8;
+	private static readonly GeneratedType_0125<User> generatedField_1212;
 
-	private static readonly To3OxDj1vImYUxRc9vq<YZwjK3jhmFlqntWQVjF> iW8VvXagTa;
+	private static readonly GeneratedType_0125<GeneratedType_0124> generatedField_1213;
 
 	internal static object DN3GNQ776r2lS85TycTU;
 
 	[HelpKeyword("My.Computer")]
-	internal static yCMJPuVH603PxNa5c6O Computer
+	internal static GeneratedType_0122 Computer
 	{
 		[DebuggerHidden]
 		get
 		{
-			return Q4fVl1NHQR.GetInstance;
+			return generatedField_1210.GetInstance;
 		}
 	}
 
 	[HelpKeyword("My.Application")]
-	internal static eAbbHLV6SadVBXYj5NT Application
+	internal static GeneratedType_0121 Application
 	{
 		[DebuggerHidden]
 		get
 		{
-			return r9RVy4OFuR.GetInstance;
+			return generatedField_1211.GetInstance;
 		}
 	}
 
@@ -183,29 +183,29 @@ internal sealed class yf1FupVO5W1uIgchD0H
 		[DebuggerHidden]
 		get
 		{
-			return kRbVF4okY8.GetInstance;
+			return generatedField_1212.GetInstance;
 		}
 	}
 
 	[HelpKeyword("My.WebServices")]
-	internal static YZwjK3jhmFlqntWQVjF WebServices
+	internal static GeneratedType_0124 WebServices
 	{
 		[DebuggerHidden]
 		get
 		{
-			return iW8VvXagTa.GetInstance;
+			return generatedField_1213.GetInstance;
 		}
 	}
 
-	static yf1FupVO5W1uIgchD0H()
+	static GeneratedType_0123()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		Q4fVl1NHQR = new To3OxDj1vImYUxRc9vq<yCMJPuVH603PxNa5c6O>();
-		r9RVy4OFuR = new To3OxDj1vImYUxRc9vq<eAbbHLV6SadVBXYj5NT>();
-		kRbVF4okY8 = new To3OxDj1vImYUxRc9vq<User>();
-		iW8VvXagTa = new To3OxDj1vImYUxRc9vq<YZwjK3jhmFlqntWQVjF>();
+		generatedField_1210 = new GeneratedType_0125<GeneratedType_0122>();
+		generatedField_1211 = new GeneratedType_0125<GeneratedType_0121>();
+		generatedField_1212 = new GeneratedType_0125<User>();
+		generatedField_1213 = new GeneratedType_0125<GeneratedType_0124>();
 	}
 
 	internal static bool hafQs7777vRfqTaokRai()
@@ -213,8 +213,8 @@ internal sealed class yf1FupVO5W1uIgchD0H
 		return DN3GNQ776r2lS85TycTU == null;
 	}
 
-	internal static yf1FupVO5W1uIgchD0H HwxOvA77HQE8YHreOdRI()
+	internal static GeneratedType_0123 HwxOvA77HQE8YHreOdRI()
 	{
-		return (yf1FupVO5W1uIgchD0H)DN3GNQ776r2lS85TycTU;
+		return (GeneratedType_0123)DN3GNQ776r2lS85TycTU;
 	}
 }

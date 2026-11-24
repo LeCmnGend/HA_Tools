@@ -1,11 +1,11 @@
 using Microsoft.VisualBasic.CompilerServices;
-using PnCJ5UjzsZInJ7GC5vQ;
+using GeneratedNamespace_0018;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace hda1eUt4mCkabVAwFdY;
+namespace GeneratedNamespace_0050;
 
 [StandardModule]
-internal sealed class LDInwAtOCS8eCUHya9i
+internal sealed class GeneratedType_0138
 {
 	private static object wpJv8F784oNvoC6ZLqhN;
 
@@ -21,7 +21,7 @@ internal sealed class LDInwAtOCS8eCUHya9i
 		return myyMXajws0Ctm9MUWWG.nYvt7nu8v7((string)P_0);
 	}
 
-	static LDInwAtOCS8eCUHya9i()
+	static GeneratedType_0138()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -31,8 +31,8 @@ internal sealed class LDInwAtOCS8eCUHya9i
 		return wpJv8F784oNvoC6ZLqhN == null;
 	}
 
-	internal static LDInwAtOCS8eCUHya9i XSecHw78yuNjFIbRoMcX()
+	internal static GeneratedType_0138 XSecHw78yuNjFIbRoMcX()
 	{
-		return (LDInwAtOCS8eCUHya9i)wpJv8F784oNvoC6ZLqhN;
+		return (GeneratedType_0138)wpJv8F784oNvoC6ZLqhN;
 	}
 }

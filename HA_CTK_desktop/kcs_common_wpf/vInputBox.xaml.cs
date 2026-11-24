@@ -21,12 +21,12 @@ public partial class vInputBox : Window, IComponentConnector
 	[AccessedThroughProperty("borMain")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Border fOSCg5sDiQ;
+	private Border borderField_1128;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock PrBCjnmj3B;
+	private TextBlock textBlockField_1129;
 
 	[AccessedThroughProperty("lblMessage")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -43,7 +43,7 @@ public partial class vInputBox : Window, IComponentConnector
 	[AccessedThroughProperty("chkOption")]
 	private CheckBox qAVCXXvfLI;
 
-	private bool c2WCEkUdpB;
+	private bool booleanField_1130;
 
 	internal static vInputBox NRfGds6zRc4hM8FoJ0TF;
 
@@ -52,13 +52,13 @@ public partial class vInputBox : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return fOSCg5sDiQ;
+			return borderField_1128;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			fOSCg5sDiQ = value;
+			borderField_1128 = value;
 		}
 	}
 
@@ -67,13 +67,13 @@ public partial class vInputBox : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return PrBCjnmj3B;
+			return textBlockField_1129;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			PrBCjnmj3B = value;
+			textBlockField_1129 = value;
 		}
 	}
 
@@ -131,7 +131,7 @@ public partial class vInputBox : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void aP6CSRR9Pw(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1131(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -139,7 +139,7 @@ public partial class vInputBox : Window, IComponentConnector
 		}
 	}
 
-	private void KwoCVkC4cC(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1132(object P_0, RoutedEventArgs P_1)
 	{
 		if (Operators.CompareString(txtInput.Text, "", TextCompare: false) == 0)
 		{

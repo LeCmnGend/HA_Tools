@@ -6,9 +6,9 @@ using MySql.Data.MySqlClient;
 using Newtonsoft.Json;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using XnDi3xYg1n66ap1DkkU;
-using jS9RiMBg1RwG2hjyd41;
-using xukkiJnceCb8RixJcye;
+using GeneratedNamespace_0032;
+using GeneratedNamespace_0054;
+using GeneratedNamespace_0080;
 
 namespace kcs_common;
 
@@ -34,7 +34,7 @@ public class clsFunc_SQL
 
 	}
 
-	private static string GI2WlXxMoX()
+	private static string generatedMethod_0575()
 	{
 		return LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23442) + SQL_Server + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23460) + SQL_Username + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23482) + SQL_Password + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23506) + SQL_Database + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23530);
 	}
@@ -109,7 +109,7 @@ public class clsFunc_SQL
 		SQL_Username = user_name;
 		SQL_Password = password;
 		SQL_Database = database_name;
-		string connectionString = GI2WlXxMoX();
+		string connectionString = generatedMethod_0575();
 		SQL_Connection = new MySqlConnection();
 		SQL_Connection.ConnectionString = connectionString;
 		bool result;
@@ -192,7 +192,7 @@ public class clsFunc_SQL
 						{
 							string new_tag = text2;
 							string text3 = YWKWDBJpEl(val2, text2);
-							arrayList2.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(new_tag, wGXjgZBVP61AZ1K2AuS.xMHBtMgwxI(text3)));
+							arrayList2.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(new_tag, GeneratedType_0104.xMHBtMgwxI(text3)));
 						}
 						arrayList.Add(DBCTCHnml0Rnqd9kFvb.stWnWKFc7o(arrayList2));
 					}
@@ -271,11 +271,11 @@ public class clsFunc_SQL
 				arrayList.Add(sTR_DATA_TAG.data_tag);
 				arrayList2.Add(sTR_DATA_TAG.data_value);
 			}
-			string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(arrayList, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788)) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
-			string text2 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(arrayList2, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788)) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
+			string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + GeneratedType_0100.dPQYhod9Uh(arrayList, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788)) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
+			string text2 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + GeneratedType_0100.dPQYhod9Uh(arrayList2, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788)) + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
 			string text3 = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23696) + table_name + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4468);
 			text3 = text3 + text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23724);
-			text3 += wGXjgZBVP61AZ1K2AuS.OfvBj7OD0g(text2);
+			text3 += GeneratedType_0104.OfvBj7OD0g(text2);
 			text3 += LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23744);
 			MySqlCommand val = new MySqlCommand(text3, SQL_Connection);
 			try
@@ -310,11 +310,11 @@ public class clsFunc_SQL
 				clsSYS_DATA_Tag.STR_DATA_TAG sTR_DATA_TAG = ((item == null) ? default(clsSYS_DATA_Tag.STR_DATA_TAG) : ((clsSYS_DATA_Tag.STR_DATA_TAG)item));
 				string data_tag = sTR_DATA_TAG.data_tag;
 				data_tag += LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23800);
-				data_tag += wGXjgZBVP61AZ1K2AuS.OfvBj7OD0g(sTR_DATA_TAG.data_value);
+				data_tag += GeneratedType_0104.OfvBj7OD0g(sTR_DATA_TAG.data_value);
 				arrayList.Add(data_tag);
 			}
 			string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23810) + table_name + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23828);
-			text += c3hN5mYVF6imYj6Ma66.dPQYhod9Uh(arrayList, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
+			text += GeneratedType_0100.dPQYhod9Uh(arrayList, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(5788));
 			text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4468) + condition;
 			MySqlCommand val = new MySqlCommand(text, SQL_Connection);
 			try

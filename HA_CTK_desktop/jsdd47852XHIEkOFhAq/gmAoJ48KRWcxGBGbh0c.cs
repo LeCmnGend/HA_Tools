@@ -4,16 +4,16 @@ using System.IO;
 using System.Linq;
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using TEgiIpq4XelSMI4I2c7;
-using Wynmcp8DuswERd6qL1g;
+using GeneratedNamespace_0029;
 using ctk_2024;
 using kcs_common;
 
 namespace jsdd47852XHIEkOFhAq;
 
 [StandardModule]
-internal sealed class gmAoJ48KRWcxGBGbh0c
+internal sealed class GeneratedType_0009
 {
 	internal static object ERaZvO6j37DXuGXO9ody;
 
@@ -77,12 +77,12 @@ internal sealed class gmAoJ48KRWcxGBGbh0c
 
 	public static void jaF8c9nfgq()
 	{
-		JQZITo82hxLwcFvVeUA.SelectedTkIndex = 0;
-		JQZITo82hxLwcFvVeUA.VisibleStartIndex = 1;
+		GeneratedType_0011.SelectedTkIndex = 0;
+		GeneratedType_0011.VisibleStartIndex = 1;
 		clsCTK.SYS_TK_Type = 1;
 		clsCTK.TK_Num = 0;
-		Q1HIfK8vCG91r7FL486.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
-		Q1HIfK8vCG91r7FL486.bVm80okh8a(clsCTK.SYS_TK_Type);
+		GeneratedType_0008.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
+		GeneratedType_0008.bVm80okh8a(clsCTK.SYS_TK_Type);
 		clsSYS_VAR.SYS_File_Project = "";
 	}
 
@@ -106,30 +106,30 @@ internal sealed class gmAoJ48KRWcxGBGbh0c
 	public static void JnZ8nJpsoZ()
 	{
 		clsSYS_VAR.SYS_Load_File_Status = true;
-		clsCTK.STR_Thong_Ke_Info sTR_Thong_Ke_Info = clsCTK.TK_List[JQZITo82hxLwcFvVeUA.SelectedTkIndex];
+		clsCTK.STR_Thong_Ke_Info sTR_Thong_Ke_Info = clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex];
 		switch (sTR_Thong_Ke_Info.A_Symbol)
 		{
 		case 2:
 			clsCTK.SYS_TK_Type = sTR_Thong_Ke_Info.C_Type;
-			Q1HIfK8vCG91r7FL486.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtSH.Text = sTR_Thong_Ke_Info.B_Name.Trim();
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtFi.Text = Conversions.ToString(sTR_Thong_Ke_Info.D_Fi);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtSL.Text = Conversions.ToString(sTR_Thong_Ke_Info.E_SL);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL1.Text = Conversions.ToString(sTR_Thong_Ke_Info.F_L1);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL2.Text = Conversions.ToString(sTR_Thong_Ke_Info.G_L2);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL3.Text = Conversions.ToString(sTR_Thong_Ke_Info.H_L3);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL4.Text = Conversions.ToString(sTR_Thong_Ke_Info.I_L4);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL5.Text = Conversions.ToString(sTR_Thong_Ke_Info.J_L5);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL6.Text = Conversions.ToString(sTR_Thong_Ke_Info.K_L6);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtL7.Text = Conversions.ToString(sTR_Thong_Ke_Info.L_L7);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtM.Text = Conversions.ToString(sTR_Thong_Ke_Info.M_M);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtR.Text = Conversions.ToString(sTR_Thong_Ke_Info.N_R);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtD.Text = Conversions.ToString(sTR_Thong_Ke_Info.P_D);
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtH.Text = Conversions.ToString(sTR_Thong_Ke_Info.Q_H);
+			GeneratedType_0008.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtSH.Text = sTR_Thong_Ke_Info.B_Name.Trim();
+			((frmMain)GeneratedType_0011.MainFormInstance).txtFi.Text = Conversions.ToString(sTR_Thong_Ke_Info.D_Fi);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtSL.Text = Conversions.ToString(sTR_Thong_Ke_Info.E_SL);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL1.Text = Conversions.ToString(sTR_Thong_Ke_Info.F_L1);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL2.Text = Conversions.ToString(sTR_Thong_Ke_Info.G_L2);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL3.Text = Conversions.ToString(sTR_Thong_Ke_Info.H_L3);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL4.Text = Conversions.ToString(sTR_Thong_Ke_Info.I_L4);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL5.Text = Conversions.ToString(sTR_Thong_Ke_Info.J_L5);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL6.Text = Conversions.ToString(sTR_Thong_Ke_Info.K_L6);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtL7.Text = Conversions.ToString(sTR_Thong_Ke_Info.L_L7);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtM.Text = Conversions.ToString(sTR_Thong_Ke_Info.M_M);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtR.Text = Conversions.ToString(sTR_Thong_Ke_Info.N_R);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtD.Text = Conversions.ToString(sTR_Thong_Ke_Info.P_D);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtH.Text = Conversions.ToString(sTR_Thong_Ke_Info.Q_H);
 			break;
 		case 1:
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtCK_Name.Text = sTR_Thong_Ke_Info.B_Name.Trim();
-			((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).txtCK_Num.Text = Conversions.ToString(sTR_Thong_Ke_Info.E_SL);
+			((frmMain)GeneratedType_0011.MainFormInstance).txtCK_Name.Text = sTR_Thong_Ke_Info.B_Name.Trim();
+			((frmMain)GeneratedType_0011.MainFormInstance).txtCK_Num.Text = Conversions.ToString(sTR_Thong_Ke_Info.E_SL);
 			break;
 		}
 		clsSYS_VAR.SYS_Load_File_Status = false;
@@ -206,7 +206,7 @@ internal sealed class gmAoJ48KRWcxGBGbh0c
 		}
 	}
 
-	static gmAoJ48KRWcxGBGbh0c()
+	static GeneratedType_0009()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -216,8 +216,8 @@ internal sealed class gmAoJ48KRWcxGBGbh0c
 		return ERaZvO6j37DXuGXO9ody == null;
 	}
 
-	internal static gmAoJ48KRWcxGBGbh0c tVPsNp6jCFpKPixPlgCe()
+	internal static GeneratedType_0009 tVPsNp6jCFpKPixPlgCe()
 	{
-		return (gmAoJ48KRWcxGBGbh0c)ERaZvO6j37DXuGXO9ody;
+		return (GeneratedType_0009)ERaZvO6j37DXuGXO9ody;
 	}
 }

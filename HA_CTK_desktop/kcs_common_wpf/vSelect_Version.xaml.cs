@@ -21,17 +21,17 @@ public partial class vSelect_Version : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border BXKR4sJ51d;
+	private Border borderField_1188;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock hiGRl7E7cn;
+	private TextBlock textBlockField_1189;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("cboSoft")]
-	private ComboBox dQvRysjnJu;
+	private ComboBox comboBoxField_1190;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -41,7 +41,7 @@ public partial class vSelect_Version : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lstCheckBox")]
-	private ListView jEyRvtDmKE;
+	private ListView listViewField_1191;
 
 	private bool bcCRDHnWZJ;
 
@@ -52,13 +52,13 @@ public partial class vSelect_Version : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return BXKR4sJ51d;
+			return borderField_1188;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			BXKR4sJ51d = value;
+			borderField_1188 = value;
 		}
 	}
 
@@ -67,13 +67,13 @@ public partial class vSelect_Version : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return hiGRl7E7cn;
+			return textBlockField_1189;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			hiGRl7E7cn = value;
+			textBlockField_1189 = value;
 		}
 	}
 
@@ -82,13 +82,13 @@ public partial class vSelect_Version : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return dQvRysjnJu;
+			return comboBoxField_1190;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			dQvRysjnJu = value;
+			comboBoxField_1190 = value;
 		}
 	}
 
@@ -112,13 +112,13 @@ public partial class vSelect_Version : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return jEyRvtDmKE;
+			return listViewField_1191;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			jEyRvtDmKE = value;
+			listViewField_1191 = value;
 		}
 	}
 
@@ -133,7 +133,7 @@ public partial class vSelect_Version : Window, IComponentConnector
 		clsFunc.WPF_Relist_Array_to_Combo(cboSoft, softname_array);
 	}
 
-	private void lAqR7QaCZD(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1192(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -158,7 +158,7 @@ public partial class vSelect_Version : Window, IComponentConnector
 		DialogResult = true;
 	}
 
-	private void GIuR8BKlMD(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1193(object P_0, MouseButtonEventArgs P_1)
 	{
 		mdSoftVersions mdSoftVersions2 = (mdSoftVersions)lstCheckBox.SelectedItem;
 		if (mdSoftVersions2 != null)

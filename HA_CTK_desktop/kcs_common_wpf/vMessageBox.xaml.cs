@@ -26,17 +26,17 @@ public partial class vMessageBox : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblForm_Title")]
-	private TextBlock CtQCqvf5sk;
+	private TextBlock textBlockField_1133;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("imgMain")]
-	private Image dnsConRrPD;
+	private Image imageField_1134;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtMessage")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock Q9WCflvP2b;
+	private TextBlock textBlockField_1135;
 
 	[AccessedThroughProperty("butYes")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -51,9 +51,9 @@ public partial class vMessageBox : Window, IComponentConnector
 	[AccessedThroughProperty("butCancel")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private Button W2cCM7bwV4;
+	private Button buttonField_1136;
 
-	private bool vPrCJ4Hbii;
+	private bool booleanField_1137;
 
 	internal static vMessageBox tXqgKM6zVtKQQKYJgb5Q;
 
@@ -77,13 +77,13 @@ public partial class vMessageBox : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return CtQCqvf5sk;
+			return textBlockField_1133;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			CtQCqvf5sk = value;
+			textBlockField_1133 = value;
 		}
 	}
 
@@ -92,13 +92,13 @@ public partial class vMessageBox : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return dnsConRrPD;
+			return imageField_1134;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			dnsConRrPD = value;
+			imageField_1134 = value;
 		}
 	}
 
@@ -107,13 +107,13 @@ public partial class vMessageBox : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Q9WCflvP2b;
+			return textBlockField_1135;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Q9WCflvP2b = value;
+			textBlockField_1135 = value;
 		}
 	}
 
@@ -152,13 +152,13 @@ public partial class vMessageBox : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return W2cCM7bwV4;
+			return buttonField_1136;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			W2cCM7bwV4 = value;
+			buttonField_1136 = value;
 		}
 	}
 
@@ -182,7 +182,7 @@ public partial class vMessageBox : Window, IComponentConnector
 		}
 	}
 
-	private void k0hCiNyR7s(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1138(object P_0, RoutedEventArgs P_1)
 	{
 		if (clsSYS_VAR.SYS_Language != 0)
 		{
@@ -208,7 +208,7 @@ public partial class vMessageBox : Window, IComponentConnector
 		DialogResult = true;
 	}
 
-	private void uxlCeKsHoB(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1139(object P_0, RoutedEventArgs P_1)
 	{
 		result = clsFunc.ENUM_Dialog_Result.No;
 		DialogResult = true;

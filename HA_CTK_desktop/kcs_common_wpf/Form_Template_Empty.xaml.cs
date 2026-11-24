@@ -16,14 +16,14 @@ public partial class Form_Template_Empty : Window, IComponentConnector
 	[CompilerGenerated]
 	[AccessedThroughProperty("borMain")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Border MtTCchkgI2;
+	private Border borderField_1112;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBlock AcMCWdfWkC;
+	private TextBlock textBlockField_1113;
 
-	private bool VuhCY8y6Cl;
+	private bool booleanField_1114;
 
 	internal static Form_Template_Empty i4WrfQ6zscRePJjuNHEJ;
 
@@ -32,13 +32,13 @@ public partial class Form_Template_Empty : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return MtTCchkgI2;
+			return borderField_1112;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			MtTCchkgI2 = value;
+			borderField_1112 = value;
 		}
 	}
 
@@ -47,13 +47,13 @@ public partial class Form_Template_Empty : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return AcMCWdfWkC;
+			return textBlockField_1113;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			AcMCWdfWkC = value;
+			textBlockField_1113 = value;
 		}
 	}
 
@@ -66,7 +66,7 @@ public partial class Form_Template_Empty : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void an9C5reF0j(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1115(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{
@@ -74,7 +74,7 @@ public partial class Form_Template_Empty : Window, IComponentConnector
 		}
 	}
 
-	private void bnuCmry1qC(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1116(object P_0, RoutedEventArgs P_1)
 	{
 		DialogResult = true;
 	}

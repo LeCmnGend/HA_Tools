@@ -3,10 +3,10 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using TEgiIpq4XelSMI4I2c7;
 
-namespace KN31h48I5mmRZM27pwO;
+namespace GeneratedNamespace_0011;
 
 [StandardModule]
-internal sealed class MJM6fi8p255VnAYZl6N
+internal sealed class GeneratedType_0010
 {
 	internal static object iBeZu76jGCCx2yv0ZNhN;
 
@@ -58,27 +58,27 @@ internal sealed class MJM6fi8p255VnAYZl6N
 		string[] array2 = array;
 		foreach (string text2 in array2)
 		{
-			num = decimal.Add(num, qUC8xJ5NoB(text2));
+			num = decimal.Add(num, generatedMethod_0190(text2));
 		}
 		return num;
 	}
 
-	private static decimal qUC8xJ5NoB(object P_0)
+	private static decimal generatedMethod_0190(object P_0)
 	{
 		string[] array = ((string)P_0).Split(new char[1] { '*' });
-		decimal num = KpY8bh2ILl(array[0]);
+		decimal num = generatedMethod_0191(array[0]);
 		checked
 		{
 			int num2 = array.Length - 1;
 			for (int i = 1; i <= num2; i++)
 			{
-				num = decimal.Multiply(num, KpY8bh2ILl(array[i]));
+				num = decimal.Multiply(num, generatedMethod_0191(array[i]));
 			}
 			return num;
 		}
 	}
 
-	private static decimal KpY8bh2ILl(object P_0)
+	private static decimal generatedMethod_0191(object P_0)
 	{
 		string[] array = ((string)P_0).Split(new char[1] { '/' });
 		decimal num = new decimal(Conversions.ToDouble(array[0]));
@@ -93,7 +93,7 @@ internal sealed class MJM6fi8p255VnAYZl6N
 		}
 	}
 
-	static MJM6fi8p255VnAYZl6N()
+	static GeneratedType_0010()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -103,8 +103,8 @@ internal sealed class MJM6fi8p255VnAYZl6N
 		return iBeZu76jGCCx2yv0ZNhN == null;
 	}
 
-	internal static MJM6fi8p255VnAYZl6N WmMnXQ6jL5GooHpLmBxo()
+	internal static GeneratedType_0010 WmMnXQ6jL5GooHpLmBxo()
 	{
-		return (MJM6fi8p255VnAYZl6N)iBeZu76jGCCx2yv0ZNhN;
+		return (GeneratedType_0010)iBeZu76jGCCx2yv0ZNhN;
 	}
 }

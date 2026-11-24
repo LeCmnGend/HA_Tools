@@ -13,7 +13,7 @@ namespace kcs_common;
 [DesignerGenerated]
 public class frmSelect_Combo : Form
 {
-	private IContainer hX9Y0Sgfg5;
+	private IContainer iContainerField_0864;
 
 	[AccessedThroughProperty("butCancel")]
 	[CompilerGenerated]
@@ -28,12 +28,12 @@ public class frmSelect_Combo : Form
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("grpInside")]
-	private GroupBox mKsY58TQY3;
+	private GroupBox groupBoxField_0865;
 
 	[AccessedThroughProperty("cboSelect")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private ComboBox SBkYmdWxk3;
+	private ComboBox comboBoxField_0866;
 
 	internal static frmSelect_Combo RtYj7L6eAmYqtnEWiRYM;
 
@@ -74,7 +74,7 @@ public class frmSelect_Combo : Form
 		[CompilerGenerated]
 		set
 		{
-			EventHandler value2 = zePYNgDqL4;
+			EventHandler value2 = generatedMethod_0868;
 			Button button = TXLYKet85R;
 			if (button != null)
 			{
@@ -94,13 +94,13 @@ public class frmSelect_Combo : Form
 		[CompilerGenerated]
 		get
 		{
-			return mKsY58TQY3;
+			return groupBoxField_0865;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			mKsY58TQY3 = value;
+			groupBoxField_0865 = value;
 		}
 	}
 
@@ -109,13 +109,13 @@ public class frmSelect_Combo : Form
 		[CompilerGenerated]
 		get
 		{
-			return SBkYmdWxk3;
+			return comboBoxField_0866;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			SBkYmdWxk3 = value;
+			comboBoxField_0866 = value;
 		}
 	}
 
@@ -125,7 +125,7 @@ public class frmSelect_Combo : Form
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		FYyYDDaCDy();
+		generatedMethod_0867();
 	}
 
 	[DebuggerNonUserCode]
@@ -133,9 +133,9 @@ public class frmSelect_Combo : Form
 	{
 		try
 		{
-			if (disposing && hX9Y0Sgfg5 != null)
+			if (disposing && iContainerField_0864 != null)
 			{
-				hX9Y0Sgfg5.Dispose();
+				iContainerField_0864.Dispose();
 			}
 		}
 		finally
@@ -145,7 +145,7 @@ public class frmSelect_Combo : Form
 	}
 
 	[DebuggerStepThrough]
-	private void FYyYDDaCDy()
+	private void generatedMethod_0867()
 	{
 		ComponentResourceManager componentResourceManager = new ComponentResourceManager(typeof(frmSelect_Combo));
 		butCancel = new Button();
@@ -208,7 +208,7 @@ public class frmSelect_Combo : Form
 		DialogResult = DialogResult.Cancel;
 	}
 
-	private void zePYNgDqL4(object P_0, EventArgs P_1)
+	private void generatedMethod_0868(object P_0, EventArgs P_1)
 	{
 		if (cboSelect.SelectedIndex >= 0)
 		{

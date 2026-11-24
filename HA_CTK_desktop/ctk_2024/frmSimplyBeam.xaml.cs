@@ -8,12 +8,12 @@ using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media;
 using Microsoft.VisualBasic.CompilerServices;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using kcs_common;
 using kcs_common_wpf;
-using uZwUqvp8pbh1h3YQOv;
+using GeneratedNamespace_0071;
 
 namespace ctk_2024;
 
@@ -22,37 +22,37 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 {
 	public kcs_common_wpf.clsFunc_GRAPH.cSTR_Graph_2D SYS_CHART_GRAPH2D;
 
-	private bool QkU6YXCI3x;
+	private bool booleanField_0038;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
 	[CompilerGenerated]
-	private Border EYv6nWnW4U;
+	private Border borderField_0039;
 
 	[AccessedThroughProperty("lblForm_Title")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock eBM6Bcle85;
+	private TextBlock textBlockField_0040;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtName")]
 	[CompilerGenerated]
-	private TextBox FYU6kyBikO;
+	private TextBox textBoxField_0041;
 
 	[AccessedThroughProperty("txtSoluong")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox P4s6QfAKg6;
+	private TextBox textBoxField_0042;
 
 	[AccessedThroughProperty("txtL")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private TextBox ptY6pr0Ttn;
+	private TextBox textBoxField_0043;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtB")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBox j996I4l1vt;
+	private TextBox textBoxField_0044;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
@@ -62,39 +62,39 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("cboMDX_N1")]
-	private ComboBox Orc6dcNqrM;
+	private ComboBox comboBoxField_0045;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("cboMDX_F1")]
-	private ComboBox OwK6xRkOi9;
+	private ComboBox comboBoxField_0046;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("cboMDX_N2")]
-	private ComboBox B3E6bLARUe;
+	private ComboBox comboBoxField_0047;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("cboMDX_F2")]
-	private ComboBox svT62Xf4JR;
+	private ComboBox comboBoxField_0048;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("cboMDX_F3")]
 	[CompilerGenerated]
-	private ComboBox cq7633DwFy;
+	private ComboBox comboBoxField_0049;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtA3")]
-	private TextBox NLl6avJgTj;
+	private TextBox textBoxField_0050;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("Canvas_Matcat")]
 	[CompilerGenerated]
-	private Canvas lEL6CSnO9q;
+	private Canvas canvasField_0051;
 
-	private bool t9j6G0wuvP;
+	private bool booleanField_0052;
 
 	internal static frmSimplyBeam eyMgID6jPSbJfEb6987r;
 
@@ -103,13 +103,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return EYv6nWnW4U;
+			return borderField_0039;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			EYv6nWnW4U = value;
+			borderField_0039 = value;
 		}
 	}
 
@@ -118,13 +118,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return eBM6Bcle85;
+			return textBlockField_0040;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			eBM6Bcle85 = value;
+			textBlockField_0040 = value;
 		}
 	}
 
@@ -133,13 +133,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return FYU6kyBikO;
+			return textBoxField_0041;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			FYU6kyBikO = value;
+			textBoxField_0041 = value;
 		}
 	}
 
@@ -148,13 +148,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return P4s6QfAKg6;
+			return textBoxField_0042;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			P4s6QfAKg6 = value;
+			textBoxField_0042 = value;
 		}
 	}
 
@@ -163,13 +163,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ptY6pr0Ttn;
+			return textBoxField_0043;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ptY6pr0Ttn = value;
+			textBoxField_0043 = value;
 		}
 	}
 
@@ -178,13 +178,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return j996I4l1vt;
+			return textBoxField_0044;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			j996I4l1vt = value;
+			textBoxField_0044 = value;
 		}
 	}
 
@@ -208,13 +208,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Orc6dcNqrM;
+			return comboBoxField_0045;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Orc6dcNqrM = value;
+			comboBoxField_0045 = value;
 		}
 	}
 
@@ -223,13 +223,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return OwK6xRkOi9;
+			return comboBoxField_0046;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			OwK6xRkOi9 = value;
+			comboBoxField_0046 = value;
 		}
 	}
 
@@ -238,13 +238,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return B3E6bLARUe;
+			return comboBoxField_0047;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			B3E6bLARUe = value;
+			comboBoxField_0047 = value;
 		}
 	}
 
@@ -253,13 +253,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return svT62Xf4JR;
+			return comboBoxField_0048;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			svT62Xf4JR = value;
+			comboBoxField_0048 = value;
 		}
 	}
 
@@ -268,13 +268,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return cq7633DwFy;
+			return comboBoxField_0049;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			cq7633DwFy = value;
+			comboBoxField_0049 = value;
 		}
 	}
 
@@ -283,13 +283,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return NLl6avJgTj;
+			return textBoxField_0050;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			NLl6avJgTj = value;
+			textBoxField_0050 = value;
 		}
 	}
 
@@ -298,13 +298,13 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lEL6CSnO9q;
+			return canvasField_0051;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lEL6CSnO9q = value;
+			canvasField_0051 = value;
 		}
 	}
 
@@ -314,7 +314,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-		QkU6YXCI3x = true;
+		booleanField_0038 = true;
 		InitializeComponent();
 	}
 
@@ -339,12 +339,12 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		checked
 		{
 			clsCTK.Add_TK_Stirrup_L1_L2(13, Conversions.ToString(3), Conversions.ToInteger(cboMDX_F3.Text), (int)Math.Round(Conversions.ToDouble(txtL.Text) / Conversions.ToDouble(txtA3.Text)), (int)Math.Round(Conversions.ToDouble(txtB.Text) - 50.0), (int)Math.Round(Conversions.ToDouble(txtH.Text) - 50.0));
-			JQZITo82hxLwcFvVeUA.SelectedTkIndex = clsCTK.TK_Num;
-			if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - JQZITo82hxLwcFvVeUA.VisibleStartIndex, JQZITo82hxLwcFvVeUA.VisibleRowCount, TextCompare: false))
+			GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
+			if (Operators.ConditionalCompareObjectGreaterEqual(clsCTK.TK_Num - GeneratedType_0011.VisibleStartIndex, GeneratedType_0011.VisibleRowCount, TextCompare: false))
 			{
-				JQZITo82hxLwcFvVeUA.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, JQZITo82hxLwcFvVeUA.VisibleRowCount), 1));
+				GeneratedType_0011.VisibleStartIndex = Conversions.ToInteger(Operators.AddObject(Operators.SubtractObject(clsCTK.TK_Num, GeneratedType_0011.VisibleRowCount), 1));
 			}
-			NfenD8QtgjNWFFAWd0.zneI1RV4U();
+			GeneratedType_0004.zneI1RV4U();
 			Close();
 		}
 	}
@@ -358,7 +358,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		cboMDX_N2.ItemsSource = new int[5] { 1, 2, 3, 4, 5 };
 		cboMDX_N1.SelectedIndex = 1;
 		cboMDX_N2.SelectedIndex = 1;
-		QkU6YXCI3x = false;
+		booleanField_0038 = false;
 		SYS_CHART_GRAPH2D = new kcs_common_wpf.clsFunc_GRAPH.cSTR_Graph_2D(new decimal(Canvas_Matcat.Width), new decimal(Canvas_Matcat.Height));
 		Draw();
 	}
@@ -505,14 +505,14 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		Visibility = Visibility.Hidden;
 	}
 
-	private void wrk6DgfsVr()
+	private void generatedMethod_0058()
 	{
-		QkU6YXCI3x = true;
+		booleanField_0038 = true;
 	}
 
 	private void Height_TextChanged(object P_0, TextChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -520,7 +520,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void Width_TextChanged(object P_0, TextChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -528,7 +528,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void MDX_N2_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -536,7 +536,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void MDX_F2_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -544,7 +544,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void MDX_N1_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -552,7 +552,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void MDX_F1_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -588,7 +588,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void A3_TextChanged(object P_0, TextChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}
@@ -596,7 +596,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 
 	private void MDX_F3_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
 	{
-		if (!QkU6YXCI3x)
+		if (!booleanField_0038)
 		{
 			Draw();
 		}

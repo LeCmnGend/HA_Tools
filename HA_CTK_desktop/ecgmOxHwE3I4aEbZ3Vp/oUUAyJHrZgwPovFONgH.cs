@@ -3,31 +3,31 @@ using System.IO;
 using System.Runtime.CompilerServices;
 using Microsoft.VisualBasic.CompilerServices;
 using Microsoft.Win32;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
-using Wynmcp8DuswERd6qL1g;
+using GeneratedNamespace_0029;
 using ctk_2024;
 using ctk_common;
 using kcs_common;
 using kcs_common_wpf;
-using uZwUqvp8pbh1h3YQOv;
+using GeneratedNamespace_0071;
 
-namespace ecgmOxHwE3I4aEbZ3Vp;
+namespace GeneratedNamespace_0043;
 
 [StandardModule]
-internal sealed class oUUAyJHrZgwPovFONgH
+internal sealed class GeneratedType_0006
 {
-	private static object Yv188SjsOF;
+	private static object stringField_0187;
 
 	internal static object CXhH7a6jkf5me2IIThbf;
 
-	static oUUAyJHrZgwPovFONgH()
+	static GeneratedType_0006()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 		LetBIuqOruLeKeHSpX0.E3nqpVor3Y();
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
-		Yv188SjsOF = ctk_2024.Helper_Func.Return_App_Path() + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3862);
+		stringField_0187 = ctk_2024.Helper_Func.Return_App_Path() + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3862);
 	}
 
 	public static void uydHzdxveg()
@@ -51,7 +51,7 @@ internal sealed class oUUAyJHrZgwPovFONgH
 
 	public static void s4d8ThX9di()
 	{
-		SaveFileDialog saveFileDialog = ((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).SaveFileDialog1;
+		SaveFileDialog saveFileDialog = ((frmMain)GeneratedType_0011.MainFormInstance).SaveFileDialog1;
 		saveFileDialog.RestoreDirectory = true;
 		saveFileDialog.Filter = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3938);
 		bool? selected = saveFileDialog.ShowDialog();
@@ -70,7 +70,7 @@ internal sealed class oUUAyJHrZgwPovFONgH
 
 	public static void Q1n865vGIk()
 	{
-		OpenFileDialog openFileDialog = ((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).OpenFileDialog1;
+		OpenFileDialog openFileDialog = ((frmMain)GeneratedType_0011.MainFormInstance).OpenFileDialog1;
 		openFileDialog.RestoreDirectory = true;
 		openFileDialog.Filter = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3938);
 		bool? selected = openFileDialog.ShowDialog();
@@ -94,7 +94,7 @@ internal sealed class oUUAyJHrZgwPovFONgH
 			{
 				try
 				{
-					File.Copy((string)Yv188SjsOF, text, overwrite: true);
+					File.Copy((string)stringField_0187, text, overwrite: true);
 					clsFunc_Excel.Excel_Open_File(text);
 					int num = default;
 					int num2 = 2;
@@ -131,7 +131,7 @@ internal sealed class oUUAyJHrZgwPovFONgH
 						object value12 = n_R;
 						ref int q_H = ref clsCTK.TK_List[i].Q_H;
 						object value13 = q_H;
-						Q1HIfK8vCG91r7FL486.Pqt8NS7rZd(obj, ref value, ref value2, ref value3, ref value4, ref value5, ref value6, ref value7, ref value8, ref value9, ref value10, ref value11, ref value12, ref value13);
+						GeneratedType_0008.Pqt8NS7rZd(obj, ref value, ref value2, ref value3, ref value4, ref value5, ref value6, ref value7, ref value8, ref value9, ref value10, ref value11, ref value12, ref value13);
 						q_H = Conversions.ToInteger(value13);
 						n_R = Conversions.ToInteger(value12);
 						p_D = Conversions.ToInteger(value11);
@@ -153,7 +153,7 @@ internal sealed class oUUAyJHrZgwPovFONgH
 						else
 						{
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4118), num2, clsCTK.TK_List[i].B_Name);
-							clsFunc_Excel.Excel_Set_Range_Image(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4124), num2, UKc8H0LJt4(clsCTK.TK_List[i].C_Type));
+							clsFunc_Excel.Excel_Set_Range_Image(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4124), num2, generatedMethod_0188(clsCTK.TK_List[i].C_Type));
 							decimal num4 = new decimal(clsCTK.TK_List[i].D_Fi);
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4130), num2, num4);
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4136), num2, RuntimeHelpers.GetObjectValue((clsCTK.TK_List[i].F_L1 != 0) ? ((object)clsCTK.TK_List[i].F_L1) : ""));
@@ -167,13 +167,13 @@ internal sealed class oUUAyJHrZgwPovFONgH
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4184), num2, RuntimeHelpers.GetObjectValue((clsCTK.TK_List[i].Q_H != 0) ? ((object)clsCTK.TK_List[i].Q_H) : ""));
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4190), num2, RuntimeHelpers.GetObjectValue((clsCTK.TK_List[i].P_D == 0) ? "" : ((object)clsCTK.TK_List[i].P_D)));
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4196), num2, RuntimeHelpers.GetObjectValue((clsCTK.TK_List[i].N_R == 0) ? "" : ((object)clsCTK.TK_List[i].N_R)));
-							decimal num5 = Conversions.ToDecimal(NfenD8QtgjNWFFAWd0.Calculator(i));
+							decimal num5 = Conversions.ToDecimal(GeneratedType_0004.Calculator(i));
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4202), num2, num5);
 							decimal num6 = Convert.ToDecimal(clsCTK.TK_List[i].E_SL);
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4208), num2, num6);
 							decimal num7 = decimal.Multiply(Convert.ToDecimal(clsCTK.TK_List[i].E_SL), num3);
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4214), num2, num7);
-							decimal num8 = Conversions.ToDecimal(Operators.DivideObject(Operators.MultiplyObject(Operators.MultiplyObject(NfenD8QtgjNWFFAWd0.Calculator(i), num3), Convert.ToDecimal(clsCTK.TK_List[i].E_SL)), 1000));
+							decimal num8 = Conversions.ToDecimal(Operators.DivideObject(Operators.MultiplyObject(Operators.MultiplyObject(GeneratedType_0004.Calculator(i), num3), Convert.ToDecimal(clsCTK.TK_List[i].E_SL)), 1000));
 							clsFunc_Excel.Excel_Set_Range_Value(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4220), num2, num8);
 							num4 = decimal.Divide(num4, 10m);
 							decimal d = new decimal(Math.PI * Convert.ToDouble(decimal.Divide(decimal.Multiply(num4, num4), 4m)));
@@ -202,7 +202,7 @@ internal sealed class oUUAyJHrZgwPovFONgH
 		}
 	}
 
-	private static string UKc8H0LJt4(int P_0)
+	private static string generatedMethod_0188(int P_0)
 	{
 		string result;
 		try
@@ -224,8 +224,8 @@ internal sealed class oUUAyJHrZgwPovFONgH
 		return CXhH7a6jkf5me2IIThbf == null;
 	}
 
-	internal static oUUAyJHrZgwPovFONgH fuGfgQ6jpqNqyTksopJv()
+	internal static GeneratedType_0006 fuGfgQ6jpqNqyTksopJv()
 	{
-		return (oUUAyJHrZgwPovFONgH)CXhH7a6jkf5me2IIThbf;
+		return (GeneratedType_0006)CXhH7a6jkf5me2IIThbf;
 	}
 }

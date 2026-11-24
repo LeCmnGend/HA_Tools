@@ -5,13 +5,13 @@ using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using RgvFXFDVP03AWM4WQD7;
 using TEgiIpq4XelSMI4I2c7;
-using Y4eFUaZIe1OyhsMYkYZ;
+using GeneratedNamespace_0033;
 using kcs_common;
 
-namespace s8eC1CDTeN39l1o0Ntc;
+namespace GeneratedNamespace_0069;
 
 [StandardModule]
-internal sealed class KAYvRPvzG04yhnO4VUn
+internal sealed class GeneratedType_0031
 {
 	internal static object HTCWFa6XHdVAkhdIoQuJ;
 
@@ -135,13 +135,13 @@ internal sealed class KAYvRPvzG04yhnO4VUn
 		{
 			return LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9520);
 		}
-		string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + E72K9ZZpf2MZNMUdOQv.f5kZslloBV(Conversions.ToString(((ArrayList)P_0)[0]));
+		string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4474) + GeneratedType_0034.f5kZslloBV(Conversions.ToString(((ArrayList)P_0)[0]));
 		checked
 		{
 			int num = ((ArrayList)P_0).Count - 1;
 			for (int i = 1; i <= num; i++)
 			{
-				text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9528) + E72K9ZZpf2MZNMUdOQv.f5kZslloBV(Conversions.ToString(((ArrayList)P_0)[i]));
+				text = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(9528) + GeneratedType_0034.f5kZslloBV(Conversions.ToString(((ArrayList)P_0)[i]));
 			}
 			return text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4480);
 		}
@@ -224,7 +224,7 @@ internal sealed class KAYvRPvzG04yhnO4VUn
 		{
 			arrayList.Add(item.Get_to_String());
 		}
-		return O3ZuPZDSTRqvkW1UjnV.LwXDtTgLTh(arrayList);
+		return GeneratedType_0032.LwXDtTgLTh(arrayList);
 	}
 
 	public static ArrayList MRCDDoW9Rt(object P_0)
@@ -236,7 +236,7 @@ internal sealed class KAYvRPvzG04yhnO4VUn
 		}
 		try
 		{
-			ArrayList arrayList2 = O3ZuPZDSTRqvkW1UjnV.l0WDhAZX26(P_0);
+			ArrayList arrayList2 = GeneratedType_0032.l0WDhAZX26(P_0);
 			foreach (object item in arrayList2)
 			{
 				string xText = Conversions.ToString(item);
@@ -261,7 +261,7 @@ internal sealed class KAYvRPvzG04yhnO4VUn
 		return list;
 	}
 
-	static KAYvRPvzG04yhnO4VUn()
+	static GeneratedType_0031()
 	{
 		LetBIuqOruLeKeHSpX0.vgMqY7qJ9n();
 	}
@@ -271,8 +271,8 @@ internal sealed class KAYvRPvzG04yhnO4VUn
 		return HTCWFa6XHdVAkhdIoQuJ == null;
 	}
 
-	internal static KAYvRPvzG04yhnO4VUn J0tyxv6XOhYeTSePYYKJ()
+	internal static GeneratedType_0031 J0tyxv6XOhYeTSePYYKJ()
 	{
-		return (KAYvRPvzG04yhnO4VUn)HTCWFa6XHdVAkhdIoQuJ;
+		return (GeneratedType_0031)HTCWFa6XHdVAkhdIoQuJ;
 	}
 }

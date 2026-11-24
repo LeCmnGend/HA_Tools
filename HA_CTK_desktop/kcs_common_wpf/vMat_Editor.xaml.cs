@@ -17,7 +17,7 @@ public partial class vMat_Editor : Window, IComponentConnector
 {
 	public clsSYS_TYPE.cSTR_MAT_Unit xResult;
 
-	private clsSYS_TYPE.clsKCS_MAT JhcaNkmiOy;
+	private clsSYS_TYPE.clsKCS_MAT clsKCS_MATField_1069;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
@@ -37,12 +37,12 @@ public partial class vMat_Editor : Window, IComponentConnector
 	[CompilerGenerated]
 	[AccessedThroughProperty("cboMat_Type")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private ComboBox S15a5SawRv;
+	private ComboBox comboBoxField_1070;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtName")]
-	private TextBox I3JamxsxQ7;
+	private TextBox textBoxField_1071;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblRb")]
@@ -57,7 +57,7 @@ public partial class vMat_Editor : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblRbt")]
 	[CompilerGenerated]
-	private TextBlock mDtaYZ2TMf;
+	private TextBlock textBlockField_1072;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -67,22 +67,22 @@ public partial class vMat_Editor : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblRbser")]
-	private TextBlock dT1aBCGQcO;
+	private TextBlock textBlockField_1073;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtRbser")]
 	[CompilerGenerated]
-	private TextBox lMZak4aPlI;
+	private TextBox textBoxField_1074;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblRbtser")]
-	private TextBlock W9HaQ6YhVc;
+	private TextBlock textBlockField_1075;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtRbtser")]
-	private TextBox OfUap3YNVV;
+	private TextBox textBoxField_1076;
 
 	[AccessedThroughProperty("lblfck")]
 	[CompilerGenerated]
@@ -107,47 +107,47 @@ public partial class vMat_Editor : Window, IComponentConnector
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblecu")]
 	[CompilerGenerated]
-	private TextBlock wXnaby04vX;
+	private TextBlock textBlockField_1077;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtecu")]
 	[CompilerGenerated]
-	private TextBox ATKa2t0bm2;
+	private TextBox textBoxField_1078;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblRs")]
 	[CompilerGenerated]
-	private TextBlock Tuda3sFw6m;
+	private TextBlock textBlockField_1079;
 
 	[AccessedThroughProperty("txtRs")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBox taWaahE6Fq;
+	private TextBox textBoxField_1080;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblRsc")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBlock WASaCd8G8f;
+	private TextBlock textBlockField_1081;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtRsc")]
-	private TextBox IgEaGJrWKA;
+	private TextBox textBoxField_1082;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblRsw")]
-	private TextBlock WgGaRaR0fh;
+	private TextBlock textBlockField_1083;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("txtRsw")]
-	private TextBox ECWaL81Boc;
+	private TextBox textBoxField_1084;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("lblFyk")]
-	private TextBlock xL3aSwTYKe;
+	private TextBlock textBlockField_1085;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -167,14 +167,14 @@ public partial class vMat_Editor : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblE")]
-	private TextBlock X2JatDH5eN;
+	private TextBlock textBlockField_1086;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtE")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private TextBox dy8ah4QcgO;
+	private TextBox textBoxField_1087;
 
-	private bool hRKaXcal54;
+	private bool booleanField_1088;
 
 	internal static vMat_Editor ruqVyd6z8akE9xDLFaA6;
 
@@ -228,13 +228,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return S15a5SawRv;
+			return comboBoxField_1070;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			S15a5SawRv = value;
+			comboBoxField_1070 = value;
 		}
 	}
 
@@ -243,13 +243,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return I3JamxsxQ7;
+			return textBoxField_1071;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			I3JamxsxQ7 = value;
+			textBoxField_1071 = value;
 		}
 	}
 
@@ -288,13 +288,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return mDtaYZ2TMf;
+			return textBlockField_1072;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			mDtaYZ2TMf = value;
+			textBlockField_1072 = value;
 		}
 	}
 
@@ -318,13 +318,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return dT1aBCGQcO;
+			return textBlockField_1073;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			dT1aBCGQcO = value;
+			textBlockField_1073 = value;
 		}
 	}
 
@@ -333,13 +333,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return lMZak4aPlI;
+			return textBoxField_1074;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			lMZak4aPlI = value;
+			textBoxField_1074 = value;
 		}
 	}
 
@@ -348,13 +348,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return W9HaQ6YhVc;
+			return textBlockField_1075;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			W9HaQ6YhVc = value;
+			textBlockField_1075 = value;
 		}
 	}
 
@@ -363,13 +363,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return OfUap3YNVV;
+			return textBoxField_1076;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			OfUap3YNVV = value;
+			textBoxField_1076 = value;
 		}
 	}
 
@@ -438,13 +438,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return wXnaby04vX;
+			return textBlockField_1077;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			wXnaby04vX = value;
+			textBlockField_1077 = value;
 		}
 	}
 
@@ -453,13 +453,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ATKa2t0bm2;
+			return textBoxField_1078;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ATKa2t0bm2 = value;
+			textBoxField_1078 = value;
 		}
 	}
 
@@ -468,13 +468,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return Tuda3sFw6m;
+			return textBlockField_1079;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			Tuda3sFw6m = value;
+			textBlockField_1079 = value;
 		}
 	}
 
@@ -483,13 +483,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return taWaahE6Fq;
+			return textBoxField_1080;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			taWaahE6Fq = value;
+			textBoxField_1080 = value;
 		}
 	}
 
@@ -498,13 +498,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return WASaCd8G8f;
+			return textBlockField_1081;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			WASaCd8G8f = value;
+			textBlockField_1081 = value;
 		}
 	}
 
@@ -513,13 +513,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return IgEaGJrWKA;
+			return textBoxField_1082;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			IgEaGJrWKA = value;
+			textBoxField_1082 = value;
 		}
 	}
 
@@ -528,13 +528,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return WgGaRaR0fh;
+			return textBlockField_1083;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			WgGaRaR0fh = value;
+			textBlockField_1083 = value;
 		}
 	}
 
@@ -543,13 +543,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return ECWaL81Boc;
+			return textBoxField_1084;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			ECWaL81Boc = value;
+			textBoxField_1084 = value;
 		}
 	}
 
@@ -558,13 +558,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return xL3aSwTYKe;
+			return textBlockField_1085;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			xL3aSwTYKe = value;
+			textBlockField_1085 = value;
 		}
 	}
 
@@ -618,13 +618,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return X2JatDH5eN;
+			return textBlockField_1086;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			X2JatDH5eN = value;
+			textBlockField_1086 = value;
 		}
 	}
 
@@ -633,13 +633,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return dy8ah4QcgO;
+			return textBoxField_1087;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			dy8ah4QcgO = value;
+			textBoxField_1087 = value;
 		}
 	}
 
@@ -650,9 +650,9 @@ public partial class vMat_Editor : Window, IComponentConnector
 		// Constructor call supplied by C#.
 
 		xResult = new clsSYS_TYPE.cSTR_MAT_Unit();
-		JhcaNkmiOy = new clsSYS_TYPE.clsKCS_MAT();
+		clsKCS_MATField_1069 = new clsSYS_TYPE.clsKCS_MAT();
 		InitializeComponent();
-		xResult = JhcaNkmiOy.Get_Mat_Info(id);
+		xResult = clsKCS_MATField_1069.Get_Mat_Info(id);
 		clsFunc.WPF_Relist_Array_to_Combo(cboDesign_CODE, clsSYS_TYPE.Get_DesignCODE_Array(), clsSYS_TYPE.Return_Design_CODE_Label_by_ID(xResult.code_id));
 		clsFunc.WPF_Relist_Array_to_Combo(cboMat_Type, clsSYS_TYPE.Get_MatType_Array(), clsSYS_TYPE.Return_MAT_Type_Label_by_ID(xResult.type_id));
 		Show_Form(xResult.code_id, xResult.type_id);
@@ -681,7 +681,7 @@ public partial class vMat_Editor : Window, IComponentConnector
 		// Constructor call supplied by C#.
 
 		xResult = new clsSYS_TYPE.cSTR_MAT_Unit();
-		JhcaNkmiOy = new clsSYS_TYPE.clsKCS_MAT();
+		clsKCS_MATField_1069 = new clsSYS_TYPE.clsKCS_MAT();
 		InitializeComponent();
 		clsFunc.WPF_Relist_Array_to_Combo(cboDesign_CODE, clsSYS_TYPE.Get_DesignCODE_Array(), clsSYS_TYPE.Return_Design_CODE_Label_by_ID(design_code));
 		clsFunc.WPF_Relist_Array_to_Combo(cboMat_Type, clsSYS_TYPE.Get_MatType_Array(), clsSYS_TYPE.Return_MAT_Type_Label_by_ID(mat_type));
@@ -786,7 +786,7 @@ public partial class vMat_Editor : Window, IComponentConnector
 		return true;
 	}
 
-	private void Gc5aDxvxWB(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1089(object P_0, RoutedEventArgs P_1)
 	{
 		if (Check_Input())
 		{
@@ -794,29 +794,29 @@ public partial class vMat_Editor : Window, IComponentConnector
 			cSTR_MAT_Unit.code_id = clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem));
 			cSTR_MAT_Unit.type_id = clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem));
 			cSTR_MAT_Unit.label = txtName.Text;
-			cSTR_MAT_Unit.rb = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRb.Text);
-			cSTR_MAT_Unit.rbt = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRbt.Text);
-			cSTR_MAT_Unit.rbser = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRbser.Text);
-			cSTR_MAT_Unit.rbtser = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRbtser.Text);
-			cSTR_MAT_Unit.fck = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtfck.Text);
-			cSTR_MAT_Unit.fcu = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtfcu.Text);
-			cSTR_MAT_Unit.e_cu = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtecu.Text);
-			cSTR_MAT_Unit.rs = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRs.Text);
-			cSTR_MAT_Unit.rsc = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRsc.Text);
-			cSTR_MAT_Unit.rsw = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtRsw.Text);
-			cSTR_MAT_Unit.fyk = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtFyk.Text);
-			cSTR_MAT_Unit.f = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtF.Text);
-			cSTR_MAT_Unit.E = xU90ORLw7k9VZWtPtbT.ardSQ4a9EK(txtE.Text);
+			cSTR_MAT_Unit.rb = GeneratedType_0118.ardSQ4a9EK(txtRb.Text);
+			cSTR_MAT_Unit.rbt = GeneratedType_0118.ardSQ4a9EK(txtRbt.Text);
+			cSTR_MAT_Unit.rbser = GeneratedType_0118.ardSQ4a9EK(txtRbser.Text);
+			cSTR_MAT_Unit.rbtser = GeneratedType_0118.ardSQ4a9EK(txtRbtser.Text);
+			cSTR_MAT_Unit.fck = GeneratedType_0118.ardSQ4a9EK(txtfck.Text);
+			cSTR_MAT_Unit.fcu = GeneratedType_0118.ardSQ4a9EK(txtfcu.Text);
+			cSTR_MAT_Unit.e_cu = GeneratedType_0118.ardSQ4a9EK(txtecu.Text);
+			cSTR_MAT_Unit.rs = GeneratedType_0118.ardSQ4a9EK(txtRs.Text);
+			cSTR_MAT_Unit.rsc = GeneratedType_0118.ardSQ4a9EK(txtRsc.Text);
+			cSTR_MAT_Unit.rsw = GeneratedType_0118.ardSQ4a9EK(txtRsw.Text);
+			cSTR_MAT_Unit.fyk = GeneratedType_0118.ardSQ4a9EK(txtFyk.Text);
+			cSTR_MAT_Unit.f = GeneratedType_0118.ardSQ4a9EK(txtF.Text);
+			cSTR_MAT_Unit.E = GeneratedType_0118.ardSQ4a9EK(txtE.Text);
 			cSTR_MAT_Unit = null;
 			if (xResult.id == 0)
 			{
-				JhcaNkmiOy.Add_New(xResult);
+				clsKCS_MATField_1069.Add_New(xResult);
 			}
 			DialogResult = true;
 		}
 	}
 
-	private void asIaZ6Fhfm(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1090(object P_0, SelectionChangedEventArgs P_1)
 	{
 		Show_Form(clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem)), clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem)));
 	}

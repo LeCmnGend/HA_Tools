@@ -21,7 +21,7 @@ public partial class vShow_Image : Window, IComponentConnector
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblForm_Title")]
-	private TextBlock e1AR0BPJvk;
+	private TextBlock textBlockField_1194;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
@@ -52,13 +52,13 @@ public partial class vShow_Image : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return e1AR0BPJvk;
+			return textBlockField_1194;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			e1AR0BPJvk = value;
+			textBlockField_1194 = value;
 		}
 	}
 
@@ -86,7 +86,7 @@ public partial class vShow_Image : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void EnMRZJY9Rv(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1195(object P_0, MouseButtonEventArgs P_1)
 	{
 		if (P_1.ChangedButton == MouseButton.Left)
 		{

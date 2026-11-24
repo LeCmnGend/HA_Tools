@@ -20,7 +20,7 @@
         <ColumnDefinition Width="24" />
       </Grid.ColumnDefinitions>
       <Image Width="18" Height="18" Source="/HA_CTK;component/Assets/Images/Button/magnify-32.png" />
-      <TextBox Name="txtSearch" Grid.Column="1" Margin="-5,0,0,0" Background="#00FFFFFF" BorderThickness="0" FontSize="11" TextChanged="vfm3n842Rt" />
+      <TextBox Name="txtSearch" Grid.Column="1" Margin="-5,0,0,0" Background="#00FFFFFF" BorderThickness="0" FontSize="11" TextChanged="generatedMethod_1025" />
       <TextBlock Grid.Column="1" VerticalAlignment="Center" Background="#00FFFFFF" FontSize="11" Foreground="#FFA9A9A9" IsHitTestVisible="False" Text="Tìm kiếm">
         <FrameworkElement.Style>
           <Style TargetType="{x:Type TextBlock}">
@@ -33,7 +33,7 @@
           </Style>
         </FrameworkElement.Style>
       </TextBlock>
-      <Button Grid.Column="2" Style="{StaticResource KCS_CloseButton_Red}" Click="jpF3BktlAc" />
+      <Button Grid.Column="2" Style="{StaticResource KCS_CloseButton_Red}" Click="generatedMethod_1026" />
     </Grid>
   </Border>
 </UserControl>

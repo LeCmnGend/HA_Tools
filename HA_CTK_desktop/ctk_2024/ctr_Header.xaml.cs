@@ -6,7 +6,7 @@ using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Media;
 using Microsoft.VisualBasic.CompilerServices;
-using S8e5HV833C9kZVGBrWI;
+using GeneratedNamespace_0022;
 using SbudETorNaD1NcbNFmu;
 using TEgiIpq4XelSMI4I2c7;
 using jsdd47852XHIEkOFhAq;
@@ -21,19 +21,19 @@ public partial class ctr_Header : UserControl, IComponentConnector
 	[CompilerGenerated]
 	[AccessedThroughProperty("ctr_HeaderStyle")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Border S1UjMESBh;
+	private Border borderField_0016;
 
 	[AccessedThroughProperty("lb_caukien")]
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Label rKat5xCJl;
+	private Label labelField_0017;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lb_SL_caukien")]
 	[CompilerGenerated]
 	private Label R6Qhovxpi;
 
-	private bool DxPXnoExo;
+	private bool booleanField_0018;
 
 	private static ctr_Header GIvs0B6jHTby3Gp98dj2;
 
@@ -42,13 +42,13 @@ public partial class ctr_Header : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return S1UjMESBh;
+			return borderField_0016;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			S1UjMESBh = value;
+			borderField_0016 = value;
 		}
 	}
 
@@ -57,13 +57,13 @@ public partial class ctr_Header : UserControl, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return rKat5xCJl;
+			return labelField_0017;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			rKat5xCJl = value;
+			labelField_0017 = value;
 		}
 	}
 
@@ -93,7 +93,7 @@ public partial class ctr_Header : UserControl, IComponentConnector
 
 	private void AFPgdqc7W(object P_0, MouseButtonEventArgs P_1)
 	{
-		foreach (UIElement child in ((frmMain)JQZITo82hxLwcFvVeUA.MainFormInstance).Stack_ThongKe.Children)
+		foreach (UIElement child in ((frmMain)GeneratedType_0011.MainFormInstance).Stack_ThongKe.Children)
 		{
 			if (child is UserControl userControl)
 			{
@@ -107,9 +107,9 @@ public partial class ctr_Header : UserControl, IComponentConnector
 				}
 			}
 		}
-		JQZITo82hxLwcFvVeUA.SelectedTkIndex = ID;
+		GeneratedType_0011.SelectedTkIndex = ID;
 		ctr_HeaderStyle.Background = new SolidColorBrush(Color.FromArgb(byte.MaxValue, 45, 140, 204));
-		gmAoJ48KRWcxGBGbh0c.JnZ8nJpsoZ();
+		GeneratedType_0009.JnZ8nJpsoZ();
 	}
 
 	public void Deselect()

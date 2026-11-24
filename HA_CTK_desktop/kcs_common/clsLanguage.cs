@@ -50,7 +50,7 @@ public class clsLanguage
 
 	public static void Load_Language_Data()
 	{
-		B7eWWs51P2();
+		generatedMethod_0590();
 		Define_Data_Language_Table();
 		if (File.Exists(SYS_File_Language))
 		{
@@ -129,7 +129,7 @@ public class clsLanguage
 		NewLateBinding.LateSet(tObject, null, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(22028), new object[1] { Return_Language_by_Label(tLabel) }, null, null);
 	}
 
-	private static void B7eWWs51P2()
+	private static void generatedMethod_0590()
 	{
 		string text = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(24206);
 		string path = text + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(24246);

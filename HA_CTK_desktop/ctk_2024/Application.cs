@@ -28,7 +28,7 @@ public class Application : System.Windows.Application
 
 	}
 
-	internal static object u0S9ZOh1B()
+	internal static object generatedMethod_0022()
 	{
 		throw new NotImplementedException();
 	}

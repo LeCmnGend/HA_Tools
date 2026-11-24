@@ -10,11 +10,11 @@ public class MainViewModel
 
 	private ObservableCollection<mdUserList> tfPCTyQYdv;
 
-	private ObservableCollection<mdUserList> A5xC6jQmqP;
+	private ObservableCollection<mdUserList> observableCollectionField_1102;
 
-	private ObservableCollection<string> YC4C7Z0wB4;
+	private ObservableCollection<string> observableCollectionField_1103;
 
-	private ObservableCollection<mdSoftVersions> BTvCHhcdYb;
+	private ObservableCollection<mdSoftVersions> observableCollectionField_1104;
 
 	private static MainViewModel cIL0qF6zKYy1QuYoN3vd;
 
@@ -34,11 +34,11 @@ public class MainViewModel
 	{
 		get
 		{
-			return A5xC6jQmqP;
+			return observableCollectionField_1102;
 		}
 		set
 		{
-			A5xC6jQmqP = value;
+			observableCollectionField_1102 = value;
 		}
 	}
 
@@ -46,11 +46,11 @@ public class MainViewModel
 	{
 		get
 		{
-			return YC4C7Z0wB4;
+			return observableCollectionField_1103;
 		}
 		set
 		{
-			YC4C7Z0wB4 = value;
+			observableCollectionField_1103 = value;
 		}
 	}
 
@@ -58,11 +58,11 @@ public class MainViewModel
 	{
 		get
 		{
-			return BTvCHhcdYb;
+			return observableCollectionField_1104;
 		}
 		set
 		{
-			BTvCHhcdYb = value;
+			observableCollectionField_1104 = value;
 		}
 	}
 

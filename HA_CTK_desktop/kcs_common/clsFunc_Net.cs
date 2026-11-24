@@ -13,7 +13,7 @@ using Microsoft.VisualBasic.CompilerServices;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using SbudETorNaD1NcbNFmu;
-using TE9pdPB4B1WevcISRgR;
+using GeneratedNamespace_0024;
 using TEgiIpq4XelSMI4I2c7;
 
 namespace kcs_common;
@@ -159,7 +159,7 @@ public class clsFunc_Net
 		HttpClient httpClient = new HttpClient(httpClientHandler);
 		MultipartFormDataContent multipartFormDataContent = new MultipartFormDataContent();
 		StreamContent content = new StreamContent(File.OpenRead(local_path));
-		string fileName = LGV0oZBOdUF8j2dTnFA.QMUBYR6mdQ(Path.GetFileName(local_path));
+		string fileName = GeneratedType_0103.QMUBYR6mdQ(Path.GetFileName(local_path));
 		multipartFormDataContent.Add(content, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25706), fileName);
 		new Dictionary<string, string>();
 		foreach (clsKCS_DATA_Tag_v2.KCS_DATA_Tag_Value item in value_array.value_array)
@@ -199,7 +199,7 @@ public class clsFunc_Net
 		HttpClient httpClient = new HttpClient(httpClientHandler);
 		MultipartFormDataContent multipartFormDataContent = new MultipartFormDataContent();
 		StreamContent content = new StreamContent(File.OpenRead(local_path));
-		string fileName = LGV0oZBOdUF8j2dTnFA.QMUBYR6mdQ(Path.GetFileName(local_path));
+		string fileName = GeneratedType_0103.QMUBYR6mdQ(Path.GetFileName(local_path));
 		multipartFormDataContent.Add(content, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(25706), fileName);
 		if (Operators.CompareString(api_token, "", TextCompare: false) != 0)
 		{

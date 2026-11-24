@@ -18,7 +18,7 @@ public sealed class Helper_Func
 {
 	internal static Helper_Func qTrY1T7ToV7278YfFheO;
 
-	private static byte[] U2bSRZuQhg(object P_0)
+	private static byte[] generatedMethod_1208(object P_0)
 	{
 		MD5CryptoServiceProvider mD5CryptoServiceProvider = new MD5CryptoServiceProvider();
 		UTF8Encoding uTF8Encoding = new UTF8Encoding();
@@ -27,7 +27,7 @@ public sealed class Helper_Func
 
 	public static string md5(string data)
 	{
-		return BitConverter.ToString(U2bSRZuQhg(data)).Replace(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4462), "").ToLower();
+		return BitConverter.ToString(generatedMethod_1208(data)).Replace(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4462), "").ToLower();
 	}
 
 	public static void Trao_Doi_Gia_Tri(ref object Value_1, ref object Value_2)
@@ -64,7 +64,7 @@ public sealed class Helper_Func
 
 	public static string Get_Avatar_Name(string user_name)
 	{
-		user_name = xU90ORLw7k9VZWtPtbT.fo4S0K7ya4(user_name);
+		user_name = GeneratedType_0118.fo4S0K7ya4(user_name);
 		string[] array = user_name.Split(' ');
 		if (array.Length > 1)
 		{

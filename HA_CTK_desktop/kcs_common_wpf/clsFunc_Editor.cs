@@ -31,7 +31,7 @@ public class clsFunc_Editor
 	{
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int wyPSAuc2Oa;
+		private int int32Field_1035;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -39,15 +39,15 @@ public class clsFunc_Editor
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private string M3rSJdKAWZ;
+		private string stringField_1036;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private ENUM_Text_Format zqASrESAuT;
+		private ENUM_Text_Format eNUM_Text_FormatField_1037;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
-		private int TUgSwI75hR;
+		private int int32Field_1038;
 
 		[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 		[CompilerGenerated]
@@ -60,12 +60,12 @@ public class clsFunc_Editor
 			[CompilerGenerated]
 			get
 			{
-				return wyPSAuc2Oa;
+				return int32Field_1035;
 			}
 			[CompilerGenerated]
 			set
 			{
-				wyPSAuc2Oa = value;
+				int32Field_1035 = value;
 			}
 		}
 
@@ -88,12 +88,12 @@ public class clsFunc_Editor
 			[CompilerGenerated]
 			get
 			{
-				return M3rSJdKAWZ;
+				return stringField_1036;
 			}
 			[CompilerGenerated]
 			set
 			{
-				M3rSJdKAWZ = value;
+				stringField_1036 = value;
 			}
 		}
 
@@ -102,12 +102,12 @@ public class clsFunc_Editor
 			[CompilerGenerated]
 			get
 			{
-				return zqASrESAuT;
+				return eNUM_Text_FormatField_1037;
 			}
 			[CompilerGenerated]
 			set
 			{
-				zqASrESAuT = value;
+				eNUM_Text_FormatField_1037 = value;
 			}
 		}
 
@@ -116,12 +116,12 @@ public class clsFunc_Editor
 			[CompilerGenerated]
 			get
 			{
-				return TUgSwI75hR;
+				return int32Field_1038;
 			}
 			[CompilerGenerated]
 			set
 			{
-				TUgSwI75hR = value;
+				int32Field_1038 = value;
 			}
 		}
 

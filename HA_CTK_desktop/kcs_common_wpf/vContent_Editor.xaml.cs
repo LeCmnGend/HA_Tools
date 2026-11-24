@@ -22,39 +22,39 @@ public partial class vContent_Editor : Window, IComponentConnector
 
 	public string result_content;
 
-	private clsFunc_Editor.KCS_ContentObject Axi3MvfnWE;
+	private clsFunc_Editor.KCS_ContentObject kCS_ContentObjectField_1047;
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("borMain")]
-	private Border NBB3JDBp2I;
+	private Border borderField_1048;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("lblForm_Title")]
 	[CompilerGenerated]
-	private TextBlock TAL3rLPb2k;
+	private TextBlock textBlockField_1049;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
 	[AccessedThroughProperty("txtName")]
-	private TextBox JaL3wRt7X6;
+	private TextBox textBoxField_1050;
 
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("scrItems")]
 	[CompilerGenerated]
-	private ScrollViewer GnN3zGFFfF;
+	private ScrollViewer scrollViewerField_1051;
 
 	[CompilerGenerated]
 	[AccessedThroughProperty("gridContent")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	private Grid F09aTeuRE6;
+	private Grid gridField_1052;
 
 	[AccessedThroughProperty("chkIsStatus")]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[CompilerGenerated]
-	private CheckBox gm3a6XWx1w;
+	private CheckBox checkBoxField_1053;
 
-	private bool gOWa7Chtj9;
+	private bool booleanField_1054;
 
 	private static vContent_Editor NZJ9ul6wGTBwKWUIo4Jc;
 
@@ -63,13 +63,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return NBB3JDBp2I;
+			return borderField_1048;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			NBB3JDBp2I = value;
+			borderField_1048 = value;
 		}
 	}
 
@@ -78,13 +78,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return TAL3rLPb2k;
+			return textBlockField_1049;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			TAL3rLPb2k = value;
+			textBlockField_1049 = value;
 		}
 	}
 
@@ -93,13 +93,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return JaL3wRt7X6;
+			return textBoxField_1050;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			JaL3wRt7X6 = value;
+			textBoxField_1050 = value;
 		}
 	}
 
@@ -108,13 +108,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return GnN3zGFFfF;
+			return scrollViewerField_1051;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			GnN3zGFFfF = value;
+			scrollViewerField_1051 = value;
 		}
 	}
 
@@ -123,13 +123,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return F09aTeuRE6;
+			return gridField_1052;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			F09aTeuRE6 = value;
+			gridField_1052 = value;
 		}
 	}
 
@@ -138,13 +138,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		[CompilerGenerated]
 		get
 		{
-			return gm3a6XWx1w;
+			return checkBoxField_1053;
 		}
 		[MethodImpl(MethodImplOptions.Synchronized)]
 		[CompilerGenerated]
 		set
 		{
-			gm3a6XWx1w = value;
+			checkBoxField_1053 = value;
 		}
 	}
 
@@ -163,13 +163,13 @@ public partial class vContent_Editor : Window, IComponentConnector
 		// Constructor call supplied by C#.
 
 		InitializeComponent();
-		Axi3MvfnWE = new clsFunc_Editor.KCS_ContentObject(content_string);
+		kCS_ContentObjectField_1047 = new clsFunc_Editor.KCS_ContentObject(content_string);
 	}
 
 	public void Show_Content()
 	{
 		gridContent.Children.Clear();
-		foreach (clsFunc_Editor.cSTR_ContentUnit_Info item in Axi3MvfnWE)
+		foreach (clsFunc_Editor.cSTR_ContentUnit_Info item in kCS_ContentObjectField_1047)
 		{
 			RowDefinition rowDefinition = new RowDefinition();
 			rowDefinition.Height = new GridLength(1.0, GridUnitType.Auto);
@@ -185,16 +185,16 @@ public partial class vContent_Editor : Window, IComponentConnector
 		}
 	}
 
-	private void RtW3qGJGeO(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1055(object P_0, RoutedEventArgs P_1)
 	{
 		clsFunc_Editor.cSTR_ContentUnit_Info cSTR_ContentUnit_Info = new clsFunc_Editor.cSTR_ContentUnit_Info();
 		cSTR_ContentUnit_Info.type = clsFunc_Editor.ENUM_ContentUnit_Type.Text;
 		cSTR_ContentUnit_Info.content = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(33870);
-		Axi3MvfnWE.Add(cSTR_ContentUnit_Info);
+		kCS_ContentObjectField_1047.Add(cSTR_ContentUnit_Info);
 		Show_Content();
 	}
 
-	private void jVE3oCJtQ7(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1056(object P_0, RoutedEventArgs P_1)
 	{
 		OpenFileDialog openFileDialog = new OpenFileDialog
 		{

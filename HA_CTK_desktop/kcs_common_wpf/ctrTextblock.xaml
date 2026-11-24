@@ -11,8 +11,8 @@
   </FrameworkElement.Resources>
   <Border Padding="5,0">
     <Grid>
-      <TextBlock Name="lblTextShow" VerticalAlignment="Center" Style="{StaticResource KCS_TextblockHover}" Text="1200" IsEnabled="{Binding ElementName=Me, Path=IsEnabled}" MouseLeftButtonDown="fPN3xHmTH8" />
-      <TextBox Name="txtInput" VerticalAlignment="Center" Text="1000" TextAlignment="Left" Visibility="Hidden" LostFocus="iVq33lCIO8" PreviewKeyDown="ivM3bKyrYi" />
+      <TextBlock Name="lblTextShow" VerticalAlignment="Center" Style="{StaticResource KCS_TextblockHover}" Text="1200" IsEnabled="{Binding ElementName=Me, Path=IsEnabled}" MouseLeftButtonDown="generatedMethod_1032" />
+      <TextBox Name="txtInput" VerticalAlignment="Center" Text="1000" TextAlignment="Left" Visibility="Hidden" LostFocus="generatedMethod_1034" PreviewKeyDown="generatedMethod_1033" />
     </Grid>
   </Border>
 </UserControl>

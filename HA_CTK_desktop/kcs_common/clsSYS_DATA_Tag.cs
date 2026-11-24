@@ -2,7 +2,7 @@ using System.Collections;
 using Microsoft.VisualBasic;
 using Microsoft.VisualBasic.CompilerServices;
 using SbudETorNaD1NcbNFmu;
-using TE9pdPB4B1WevcISRgR;
+using GeneratedNamespace_0024;
 using TEgiIpq4XelSMI4I2c7;
 
 namespace kcs_common;
@@ -50,7 +50,7 @@ public class clsSYS_DATA_Tag
 				xText = Strings.Left(xText, checked(Strings.Len(xText) - 1));
 			}
 			string[] array = xText.Split(':');
-			string text = LGV0oZBOdUF8j2dTnFA.jXBBG88abw(array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062));
+			string text = GeneratedType_0103.jXBBG88abw(array, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(10062));
 			data_tag = array[0];
 			data_value = text;
 		}
