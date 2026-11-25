@@ -17,7 +17,7 @@ public sealed class Helper_KCSConfig
 
 	public static void File_Save_KCS_Config()
 	{
-		string value = pX28zlfEAB();
+		string value = BuildKcsConfigText();
 		if (File.Exists(clsSYS_VAR.File_KCS_Config))
 		{
 			File.Delete(clsSYS_VAR.File_KCS_Config);
@@ -31,25 +31,25 @@ public sealed class Helper_KCSConfig
 	{
 		if (!File.Exists(clsSYS_VAR.File_KCS_Config))
 		{
-			generatedMethod_0201();
+			ApplyKcsConfigDefaults();
 			return;
 		}
 		StreamReader streamReader = new StreamReader(clsSYS_VAR.File_KCS_Config, detectEncodingFromByteOrderMarks: true);
 		try
 		{
 			string text = streamReader.ReadLine();
-			generatedMethod_0200(text);
+			ApplyKcsConfigText(text);
 		}
 		catch (Exception projectError)
 		{
 			ProjectData.SetProjectError(projectError);
-			generatedMethod_0201();
+			ApplyKcsConfigDefaults();
 			ProjectData.ClearProjectError();
 		}
 		streamReader.Close();
 	}
 
-	private static string generatedMethod_0192()
+	private static string BuildDetailAndStatisticsTags()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(4500), Conversions.ToString(clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopCotThep_Type)));
@@ -83,7 +83,7 @@ public sealed class Helper_KCSConfig
 		return GeneratedType_0016.sMGOEgtwQ7(arrayList);
 	}
 
-	private static void generatedMethod_0193(object P_0)
+	private static void ApplyDetailAndStatisticsTags(object P_0)
 	{
 		ArrayList arrayList = GeneratedType_0016.tbSOiQLCXP(P_0);
 		foreach (object item in arrayList)
@@ -265,7 +265,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static void generatedMethod_0194(object P_0)
+	private static void ApplyLayerSettingsTags(object P_0)
 	{
 		ArrayList arrayList = GeneratedType_0016.tbSOiQLCXP(P_0);
 		foreach (object item in arrayList)
@@ -537,7 +537,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static string generatedMethod_0195()
+	private static string BuildLayerSettingsTags()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(6428), clsSYS_VAR.SYS_L_AXIS));
@@ -586,14 +586,14 @@ public sealed class Helper_KCSConfig
 		return GeneratedType_0016.sMGOEgtwQ7(arrayList);
 	}
 
-	private static string generatedMethod_0196()
+	private static string BuildTextStyleTags()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7816), clsSYS_VAR.SYS_TextStyle));
 		return GeneratedType_0016.sMGOEgtwQ7(arrayList);
 	}
 
-	private static void generatedMethod_0197(object P_0)
+	private static void ApplyTextStyleTags(object P_0)
 	{
 		ArrayList arrayList = GeneratedType_0016.tbSOiQLCXP(P_0);
 		foreach (object item in arrayList)
@@ -608,7 +608,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static string generatedMethod_0198()
+	private static string BuildHatchPatternTags()
 	{
 		ArrayList arrayList = new ArrayList();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7846), clsSYS_VAR.SYS_HatchPattern_BetongCotThep));
@@ -616,7 +616,7 @@ public sealed class Helper_KCSConfig
 		return GeneratedType_0016.sMGOEgtwQ7(arrayList);
 	}
 
-	private static void generatedMethod_0199(object P_0)
+	private static void ApplyHatchPatternTags(object P_0)
 	{
 		ArrayList arrayList = GeneratedType_0016.tbSOiQLCXP(P_0);
 		foreach (object item in arrayList)
@@ -638,22 +638,22 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static string pX28zlfEAB()
+	private static string BuildKcsConfigText()
 	{
 		string text = "";
 		ArrayList arrayList = new ArrayList();
-		text = generatedMethod_0192();
+		text = BuildDetailAndStatisticsTags();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7966), text));
-		text = generatedMethod_0195();
+		text = BuildLayerSettingsTags();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7982), text));
-		text = generatedMethod_0196();
+		text = BuildTextStyleTags();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(7996), text));
-		text = generatedMethod_0198();
+		text = BuildHatchPatternTags();
 		arrayList.Add(new clsSYS_DATA_Tag.STR_DATA_TAG(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8018), text));
 		return GeneratedType_0016.sMGOEgtwQ7(arrayList);
 	}
 
-	private static void generatedMethod_0200(object P_0)
+	private static void ApplyKcsConfigText(object P_0)
 	{
 		try
 		{
@@ -671,22 +671,22 @@ public sealed class Helper_KCSConfig
 						{
 							if (Operators.CompareString(data_tag, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8018), TextCompare: false) == 0)
 							{
-								generatedMethod_0199(data_value);
+								ApplyHatchPatternTags(data_value);
 							}
 						}
 						else
 						{
-							generatedMethod_0197(data_value);
+							ApplyTextStyleTags(data_value);
 						}
 					}
 					else
 					{
-						generatedMethod_0194(data_value);
+						ApplyLayerSettingsTags(data_value);
 					}
 				}
 				else
 				{
-					generatedMethod_0193(data_value);
+					ApplyDetailAndStatisticsTags(data_value);
 				}
 			}
 		}
@@ -697,7 +697,7 @@ public sealed class Helper_KCSConfig
 		}
 	}
 
-	private static void generatedMethod_0201()
+	private static void ApplyKcsConfigDefaults()
 	{
 		clsSYS_VAR.SYS_KCS_CONFIG_THONGKE_TongHopCotThep_Type = clsSYS_VAR.SYS_ID_KCS_CONFIG_TongHopCotThep_01_TheoNhomDuongKinh;
 		clsSYS_VAR.SYS_KCS_CONFIG_BarNote_KyHieuDuongKinh = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8046);
@@ -738,10 +738,10 @@ public sealed class Helper_KCSConfig
 		clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array.Add(25);
 		clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array.Add(28);
 		clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array.Add(32);
-		generatedMethod_0202();
+		ApplyLayerDefaults();
 	}
 
-	private static void generatedMethod_0202()
+	private static void ApplyLayerDefaults()
 	{
 		clsSYS_VAR.SYS_L_AXIS = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8062);
 		clsSYS_VAR.SYS_L_AXIS_CIRCLE = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(8082);
