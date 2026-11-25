@@ -16,7 +16,7 @@ namespace HA_CTK
         };
 
         // Original vType uses the numeric suffix of picT... as the selected type.
-        // Picker images are embedded from the shared F:\Resources source at build time.
+        // Picker images are embedded from the shared repo Resources folder (..\Resources) at build time.
         internal static Stream Open(int type)
         {
             string name = "HA_CTK.Resources.T" + type.ToString(System.Globalization.CultureInfo.InvariantCulture) + ".bmp";

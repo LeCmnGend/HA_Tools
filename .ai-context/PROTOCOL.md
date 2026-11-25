@@ -23,6 +23,12 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 - applies to every file under `.ai-context/`; no file is left out of a commit
 - a commit that changes only `.ai-context/` is still a commit of the current tree state
 
+## Build-test commits and push (all clients)
+! When the user asks for a build and test and it finishes successfully, commit all pending changes and push the current branch to origin, without asking first. This is a standing instruction from the user.
+- the commit follows the `.ai-context/` rule above
+- a failed build is not committed or pushed; report it instead
+- builds that the user did not ask for are not covered by this rule
+
 ## Startup (any AI client)
 1. read active client's native root file; keep other file's non-conflicting project rules
 2. read this PROTOCOL.md; follow project routing + canonical task-local journals
