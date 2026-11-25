@@ -91,7 +91,7 @@ public partial class ctr_Header : UserControl, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void AFPgdqc7W(object P_0, MouseButtonEventArgs P_1)
+	private void AFPgdqc7W(object sender, MouseButtonEventArgs e)
 	{
 		foreach (UIElement child in ((frmMain)GeneratedType_0011.MainFormInstance).Stack_ThongKe.Children)
 		{

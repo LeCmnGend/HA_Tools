@@ -1068,28 +1068,28 @@ public partial class frmType : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void MainBorder_MouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void MainBorder_MouseDown(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void Cancel_Click(object P_0, RoutedEventArgs P_1)
+	private void Cancel_Click(object sender, RoutedEventArgs e)
 	{
 		Visibility = Visibility.Hidden;
 	}
 
-	private void Form_Closing(object P_0, CancelEventArgs P_1)
+	private void Form_Closing(object sender, CancelEventArgs e)
 	{
-		P_1.Cancel = true;
+		e.Cancel = true;
 		Visibility = Visibility.Hidden;
 	}
 
-	private void generatedMethod_0115(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0115(object sender, MouseButtonEventArgs e)
 	{
-		Image image = (Image)P_0;
+		Image image = (Image)sender;
 		string name = image.Name;
 		switch (_003CPrivateImplementationDetails_003E.ComputeStringHash(name))
 		{

@@ -154,7 +154,7 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_0015(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0015(object sender, MouseButtonEventArgs e)
 	{
 		if (!GeneratedType_0011.Nxm8t9Zj2G)
 		{

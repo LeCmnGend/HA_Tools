@@ -318,20 +318,20 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void MainBorder_MouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void MainBorder_MouseDown(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void Cancel_Click(object P_0, RoutedEventArgs P_1)
+	private void Cancel_Click(object sender, RoutedEventArgs e)
 	{
 		Visibility = Visibility.Hidden;
 	}
 
-	private void Complete_Click(object P_0, RoutedEventArgs P_1)
+	private void Complete_Click(object sender, RoutedEventArgs e)
 	{
 		clsCTK.Add_TK_CK(txtName.Text, Conversions.ToInteger(txtSoluong.Text));
 		clsCTK.Add_TK_Rebar_L2(1, Conversions.ToString(1), Conversions.ToInteger(cboMDX_F1.SelectedItem), Conversions.ToInteger(cboMDX_N1.Text), new decimal(Conversions.ToDouble(txtL.Text) - 50.0));
@@ -349,7 +349,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void Beam_Loaded(object P_0, RoutedEventArgs P_1)
+	private void Beam_Loaded(object sender, RoutedEventArgs e)
 	{
 		cboMDX_F1.ItemsSource = clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array;
 		cboMDX_F2.ItemsSource = clsSYS_VAR.SYS_KCS_CONFIG_Fi_Array;
@@ -499,9 +499,9 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void Beam_Closing(object P_0, CancelEventArgs P_1)
+	private void Beam_Closing(object sender, CancelEventArgs e)
 	{
-		P_1.Cancel = true;
+		e.Cancel = true;
 		Visibility = Visibility.Hidden;
 	}
 
@@ -510,7 +510,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		booleanField_0038 = true;
 	}
 
-	private void Height_TextChanged(object P_0, TextChangedEventArgs P_1)
+	private void Height_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -518,7 +518,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void Width_TextChanged(object P_0, TextChangedEventArgs P_1)
+	private void Width_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -526,7 +526,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void MDX_N2_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
+	private void MDX_N2_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -534,7 +534,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void MDX_F2_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
+	private void MDX_F2_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -542,7 +542,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void MDX_N1_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
+	private void MDX_N1_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -550,7 +550,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void MDX_F1_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
+	private void MDX_F1_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -558,9 +558,9 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void ComboBox_PreviewMouseWheel(object P_0, MouseWheelEventArgs P_1)
+	private void ComboBox_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
 	{
-		ComboBox comboBox = (ComboBox)P_0;
+		ComboBox comboBox = (ComboBox)sender;
 		if (comboBox.Items.Count == 0)
 		{
 			return;
@@ -569,9 +569,9 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		checked
 		{
 			int selectedIndex2;
-			if (P_1.Delta <= 0)
+			if (e.Delta <= 0)
 			{
-				if (P_1.Delta >= 0)
+				if (e.Delta >= 0)
 				{
 					return;
 				}
@@ -582,11 +582,11 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 				selectedIndex2 = Math.Max(0, selectedIndex - 1);
 			}
 			comboBox.SelectedIndex = selectedIndex2;
-			P_1.Handled = true;
+			e.Handled = true;
 		}
 	}
 
-	private void A3_TextChanged(object P_0, TextChangedEventArgs P_1)
+	private void A3_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{
@@ -594,7 +594,7 @@ public partial class frmSimplyBeam : Window, IComponentConnector
 		}
 	}
 
-	private void MDX_F3_SelectionChanged(object P_0, SelectionChangedEventArgs P_1)
+	private void MDX_F3_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!booleanField_0038)
 		{

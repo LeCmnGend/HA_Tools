@@ -175,25 +175,25 @@ public partial class frmQuickCal : Window, IComponentConnector
 		Loaded += FrmQuickCal_Loaded;
 	}
 
-	private void FrmQuickCal_Loaded(object P_0, RoutedEventArgs P_1)
+	private void FrmQuickCal_Loaded(object sender, RoutedEventArgs e)
 	{
 		booleanField_0023 = false;
 	}
 
-	private void Cancel_Click(object P_0, RoutedEventArgs P_1)
+	private void Cancel_Click(object sender, RoutedEventArgs e)
 	{
 		Visibility = Visibility.Hidden;
 	}
 
-	private void MainBorder_MouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void MainBorder_MouseDown(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void Complete_Click(object P_0, RoutedEventArgs P_1)
+	private void Complete_Click(object sender, RoutedEventArgs e)
 	{
 		if (!Versioned.IsNumeric(RuntimeHelpers.GetObjectValue(lblKetQua.Content)))
 		{
@@ -207,22 +207,22 @@ public partial class frmQuickCal : Window, IComponentConnector
 		Visibility = Visibility.Hidden;
 	}
 
-	private void Input_TextChanged(object P_0, TextChangedEventArgs P_1)
+	private void Input_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		QuickCal();
 	}
 
-	private void RoundUp_CheckedChanged(object P_0, RoutedEventArgs P_1)
+	private void RoundUp_CheckedChanged(object sender, RoutedEventArgs e)
 	{
 		QuickCal();
 	}
 
-	private void NormalRound_CheckedChanged(object P_0, RoutedEventArgs P_1)
+	private void NormalRound_CheckedChanged(object sender, RoutedEventArgs e)
 	{
 		QuickCal();
 	}
 
-	private void AddOne_CheckedChanged(object P_0, RoutedEventArgs P_1)
+	private void AddOne_CheckedChanged(object sender, RoutedEventArgs e)
 	{
 		QuickCal();
 	}

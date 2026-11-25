@@ -868,15 +868,15 @@ public partial class frmMain : Window, IComponentConnector
 		MenuMaxSize_Click(null, null);
 	}
 
-	private void BorMain_MouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void BorMain_MouseDown(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void FrmMain_Loaded(object P_0, RoutedEventArgs P_1)
+	private void FrmMain_Loaded(object sender, RoutedEventArgs e)
 	{
 		HA_Bootstrap.Log("frmMain.Loaded: starting configuration");
 		Helper_KCSConfig.File_Load_KCS_Config();
@@ -893,38 +893,38 @@ public partial class frmMain : Window, IComponentConnector
 		HA_Bootstrap.Log("frmMain.Loaded: configuration complete");
 	}
 
-	private void BtnHoanThanh_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnHoanThanh_Click(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void MenuNew_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuNew_Click(object sender, RoutedEventArgs e)
 	{
 		GeneratedType_0009.jaF8c9nfgq();
 		GeneratedType_0004.zneI1RV4U();
 	}
 
-	private void MenuOpen_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuOpen_Click(object sender, RoutedEventArgs e)
 	{
 		GeneratedType_0006.Q1n865vGIk();
 		GeneratedType_0004.zneI1RV4U();
 		Reset_Vscroll();
 	}
 
-	private void MenuSave_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuSave_Click(object sender, RoutedEventArgs e)
 	{
 		HA_Bootstrap.Log("SAVE clicked");
 		GeneratedType_0006.uydHzdxveg();
 		HA_Bootstrap.Log("SAVE handler returned; starting export");
-		MenuExport_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+		MenuExport_Click(RuntimeHelpers.GetObjectValue(sender), e);
 	}
 
-	private void MenuSaveAs_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuSaveAs_Click(object sender, RoutedEventArgs e)
 	{
 		GeneratedType_0006.s4d8ThX9di();
-		MenuExport_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+		MenuExport_Click(RuntimeHelpers.GetObjectValue(sender), e);
 	}
 
-	private void MenuImport_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuImport_Click(object sender, RoutedEventArgs e)
 	{
 		GeneratedType_0007.mEW8Ferl8o();
 		GeneratedType_0011.SelectedTkIndex = clsCTK.TK_Num;
@@ -940,7 +940,7 @@ public partial class frmMain : Window, IComponentConnector
 		Reset_Vscroll();
 	}
 
-	private void MenuExport_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuExport_Click(object sender, RoutedEventArgs e)
 	{
 		string file_Name = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2568);
 		HA_Bootstrap.Log("EXPORT starting");
@@ -949,12 +949,12 @@ public partial class frmMain : Window, IComponentConnector
 		kcs_common_wpf.clsFunc.WPF_MsgBox_Thongbao(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2636));
 	}
 
-	private void MenuExit_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuExit_Click(object sender, RoutedEventArgs e)
 	{
 		Close();
 	}
 
-	private void MenuCopyChenThongKe_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuCopyChenThongKe_Click(object sender, RoutedEventArgs e)
 	{
 		if (!GeneratedType_0004.HcRsDLkgD())
 		{
@@ -989,7 +989,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void MenuThemDamDonGian_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuThemDamDonGian_Click(object sender, RoutedEventArgs e)
 	{
 		Topmost = false;
 		((frmSimplyBeam)GeneratedType_0011.SimplyBeamForm).txtName.Text = GeneratedType_0009.cFQ8klTwkU(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2704));
@@ -997,7 +997,7 @@ public partial class frmMain : Window, IComponentConnector
 		Topmost = chk_option.IsChecked.Value;
 	}
 
-	private void PicType_MouseLeftButtonDown(object P_0, MouseButtonEventArgs P_1)
+	private void PicType_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		Topmost = false;
 		((Window)GeneratedType_0011.TypeForm).ShowDialog();
@@ -1007,7 +1007,7 @@ public partial class frmMain : Window, IComponentConnector
 		AZ6HKY5340();
 	}
 
-	private void BtnClose_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnClose_Click(object sender, RoutedEventArgs e)
 	{
 		Close();
 		System.Windows.Application.Current.Shutdown();
@@ -1018,7 +1018,7 @@ public partial class frmMain : Window, IComponentConnector
 		VScrollBar1.ScrollToEnd();
 	}
 
-	private void BtnThemCauKien_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnThemCauKien_Click(object sender, RoutedEventArgs e)
 	{
 		checked
 		{
@@ -1078,7 +1078,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnSuaCauKien_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnSuaCauKien_Click(object sender, RoutedEventArgs e)
 	{
 		if (clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].A_Symbol == 2)
 		{
@@ -1107,7 +1107,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnXoaCauKien_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnXoaCauKien_Click(object sender, RoutedEventArgs e)
 	{
 		if (GeneratedType_0011.SelectedTkIndex == 0 || clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].A_Symbol == 2 || kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2924) + clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].B_Name.Trim() + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(2982)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel)
 		{
@@ -1140,7 +1140,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnThemThongKe_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnThemThongKe_Click(object sender, RoutedEventArgs e)
 	{
 		if (clsCTK.TK_Num == 0)
 		{
@@ -1335,7 +1335,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnSuaThongKe_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnSuaThongKe_Click(object sender, RoutedEventArgs e)
 	{
 		if (clsCTK.TK_List[GeneratedType_0011.SelectedTkIndex].A_Symbol == 1)
 		{
@@ -1482,7 +1482,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnXoaThongKe_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnXoaThongKe_Click(object sender, RoutedEventArgs e)
 	{
 		if (GeneratedType_0011.SelectedTkIndex == 0 || (GeneratedType_0011.SelectedTkIndexes.Count > 1 && kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3492)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel))
 		{
@@ -1547,12 +1547,12 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnHuyBo_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnHuyBo_Click(object sender, RoutedEventArgs e)
 	{
 		Close();
 	}
 
-	private void ChkPowerInsert_Click(object P_0, RoutedEventArgs P_1)
+	private void ChkPowerInsert_Click(object sender, RoutedEventArgs e)
 	{
 		checked
 		{
@@ -1598,7 +1598,7 @@ public partial class frmMain : Window, IComponentConnector
 		P_0.Focus();
 	}
 
-	private void ChkPowerInsert_CheckedChanged(object P_0, RoutedEventArgs P_1)
+	private void ChkPowerInsert_CheckedChanged(object sender, RoutedEventArgs e)
 	{
 		if (!chkPower_Insert.IsChecked == true)
 		{
@@ -1607,86 +1607,86 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void BtnTinhNhanhSoLuong_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnTinhNhanhSoLuong_Click(object sender, RoutedEventArgs e)
 	{
 		Topmost = false;
 		((Window)GeneratedType_0011.QuickCalForm).ShowDialog();
 	}
 
-	private void BtnLayNhanhChieuDai_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnLayNhanhChieuDai_Click(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void BtnDiChuyenXuong_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnDiChuyenXuong_Click(object sender, RoutedEventArgs e)
 	{
 		generatedMethod_0182();
 	}
 
-	private void BtnDiChuyenLen_Click(object P_0, RoutedEventArgs P_1)
+	private void BtnDiChuyenLen_Click(object sender, RoutedEventArgs e)
 	{
 		QTAHFDp2pk();
 	}
 
-	private void generatedMethod_0173(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0173(object sender, RoutedEventArgs e)
 	{
 		generatedMethod_0181();
 	}
 
-	private void generatedMethod_0174(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0174(object sender, RoutedEventArgs e)
 	{
 		ynWHllUbqr();
 	}
 
-	private void VScrollBar1_PreviewKeyDown(object P_0, KeyEventArgs P_1)
+	private void VScrollBar1_PreviewKeyDown(object sender, KeyEventArgs e)
 	{
-		if (P_1.Key == Key.Delete)
+		if (e.Key == Key.Delete)
 		{
-			BtnXoaCauKien_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			BtnXoaThongKe_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+			BtnXoaCauKien_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			BtnXoaThongKe_Click(RuntimeHelpers.GetObjectValue(sender), e);
 		}
-		if (P_1.Key == Key.Down)
+		if (e.Key == Key.Down)
 		{
-			BtnDiChuyenXuong_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+			BtnDiChuyenXuong_Click(RuntimeHelpers.GetObjectValue(sender), e);
 		}
-		if (P_1.Key == Key.Up)
+		if (e.Key == Key.Up)
 		{
-			BtnDiChuyenLen_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+			BtnDiChuyenLen_Click(RuntimeHelpers.GetObjectValue(sender), e);
 		}
 	}
 
-	private void FrmMain_PreviewKeyDown(object P_0, KeyEventArgs P_1)
+	private void FrmMain_PreviewKeyDown(object sender, KeyEventArgs e)
 	{
-		if (P_1.Key == Key.S && (Keyboard.Modifiers & (ModifierKeys.Control | ModifierKeys.Shift)) == (ModifierKeys.Control | ModifierKeys.Shift))
+		if (e.Key == Key.S && (Keyboard.Modifiers & (ModifierKeys.Control | ModifierKeys.Shift)) == (ModifierKeys.Control | ModifierKeys.Shift))
 		{
-			MenuSaveAs_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			P_1.Handled = true;
+			MenuSaveAs_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			e.Handled = true;
 		}
-		else if (P_1.Key == Key.S && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
+		else if (e.Key == Key.S && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
 		{
-			MenuSave_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			P_1.Handled = true;
+			MenuSave_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			e.Handled = true;
 		}
-		if (P_1.Key == Key.O && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
+		if (e.Key == Key.O && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
 		{
-			MenuOpen_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			P_1.Handled = true;
+			MenuOpen_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			e.Handled = true;
 		}
-		if (P_1.Key == Key.N && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
+		if (e.Key == Key.N && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
 		{
-			MenuNew_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			P_1.Handled = true;
+			MenuNew_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			e.Handled = true;
 		}
-		if (P_1.Key == Key.I && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
+		if (e.Key == Key.I && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
 		{
-			MenuImport_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			P_1.Handled = true;
+			MenuImport_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			e.Handled = true;
 		}
-		if (P_1.Key == Key.E && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
+		if (e.Key == Key.E && (Keyboard.Modifiers & ModifierKeys.Control) == ModifierKeys.Control)
 		{
-			MenuExport_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
-			P_1.Handled = true;
+			MenuExport_Click(RuntimeHelpers.GetObjectValue(sender), e);
+			e.Handled = true;
 		}
-		if (P_1.Key == Key.Escape)
+		if (e.Key == Key.Escape)
 		{
 			foreach (UIElement child in Stack_ThongKe.Children)
 			{
@@ -1702,32 +1702,32 @@ public partial class frmMain : Window, IComponentConnector
 					}
 				}
 			}
-			P_1.Handled = true;
+			e.Handled = true;
 		}
-		if (P_1.Key == Key.Return)
+		if (e.Key == Key.Return)
 		{
 			if (GeneratedType_0011.SelectedTkIndex != 0)
 			{
-				BtnSuaThongKe_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+				BtnSuaThongKe_Click(RuntimeHelpers.GetObjectValue(sender), e);
 			}
 			else
 			{
-				BtnThemThongKe_Click(RuntimeHelpers.GetObjectValue(P_0), P_1);
+				BtnThemThongKe_Click(RuntimeHelpers.GetObjectValue(sender), e);
 				txtSH.Focus();
 			}
 		}
-		if (P_1.Key == Key.F5)
+		if (e.Key == Key.F5)
 		{
-			iWZHDGi56e(RuntimeHelpers.GetObjectValue(P_0), P_1);
+			iWZHDGi56e(RuntimeHelpers.GetObjectValue(sender), e);
 		}
 	}
 
-	private void MenuCaiDat_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuCaiDat_Click(object sender, RoutedEventArgs e)
 	{
 		ctk_common.clsFunc.Command_view_Setting();
 	}
 
-	private void ChkOption_CheckedChanged(object P_0, RoutedEventArgs P_1)
+	private void ChkOption_CheckedChanged(object sender, RoutedEventArgs e)
 	{
 		bool? isChecked = chk_option.IsChecked;
 		if (isChecked != true)
@@ -1743,12 +1743,12 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void MenuXuatExcel_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuXuatExcel_Click(object sender, RoutedEventArgs e)
 	{
 		GeneratedType_0006.rYW87mC0u1();
 	}
 
-	private void VScrollBar1_PreviewMouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void VScrollBar1_PreviewMouseDown(object sender, MouseButtonEventArgs e)
 	{
 		if (!Keyboard.IsKeyDown(Key.LeftCtrl) && !Keyboard.IsKeyDown(Key.RightCtrl))
 		{
@@ -1886,7 +1886,7 @@ public partial class frmMain : Window, IComponentConnector
 		return true;
 	}
 
-	private void iWZHDGi56e(object P_0, KeyEventArgs P_1)
+	private void iWZHDGi56e(object sender, KeyEventArgs e)
 	{
 		if (kcs_common_wpf.clsFunc.WPF_MsgBox_Confirm(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3590)) == kcs_common_wpf.clsFunc.ENUM_Dialog_Result.Cancel)
 		{
@@ -1914,25 +1914,25 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void xpUHZChluK(object P_0, RoutedEventArgs P_1)
+	private void xpUHZChluK(object sender, RoutedEventArgs e)
 	{
 		Width = 550.0;
 		Height = 700.0;
 	}
 
-	private void MenuMiniSize_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuMiniSize_Click(object sender, RoutedEventArgs e)
 	{
 		Width = 550.0;
 		Height = 670.0;
 	}
 
-	private void MenuMaxSize_Click(object P_0, RoutedEventArgs P_1)
+	private void MenuMaxSize_Click(object sender, RoutedEventArgs e)
 	{
 		Width = 550.0;
 		Height = SystemParameters.PrimaryScreenHeight - 200.0;
 	}
 
-	private void generatedMethod_0184(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0184(object sender, RoutedEventArgs e)
 	{
 		kcs_common_wpf.clsFunc.WPF_MsgBox_Thongbao(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(3666));
 	}
@@ -1963,7 +1963,7 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
-	private void TxtFi_TextChanged(object P_0, TextChangedEventArgs P_1)
+	private void TxtFi_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		try
 		{
