@@ -189,7 +189,7 @@ public partial class ctr_Body : UserControl, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void Body_MouseLeftButtonDown(object P_0, MouseButtonEventArgs P_1)
+	private void Body_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 	}
 

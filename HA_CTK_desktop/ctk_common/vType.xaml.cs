@@ -1089,17 +1089,17 @@ public partial class vType : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void MainBorder_MouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void MainBorder_MouseDown(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void generatedMethod_0330(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0330(object sender, MouseButtonEventArgs e)
 	{
-		if (!(P_0 is Image { Name: var name }))
+		if (!(sender is Image { Name: var name }))
 		{
 			return;
 		}

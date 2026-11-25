@@ -266,15 +266,15 @@ public partial class vSetting : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_0260(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0260(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void generatedMethod_0261(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0261(object sender, RoutedEventArgs e)
 	{
 		clsSYS_TYPE.SYS_Config.L_Steel = Conversions.ToDecimal(txt_L_Steel.Text);
 		clsSYS_TYPE.SYS_Config.R_Steel = Conversions.ToDecimal(txt_R_Steel.Text);
@@ -283,16 +283,16 @@ public partial class vSetting : Window, IComponentConnector
 		Close();
 	}
 
-	private void h6UFFaa1VZ(object P_0, RoutedEventArgs P_1)
+	private void h6UFFaa1VZ(object sender, RoutedEventArgs e)
 	{
 		Close();
 	}
 
-	private void generatedMethod_0262(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0262(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void generatedMethod_0263(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0263(object sender, RoutedEventArgs e)
 	{
 		clsSYS_TYPE.Load_Config();
 		txt_L_Steel.Text = Conversions.ToString(clsSYS_TYPE.SYS_Config.L_Steel);
@@ -309,19 +309,19 @@ public partial class vSetting : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_0264(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_0264(object sender, MouseButtonEventArgs e)
 	{
 		img_L_Steel.Visibility = Visibility.Visible;
 		img_R_Steel.Visibility = Visibility.Hidden;
 	}
 
-	private void DA2FNHAKPk(object P_0, MouseButtonEventArgs P_1)
+	private void DA2FNHAKPk(object sender, MouseButtonEventArgs e)
 	{
 		img_L_Steel.Visibility = Visibility.Hidden;
 		img_R_Steel.Visibility = Visibility.Visible;
 	}
 
-	private void generatedMethod_0265(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_0265(object sender, RoutedEventArgs e)
 	{
 		if (!clsSYS_TYPE.SYS_Config.Chk_isSL)
 		{
