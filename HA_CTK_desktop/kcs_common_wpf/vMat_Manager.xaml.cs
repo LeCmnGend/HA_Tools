@@ -152,19 +152,19 @@ public partial class vMat_Manager : Window, IComponentConnector
 		clsFunc.WPF_Relist_Array_to_Combo(cboMat_Type, clsSYS_TYPE.Get_MatType_Array());
 	}
 
-	private void MaterialManager_Loaded(object P_0, RoutedEventArgs P_1)
+	private void MaterialManager_Loaded(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void generatedMethod_1095(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1095(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void tlyaUBGpLp(object P_0, MouseButtonEventArgs P_1)
+	private void tlyaUBGpLp(object sender, MouseButtonEventArgs e)
 	{
 		object objectValue = RuntimeHelpers.GetObjectValue(gridMain.SelectedItem);
 		vMat_Editor vMat_Editor2 = new vMat_Editor(Conversions.ToInteger(NewLateBinding.LateIndexGet(objectValue, new object[1] { LetBIuqOruLeKeHSpX0.MWUqsW1pSe(23948) }, null)));
@@ -174,7 +174,7 @@ public partial class vMat_Manager : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1096(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1096(object sender, RoutedEventArgs e)
 	{
 		vMat_Editor vMat_Editor2 = new vMat_Editor(clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem)), clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem)));
 		if (!vMat_Editor2.ShowDialog() != true)
@@ -183,11 +183,11 @@ public partial class vMat_Manager : Window, IComponentConnector
 		}
 	}
 
-	private void Confirm_Click(object P_0, RoutedEventArgs P_1)
+	private void Confirm_Click(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void generatedMethod_1098(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1098(object sender, SelectionChangedEventArgs e)
 	{
 		clsSYS_TYPE.ENUM_Design_CODE design_code = clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem));
 		clsSYS_TYPE.ENUM_MAT_Type mat_type = clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem));

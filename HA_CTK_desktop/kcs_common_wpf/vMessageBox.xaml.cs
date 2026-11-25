@@ -182,7 +182,7 @@ public partial class vMessageBox : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1138(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1138(object sender, RoutedEventArgs e)
 	{
 		if (clsSYS_VAR.SYS_Language != 0)
 		{
@@ -194,21 +194,21 @@ public partial class vMessageBox : Window, IComponentConnector
 		}
 	}
 
-	private void LZWCURZSXi(object P_0, MouseButtonEventArgs P_1)
+	private void LZWCURZSXi(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void ymwC9AAIYH(object P_0, RoutedEventArgs P_1)
+	private void ymwC9AAIYH(object sender, RoutedEventArgs e)
 	{
 		result = clsFunc.ENUM_Dialog_Result.YesOk;
 		DialogResult = true;
 	}
 
-	private void generatedMethod_1139(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1139(object sender, RoutedEventArgs e)
 	{
 		result = clsFunc.ENUM_Dialog_Result.No;
 		DialogResult = true;

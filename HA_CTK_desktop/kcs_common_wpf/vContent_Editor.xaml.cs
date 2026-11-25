@@ -148,9 +148,9 @@ public partial class vContent_Editor : Window, IComponentConnector
 		}
 	}
 
-	private void nrG31Ofoej(object P_0, MouseButtonEventArgs P_1)
+	private void nrG31Ofoej(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
@@ -185,7 +185,7 @@ public partial class vContent_Editor : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1055(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1055(object sender, RoutedEventArgs e)
 	{
 		clsFunc_Editor.cSTR_ContentUnit_Info cSTR_ContentUnit_Info = new clsFunc_Editor.cSTR_ContentUnit_Info();
 		cSTR_ContentUnit_Info.type = clsFunc_Editor.ENUM_ContentUnit_Type.Text;
@@ -194,7 +194,7 @@ public partial class vContent_Editor : Window, IComponentConnector
 		Show_Content();
 	}
 
-	private void generatedMethod_1056(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1056(object sender, RoutedEventArgs e)
 	{
 		OpenFileDialog openFileDialog = new OpenFileDialog
 		{
@@ -213,15 +213,15 @@ public partial class vContent_Editor : Window, IComponentConnector
 		}
 	}
 
-	private void AddYouTube_Click(object P_0, RoutedEventArgs P_1)
+	private void AddYouTube_Click(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void SaveAndExit_Click(object P_0, RoutedEventArgs P_1)
+	private void SaveAndExit_Click(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void Delete_Click(object P_0, RoutedEventArgs P_1)
+	private void Delete_Click(object sender, RoutedEventArgs e)
 	{
 	}
 

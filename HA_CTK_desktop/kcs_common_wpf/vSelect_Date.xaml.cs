@@ -109,15 +109,15 @@ public partial class vSelect_Date : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_1165(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1165(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void generatedMethod_1166(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1166(object sender, RoutedEventArgs e)
 	{
 		result = dpSDate.SelectedDate.Value;
 		DialogResult = true;

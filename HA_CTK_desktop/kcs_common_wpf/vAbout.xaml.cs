@@ -208,20 +208,20 @@ public partial class vAbout : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void xqiCQOJMq2(object P_0, MouseButtonEventArgs P_1)
+	private void xqiCQOJMq2(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void OBECpaxy4l(object P_0, RoutedEventArgs P_1)
+	private void OBECpaxy4l(object sender, RoutedEventArgs e)
 	{
 		DialogResult = true;
 	}
 
-	private void generatedMethod_1126(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1126(object sender, RoutedEventArgs e)
 	{
 		try
 		{
@@ -234,7 +234,7 @@ public partial class vAbout : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1127(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1127(object sender, RoutedEventArgs e)
 	{
 		try
 		{

@@ -23,7 +23,7 @@ public partial class ctrContentUnit_Image : UserControl, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void ImageUnit_MouseDown(object P_0, MouseButtonEventArgs P_1)
+	private void ImageUnit_MouseDown(object sender, MouseButtonEventArgs e)
 	{
 	}
 

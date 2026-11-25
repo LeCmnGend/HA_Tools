@@ -547,12 +547,12 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 		backgroundWorkerField_0983.RunWorkerCompleted += RenderWorkerCompleted;
 	}
 
-	private void vvN2NOKqhc(object P_0, DoWorkEventArgs P_1)
+	private void vvN2NOKqhc(object sender, DoWorkEventArgs e)
 	{
 		Dispatcher.Invoke(generatedMethod_0994);
 	}
 
-	private void RenderWorkerCompleted(object P_0, RunWorkerCompletedEventArgs P_1)
+	private void RenderWorkerCompleted(object sender, RunWorkerCompletedEventArgs e)
 	{
 	}
 
@@ -1166,14 +1166,14 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 		lblXY.Text = string.Format(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(32880), Math.Round(P_0.X, 1), Math.Round(P_0.Y, 1));
 	}
 
-	private void Canvas_LayoutUpdated(object P_0, EventArgs P_1)
+	private void Canvas_LayoutUpdated(object sender, EventArgs e)
 	{
 	}
 
-	private void generatedMethod_1004(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1004(object sender, MouseButtonEventArgs e)
 	{
-		pointField_0981 = P_1.GetPosition(mainCanvas);
-		switch (P_1.ChangedButton)
+		pointField_0981 = e.GetPosition(mainCanvas);
+		switch (e.ChangedButton)
 		{
 		case MouseButton.Left:
 			if (int32Field_0972 > 0)
@@ -1211,7 +1211,7 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 			}
 			break;
 		case MouseButton.Middle:
-			if (P_1.ClickCount != 2)
+			if (e.ClickCount != 2)
 			{
 				pointField_0979.X = Convert.ToDouble(generatedField_0970.Bx);
 				pointField_0979.Y = Convert.ToDouble(generatedField_0970.By);
@@ -1230,16 +1230,16 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1005(object P_0, MouseEventArgs P_1)
+	private void generatedMethod_1005(object sender, MouseEventArgs e)
 	{
-		AMC2zfxtoQ = P_1.GetPosition(mainCanvas);
-		if (P_1.MiddleButton == MouseButtonState.Pressed)
+		AMC2zfxtoQ = e.GetPosition(mainCanvas);
+		if (e.MiddleButton == MouseButtonState.Pressed)
 		{
 			generatedField_0970.Move(pointField_0979, AMC2zfxtoQ, pointField_0981);
 			Draw_Model();
 			return;
 		}
-		if (P_1.LeftButton == MouseButtonState.Pressed)
+		if (e.LeftButton == MouseButtonState.Pressed)
 		{
 			switch (Mouse_Event)
 			{
@@ -1334,10 +1334,10 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 		}
 	}
 
-	private void tf32drUXWX(object P_0, MouseButtonEventArgs P_1)
+	private void tf32drUXWX(object sender, MouseButtonEventArgs e)
 	{
-		rdn364kc7d = P_1.GetPosition(mainCanvas);
-		if (P_1.ChangedButton == MouseButton.Left)
+		rdn364kc7d = e.GetPosition(mainCanvas);
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			switch (Mouse_Event)
 			{
@@ -1357,11 +1357,11 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1006(object P_0, MouseWheelEventArgs P_1)
+	private void generatedMethod_1006(object sender, MouseWheelEventArgs e)
 	{
 		if (isCanZoom)
 		{
-			if (P_1.Delta > 0)
+			if (e.Delta > 0)
 			{
 				generatedField_0970.Zoom_In(AMC2zfxtoQ);
 			}
@@ -1373,7 +1373,7 @@ public partial class ctrCanvas_v2 : UserControl, IComponentConnector
 		}
 	}
 
-	private void Canvas_SizeChanged(object P_0, SizeChangedEventArgs P_1)
+	private void Canvas_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 	}
 

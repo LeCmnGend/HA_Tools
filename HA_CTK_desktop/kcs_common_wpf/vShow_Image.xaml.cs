@@ -86,9 +86,9 @@ public partial class vShow_Image : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_1195(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1195(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}

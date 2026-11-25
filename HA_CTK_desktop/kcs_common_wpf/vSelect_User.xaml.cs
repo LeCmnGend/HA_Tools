@@ -224,9 +224,9 @@ public partial class vSelect_User : Window, IComponentConnector
 		Relist_Selected_List();
 	}
 
-	private void DNLGipVjZP(object P_0, MouseButtonEventArgs P_1)
+	private void DNLGipVjZP(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
@@ -247,7 +247,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		return true;
 	}
 
-	private void BIKGUUTOh9(object P_0, RoutedEventArgs P_1)
+	private void BIKGUUTOh9(object sender, RoutedEventArgs e)
 	{
 		if (Check_Input())
 		{
@@ -256,7 +256,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1183(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1183(object sender, SelectionChangedEventArgs e)
 	{
 		if (clsSYS_VAR.SYS_Load_File_Status)
 		{
@@ -282,7 +282,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		Relist_Selected_List();
 	}
 
-	private void generatedMethod_1184(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1184(object sender, SelectionChangedEventArgs e)
 	{
 		if (clsSYS_VAR.SYS_Load_File_Status)
 		{
@@ -322,12 +322,12 @@ public partial class vSelect_User : Window, IComponentConnector
 		clsSYS_VAR.SYS_Load_File_Status = false;
 	}
 
-	private void generatedMethod_1185(object P_0, TextChangedEventArgs P_1)
+	private void generatedMethod_1185(object sender, TextChangedEventArgs e)
 	{
 		Relist_Search_List(txtSearch.Text);
 	}
 
-	private void CloseSearch_Click(object P_0, RoutedEventArgs P_1)
+	private void CloseSearch_Click(object sender, RoutedEventArgs e)
 	{
 	}
 
@@ -375,7 +375,7 @@ public partial class vSelect_User : Window, IComponentConnector
 		}
 	}
 
-	private void Search_TextChanged(object P_0, TextChangedEventArgs P_1)
+	private void Search_TextChanged(object sender, TextChangedEventArgs e)
 	{
 	}
 

@@ -72,12 +72,12 @@ public partial class ctrContentUnit_Text : UserControl, IComponentConnector
 		txtEditor.Visibility = Visibility.Hidden;
 	}
 
-	private void generatedMethod_1043(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1043(object sender, MouseButtonEventArgs e)
 	{
 		Show_Editor_Ex();
 	}
 
-	private void generatedMethod_1044(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1044(object sender, RoutedEventArgs e)
 	{
 		Update_Value();
 	}
@@ -100,9 +100,9 @@ public partial class ctrContentUnit_Text : UserControl, IComponentConnector
 		generatedField_1041.content = lblShowText.Text;
 	}
 
-	private void generatedMethod_1045(object P_0, KeyEventArgs P_1)
+	private void generatedMethod_1045(object sender, KeyEventArgs e)
 	{
-		Key key = P_1.Key;
+		Key key = e.Key;
 		if (key == Key.Return)
 		{
 			Update_Value();

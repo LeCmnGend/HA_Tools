@@ -66,15 +66,15 @@ public partial class Form_Template_Empty : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_1115(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1115(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void generatedMethod_1116(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1116(object sender, RoutedEventArgs e)
 	{
 		DialogResult = true;
 	}

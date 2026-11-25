@@ -133,15 +133,15 @@ public partial class vSelect_Version : Window, IComponentConnector
 		clsFunc.WPF_Relist_Array_to_Combo(cboSoft, softname_array);
 	}
 
-	private void generatedMethod_1192(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1192(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void wATRHCN2RV(object P_0, RoutedEventArgs P_1)
+	private void wATRHCN2RV(object sender, RoutedEventArgs e)
 	{
 		if (lstCheckBox.SelectedIndex < 0)
 		{
@@ -158,7 +158,7 @@ public partial class vSelect_Version : Window, IComponentConnector
 		DialogResult = true;
 	}
 
-	private void generatedMethod_1193(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1193(object sender, MouseButtonEventArgs e)
 	{
 		mdSoftVersions mdSoftVersions2 = (mdSoftVersions)lstCheckBox.SelectedItem;
 		if (mdSoftVersions2 != null)
@@ -173,7 +173,7 @@ public partial class vSelect_Version : Window, IComponentConnector
 		}
 	}
 
-	private void RKGROD6AAK(object P_0, SelectionChangedEventArgs P_1)
+	private void RKGROD6AAK(object sender, SelectionChangedEventArgs e)
 	{
 		string text = Conversions.ToString(cboSoft.SelectedItem);
 		if (text == null)

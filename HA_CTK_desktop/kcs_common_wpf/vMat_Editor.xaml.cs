@@ -769,13 +769,13 @@ public partial class vMat_Editor : Window, IComponentConnector
 		}
 	}
 
-	private void MaterialEditor_Loaded(object P_0, RoutedEventArgs P_1)
+	private void MaterialEditor_Loaded(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void VjIavarnn9(object P_0, MouseButtonEventArgs P_1)
+	private void VjIavarnn9(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
@@ -786,7 +786,7 @@ public partial class vMat_Editor : Window, IComponentConnector
 		return true;
 	}
 
-	private void generatedMethod_1089(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1089(object sender, RoutedEventArgs e)
 	{
 		if (Check_Input())
 		{
@@ -816,7 +816,7 @@ public partial class vMat_Editor : Window, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1090(object P_0, SelectionChangedEventArgs P_1)
+	private void generatedMethod_1090(object sender, SelectionChangedEventArgs e)
 	{
 		Show_Form(clsSYS_TYPE.Return_Design_CODE_ID_by_Label(Conversions.ToString(cboDesign_CODE.SelectedItem)), clsSYS_TYPE.Return_MAT_Type_ID_by_Label(Conversions.ToString(cboMat_Type.SelectedItem)));
 	}

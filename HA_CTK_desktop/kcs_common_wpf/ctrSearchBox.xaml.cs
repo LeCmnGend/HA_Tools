@@ -122,7 +122,7 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 		clsSYS_VAR.SYS_Load_File_Status = false;
 	}
 
-	private void generatedMethod_1025(object P_0, TextChangedEventArgs P_1)
+	private void generatedMethod_1025(object sender, TextChangedEventArgs e)
 	{
 		if (!clsSYS_VAR.SYS_Load_File_Status)
 		{
@@ -134,7 +134,7 @@ public partial class ctrSearchBox : UserControl, IComponentConnector
 		}
 	}
 
-	private void generatedMethod_1026(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1026(object sender, RoutedEventArgs e)
 	{
 		clsSYS_VAR.SYS_Load_File_Status = true;
 		txtSearch.Text = "";

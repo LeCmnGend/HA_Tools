@@ -121,7 +121,7 @@ public partial class vNotification : Window, IComponentConnector
 		txtMessage_Content.Text = message_content;
 	}
 
-	private void generatedMethod_1144(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1144(object sender, RoutedEventArgs e)
 	{
 		DoubleAnimation doubleAnimation = new DoubleAnimation();
 		doubleAnimation.From = SystemParameters.WorkArea.Height;
@@ -136,7 +136,7 @@ public partial class vNotification : Window, IComponentConnector
 		dispatcherTimerField_1140.Start();
 	}
 
-	private void V7UCwTsps3(object P_0, RoutedEventArgs P_1)
+	private void V7UCwTsps3(object sender, RoutedEventArgs e)
 	{
 		Close();
 	}
@@ -146,7 +146,7 @@ public partial class vNotification : Window, IComponentConnector
 		Close();
 	}
 
-	private void generatedMethod_1145(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1145(object sender, MouseButtonEventArgs e)
 	{
 		Window window = GeneratedType_0110.ijCCPgNjdo();
 		Window window2 = window;

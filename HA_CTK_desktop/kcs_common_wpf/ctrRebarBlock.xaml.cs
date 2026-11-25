@@ -98,11 +98,11 @@ public partial class ctrRebarBlock : UserControl, IComponentConnector
 		return sTR_BAR_INFOField_1016;
 	}
 
-	private void RebarBlock_Loaded(object P_0, RoutedEventArgs P_1)
+	private void RebarBlock_Loaded(object sender, RoutedEventArgs e)
 	{
 	}
 
-	private void ute35LdpKG(object P_0, MouseButtonEventArgs P_1)
+	private void ute35LdpKG(object sender, MouseButtonEventArgs e)
 	{
 		clsSYS_TYPE.STR_BAR_INFO default_value = default;
 		default_value.Set_from_ShowText(lblTextShow.Text);

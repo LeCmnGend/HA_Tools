@@ -150,15 +150,15 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_1158(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1158(object sender, MouseButtonEventArgs e)
 	{
-		if (P_1.ChangedButton == MouseButton.Left)
+		if (e.ChangedButton == MouseButton.Left)
 		{
 			DragMove();
 		}
 	}
 
-	private void generatedMethod_1159(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1159(object sender, RoutedEventArgs e)
 	{
 		foreach (object selectedItem in ListCheckbox.SelectedItems)
 		{
@@ -171,12 +171,12 @@ public partial class vSelect_CheckList : Window, IComponentConnector
 		}
 	}
 
-	private void X04GY43TYC(object P_0, RoutedEventArgs P_1)
+	private void X04GY43TYC(object sender, RoutedEventArgs e)
 	{
 		ListCheckbox.SelectedItems.Clear();
 	}
 
-	private void generatedMethod_1160(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1160(object sender, RoutedEventArgs e)
 	{
 		foreach (object item in (IEnumerable)ListCheckbox.Items)
 		{

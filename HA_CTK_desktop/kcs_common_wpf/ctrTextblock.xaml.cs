@@ -119,7 +119,7 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		InitializeComponent();
 	}
 
-	private void generatedMethod_1032(object P_0, MouseButtonEventArgs P_1)
+	private void generatedMethod_1032(object sender, MouseButtonEventArgs e)
 	{
 		lblTextShow.Visibility = Visibility.Hidden;
 		TextBox textBox = txtInput;
@@ -130,9 +130,9 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		textBox = null;
 	}
 
-	private void generatedMethod_1033(object P_0, KeyEventArgs P_1)
+	private void generatedMethod_1033(object sender, KeyEventArgs e)
 	{
-		switch (P_1.Key)
+		switch (e.Key)
 		{
 		case Key.Escape:
 			lblTextShow.Visibility = Visibility.Visible;
@@ -147,12 +147,12 @@ public partial class ctrTextblock : UserControl, IComponentConnector
 		}
 	}
 
-	private void Vp7320ZLZP(object P_0, RoutedEventArgs P_1)
+	private void Vp7320ZLZP(object sender, RoutedEventArgs e)
 	{
 		lblTextShow.Text = ShowValue;
 	}
 
-	private void generatedMethod_1034(object P_0, RoutedEventArgs P_1)
+	private void generatedMethod_1034(object sender, RoutedEventArgs e)
 	{
 		lblTextShow.Visibility = Visibility.Visible;
 		txtInput.Visibility = Visibility.Hidden;
