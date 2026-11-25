@@ -21,13 +21,6 @@
     <RootNamespace />
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="kcs_common\clsKCS_API.cs" />
-    <Compile Remove="kcs_common\clsFunc_NamePipes.cs" />
-    <Compile Remove="kcs_common\clsFirebase.cs" />
-    <Compile Remove="kcs_common\clsFirebase_KCM.cs" />
-    <Compile Remove="kcs_common\clsFirebase_KPM.cs" />
-    <!-- Archived license/IPC snapshots are evidence only and must not compile. -->
-    <Compile Remove="archive\**\*.cs" />
     <None Remove="EqLrsC6TQ6japDIUa1.cI5BOT7A1dsOslIMjc" />
     <None Remove="SpJqY8OyYmIUpxx0mf.xECqZd4Bx9x782aiEh" />
     <None Remove="u0JtUOFXhqEHOV7Qop.ekTdwmv6S8eblJD5tj" />
