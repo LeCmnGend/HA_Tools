@@ -150,3 +150,39 @@ For each of the 7 pairs:
 - The helper copies stay until reference analysis says otherwise.
 - The generated namespaces stay in this pass.
 - Runtime coverage uses a scratch copy, so the repo is never instrumented.
+
+## Execution log (2026-11-25)
+
+Corrections found while executing:
+- Phase 1 found 8 empty files, not 7 (the `-PrivateImplementationDetails-.cs`
+  file was the group leader in the hash survey).
+- Phase 3 found only one of the five listed files on disk: `clsFunc_NamePipes.cs`.
+  `clsKCS_API.cs` and `clsFirebase*.cs` were already absent, so their
+  `Compile Remove` entries were dead and were removed. `archive\` was absent too.
+  The file that was deleted was approved in the design as part of the five.
+
+| Phase | Commit | Result |
+|-------|--------|--------|
+| 0 baseline | `1fe320d` (design doc) | Build 0 errors, 0 warnings, 1275 `.cs` files |
+| 1 empty files | `2817bb0` | 8 files removed, build 0 errors, deployed |
+| 2 namespace copies | `4fe4d68`, `1f19403`, `b93c13b`, `7d80b1c`, `a77b105` | 9 copies removed (one name per commit), build 0 errors, deployed |
+| 3 excluded files | `2c53c27` | 1 file and 7 dead `Compile Remove` lines removed, build 0 errors, deployed |
+| 4 runtime confirmation | not performed | See below |
+| 5 verification | this commit | Fresh clone builds with 0 errors; 1257 `.cs` files |
+
+Kept on purpose:
+- `ctk_2024` `Helper_Func`, `Helper_Math`, `Helper_KCSConfig`: referenced by
+  `frmMain` or generated namespaces.
+- `kcs_common_zalo` `Helper_Func`, `Helper_Math`: referenced by generated namespaces.
+- `vAbout.xaml.cs` `Compile Remove` line: kept until its use is checked.
+- All 128 random-named folders: generated code, out of scope (Phase 6).
+
+Phase 4 was not performed. Confirming "never ran" needs an instrumented build and
+someone driving every feature in the app. Every removal above had zero references in a
+text-wide search (`.cs`, `.xaml`, and other text files), so the removed code had no
+static path to a caller. Runtime-only callers (reflection, string lookup) were not
+ruled out beyond that search. A later instrumented run can check this.
+
+Deployment: `C:\HA_TOOL\HA_CTK` was overwritten after phases 1, 2, and 3. The app
+launched and stayed responsive after each. One early exit happened when a previous
+instance was still shutting down; a relaunch worked.
