@@ -2,7 +2,8 @@
 
 Date: 2026-11-25
 Project: `HA_CTK_desktop/` (branch `CCU12`)
-Status: DRAFT, awaiting user approval. No code changes until approved.
+Status: APPROVED 2026-11-25, then STOPPED after phase 1 (see Stop decision below).
+Merge and delete phases are cancelled by the user. Renaming is optional and not started.
 
 ## Intent
 
@@ -111,3 +112,16 @@ listed in the report.
   in any text file outside their own file. Phase 1 may proceed once the design is approved.
 - After the 984 stubs are removed, 273 `.cs` files remain. Of those, 59 have 20 lines
   or fewer, and 128 are the single generated file in each random-named folder.
+
+## Stop decision (2026-11-25)
+
+- Phase 1 deleted the 984 stubs (`1ab1d83`). Startup failed in `ctk_2024.Application`
+  static initialization: a metadata-token resolver
+  (`NWJHUofTVclPeMHA6O2/AOEn85ozL7BrGktu5AT.cs`, 14 call sites in 2 files) looks up types
+  by token. Deleting or merging types shifts the tokens of later types. Renames do not.
+- The commit was reverted with `dd2d4e1` and the restored build launches.
+- The user chose to stop the merge and delete work. The current code is kept.
+- Renaming is not started. If it is started later, it must avoid the token resolver
+  and XAML handler names, and a feature-by-feature test must come first.
+- Earlier cleanup (8 empty files, 9 namespace copies, `clsFunc_NamePipes.cs`) also
+  shifted tokens. It was verified by launch only, so a feature test is recommended.
