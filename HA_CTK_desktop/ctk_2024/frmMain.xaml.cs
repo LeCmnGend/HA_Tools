@@ -876,6 +876,13 @@ public partial class frmMain : Window, IComponentConnector
 		}
 	}
 
+	private void FrmMain_Closed(object sender, System.EventArgs e)
+	{
+		// Hidden child forms (for example frmSimplyBeam, frmType) cancel their own close and stay
+		// in Application.Windows, so the OS close path would never shut the app down. Shut it down here.
+		System.Windows.Application.Current.Shutdown();
+	}
+
 	private void FrmMain_Loaded(object sender, RoutedEventArgs e)
 	{
 		HA_Bootstrap.Log("frmMain.Loaded: starting configuration");
