@@ -18,6 +18,11 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 - unconfirmed targets: `HA_CONFIG` => no copy until the user confirms a target and it is recorded in DECISIONS.md
 - `HA_CONFIG.csproj` currently deploys to the legacy `F:\Resources`; it conflicts with `@resources` above and needs a user decision before this rule applies to it
 
+## Git commits with shared memory (all clients)
+! Every git commit also includes all `.ai-context/` files, and each commit records the current state of the whole `.ai-context/` tree, not only the files that changed.
+- applies to every file under `.ai-context/`; no file is left out of a commit
+- a commit that changes only `.ai-context/` is still a commit of the current tree state
+
 ## Startup (any AI client)
 1. read active client's native root file; keep other file's non-conflicting project rules
 2. read this PROTOCOL.md; follow project routing + canonical task-local journals
