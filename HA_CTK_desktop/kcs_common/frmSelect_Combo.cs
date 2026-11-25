@@ -203,12 +203,12 @@ public class frmSelect_Combo : Form
 		ResumeLayout(performLayout: false);
 	}
 
-	private void v0aYZxpxqc(object P_0, EventArgs P_1)
+	private void v0aYZxpxqc(object sender, EventArgs e)
 	{
 		DialogResult = DialogResult.Cancel;
 	}
 
-	private void generatedMethod_0868(object P_0, EventArgs P_1)
+	private void generatedMethod_0868(object sender, EventArgs e)
 	{
 		if (cboSelect.SelectedIndex >= 0)
 		{

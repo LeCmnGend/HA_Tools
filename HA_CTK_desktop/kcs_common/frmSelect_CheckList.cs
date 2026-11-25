@@ -294,13 +294,13 @@ public class frmSelect_CheckList : Form
 		return false;
 	}
 
-	private void generatedMethod_0861(object P_0, EventArgs P_1)
+	private void generatedMethod_0861(object sender, EventArgs e)
 	{
 		DialogResult = DialogResult.Cancel;
 		Close();
 	}
 
-	private void generatedMethod_0862(object P_0, EventArgs P_1)
+	private void generatedMethod_0862(object sender, EventArgs e)
 	{
 		if (!Check_Input())
 		{
@@ -316,12 +316,12 @@ public class frmSelect_CheckList : Form
 		Close();
 	}
 
-	private void generatedMethod_0863(object P_0, EventArgs P_1)
+	private void generatedMethod_0863(object sender, EventArgs e)
 	{
 		clsFunc.Form_CheckList_CheckAll(lstCOMB);
 	}
 
-	private void ybHYHUPX6q(object P_0, EventArgs P_1)
+	private void ybHYHUPX6q(object sender, EventArgs e)
 	{
 		clsFunc.Form_CheckList_UnCheckAll(lstCOMB);
 	}
