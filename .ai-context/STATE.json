@@ -1,13 +1,13 @@
 {
-  "active_task": "ha-ctk-lisp-shared-context",
+  "active_task": "Maintain HA EQL: build, deploy to C, user test",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Recorded HA_CTK_lisp shared-context rule",
-  "next_step": "none",
+  "last_completed_item": "HA EQL build and C deploy with launch smoke test",
+  "next_step": "User tests HA EQL on C; then commit and push",
   "open_problem_count": 0,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PASS",
-  "updated_at": "2026-11-26T15:04:31+07:00",
+  "updated_at": "2026-11-26T17:52:21+07:00",
   "updated_by": "claude",
   "work_log": ".ai-context/WORK_LOG.md"
 }

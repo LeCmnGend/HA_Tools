@@ -1,0 +1,820 @@
+﻿TABLE*Tinh thanh
+1$Thành phố Hà Nội$1$28/03/2023 6:58:15 am
+2$Thành phố Hồ Chí Minh$2$07/02/2026 8:17:47 am
+3$Thành phố Hải Phòng$1$22/03/2023 2:12:27 am
+4$Thành phố Đà Nẵng$1$22/03/2023 2:12:27 am
+5$Thành phố Cần Thơ$2$07/02/2026 8:18:03 am
+6$An Giang$2$07/02/2026 8:18:06 am
+7$Bà Rịa – Vũng Tàu$2$07/02/2026 8:18:22 am
+8$Bạc Liêu$2$07/02/2026 8:18:39 am
+9$Bắc Giang$1$22/03/2023 2:12:27 am
+10$Bắc Kạn$1$22/03/2023 2:12:27 am
+11$Bắc Ninh$1$22/03/2023 2:12:27 am
+12$Bến Tre$2$07/02/2026 8:19:24 am
+13$Bình Dương$2$07/02/2026 8:20:29 am
+14$Bình Định$1$22/03/2023 2:12:27 am
+15$Bình Phước$2$07/02/2026 8:20:09 am
+16$Bình Thuận$2$07/02/2026 8:20:46 am
+17$Cà Mau$2$07/02/2026 8:20:55 am
+18$Cao Bằng$1$22/03/2023 2:12:27 am
+19$Đắk Lắk$1$22/03/2023 2:12:27 am
+20$Đắk Nông$2$07/02/2026 8:21:07 am
+21$Điện Biên$1$22/03/2023 2:12:27 am
+22$Đồng Nai$2$07/02/2026 8:21:19 am
+23$Đồng Tháp$2$07/02/2026 8:21:23 am
+24$Gia Lai$1$22/03/2023 2:12:27 am
+25$Hà Giang$1$22/03/2023 2:12:27 am
+26$Hà Nam$1$22/03/2023 2:12:27 am
+27$Hà Tĩnh$1$22/03/2023 2:12:27 am
+28$Hải Dương$1$22/03/2023 2:12:27 am
+29$Hậu Giang$2$07/02/2026 8:23:40 am
+30$Hòa Bình$1$22/03/2023 2:12:27 am
+31$Hưng Yên$1$22/03/2023 2:12:27 am
+32$Khánh Hòa$2$07/02/2026 8:24:01 am
+33$Kiên Giang$2$07/02/2026 8:24:12 am
+34$Kon Tum$1$22/03/2023 2:12:27 am
+35$Lai Châu$1$22/03/2023 2:12:27 am
+36$Lạng Sơn$1$22/03/2023 2:12:27 am
+37$Lào Cai$1$22/03/2023 2:12:27 am
+38$Lâm Đồng$2$07/02/2026 8:24:46 am
+39$Long An$2$07/02/2026 8:24:52 am
+40$Nam Định$1$22/03/2023 2:12:27 am
+41$Nghệ An$1$22/03/2023 2:12:27 am
+42$Ninh Bình$1$22/03/2023 2:12:27 am
+43$Ninh Thuận$2$07/02/2026 8:25:01 am
+44$Phú Thọ$1$22/03/2023 2:12:27 am
+45$Phú Yên$1$22/03/2023 2:12:27 am
+46$Quảng Bình$1$22/03/2023 2:12:27 am
+47$Quảng Nam$1$22/03/2023 2:12:27 am
+48$Quảng Ngãi$1$22/03/2023 2:12:27 am
+49$Quảng Ninh$1$22/03/2023 2:12:27 am
+50$Quảng Trị$1$22/03/2023 2:12:27 am
+51$Sóc Trăng$2$07/02/2026 8:26:29 am
+52$Sơn La$1$22/03/2023 2:12:27 am
+53$Tây Ninh$2$07/02/2026 8:26:37 am
+54$Thái Bình$1$22/03/2023 2:12:27 am
+55$Thái Nguyên$1$22/03/2023 2:12:27 am
+56$Thanh Hóa$1$22/03/2023 2:12:27 am
+57$Thừa Thiên Huế$1$22/03/2023 2:12:27 am
+58$Tiền Giang$2$07/02/2026 8:29:32 am
+59$Trà Vinh$2$07/02/2026 8:29:44 am
+60$Tuyên Quang$1$22/03/2023 2:12:27 am
+61$Vĩnh Long$2$07/02/2026 8:29:48 am
+62$Vĩnh Phúc$1$22/03/2023 2:12:27 am
+63$Yên Bái$1$22/03/2023 2:12:27 am
+TABLE*Quan huyen
+1$Quận Ba Đình$$0.1$II$1$28/03/2023 8:18:10 am
+2$Huyện Đan Phượng$$0.12$II$1$22/03/2023 2:15:05 am
+3$Quận Cầu Giấy$$0.1$II$1$22/03/2023 2:15:05 am
+4$Huyện Đông Anh$$0.08$II$1$22/03/2023 2:15:05 am
+5$Quận Đống Đa$$0.1$II$1$22/03/2023 2:15:05 am
+6$Huyện Gia Lâm$$0.08$II$1$22/03/2023 2:15:05 am
+7$Quận Hà Đông$$0.12$II$1$22/03/2023 2:15:05 am
+8$Huyện Hoài Đức$$0.12$II$1$22/03/2023 2:15:05 am
+9$Quận Hai Bà Trưng$$0.1$II$1$22/03/2023 2:15:05 am
+10$Huyện Mê Linh$$0.08$II$1$22/03/2023 2:15:05 am
+11$Quận Hoàn Kiếm$$0.1$II$1$22/03/2023 2:15:05 am
+12$Huyện Mỹ Đức$xã Đại Hưng, xã Hùng Tiến, xã Hương Sơn, xã Vạn Kim$0.1$III$1$28/03/2023 8:19:36 am
+13$Huyện Mỹ Đức$các địa danh hành chính còn lại$0.1$II$1$28/03/2023 8:19:36 am
+14$Quận Hoàng Mai$$0.1$II$1$22/03/2023 2:15:05 am
+15$Huyện Phúc Thọ$$0.12$II$1$22/03/2023 2:15:05 am
+16$Quận Long Biên$$0.08$II$1$22/03/2023 2:15:05 am
+17$Huyện Phú Xuyên$xã Phú Túc, xã Hồng Minh, xã Tri Trung$0.12$II$1$28/03/2023 8:19:39 am
+18$Huyện Phú Xuyên$các địa danh hành chính còn lại$0.12$III$1$28/03/2023 8:19:40 am
+19$Quận Tây Hồ$$0.1$II$1$22/03/2023 2:15:05 am
+20$Huyện Quốc Oai$$0.12$II$1$22/03/2023 2:15:05 am
+21$Quận Thanh Xuân$$0.12$II$1$22/03/2023 2:15:05 am
+22$Huyện Sóc Sơn$$0.1$II$1$22/03/2023 2:15:05 am
+23$Quận Bắc Từ Liêm$$0.12$II$1$22/03/2023 2:15:05 am
+24$Huyện Thạch Thất$$0.12$II$1$22/03/2023 2:15:05 am
+25$Quận Nam Từ Liêm$$0.12$II$1$22/03/2023 2:15:05 am
+26$Huyện Thanh Oai$$0.12$II$1$22/03/2023 2:15:05 am
+27$Thị xã Sơn Tây$$0.12$II$1$22/03/2023 2:15:05 am
+28$Huyện Thanh Trì$$0.12$II$1$22/03/2023 2:15:05 am
+29$Huyện Ba Vì$$0.12$II$1$22/03/2023 2:15:05 am
+30$Huyện Thường Tín$xã Minh  Cường, xã Thống Nhất, xã Tô Hiệu, xã Vạn Điểm, xã Văn Tự$0.12$III$1$28/03/2023 8:19:55 am
+31$Huyện Thường Tín$các địa danh hành chính còn lại$0.12$II$1$28/03/2023 8:19:56 am
+32$Huyện Chương Mỹ$$0.12$II$1$22/03/2023 2:15:05 am
+33$Huyện Ứng Hòa$thị trấn Vân Đình, xã Quảng Phú Cầu, xã Liên Bạt, xã Đồng Tiến, xã Sơn Công, xã Hoa Sơn, xã Trường Thịnh, xã Viên Nội, xã Viên An, xã Cao Thành, xã Hoà Xá$0.12$II$1$28/03/2023 8:19:59 am
+34$Huyện Ứng Hòa$các địa danh hành chính còn lại$0.12$III$1$28/03/2023 8:20:00 am
+35$Thành phố Thủ Đức$$0.06$II$2$22/03/2023 2:15:05 am
+36$Quận 11$$0.06$II$2$22/03/2023 2:15:05 am
+37$Quận 1$$0.06$II$2$22/03/2023 2:15:05 am
+38$Quận 12$$0.06$II$2$22/03/2023 2:15:05 am
+39$Quận 3$$0.06$II$2$22/03/2023 2:15:05 am
+40$Quận Bình Thạnh$$0.06$II$2$22/03/2023 2:15:05 am
+41$Quận 4$$0.06$II$2$22/03/2023 2:15:05 am
+42$Quận Bình Tân$$0.06$II$2$22/03/2023 2:15:05 am
+43$Quận 5$$0.06$II$2$22/03/2023 2:15:05 am
+44$Quận Gò Vấp$$0.06$II$2$22/03/2023 2:15:05 am
+45$Quận 6$$0.06$II$2$22/03/2023 2:15:05 am
+46$Quận Phú Nhuận$$0.06$II$2$22/03/2023 2:15:05 am
+47$Quận 7$$0.06$II$2$22/03/2023 2:15:05 am
+48$Quận Tân Bình$$0.06$II$2$22/03/2023 2:15:05 am
+49$Quận 8$$0.06$II$2$22/03/2023 2:15:05 am
+50$Quận Tân Phú$$0.06$II$2$22/03/2023 2:15:05 am
+51$Quận 10$$0.06$II$2$22/03/2023 2:15:05 am
+52$Huyện Bình Chánh$$0.06$II$2$22/03/2023 2:15:05 am
+53$Huyện Cần Giờ$$0.06$II$2$22/03/2023 2:15:05 am
+54$Huyện Hóc Môn$$0.06$II$2$22/03/2023 2:15:05 am
+55$Huyện Củ Chi$$0.06$I$2$22/03/2023 2:15:05 am
+56$Huyện Nhà Bè$$0.06$II$2$22/03/2023 2:15:05 am
+57$Quận Hồng Bàng$$0.14$IV$3$22/03/2023 2:15:05 am
+58$Huyện An Lão$$0.14$IV$3$22/03/2023 2:15:05 am
+59$Quận Dương Kinh$$0.12$IV$3$22/03/2023 2:15:05 am
+60$Huyện Bạch Long Vĩ$$0.04$V$3$22/03/2023 2:15:05 am
+61$Quận Đồ Sơn$$0.1$IV$3$22/03/2023 2:15:05 am
+62$Huyện Cát Hải$$0.04$IV$3$22/03/2023 2:15:05 am
+63$Quận Hải An$$0.14$IV$3$22/03/2023 2:15:05 am
+64$Huyện Kiến Thụy$$0.12$IV$3$22/03/2023 2:15:05 am
+65$Quận Kiến An$$0.14$IV$3$22/03/2023 2:15:05 am
+66$Huyện Thủy Nguyên$$0.12$III$3$22/03/2023 2:15:05 am
+67$Quận Lê Chân$$0.14$IV$3$22/03/2023 2:15:05 am
+68$Huyện Tiên Lãng$$0.1$IV$3$22/03/2023 2:15:05 am
+69$Quận Ngô Quyền$$0.14$IV$3$22/03/2023 2:15:05 am
+70$Huyện Vĩnh Bảo$$0.08$IV$3$22/03/2023 2:15:05 am
+71$Huyện An Dương$$0.14$IV$3$22/03/2023 2:15:05 am
+72$Quận Cẩm Lệ$$0.04$III$4$22/03/2023 2:15:05 am
+73$Quận Sơn Trà$$0.08$III$4$22/03/2023 2:15:05 am
+74$Quận Hải Châu$$0.08$III$4$22/03/2023 2:15:05 am
+75$Quận Thanh Khê$$0.08$III$4$22/03/2023 2:15:05 am
+76$Quận Liên Chiểu$$0.06$III$4$22/03/2023 2:15:05 am
+77$Huyện Hòa Vang$xã Hòa Ninh, xã Hòa Phú, xã Hòa Khương$0.04$II$4$28/03/2023 8:33:51 am
+78$Huyện Hòa Vang$các địa danh hành chính còn lại$0.04$III$4$28/03/2023 8:33:51 am
+79$Quận Ngũ Hành Sơn$$0.06$III$4$22/03/2023 2:15:05 am
+80$Huyện Hoàng Sa (quần đảo Hoàng Sa)$$0.04$V$4$22/03/2023 2:15:05 am
+81$Quận Bình Thủy$$0.04$II$5$22/03/2023 2:15:05 am
+82$Huyện Cờ Đỏ$$0.02$II$5$22/03/2023 2:15:05 am
+83$Quận Cái Răng$$0.04$II$5$22/03/2023 2:15:05 am
+84$Huyện Phong Điền$$0.02$II$5$22/03/2023 2:15:05 am
+85$Quận Ninh Kiều$$0.04$II$5$22/03/2023 2:15:05 am
+86$Huyện Thới Lai$$0.02$II$5$22/03/2023 2:15:05 am
+87$Quận Ô Môn$$0.04$II$5$22/03/2023 2:15:05 am
+88$Huyện Vĩnh Thạnh$$0.02$II$5$22/03/2023 2:15:05 am
+89$Quận Thốt Nốt$$0.04$II$5$22/03/2023 2:15:05 am
+90$Thành phố Long Xuyên$$0.04$I$6$22/03/2023 2:15:05 am
+91$Huyện An Phú$$0.04$I$6$22/03/2023 2:15:05 am
+92$Thành phố Châu Đốc$$0.04$I$6$22/03/2023 2:15:05 am
+93$Huyện Châu Phú$$0.04$I$6$22/03/2023 2:15:05 am
+94$Thị xã Tân Châu$$0.04$I$6$22/03/2023 2:15:05 am
+95$Huyện Châu Thành$$0.04$I$6$22/03/2023 2:15:05 am
+96$Huyện Chợ Mới$$0.04$I$6$22/03/2023 2:15:05 am
+97$Huyện Tri Tôn$thị trấn Ba Chúc, thị trấn Tri Tôn, xã Châu Lăng, xã Lạc Quới, xã Lê Trì, xã Núi Tô, xã Tà Đảnh$0.02$I$6$28/03/2023 8:33:55 am
+98$Huyện Tri Tôn$các địa danh hành chính còn lại$0.02$II$6$28/03/2023 8:33:55 am
+99$Huyện Phú Tân$$0.04$I$6$22/03/2023 2:15:05 am
+100$Huyện Tịnh Biên$$0.04$I$6$22/03/2023 2:15:05 am
+101$Huyện Thoại Sơn$thị trấn Phú Hòa, xã Định Mỹ, xã Định Thành, xã Phú Thuận, xã Tây Phú, xã Vĩnh Chánh, xã Vĩnh Phú, xã Vĩnh Trạch$0.02$I$6$28/03/2023 8:33:56 am
+102$Huyện Thoại Sơn$các địa danh hành chính còn lại$0.02$II$6$28/03/2023 8:33:56 am
+103$Thành phố Vũng Tàu$$0.04$II$7$22/03/2023 2:15:05 am
+104$Huyện Đất Đỏ$$0.04$II$7$22/03/2023 2:15:05 am
+105$Thành phố Bà Rịa$$0.04$II$7$22/03/2023 2:15:05 am
+106$Huyện Long Điền$$0.04$II$7$22/03/2023 2:15:05 am
+107$Huyện Châu Đức$$0.02$II$7$22/03/2023 2:15:05 am
+108$Huyện Tân Thành$$0.04$II$7$22/03/2023 2:15:05 am
+109$Huyện Côn Đảo$$0.04$III$7$22/03/2023 2:15:05 am
+110$Huyện Xuyên Mộc$$0.02$II$7$22/03/2023 2:15:05 am
+111$Thành phố Bạc Liêu$$0.02$II$8$22/03/2023 2:15:05 am
+112$Huyện Hồng Dân$$0.02$II$8$22/03/2023 2:15:05 am
+113$Huyện Đông Hải$$0.02$II$8$22/03/2023 2:15:05 am
+114$Huyện Phước Long$$0.02$II$8$22/03/2023 2:15:05 am
+115$Huyện Giá Rai$$0.02$II$8$22/03/2023 2:15:05 am
+116$Huyện Vĩnh Lợi$$0.02$II$8$22/03/2023 2:15:05 am
+117$Huyện Hòa Bình$$0.02$II$8$22/03/2023 2:15:05 am
+118$Thành phố Bắc Giang$$0.1$II$9$22/03/2023 2:15:05 am
+119$Huyện Sơn Động$thị trấn Tây Yên Tử, xã Dương Hưu, xã Long Sơn, xã Thanh Luận$0.04$III$9$28/03/2023 8:33:59 am
+120$Huyện Sơn Động$các địa danh hành chính còn lại$0.04$II$9$28/03/2023 8:34:00 am
+121$Huyện Hiệp Hòa$$0.08$II$9$22/03/2023 2:15:05 am
+122$Huyện Tân Yên$$0.06$II$9$22/03/2023 2:15:05 am
+123$Huyện Lạng Giang$$0.08$II$9$22/03/2023 2:15:05 am
+124$Huyện Việt Yên$$0.12$II$9$22/03/2023 2:15:05 am
+125$Huyện Lục Nam$$0.1$II$9$22/03/2023 2:15:05 am
+126$Huyện Yên Dũng$$0.1$II$9$22/03/2023 2:15:05 am
+127$Huyện Lục Ngạn$$0.06$II$9$22/03/2023 2:15:05 am
+128$Huyện Yên Thế$$0.06$II$9$22/03/2023 2:15:05 am
+129$Thành phố Bắc Kạn$$0.08$II$10$22/03/2023 2:15:05 am
+130$Huyện Chợ Mới$$0.06$I$10$22/03/2023 2:15:05 am
+131$Huyện Ba Bể$$0.06$I$10$22/03/2023 2:15:05 am
+132$Huyện Na Rì$$0.04$I$10$22/03/2023 2:15:05 am
+133$Huyện Bạch Thông$$0.08$I$10$22/03/2023 2:15:05 am
+134$Huyện Ngân Sơn$$0.04$II$10$22/03/2023 2:15:05 am
+135$Huyện Chợ Đồn$$0.04$I$10$22/03/2023 2:15:05 am
+136$Huyện Pác Nặm$$0.06$I$10$22/03/2023 2:15:05 am
+137$Thành phố Bắc Ninh$$0.12$II$11$22/03/2023 2:15:05 am
+138$Thành phố Từ Sơn$$0.08$II$11$22/03/2023 2:15:05 am
+139$Huyện Gia Bình$$0.14$II$11$22/03/2023 2:15:05 am
+140$Huyện Thuận Thành$$0.1$II$11$22/03/2023 2:15:05 am
+141$Huyện Lương Tài$xã Lai Hạ, xã Minh Tân, xã Trung Chính, xã Trung Kênh, xã Trừng Xá$0.12$III$11$28/03/2023 8:34:04 am
+142$Huyện Lương Tài$các địa danh hành chính còn lại$0.12$II$11$28/03/2023 8:34:04 am
+143$Huyện Tiên Du$$0.1$II$11$22/03/2023 2:15:05 am
+144$Huyện Quế Võ$$0.12$II$11$22/03/2023 2:15:05 am
+145$Huyện Yên Phong$$0.1$II$11$22/03/2023 2:15:05 am
+146$Thành phố Bến Tre$$0.02$II$12$22/03/2023 2:15:05 am
+147$Huyện Giồng Trôm$$0.02$II$12$22/03/2023 2:15:05 am
+148$Huyện Ba Tri$$0.02$II$12$22/03/2023 2:15:05 am
+149$Huyện Mỏ Cày Bắc$$0.02$II$12$22/03/2023 2:15:05 am
+150$Huyện Bình Đại$$0.02$II$12$22/03/2023 2:15:05 am
+151$Huyện Mỏ Cày Nam$$0.02$II$12$22/03/2023 2:15:05 am
+152$Huyện Châu Thành$$0.02$II$12$22/03/2023 2:15:05 am
+153$Huyện Thạnh Phú$$0.02$II$12$22/03/2023 2:15:05 am
+154$Huyện Chợ Lách$$0.02$II$12$22/03/2023 2:15:05 am
+155$Thành phố Thủ Dầu Một$$0.04$I$13$22/03/2023 2:15:05 am
+156$Huyện Bàu Bàng$$0.04$I$13$22/03/2023 2:15:05 am
+157$Thị xã Bến Cát$$0.04$I$13$22/03/2023 2:15:05 am
+158$Huyện Bắc Tân Uyên$$0.02$I$13$22/03/2023 2:15:05 am
+159$Thị xã Dĩ An$$0.04$I$13$22/03/2023 2:15:05 am
+160$Huyện Dầu Tiếng$$0.04$I$13$22/03/2023 2:15:05 am
+161$Thị xã Tân Uyên$$0.02$I$13$22/03/2023 2:15:05 am
+162$Huyện Phú Giáo$$0.04$I$13$22/03/2023 2:15:05 am
+163$Thị xã Thuận An$$0.06$I$13$22/03/2023 2:15:05 am
+164$Thành phố Quy Nhơn$$0.1$III$14$22/03/2023 2:15:05 am
+165$Huyện Phù Mỹ$$0.1$III$14$22/03/2023 2:15:05 am
+166$Thị xã An Nhơn$$0.1$III$14$22/03/2023 2:15:05 am
+167$Huyện Tây Sơn$xã Bình Thuận, xã Tây An, xã Tây Vinh$0.1$III$14$28/03/2023 8:34:09 am
+168$Huyện Tây Sơn$các địa danh hành chính còn lại$0.1$II$14$30/05/2023 7:58:34 am
+169$Huyện An Lão$xã An Toàn, xã An Vinh, xã An Nghĩa$0.1$II$14$28/03/2023 8:34:09 am
+170$Huyện An Lão$các địa danh hành chính còn lại$0.1$III$14$28/03/2023 8:34:10 am
+171$Huyện Tuy Phước$$0.1$III$14$22/03/2023 2:15:05 am
+172$Huyện Hoài Ân$xã Dak Mang, xã Bok Tới, xã Ân Nghĩa, xã Ân Sơn$0.1$II$14$28/03/2023 8:34:10 am
+173$Huyện Hoài Ân$các địa danh hành chính còn lại$0.1$III$14$28/03/2023 8:34:10 am
+174$Huyện Vân Canh$thị trấn Vân Canh, xã Canh Liên, xã Canh Thuận, xã Canh Hòa$0.1$II$14$24/04/2023 4:25:01 am
+175$Huyện Vân Canh$các địa danh hành chính còn lại$0.1$III$14$24/04/2023 4:23:51 am
+176$Huyện Hoài Nhơn$$0.1$III$14$22/03/2023 2:15:05 am
+177$Huyện Vĩnh Thạnh$$0.1$II$14$22/03/2023 2:15:05 am
+178$Huyện Phù Cát$$0.1$III$14$22/03/2023 2:15:05 am
+179$Thành phố Đồng Xoài$$0.02$I$15$22/03/2023 2:15:05 am
+180$Huyện Bù Đăng$$0.02$I$15$22/03/2023 2:15:05 am
+181$Thị xã Bình Long$$0.02$I$15$22/03/2023 2:15:05 am
+182$Huyện Bù Đốp$$0.02$I$15$22/03/2023 2:15:05 am
+183$Thị xã Phước Long$$0.02$I$15$22/03/2023 2:15:05 am
+184$Huyện Bù Gia Mập$$0.02$I$15$22/03/2023 2:15:05 am
+185$Huyện Chơn Thành$$0.02$I$15$22/03/2023 2:15:05 am
+186$Huyện Hớn Quản$$0.02$I$15$22/03/2023 2:15:05 am
+187$Huyện Đồng Phú$$0.04$I$15$22/03/2023 2:15:05 am
+188$Huyện Lộc Ninh$$0.02$I$15$22/03/2023 2:15:05 am
+189$Thành phố Phan Thiết$$0.04$II$16$22/03/2023 2:15:05 am
+190$Huyện Hàm Thuận Nam$xã Hàm Cần, xã Hàm Thạnh, xã Mương Mán, xã Mỹ Thạnh$0.02$I$16$28/03/2023 8:34:14 am
+191$Huyện Hàm Thuận Nam$các địa danh hành chính còn lại$0.02$II$16$28/03/2023 8:34:14 am
+192$Thị xã La Gi$$0.04$II$16$22/03/2023 2:15:05 am
+193$Huyện Hàm Thuận Bắc$thị trấn Phú Long, xã Hồng Sơn, xã Hàm Liêm, xã Hàm Đức, xã Hàm Hiệp, xã Hàm Thắng$0.02$II$16$28/03/2023 8:34:15 am
+194$Huyện Hàm Thuận Bắc$các địa danh hành chính còn lại$0.02$I$16$28/03/2023 8:34:15 am
+195$Huyện Bắc Bình$xã Bình An, xã Bình Tân, xã Hải Ninh, xã Phan Điền, xã Phan Lâm, xã Phan Sơn, xã Phan Thanh, xã Phan Tiến, xã Sông Bình, xã Sông Lũy$0.02$I$16$28/03/2023 8:34:15 am
+196$Huyện Bắc Bình$các địa danh hành chính còn lại$0.02$II$16$28/03/2023 8:34:15 am
+197$Huyện Phú Quý$$0.06$III$16$22/03/2023 2:15:05 am
+198$Huyện Đức Linh$$0.02$I$16$22/03/2023 2:15:05 am
+199$Huyện Tánh Linh$$0.02$I$16$22/03/2023 2:15:05 am
+200$Huyện Hàm Tân$$0.02$II$16$22/03/2023 2:15:05 am
+201$Huyện Tuy Phong$$0.04$II$16$22/03/2023 2:15:05 am
+202$Thành phố Cà Mau$$0.02$II$17$22/03/2023 2:15:05 am
+203$Huyện Phú Tân$$0.02$II$17$22/03/2023 2:15:05 am
+204$Huyện Cái Nước$$0.02$II$17$22/03/2023 2:15:05 am
+205$Huyện U Minh$$0.02$II$17$22/03/2023 2:15:05 am
+206$Huyện Đầm Dơi$$0.02$II$17$22/03/2023 2:15:05 am
+207$Huyện Trần Văn Thời$$0.02$II$17$22/03/2023 2:15:05 am
+208$Huyện Năm Căn$$0.02$II$17$22/03/2023 2:15:05 am
+209$Huyện Thới Bình$$0.02$II$17$22/03/2023 2:15:05 am
+210$Huyện Ngọc Hiển$$0.04$II$17$22/03/2023 2:15:05 am
+211$Thành phố Cao Bằng$$0.04$I$18$22/03/2023 2:15:05 am
+212$Huyện Phục Hòa$$0.04$I$18$22/03/2023 2:15:05 am
+213$Huyện Bảo Lạc$$0.04$I$18$22/03/2023 2:15:05 am
+214$Huyện Quảng Uyên$$0.04$I$18$22/03/2023 2:15:05 am
+215$Huyện Bảo Lâm$$0.06$I$18$22/03/2023 2:15:05 am
+216$Huyện Thạch An$$0.04$I$18$22/03/2023 2:15:05 am
+217$Huyện Hạ Lang$$0.02$I$18$22/03/2023 2:15:05 am
+218$Huyện Thông Nông$$0.04$I$18$22/03/2023 2:15:05 am
+219$Huyện Hà Quảng$$0.06$I$18$22/03/2023 2:15:05 am
+220$Huyện Trà Lĩnh$$0.04$I$18$22/03/2023 2:15:05 am
+221$Huyện Hòa An$$0.04$I$18$22/03/2023 2:15:05 am
+222$Huyện Trùng Khánh$$0.06$I$18$22/03/2023 2:15:05 am
+223$Huyện Nguyên Bình$$0.04$I$18$22/03/2023 2:15:05 am
+224$Thành phố Buôn Ma Thuột$$0.04$I$19$22/03/2023 2:15:05 am
+225$Huyện Cư Kuin$$0.04$I$19$22/03/2023 2:15:05 am
+226$Thị xã Buôn Hồ$$0.04$I$19$22/03/2023 2:15:05 am
+227$Huyện Cư M'gar$$0.04$I$19$22/03/2023 2:15:05 am
+228$Huyện Buôn Đôn$$0.02$I$19$22/03/2023 2:15:05 am
+229$Huyện Ea H'leo$$0.04$I$19$22/03/2023 2:15:05 am
+230$Huyện Ea Kar$$0.04$I$19$22/03/2023 2:15:05 am
+231$Huyện Krông Năng$$0.04$I$19$22/03/2023 2:15:05 am
+232$Huyện Ea Súp$$0.04$I$19$22/03/2023 2:15:05 am
+233$Huyện Krông Pắc$$0.04$I$19$22/03/2023 2:15:05 am
+234$Huyện Krông A Na$$0.02$I$19$22/03/2023 2:15:05 am
+235$Huyện Lắk$$0.04$I$19$22/03/2023 2:15:05 am
+236$Huyện Krông Bông$$0.04$I$19$22/03/2023 2:15:05 am
+237$Huyện M'Đrắk$thị trấn M'Đrắk, xã Cư M'ta, xã Ea Pil, xã Krông Á, xã Krông Jing$0.06$I$19$28/03/2023 8:54:09 am
+238$Huyện M'Đrắk$các địa danh hành chính còn lại$0.06$II$19$28/03/2023 8:54:09 am
+239$Huyện Krông Búk$$0.04$I$19$22/03/2023 2:15:05 am
+240$Thành phố Gia Nghĩa$$0.04$I$20$22/03/2023 2:15:05 am
+241$Huyện Đắk Song$$0.02$I$20$22/03/2023 2:15:05 am
+242$Huyện Cư Jút$$0.02$I$20$22/03/2023 2:15:05 am
+243$Huyện Đắk Glong$$0.04$I$20$22/03/2023 2:15:05 am
+244$Huyện Đắk Mil$$0.02$I$20$22/03/2023 2:15:05 am
+245$Huyện Krông Nô$$0.02$I$20$22/03/2023 2:15:05 am
+246$Huyện Đắk R'Lấp$$0.02$I$20$22/03/2023 2:15:05 am
+247$Huyện Tuy Đức$$0.02$I$20$22/03/2023 2:15:05 am
+248$Thành phố Điện Biên Phủ$$0.18$II$21$22/03/2023 2:15:05 am
+249$Huyện Mường Chà$$0.2$II$21$22/03/2023 2:15:05 am
+250$Thị xã Mường Lay$$0.2$II$21$22/03/2023 2:15:05 am
+251$Huyện Mường Nhé$$0.16$II$21$22/03/2023 2:15:05 am
+252$Huyện Điện Biên$$0.14$II$21$22/03/2023 2:15:05 am
+253$Huyện Nậm Pồ$$0.16$II$21$22/03/2023 2:15:05 am
+254$Huyện Điện Biên Đông$$0.14$II$21$22/03/2023 2:15:05 am
+255$Huyện Tuần Giáo$$0.2$II$21$22/03/2023 2:15:05 am
+256$Huyện Mường Ảng$$0.14$II$21$22/03/2023 2:15:05 am
+257$Huyện Tủa Chùa$$0.2$II$21$22/03/2023 2:15:05 am
+258$Thành phố Biên Hòa$$0.04$II$22$22/03/2023 2:15:05 am
+259$Huyện Tân Phú$$0.02$I$22$22/03/2023 2:15:05 am
+260$Thị xã Long Khánh$$0.02$II$22$22/03/2023 2:15:05 am
+261$Huyện Thống Nhất$$0.02$II$22$22/03/2023 2:15:05 am
+262$Huyện Cẩm Mỹ$$0.02$II$22$22/03/2023 2:15:05 am
+263$Huyện Trảng Bom$$0.02$I$22$22/03/2023 2:15:05 am
+264$Huyện Định Quán$$0.02$I$22$22/03/2023 2:15:05 am
+265$Huyện Vĩnh Cửu$$0.02$I$22$22/03/2023 2:15:05 am
+266$Huyện Long Thành$$0.04$II$22$22/03/2023 2:15:05 am
+267$Huyện Xuân Lộc$$0.02$II$22$22/03/2023 2:15:05 am
+268$Huyện Nhơn Trạch$$0.04$II$22$22/03/2023 2:15:05 am
+269$Thành phố Cao Lãnh$$0.02$I$23$22/03/2023 2:15:05 am
+270$Thị xã Hồng Ngự$$0.02$I$23$22/03/2023 2:15:05 am
+271$Thành phố Sa Đéc$$0.04$I$23$22/03/2023 2:15:05 am
+272$Huyện Cao Lãnh$$0.02$I$23$22/03/2023 2:15:05 am
+273$Huyện Châu Thành$$0.02$II$23$22/03/2023 2:15:05 am
+274$Huyện Tam Nông$$0.02$I$23$22/03/2023 2:15:05 am
+275$Huyện Hồng Ngự$$0.04$I$23$22/03/2023 2:15:05 am
+276$Huyện Tân Hồng$$0.02$I$23$22/03/2023 2:15:05 am
+277$Huyện Lai Vung$xã Phong Hòa, xã Long Thắng, xã Tân Hòa, xã Định Hòa$0.04$II$23$28/03/2023 8:54:17 am
+278$Huyện Lai Vung$các địa danh hành chính còn lại$0.04$I$23$28/03/2023 8:54:17 am
+279$Huyện Thanh Bình$$0.02$I$23$22/03/2023 2:15:05 am
+280$Huyện Lấp Vò$$0.04$I$23$22/03/2023 2:15:05 am
+281$Huyện Tháp Mười$$0.02$I$23$22/03/2023 2:15:05 am
+282$Thành phố Pleiku$$0.04$I$24$22/03/2023 2:15:05 am
+283$Huyện Đắk Đoa$$0.04$I$24$22/03/2023 2:15:05 am
+284$Thị xã An Khê$$0.08$I$24$22/03/2023 2:15:05 am
+285$Huyện Krông Pa$$0.08$I$24$22/03/2023 2:15:05 am
+286$Thị xã Ayun Pa$$0.06$I$24$22/03/2023 2:15:05 am
+287$Huyện Kông Chro$$0.08$I$24$22/03/2023 2:15:05 am
+288$Huyện Chư Sê$$0.04$I$24$22/03/2023 2:15:05 am
+289$Huyện KBang$$0.08$I$24$22/03/2023 2:15:05 am
+290$Huyện Chư Pưh$$0.06$I$24$22/03/2023 2:15:05 am
+291$Huyện Ia Grai$$0.04$I$24$22/03/2023 2:15:05 am
+292$Huyện Chư Prông$$0.04$I$24$22/03/2023 2:15:05 am
+293$Huyện Ia Pa$$0.06$I$24$22/03/2023 2:15:05 am
+294$Huyện Chư Păh$$0.06$I$24$22/03/2023 2:15:05 am
+295$Huyện Mang Yang$$0.06$I$24$22/03/2023 2:15:05 am
+296$Huyện Đắk Pơ$$0.08$I$24$22/03/2023 2:15:05 am
+297$Huyện Phú Thiện$$0.06$I$24$22/03/2023 2:15:05 am
+298$Huyện Đức Cơ$$0.06$I$24$22/03/2023 2:15:05 am
+299$Thành phố Hà Giang$$0.04$II$25$22/03/2023 2:15:05 am
+300$Huyện Quang Bình$$0.06$II$25$22/03/2023 2:15:05 am
+301$Huyện Bắc Mê$$0.04$II$25$22/03/2023 2:15:05 am
+302$Huyện Quản Bạ$$0.04$I$25$22/03/2023 2:15:05 am
+303$Huyện Bắc Quang$$0.04$II$25$22/03/2023 2:15:05 am
+304$Huyện Vị Xuyên$$0.04$I$25$22/03/2023 2:15:05 am
+305$Huyện Đồng Văn$$0.04$I$25$22/03/2023 2:15:05 am
+306$Huyện Xín Mần$$0.04$I$25$22/03/2023 2:15:05 am
+307$Huyện Hoàng Su Phì$$0.04$II$25$22/03/2023 2:15:05 am
+308$Huyện Yên Minh$$0.06$I$25$22/03/2023 2:15:05 am
+309$Huyện Mèo Vạc$$0.04$I$25$22/03/2023 2:15:05 am
+310$Thành phố Phủ Lý$$0.14$III$26$22/03/2023 2:15:05 am
+311$Huyện Kim Bảng$$0.14$III$26$22/03/2023 2:15:05 am
+312$Thị xã Duy Tiên$$0.14$III$26$22/03/2023 2:15:05 am
+313$Huyện Lý Nhân$$0.14$III$26$22/03/2023 2:15:05 am
+314$Huyện Bình Lục$$0.14$IV$26$22/03/2023 2:15:05 am
+315$Huyện Thanh Liêm$$0.14$III$26$22/03/2023 2:15:05 am
+316$Thành phố Hà Tĩnh$$0.12$IV$27$22/03/2023 2:15:05 am
+317$Huyện Hương Sơn$thị trấn Tây Sơn, xã Quang Diệm, xã Sơn Hàm, xã Sơn Hồng, xã Sơn Kim 1, xã Sơn Kim 2, xã Sơn Lĩnh, xã Sơn Tây$0.1$I$27$28/03/2023 8:54:25 am
+318$Huyện Hương Sơn$các địa danh hành chính còn lại$0.1$II$27$28/03/2023 6:57:42 am
+319$Thị xã Hồng Lĩnh$$0.12$IV$27$22/03/2023 2:15:05 am
+320$Huyện Hương Khê$xã Hương Lâm, xã Hương Liên, xã Hương Trà, xã Hương Vĩnh, xã Hương Xuân, xã Phú Gia, xã Phú Phong$0.08$I$27$28/03/2023 8:54:25 am
+321$Huyện Hương Khê$các địa danh hành chính còn lại$0.08$II$27$28/03/2023 8:54:26 am
+322$Thị xã Kỳ Anh$$0.1$IV$27$22/03/2023 2:15:05 am
+323$Huyện Lộc Hà$$0.12$IV$27$22/03/2023 2:15:05 am
+324$Huyện Can Lộc$$0.12$IV$27$22/03/2023 2:15:05 am
+325$Huyện Nghi Xuân$$0.12$IV$27$22/03/2023 2:15:05 am
+326$Huyện Cẩm Xuyên$thị trấn Thiên Cầm, xã Cẩm Dương, xã Yên Hòa, xã Cẩm Lĩnh, xã Cẩm Lộc, xã Cẩm Nhượng, xã Cẩm Trung$0.12$IV$27$28/03/2023 8:54:27 am
+327$Huyện Cẩm Xuyên$các địa danh hành chính còn lại$0.12$III$27$28/03/2023 8:54:27 am
+328$Huyện Thạch Hà$$0.12$IV$27$22/03/2023 2:15:05 am
+329$Huyện Đức Thọ$$0.12$II$27$22/03/2023 2:15:05 am
+330$Huyện Vũ Quang$$0.1$II$27$22/03/2023 2:15:05 am
+331$Thành phố Hải Dương$$0.14$III$28$22/03/2023 2:15:05 am
+332$Huyện Kim Thành$$0.14$III$28$22/03/2023 2:15:05 am
+333$Thành phố Chí Linh$$0.12$III$28$22/03/2023 2:15:05 am
+334$Huyện Ninh Giang$$0.06$III$28$22/03/2023 2:15:05 am
+335$Thị xã Kinh Môn$$0.12$III$28$22/03/2023 2:15:05 am
+336$Huyện Nam Sách$$0.14$III$28$22/03/2023 2:15:05 am
+337$Huyện Bình Giang$$0.06$III$28$22/03/2023 2:15:05 am
+338$Huyện Thanh Hà$$0.14$III$28$22/03/2023 2:15:05 am
+339$Huyện Cẩm Giàng$$0.1$III$28$22/03/2023 2:15:05 am
+340$Huyện Thanh Miện$$0.06$III$28$22/03/2023 2:15:05 am
+341$Huyện Gia Lộc$$0.1$III$28$22/03/2023 2:15:05 am
+342$Huyện Tứ Kỳ$$0.12$IV$28$22/03/2023 2:15:05 am
+343$Thành phố Vị Thanh$$0.02$II$29$22/03/2023 2:15:05 am
+344$Huyện Long Mỹ$$0.02$II$29$22/03/2023 2:15:05 am
+345$Thị xã Ngã Bảy$$0.02$II$29$22/03/2023 2:15:05 am
+346$Huyện Phụng Hiệp$$0.02$II$29$22/03/2023 2:15:05 am
+347$Huyện Châu Thành$$0.04$II$29$22/03/2023 2:15:05 am
+348$Huyện Vị Thủy$$0.02$II$29$22/03/2023 2:15:05 am
+349$Huyện Châu Thành A$$0.02$II$29$22/03/2023 2:15:05 am
+350$Thành phố Hòa Bình$$0.08$II$30$22/03/2023 2:15:05 am
+351$Huyện Lạc Thủy$thị trấn Ba Hàng Đồi, xã Hưng Thi, xã Phú Thành, xã Thống Nhất, xã Phú Lão$0.08$II$30$28/03/2023 8:54:32 am
+352$Huyện Lạc Thủy$các địa danh hành chính còn lại$0.08$III$30$27/10/2026 10:25:06 am
+353$Huyện Cao Phong$$0.08$II$30$22/03/2023 2:15:05 am
+354$Huyện Lương Sơn$$0.08$II$30$22/03/2023 2:15:05 am
+355$Huyện Đà Bắc$thị trấn Đà Bắc, xã Tân Minh, xã Vầy Nưa, xã Cao Sơn, xã Tú Lý, xã Hiền Lương, xã Toàn Sơn$0.08$II$30$28/03/2023 8:54:33 am
+356$Huyện Đà Bắc$các địa danh hành chính còn lại$0.08$I$30$28/03/2023 8:54:33 am
+357$Huyện Mai Châu$thị trấn Mai Châu, xã Mai Hạ, xã Mai Hịch, xã Nà Phòn, xã Sơn Thủy, xã Tân Thành, xã Đồng Tân, xã Thành Sơn, xã Vạn Mai$0.16$I$30$27/10/2026 10:25:07 am
+358$Huyện Kim Bôi$$0.06$II$30$22/03/2023 2:15:05 am
+359$Huyện Tân Lạc$$0.12$II$30$22/03/2023 2:15:05 am
+360$Huyện Lạc Sơn$$0.16$II$30$22/03/2023 2:15:05 am
+361$Huyện Yên Thủy$xã Lạc Lương, xã Lạc Thịnh, xã Lạc Sĩ, xã Đa Phúc$0.14$II$30$27/10/2026 10:25:07 am
+362$Thành phố Hưng Yên$$0.14$III$31$22/03/2023 2:15:05 am
+363$Huyện Phù Cừ$$0.08$III$31$22/03/2023 2:15:05 am
+364$Huyện Ân Thi$$0.08$III$31$22/03/2023 2:15:05 am
+365$Huyện Tiên Lữ$$0.12$III$31$22/03/2023 2:15:05 am
+366$Huyện Kim Động$$0.12$III$31$22/03/2023 2:15:05 am
+367$Huyện Văn Giang$$0.08$II$31$22/03/2023 2:15:05 am
+368$Huyện Khoái Châu$$0.12$III$31$22/03/2023 2:15:05 am
+369$Huyện Văn Lâm$$0.08$II$31$22/03/2023 2:15:05 am
+370$Huyện Mỹ Hào$$0.08$III$31$22/03/2023 2:15:05 am
+371$Huyện Yên Mỹ$$0.08$III$31$22/03/2023 2:15:05 am
+372$Thành phố Nha Trang$$0.04$II$32$22/03/2023 2:15:05 am
+373$Huyện Khánh Sơn$$0.04$I$32$22/03/2023 2:15:05 am
+374$Thành phố Cam Ranh$$0.04$II$32$22/03/2023 2:15:05 am
+375$Huyện Khánh Vĩnh$$0.04$I$32$22/03/2023 2:15:05 am
+376$Thị xã Ninh Hòa$$0.04$II$32$22/03/2023 2:15:05 am
+377$Huyện Trường Sa (quần đảo Trường Sa)$$0.02$IV$32$22/03/2023 2:15:05 am
+378$Huyện Cam Lâm$$0.04$II$32$22/03/2023 2:15:05 am
+379$Huyện Vạn Ninh$$0.04$II$32$22/03/2023 2:15:05 am
+380$Huyện Diên Khánh$$0.04$II$32$22/03/2023 2:15:05 am
+381$Thành phố Rạch Giá$$0.02$II$33$22/03/2023 2:15:05 am
+382$Huyện Giang Thành$$0.02$II$33$22/03/2023 2:15:05 am
+383$Thành phố Phú Quốc$$0.02$III$33$22/03/2023 2:15:05 am
+384$Huyện Gò Quao$$0.02$II$33$22/03/2023 2:15:05 am
+385$Thị xã Hà Tiên$$0.02$II$33$22/03/2023 2:15:05 am
+386$Huyện Hòn Đất$$0.02$II$33$22/03/2023 2:15:05 am
+387$Huyện An Biên$$0.02$II$33$22/03/2023 2:15:05 am
+388$Huyện Kiên Hải$$0.02$III$33$22/03/2023 2:15:05 am
+389$Huyện An Minh$$0.02$II$33$22/03/2023 2:15:05 am
+390$Huyện Kiên Lương$$0.02$II$33$22/03/2023 2:15:05 am
+391$Huyện Châu Thành$$0.02$II$33$22/03/2023 2:15:05 am
+392$Huyện Tân Hiệp$$0.02$II$33$22/03/2023 2:15:05 am
+393$Huyện Giồng Riềng$$0.02$II$33$22/03/2023 2:15:05 am
+394$Huyện Vĩnh Thuận$$0.02$II$33$22/03/2023 2:15:05 am
+395$Thành phố Kon Tum$$0.06$I$34$22/03/2023 2:15:05 am
+396$Huyện Kon Plông$$0.08$I$34$22/03/2023 2:15:05 am
+397$Huyện Đắk Hà$$0.06$I$34$22/03/2023 2:15:05 am
+398$Huyện Ngọc Hồi$$0.08$I$34$22/03/2023 2:15:05 am
+399$Huyện Đắk Tô$$0.08$I$34$22/03/2023 2:15:05 am
+400$Huyện Sa Thầy$$0.08$I$34$22/03/2023 2:15:05 am
+401$Huyện Đắk Glei$$0.08$I$34$22/03/2023 2:15:05 am
+402$Huyện Tu Mơ Rông$$0.08$I$34$22/03/2023 2:15:05 am
+403$Huyện Kon Rẫy$$0.08$I$34$22/03/2023 2:15:05 am
+404$Huyện Ia H’Drai$$0.1$I$34$22/03/2023 2:15:05 am
+405$Thành phố Lai Châu$$0.12$II$35$22/03/2023 2:15:05 am
+406$Huyện Sìn Hồ$$0.18$II$35$22/03/2023 2:15:05 am
+407$Huyện Mường Tè$$0.12$II$35$22/03/2023 2:15:05 am
+408$Huyện Tân Uyên$$0.1$II$35$22/03/2023 2:15:05 am
+409$Huyện Nậm Nhùn$$0.16$II$35$22/03/2023 2:15:05 am
+410$Huyện Tam Đường$$0.1$II$35$22/03/2023 2:15:05 am
+411$Huyện Phong Thổ$$0.14$II$35$22/03/2023 2:15:05 am
+412$Huyện Than Uyên$$0.1$II$35$22/03/2023 2:15:05 am
+413$Thành phố Lạng Sơn$$0.04$I$36$22/03/2023 2:15:05 am
+414$Huyện Hữu Lũng$xã Đồng Tiến, xã Hoà Thắng, xã Minh Hòa, xã Minh Sơn, xã Thanh Sơn, xã Vân Nham$0.08$II$36$28/03/2023 8:54:44 am
+415$Huyện Hữu Lũng$các địa danh hành chính còn lại$0.08$I$36$28/03/2023 8:54:44 am
+416$Huyện Bình Gia$$0.04$I$36$22/03/2023 2:15:05 am
+417$Huyện Lộc Bình$$0.06$I$36$22/03/2023 2:15:05 am
+418$Huyện Bắc Sơn$$0.04$I$36$22/03/2023 2:15:05 am
+419$Huyện Tràng Định$$0.06$I$36$22/03/2023 2:15:05 am
+420$Huyện Cao Lộc$$0.04$I$36$22/03/2023 2:15:05 am
+421$Huyện Văn Lãng$$0.06$I$36$22/03/2023 2:15:05 am
+422$Huyện Chi Lăng$$0.04$I$36$22/03/2023 2:15:05 am
+423$Huyện Văn Quan$$0.04$I$36$22/03/2023 2:15:05 am
+424$Huyện Đình Lập$xã Bắc Lãng, xã Châu Sơn, xã Đồng Thắng, xã Lâm Ca$0.04$II$36$28/03/2023 8:54:46 am
+425$Huyện Đình Lập$các địa danh hành chính còn lại$0.04$I$36$28/03/2023 8:54:46 am
+426$Thành phố Lào Cai$$0.14$I$37$22/03/2023 2:15:05 am
+427$Huyện Bát Xát$Thị trấn Bát Xát, xã Quang Kim, xã Tòng Sành$0.12$I$37$28/03/2023 8:54:47 am
+428$Huyện Bát Xát$các địa danh hành chính còn lại$0.12$II$37$28/03/2023 8:54:47 am
+429$Thị xã Sa Pa$$0.08$II$37$22/03/2023 2:15:05 am
+430$Huyện Mường Khương$$0.04$I$37$22/03/2023 2:15:05 am
+431$Huyện Bắc Hà$$0.06$I$37$22/03/2023 2:15:05 am
+432$Huyện Si Ma Cai$$0.04$I$37$22/03/2023 2:15:05 am
+433$Huyện Bảo Yên$$0.14$I$37$22/03/2023 2:15:05 am
+434$Huyện Văn Bàn$xã Dần Thàng, xã Dương Qùy, xã Hòa Mạc, xã Khánh Yên Hạ, xã Khánh Yên Trung, xã Minh Lương, xã Nậm Chầy, xã Nậm Mả, xã Nậm Xây, xã Nậm Xé, xã Thẩm Dương$0.1$II$37$28/03/2023 8:54:48 am
+435$Huyện Văn Bàn$các địa danh hành chính còn lại$0.1$I$37$28/03/2023 8:54:48 am
+436$Huyện Bảo Thắng$$0.14$I$37$22/03/2023 2:15:05 am
+437$Thành phố Đà Lạt$$0.02$I$38$22/03/2023 2:15:05 am
+438$Huyện Đơn Dương$$0.04$I$38$22/03/2023 2:15:05 am
+439$Thành phố Bảo Lộc$$0.02$I$38$22/03/2023 2:15:05 am
+440$Huyện Đức Trọng$$0.04$I$38$22/03/2023 2:15:05 am
+441$Huyện Bảo Lâm$$0.02$I$38$22/03/2023 2:15:05 am
+442$Huyện Đạ Huoai$$0.02$I$38$22/03/2023 2:15:05 am
+443$Huyện Cát Tiên$$0.04$I$38$22/03/2023 2:15:05 am
+444$Huyện Đạ Tẻh$$0.02$I$38$22/03/2023 2:15:05 am
+445$Huyện Di Linh$$0.02$I$38$22/03/2023 2:15:05 am
+446$Huyện Lâm Hà$$0.02$I$38$22/03/2023 2:15:05 am
+447$Huyện Đam Rông$$0.02$I$38$22/03/2023 2:15:05 am
+448$Huyện Lạc Dương$$0.02$I$38$22/03/2023 2:15:05 am
+449$Thành phố Tân An$$0.02$II$39$22/03/2023 2:15:05 am
+450$Huyện Mộc Hóa$$0.02$I$39$22/03/2023 2:15:05 am
+451$Thị xã Kiến Tường$$0.02$I$39$22/03/2023 2:15:05 am
+452$Huyện Tân Hưng$$0.02$I$39$22/03/2023 2:15:05 am
+453$Huyện Bến Lức$$0.04$II$39$22/03/2023 2:15:05 am
+454$Huyện Tân Thạnh$$0.02$I$39$22/03/2023 2:15:05 am
+455$Huyện Cần Đước$$0.04$II$39$22/03/2023 2:15:05 am
+456$Huyện Tân Trụ$$0.04$II$39$22/03/2023 2:15:05 am
+457$Huyện Cần Giuộc$$0.04$II$39$22/03/2023 2:15:05 am
+458$Huyện Thạnh Hóa$$0.02$I$39$22/03/2023 2:15:05 am
+459$Huyện Châu Thành$$0.02$II$39$22/03/2023 2:15:05 am
+460$Huyện Thủ Thừa$$0.04$II$39$22/03/2023 2:15:05 am
+461$Huyện Đức Hòa$$0.04$I$39$22/03/2023 2:15:05 am
+462$Huyện Vĩnh Hưng$$0.02$I$39$22/03/2023 2:15:05 am
+463$Huyện Đức Huệ$$0.04$I$39$22/03/2023 2:15:05 am
+464$Thành phố Nam Định$$0.14$IV$40$22/03/2023 2:15:05 am
+465$Huyện Nghĩa Hưng$$0.14$IV$40$22/03/2023 2:15:05 am
+466$Huyện Giao Thủy$$0.12$IV$40$22/03/2023 2:15:05 am
+467$Huyện Trực Ninh$$0.14$IV$40$22/03/2023 2:15:05 am
+468$Huyện Hải Hậu$$0.14$IV$40$22/03/2023 2:15:05 am
+469$Huyện Vụ Bản$$0.14$IV$40$22/03/2023 2:15:05 am
+470$Huyện Mỹ Lộc$$0.14$IV$40$22/03/2023 2:15:05 am
+471$Huyện Xuân Trường$$0.14$IV$40$22/03/2023 2:15:05 am
+472$Huyện Nam Trực$$0.14$IV$40$22/03/2023 2:15:05 am
+473$Huyện Ý Yên$$0.12$IV$40$22/03/2023 2:15:05 am
+474$Thành phố Vinh$$0.12$III$41$22/03/2023 2:15:05 am
+475$Huyện Nam Đàn$$0.12$II$41$22/03/2023 2:15:05 am
+476$Thị xã Cửa Lò$$0.12$IV$41$22/03/2023 2:15:05 am
+477$Huyện Nghĩa Đàn$xã Nghĩa An, xã Nghĩa Đức, xã Nghĩa Hiếu, xã Nghĩa Hồng, xã Nghĩa Hưng, xã Nghĩa Khánh, xã Nghĩa Thành, xã Nghĩa Mai, xã Nghĩa Minh, xã Nghĩa Thịnh, xã Nghĩa Yên$0.1$II$41$28/03/2023 8:55:06 am
+478$Huyện Nghĩa Đàn$các địa danh hành chính còn lại$0.1$III$41$28/03/2023 8:55:06 am
+479$Thị xã Hoàng Mai$$0.1$IV$41$22/03/2023 2:15:05 am
+480$Huyện Quế Phong$$0.08$I$41$22/03/2023 2:15:05 am
+481$Thị xã Thái Hòa$$0.1$III$41$22/03/2023 2:15:05 am
+482$Huyện Quỳ Hợp$$0.08$II$41$22/03/2023 2:15:05 am
+483$Huyện Anh Sơn$$0.1$I$41$23/03/2023 8:48:34 am
+484$Huyện Quỳnh Lưu$xã An Hoà, xã Quỳnh Nghĩa, xã Quỳnh Bảng, xã Quỳnh Đôi, xã Quỳnh Long, xã Quỳnh Lương, xã Quỳnh Minh, xã Quỳnh Thanh, xã Quỳnh Thuận, xã Quỳnh Yên, xã Tiến Thuỷ$0.1$IV$41$28/03/2023 8:55:08 am
+485$Huyện Quỳnh Lưu$các địa danh hành chính còn lại$0.1$III$41$28/03/2023 8:55:08 am
+486$Huyện Con Cuông$$0.1$I$41$22/03/2023 2:15:05 am
+487$Huyện Quỳ Châu$xã Châu Bính, xã Châu Hạnh, xã Châu Hội, xã Châu Nga$0.08$II$41$28/03/2023 8:55:08 am
+488$Huyện Quỳ Châu$các địa danh hành chính còn lại$0.08$I$41$28/03/2023 8:55:08 am
+489$Huyện Diễn Châu$$0.1$III$41$22/03/2023 2:15:05 am
+490$Huyện Tân Kỳ$$0.1$II$41$22/03/2023 2:15:05 am
+491$Huyện Đô Lương$$0.12$II$41$22/03/2023 2:15:05 am
+492$Huyện Thanh Chương$$0.12$II$41$22/03/2023 2:15:05 am
+493$Huyện Hưng Nguyên$$0.12$III$41$22/03/2023 2:15:05 am
+494$Huyện Tương Dương$$0.08$I$41$22/03/2023 2:15:05 am
+495$Huyện Kỳ Sơn$$0.06$I$41$22/03/2023 2:15:05 am
+496$Huyện Yên Thành$xã Đô Thành, xã Đức Thành, xã Hậu Thành, xã Hoa Thành, xã Hồng Thành, xã Hợp Thành, xã Lăng Thành, xã Mã Thành, xã Nhân Thành, xã Phú Thành, xã Phúc Thành, xã Sơn Thành, xã Tân Thành, xã Thọ Thành, xã Tiến Thành, xã Văn Thành, xã Viên Thành, xã Vĩnh Thành$0.1$III$41$28/03/2023 8:55:10 am
+497$Huyện Yên Thành$các địa danh hành chính còn lại$0.1$II$41$28/03/2023 8:55:10 am
+498$Huyện Nghi Lộc$xã Nghi Thiết, xã Khánh Hợp, xã Nghi Quang, xã Nghi Tiến$0.12$IV$41$28/03/2023 8:55:10 am
+499$Huyện Nghi Lộc$các địa danh hành chính còn lại$0.12$III$41$28/03/2023 8:55:11 am
+500$Thành phố Ninh Bình$$0.12$IV$42$22/03/2023 2:15:05 am
+501$Huyện Kim Sơn$$0.12$IV$42$22/03/2023 2:15:05 am
+502$Thị xã Tam Điệp$$0.12$IV$42$22/03/2023 2:15:05 am
+503$Huyện Nho Quan$$0.12$III$42$22/03/2023 2:15:05 am
+504$Huyện Gia Viễn$$0.08$III$42$22/03/2023 2:15:05 am
+505$Huyện Yên Khánh$$0.12$IV$42$22/03/2023 2:15:05 am
+506$Huyện Hoa Lư$$0.1$III$42$22/03/2023 2:15:05 am
+507$Huyện Yên Mô$$0.12$IV$42$22/03/2023 2:15:05 am
+508$Thành phố Phan Rang-Tháp Chàm$$0.02$II$43$22/03/2023 2:15:05 am
+509$Huyện Ninh Sơn$$0.02$I$43$22/03/2023 2:15:05 am
+510$Huyện Bác Ái$$0.02$I$43$22/03/2023 2:15:05 am
+511$Huyện Thuận Bắc$$0.02$II$43$22/03/2023 2:15:05 am
+512$Huyện Ninh Hải$$0.02$II$43$22/03/2023 2:15:05 am
+513$Huyện Thuận Nam$$0.02$II$43$22/03/2023 2:15:05 am
+514$Huyện Ninh Phước$$0.02$II$43$22/03/2023 2:15:05 am
+515$Thành phố Việt Trì$$0.14$II$44$22/03/2023 2:15:05 am
+516$Huyện Tam Nông$$0.12$II$44$22/03/2023 2:15:05 am
+517$Thị xã Phú Thọ$$0.14$II$44$22/03/2023 2:15:05 am
+518$Huyện Tân Sơn$$0.08$II$44$22/03/2023 2:15:05 am
+519$Huyện Cẩm Khê$$0.12$II$44$22/03/2023 2:15:05 am
+520$Huyện Thanh Ba$$0.14$II$44$22/03/2023 2:15:05 am
+521$Huyện Đoan Hùng$$0.12$II$44$22/03/2023 2:15:05 am
+522$Huyện Thanh Sơn$$0.08$II$44$22/03/2023 2:15:05 am
+523$Huyện Hạ Hòa$$0.12$II$44$22/03/2023 2:15:05 am
+524$Huyện Thanh Thủy$$0.08$II$44$22/03/2023 2:15:05 am
+525$Huyện Lâm Thao$$0.14$II$44$22/03/2023 2:15:05 am
+526$Huyện Yên Lập$$0.08$II$44$22/03/2023 2:15:05 am
+527$Huyện Phù Ninh$$0.14$II$44$22/03/2023 2:15:05 am
+528$Thành phố Tuy Hòa$$0.1$III$45$22/03/2023 2:15:05 am
+529$Huyện Sông Hinh$$0.08$II$45$22/03/2023 2:15:05 am
+530$Thị xã Sông Cầu$$0.1$III$45$22/03/2023 2:15:05 am
+531$Huyện Sơn Hòa$$0.1$II$45$22/03/2023 2:15:05 am
+532$Huyện Đông Hòa$$0.08$III$45$22/03/2023 2:15:05 am
+533$Huyện Tây Hòa$xã Hòa Mỹ Đông, xã Hòa Mỹ Tây, xã Hoà Phong, xã Hòa Phú, xã Sơn Thành Đông, xã Sơn Thành Tây$0.1$II$45$28/03/2023 8:57:05 am
+534$Huyện Tây Hòa$các địa danh hành chính còn lại$0.1$III$45$28/03/2023 8:57:05 am
+535$Huyện Đồng Xuân$xã Phú Mỡ, xã Xuân Phước, xã Xuân Quang 1, xã Xuân Quang 2, xã Xuân Quang 3$0.1$II$45$28/03/2023 8:57:06 am
+536$Huyện Đồng Xuân$các địa danh hành chính còn lại$0.1$III$45$28/03/2023 8:57:06 am
+537$Huyện Tuy An$$0.1$III$45$22/03/2023 2:15:05 am
+538$Huyện Phú Hòa$$0.1$III$45$22/03/2023 2:15:05 am
+539$Thành phố Đồng Hới$$0.04$III$46$22/03/2023 2:15:05 am
+540$Huyện Minh Hóa$$0.06$I$46$22/03/2023 2:15:05 am
+541$Thị xã Ba Đồn$$0.08$III$46$22/03/2023 2:15:05 am
+542$Huyện Quảng Ninh$$0.04$III$46$22/03/2023 2:15:05 am
+543$Huyện Bố Trạch$xã Bắc Trạch, xã Đại Trạch, xã Đồng Trạch, xã Đức Trạch, xã Hải Phú, xã Lý Trạch, xã Nhân Trạch, xã Thanh Trạch, xã Trung Trạch$0.06$III$46$28/03/2023 8:57:06 am
+544$Huyện Bố Trạch$các địa danh hành chính còn lại$0.06$II$46$28/03/2023 8:57:06 am
+545$Huyện Quảng Trạch$$0.08$III$46$22/03/2023 2:15:05 am
+546$Huyện Lệ Thủy$xã Ngư Thủy Bắc, xã Ngư Thủy, xã Sen Thủy$0.04$III$46$28/03/2023 8:57:06 am
+547$Huyện Lệ Thủy$các địa danh hành chính còn lại$0.04$II$46$28/03/2023 8:57:07 am
+548$Huyện Tuyên Hóa$$0.08$II$46$22/03/2023 2:15:05 am
+549$Thành phố Tam Kỳ$$0.08$III$47$22/03/2023 2:15:05 am
+550$Huyện Nam Giang$$0.04$I$47$22/03/2023 2:15:05 am
+551$Thành phố Hội An$$0.04$III$47$22/03/2023 2:15:05 am
+552$Huyện Nông Sơn$$0.06$II$47$22/03/2023 2:15:05 am
+553$Thị xã Điện Bàn$$0.04$III$47$22/03/2023 2:15:05 am
+554$Huyện Núi Thành$$0.06$III$47$22/03/2023 2:15:05 am
+555$Huyện Bắc Trà My$xã Trà Bui, xã Trà Đốc, xã Trà Sơn, xã Trà Tân$0.06$I$47$28/03/2023 8:57:07 am
+556$Huyện Bắc Trà My$các địa danh hành chính còn lại$0.06$II$47$28/03/2023 8:57:07 am
+557$Huyện Phú Ninh$Thị trấn Phú Thịnh, xã Tam Lãnh, xã Tam Lộc, xã Tam Dân, xã Tam Vinh, xã Tam Phước, xã Tam Thái$0.08$II$47$28/03/2023 8:57:07 am
+558$Huyện Phú Ninh$các địa danh hành chính còn lại$0.08$III$47$28/03/2023 8:57:07 am
+559$Huyện Duy Xuyên$xã Duy Sơn, xã Duy Phú, xã Duy Hòa, xã Duy Trinh, xã Duy Châu, xã Duy Thu, xã Duy Tân$0.04$II$47$28/03/2023 8:57:08 am
+560$Huyện Duy Xuyên$các địa danh hành chính còn lại$0.04$III$47$28/03/2023 8:57:08 am
+561$Huyện Phước Sơn$$0.1$I$47$22/03/2023 2:15:05 am
+562$Huyện Đại Lộc$$0.04$II$47$22/03/2023 2:15:05 am
+563$Huyện Quế Sơn$thị trấn Hương An, xã Quế Mỹ, xã Quế Phú, xã Quế Xuân 1, xã Quế Xuân 2$0.08$III$47$28/03/2023 8:57:08 am
+564$Huyện Quế Sơn$các địa danh hành chính còn lại$0.08$II$47$28/03/2023 8:57:08 am
+565$Huyện Đông Giang$$0.04$I$47$22/03/2023 2:15:05 am
+566$Huyện Tây Giang$$0.06$I$47$22/03/2023 2:15:05 am
+567$Huyện Hiệp Đức$$0.1$II$47$22/03/2023 2:15:05 am
+568$Huyện Thăng Bình$$0.06$III$47$22/03/2023 2:15:05 am
+569$Huyện Nam Trà My$$0.06$I$47$22/03/2023 2:15:05 am
+570$Huyện Tiên Phước$$0.06$II$47$22/03/2023 2:15:05 am
+571$Thành phố Quảng Ngãi$$0.08$III$48$22/03/2023 2:15:05 am
+572$Huyện Nghĩa Hành$$0.06$III$48$22/03/2023 2:15:05 am
+573$Huyện Ba Tơ$$0.1$II$48$22/03/2023 2:15:05 am
+574$Huyện Sơn Hà$$0.06$II$48$22/03/2023 2:15:05 am
+575$Huyện Bình Sơn$$0.08$III$48$22/03/2023 2:15:05 am
+576$Huyện Sơn Tây$xã Sơn Lập, xã Sơn Tân, xã Sơn Màu, xã Sơn Tinh$0.04$II$48$28/03/2023 8:57:09 am
+577$Huyện Sơn Tây$các địa danh hành chính còn lại$0.04$I$48$28/03/2023 8:57:09 am
+578$Huyện Đức Phổ$$0.1$III$48$22/03/2023 2:15:05 am
+579$Huyện Sơn Tịnh$$0.08$III$48$22/03/2023 2:15:05 am
+580$Huyện Lý Sơn$$0.08$III$48$22/03/2023 2:15:05 am
+581$Huyện Tây Trà$$0.08$III$48$22/03/2023 2:15:05 am
+582$Huyện Minh Long$$0.06$II$48$22/03/2023 2:15:05 am
+583$Huyện Trà Bồng$$0.08$II$48$22/03/2023 2:15:05 am
+584$Huyện Mộ Đức$$0.06$III$48$22/03/2023 2:15:05 am
+585$Huyện Tư Nghĩa$$0.08$III$48$22/03/2023 2:15:05 am
+586$Thành phố Hạ Long$$0.1$III$49$22/03/2023 2:15:05 am
+587$Thành phố Móng Cái$$0.06$III$49$22/03/2023 2:15:05 am
+588$Thành phố Cẩm Phả$$0.08$III$49$22/03/2023 2:15:05 am
+589$Thành phố Uông Bí$$0.12$III$49$22/03/2023 2:15:05 am
+590$Thị xã Quảng Yên$$0.12$IV$49$22/03/2023 2:15:05 am
+591$Huyện Đông Triều$$0.12$III$49$22/03/2023 2:15:05 am
+592$Huyện Ba Chẽ$$0.1$III$49$22/03/2023 2:15:05 am
+593$Huyện Hải Hà$$0.04$III$49$22/03/2023 2:15:05 am
+594$Huyện Bình Liêu$$0.04$II$49$22/03/2023 2:15:05 am
+595$Huyện Tiên Yên$$0.06$III$49$22/03/2023 2:15:05 am
+596$Huyện Cô Tô$$0.02$IV$49$22/03/2023 2:15:05 am
+597$Huyện Vân Đồn$$0.06$IV$49$08/05/2023 3:30:47 am
+598$Huyện Đầm Hà$$0.04$III$49$22/03/2023 2:15:05 am
+599$Thành phố Đông Hà$$0.04$II$50$22/03/2023 2:15:05 am
+600$Huyện Gio Linh$$0.04$III$50$22/03/2023 2:15:05 am
+601$Thị xã Quảng Trị$$0.04$II$50$22/03/2023 2:15:05 am
+602$Huyện Hướng Hóa$$0.04$I$50$22/03/2023 2:15:05 am
+603$Huyện Cam Lộ$$0.04$II$50$22/03/2023 2:15:05 am
+604$Huyện Hải Lăng$$0.04$II$50$22/03/2023 2:15:05 am
+605$Huyện Cồn Cỏ$$0.06$III$50$22/03/2023 2:15:05 am
+606$Huyện Triệu Phong$$0.04$III$50$22/03/2023 2:15:05 am
+607$Huyện Đa Krông$$0.04$II$50$22/03/2023 2:15:05 am
+608$Huyện Vĩnh Linh$$0.04$III$50$22/03/2023 2:15:05 am
+609$Thành phố Sóc Trăng$$0.02$II$51$22/03/2023 2:15:05 am
+610$Huyện Long Phú$$0.04$II$51$22/03/2023 2:15:05 am
+611$Thị xã Vĩnh Châu$$0.02$II$51$22/03/2023 2:15:05 am
+612$Huyện Mỹ Tú$$0.02$II$51$22/03/2023 2:15:05 am
+613$Thị xã Ngã Năm$$0.02$II$51$22/03/2023 2:15:05 am
+614$Huyện Mỹ Xuyên$$0.02$II$51$22/03/2023 2:15:05 am
+615$Huyện Châu Thành$$0.02$II$51$22/03/2023 2:15:05 am
+616$Huyện Thạnh Trị$$0.02$II$51$22/03/2023 2:15:05 am
+617$Huyện Cù Lao Dung$$0.04$II$51$22/03/2023 2:15:05 am
+618$Huyện Trần Đề$$0.02$II$51$22/03/2023 2:15:05 am
+619$Huyện Kế Sách$$0.04$II$51$22/03/2023 2:15:05 am
+620$Thành phố Sơn La$$0.18$II$52$22/03/2023 2:15:05 am
+621$Huyện Quỳnh Nhai$$0.12$II$52$22/03/2023 2:15:05 am
+622$Huyện Bắc Yên$$0.08$II$52$22/03/2023 2:15:05 am
+623$Huyện Sông Mã$$0.14$II$52$22/03/2023 2:15:05 am
+624$Huyện Mai Sơn$$0.18$II$52$22/03/2023 2:15:05 am
+625$Huyện Sốp Cộp$$0.12$II$52$22/03/2023 2:15:05 am
+626$Huyện Mộc Châu$$0.22$II$52$22/03/2023 2:15:05 am
+627$Huyện Thuận Châu$$0.22$II$52$22/03/2023 2:15:05 am
+628$Huyện Mường La$$0.1$II$52$22/03/2023 2:15:05 am
+629$Huyện Vân Hồ$$0.2$II$52$22/03/2023 2:15:05 am
+630$Huyện Phù Yên$$0.08$II$52$22/03/2023 2:15:05 am
+631$Huyện Yên Châu$$0.2$II$52$22/03/2023 2:15:05 am
+632$Thành phố Tây Ninh$$0.04$I$53$22/03/2023 2:15:05 am
+633$Huyện Hòa Thành$$0.04$I$53$22/03/2023 2:15:05 am
+634$Huyện Bến Cầu$$0.06$I$53$22/03/2023 2:15:05 am
+635$Huyện Tân Biên$$0.04$I$53$22/03/2023 2:15:05 am
+636$Huyện Châu Thành$$0.04$I$53$22/03/2023 2:15:05 am
+637$Huyện Tân Châu$$0.04$I$53$22/03/2023 2:15:05 am
+638$Huyện Dương Minh Châu$$0.04$I$53$22/03/2023 2:15:05 am
+639$Huyện Trảng Bàng$$0.04$I$53$22/03/2023 2:15:05 am
+640$Huyện Gò Dầu$$0.04$I$53$22/03/2023 2:15:05 am
+641$Thành phố Thái Bình$$0.12$IV$54$22/03/2023 2:15:05 am
+642$Huyện Quỳnh Phụ$$0.06$IV$54$22/03/2023 2:15:05 am
+643$Huyện Đông Hưng$$0.08$IV$54$22/03/2023 2:15:05 am
+644$Huyện Thái Thụy$$0.06$IV$54$22/03/2023 2:15:05 am
+645$Huyện Hưng Hà$$0.12$IV$54$22/03/2023 2:15:05 am
+646$Huyện Tiền Hải$$0.08$IV$54$22/03/2023 2:15:05 am
+647$Huyện Kiến Xương$$0.1$IV$54$22/03/2023 2:15:05 am
+648$Huyện Vũ Thư$$0.12$IV$54$22/03/2023 2:15:05 am
+649$Thành phố Thái Nguyên$$0.08$II$55$22/03/2023 2:15:05 am
+650$Huyện Đồng Hỷ$thị trấn Trại Cau, xã Hợp Tiến, xã Nam Hoà, xã Tân Lợi$0.1$II$55$28/03/2023 8:57:09 am
+651$Huyện Đồng Hỷ$các địa danh hành chính còn lại$0.1$I$55$28/03/2023 8:57:09 am
+652$Thành phố Phổ Yên$$0.08$II$55$22/03/2023 2:15:05 am
+653$Huyện Phú Bình$$0.06$II$55$22/03/2023 2:15:05 am
+654$Thị xã Sông Công$$0.08$II$55$22/03/2023 2:15:05 am
+655$Huyện Phú Lương$$0.1$I$55$22/03/2023 2:15:05 am
+656$Huyện Đại Từ$$0.12$II$55$22/03/2023 2:15:05 am
+657$Huyện Võ Nhai$$0.04$I$55$22/03/2023 2:15:05 am
+658$Huyện Định Hóa$$0.04$II$55$22/03/2023 2:15:05 am
+659$Thành phố Thanh Hóa$$0.14$IV$56$22/03/2023 2:15:05 am
+660$Huyện Hậu Lộc$$0.2$IV$56$22/03/2023 2:15:05 am
+661$Thành phố Sầm Sơn$$0.12$IV$56$22/03/2023 2:15:05 am
+662$Huyện Hoằng Hóa$$0.2$IV$56$22/03/2023 2:15:05 am
+663$Thị xã Bỉm Sơn$$0.18$IV$56$22/03/2023 2:15:05 am
+664$Huyện Lang Chánh$$0.12$II$56$22/03/2023 2:15:05 am
+665$Thị xã Nghi Sơn$$0.12$IV$56$22/03/2023 2:15:05 am
+666$Huyện Mường Lát$$0.14$I$56$22/03/2023 2:15:05 am
+667$Huyện Bá Thước$$0.18$II$56$22/03/2023 2:15:05 am
+668$Huyện Nga Sơn$$0.16$IV$56$22/03/2023 2:15:05 am
+669$Huyện Cẩm Thủy$$0.2$II$56$22/03/2023 2:15:05 am
+670$Huyện Ngọc Lặc$$0.12$II$56$22/03/2023 2:15:05 am
+671$Huyện Đông Sơn$$0.12$III$56$22/03/2023 2:15:05 am
+672$Huyện Như Thanh$$0.12$II$56$22/03/2023 2:15:05 am
+673$Huyện Hà Trung$xã Hà Hải, xã Lĩnh Toại, xã Hà Vinh$0.22$IV$56$28/03/2023 8:57:09 am
+674$Huyện Hà Trung$các địa danh hành chính còn lại$0.22$III$56$28/03/2023 8:57:10 am
+675$Huyện Như Xuân$$0.1$II$56$22/03/2023 2:15:05 am
+676$Huyện Nông Cống$$0.12$III$56$22/03/2023 2:15:05 am
+677$Huyện Triệu Sơn$$0.12$III$56$22/03/2023 2:15:05 am
+678$Huyện Quan Hóa$$0.14$I$56$22/03/2023 2:15:05 am
+679$Huyện Thường Xuân$$0.12$II$56$22/03/2023 2:15:05 am
+680$Huyện Quan Sơn$$0.1$I$56$22/03/2023 2:15:05 am
+681$Huyện Thọ Xuân$thị trấn Lam Sơn, Thị trấn Sao Vàng, xã Quảng Phú, xã Thọ Diên, xã Thọ Hải, xã Thọ Lâm, xã Thọ Lập, xã Thuận Minh, xã Thọ Xương, xã Xuân Bái, xã Xuân Hòa, xã Xuân Hưng, xã Xuân Phú, xã Xuân Thiên, xã Xuân Tín$0.12$II$56$28/03/2023 8:57:10 am
+682$Huyện Thọ Xuân$các địa danh hành chính còn lại$0.12$III$56$28/03/2023 8:57:10 am
+683$Huyện Quảng Xương$thị trấn Tân Phong, xã Quảng Hòa, xã Quảng Hợp, xã Quảng Long, xã Quảng Ngọc, xã Quảng Phúc, xã Quảng Trạch, xã Quảng Văn, xã Quảng Yên$0.12$III$56$28/03/2023 8:57:10 am
+684$Huyện Quảng Xương$các địa danh hành chính còn lại$0.12$IV$56$28/03/2023 8:57:11 am
+685$Huyện Vĩnh Lộc$$0.22$III$56$22/03/2023 2:15:05 am
+686$Huyện Thạch Thành$$0.2$III$56$22/03/2023 2:15:05 am
+687$Huyện Yên Định$$0.18$III$56$22/03/2023 2:15:05 am
+688$Huyện Thiệu Hóa$$0.14$III$56$22/03/2023 2:15:05 am
+689$Thành phố Huế$$0.06$II$57$22/03/2023 2:15:05 am
+690$Huyện Phong Điền$$0.06$III$57$22/03/2023 2:15:05 am
+691$Thị xã Hương Thủy$$0.08$II$57$22/03/2023 2:15:05 am
+692$Huyện Phú Lộc$thị trấn Phú Lộc, xã Lộc Điền, xã Lộc Trì, xã Xuân Lộc, xã Lộc Hoà, xã Lộc Bổn, xã Lộc An, xã Lộc Sơn, xã Vinh Hưng$0.04$II$57$28/03/2023 8:57:11 am
+693$Huyện Phú Lộc$các địa danh hành chính còn lại$0.04$III$57$28/03/2023 8:57:11 am
+694$Thị xã Hương Trà$$0.06$II$57$22/03/2023 2:15:05 am
+695$Huyện Phú Vang$$0.08$III$57$22/03/2023 2:15:05 am
+696$Huyện A Lưới$$0.04$I$57$22/03/2023 2:15:05 am
+697$Huyện Quảng Điền$$0.06$III$57$22/03/2023 2:15:05 am
+698$Huyện Nam Đông$xã Thượng Lộ, xã Hương Phú, xã Hương Lộc$0.08$II$57$28/03/2023 8:57:11 am
+699$Huyện Nam Đông$các địa danh hành chính còn lại$0.08$I$57$28/03/2023 8:57:11 am
+700$Thành phố Mỹ Tho$$0.02$II$58$22/03/2023 2:15:05 am
+701$Huyện Chợ Gạo$$0.02$II$58$22/03/2023 2:15:05 am
+702$Thị xã Cai Lậy$$0.02$II$58$22/03/2023 2:15:05 am
+703$Huyện Gò Công Tây$$0.04$II$58$22/03/2023 2:15:05 am
+704$Thị xã Gò Công$$0.04$II$58$22/03/2023 2:15:05 am
+705$Huyện Gò Công Đông$$0.04$II$58$22/03/2023 2:15:05 am
+706$Huyện Cái Bè$$0.02$II$58$22/03/2023 2:15:05 am
+707$Huyện Tân Phước$$0.02$II$58$22/03/2023 2:15:05 am
+708$Huyện Cai Lậy$$0.02$II$58$22/03/2023 2:15:05 am
+709$Huyện Tân Phú Đông$$0.04$II$58$22/03/2023 2:15:05 am
+710$Huyện Châu Thành$$0.02$II$58$22/03/2023 2:15:05 am
+711$Thành phố Trà Vinh$$0.02$II$59$22/03/2023 2:15:05 am
+712$Huyện Châu Thành$$0.02$II$59$22/03/2023 2:15:05 am
+713$Thị xã Duyên Hải$$0.04$II$59$22/03/2023 2:15:05 am
+714$Huyện Duyên Hải$$0.04$II$59$22/03/2023 2:15:05 am
+715$Huyện Càng Long$$0.02$II$59$22/03/2023 2:15:05 am
+716$Huyện Trà Cú$$0.04$II$59$22/03/2023 2:15:05 am
+717$Huyện Cầu Kè$$0.04$II$59$22/03/2023 2:15:05 am
+718$Huyện Tiểu Cần$$0.04$II$59$22/03/2023 2:15:05 am
+719$Huyện Cầu Ngang$$0.02$II$59$22/03/2023 2:15:05 am
+720$Thành phố Tuyên Quang$$0.06$II$60$22/03/2023 2:15:05 am
+721$Huyện Na Hang$$0.04$II$60$22/03/2023 2:15:05 am
+722$Huyện Chiêm Hóa$$0.04$II$60$22/03/2023 2:15:05 am
+723$Huyện Sơn Dương$$0.06$I$60$22/03/2023 2:15:05 am
+724$Huyện Hàm Yên$$0.06$II$60$22/03/2023 2:15:05 am
+725$Huyện Yên Sơn$$0.08$II$60$22/03/2023 2:15:05 am
+726$Huyện Lâm Bình$$0.04$II$60$22/03/2023 2:15:05 am
+727$Thành phố Vĩnh Long$$0.02$II$61$22/03/2023 2:15:05 am
+728$Huyện Tam Bình$$0.04$II$61$22/03/2023 2:15:05 am
+729$Thị xã Bình Minh$$0.04$II$61$22/03/2023 2:15:05 am
+730$Huyện Trà Ôn$$0.04$II$61$22/03/2023 2:15:05 am
+731$Huyện Long Hồ$$0.02$II$61$22/03/2023 2:15:05 am
+732$Huyện Vũng Liêm$$0.02$II$61$22/03/2023 2:15:05 am
+733$Huyện Mang Thít$$0.02$II$61$22/03/2023 2:15:05 am
+734$Huyện Bình Tân$$0.04$II$61$22/03/2023 2:15:05 am
+735$Thành phố Vĩnh Yên$$0.1$II$62$22/03/2023 2:15:05 am
+736$Huyện Tam Dương$$0.08$II$62$22/03/2023 2:15:05 am
+737$Thành phố Phúc Yên$$0.08$II$62$22/03/2023 2:15:05 am
+738$Huyện Tam Đảo$$0.08$II$62$22/03/2023 2:15:05 am
+739$Huyện Bình Xuyên$$0.08$II$62$22/03/2023 2:15:05 am
+740$Huyện Vĩnh Tường$$0.14$II$62$22/03/2023 2:15:05 am
+741$Huyện Lập Thạch$$0.1$II$62$22/03/2023 2:15:05 am
+742$Huyện Yên Lạc$$0.12$II$62$22/03/2023 2:15:05 am
+743$Huyện Sông Lô$$0.12$II$62$22/03/2023 2:15:05 am
+744$Thành phố Yên Bái$$0.14$II$63$22/03/2023 2:15:05 am
+745$Huyện Trấn Yên$$0.14$II$63$22/03/2023 2:15:05 am
+746$Thị xã Nghĩa Lộ$$0.08$II$63$22/03/2023 2:15:05 am
+747$Huyện Văn Chấn$thị trấn Nông trường Liên Sơn, xã Cát Thịnh, xã Gia Hội, xã Nậm Búng, xã Nậm Lành, xã Nghĩa Sơn, xã Sơn Lương, xã Sơn Thịnh, xã Tú Lệ$0.08$II$63$28/03/2023 8:57:12 am
+748$Huyện Văn Chấn$các địa danh hành chính còn lại$0.08$I$63$28/03/2023 8:57:12 am
+749$Huyện Lục Yên$$0.1$I$63$22/03/2023 2:15:05 am
+750$Huyện Văn Yên$$0.14$I$63$22/03/2023 2:15:05 am
+751$Huyện Mù Cang Chải$$0.08$II$63$22/03/2023 2:15:05 am
+752$Huyện Yên Bình$$0.14$II$63$22/03/2023 2:15:05 am
+753$Huyện Trạm Tấu$$0.08$II$63$22/03/2023 2:15:05 am
+754$Huyện Mai Châu$các địa danh hành chính còn lại$0.16$II$30$27/10/2026 10:25:07 am
+755$Huyện Yên Thủy$các địa danh hành chính còn lại$0.14$III$30$27/10/2026 10:25:07 am
