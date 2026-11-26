@@ -1,19 +1,20 @@
 # tMemory 1.5.1 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: Maintain HA EQL: build, deploy to C, user test
+active_task: HA EQL user test on C
 status: PASS
-next_step: User tests HA EQL on C; then commit and push
-updated_at: 2026-11-26T17:52:21+07:00
+next_step: User tests HA EQL on C
+updated_at: 2026-11-26T17:53:32+07:00
 updated_by: claude
-NOW: HA EQL source is in HA_EQL (clean port) with its 241 Assets in Resources/HA_EQL/Assets. The app builds (net48 Release, 0 errors, 0 warnings) and the deployed copy at C:\HA_TOOL\HA EQL launches and responds. It is open on the desktop for the user's manual test.
-DECISIONS: User authorised build, test, fix, deploy to C, open for testing, then commit and push. Deploy target C:\HA_TOOL\HA EQL is the existing folder of this app; overwrite-copy per the standing protocol rule.
-NEXT: User tests HA EQL on C and reports issues; fix any found, then rebuild and redeploy.
-rules_full (global, 13 of 13):
+NOW: HA EQL is built, deployed to C:\HA_TOOL\HA EQL (name confirmed by user) and open for user testing. HA_EQL is declared user_managed in LAYOUT.json.
+DECISIONS: deploy target C:\HA_TOOL\HA EQL confirmed by user; build, deploy and commit/push authorised for the HA EQL build task.
+NEXT: user tests HA EQL on C and reports issues.
+rules_full (global, 14 of 14):
 ! DECISION 2026-11-26 ha-stk-desktop-layout: HA STK desktop code lives at D:\HA_TOOLS\HA_STK_desktop (csproj and .cs files only); its resources live at D:\HA_TOOLS\Resources\HA_STK (Icon, Logo, Images, Data), and the csproj copies them to Assets beside the exe | user (English translation): "Copy the clean code to D:\HA_TOOLS\HA_STK_desktop; save and sort the images and resource files in D:\HA_TOOLS\Resources" | why: user chose separation of code and shared resources; HA_STK_desktop declared in LAYOUT.json user_managed on user approval "Yes, declare it"
 ! DECISION 2026-11-26 ha-config-cuix-deploy-target: HA.cuix for HA_CONFIG is copied (overwrite) to C:\HA_TOOL\HA_CONFIG\HA.cuix; the copy keeps the C: LSPFiles.cui list (C:\HA_TOOL\HA_CTK\HA_lisp.lsp, C:\HA_TOOL\HA_RCB lisp\HA_RCB_LISP.lsp, C:\HA_TOOL\HA_STK\HA_STK.lsp) | user: "Copy to C:" (translated from Vietnamese) | why: user confirmed the deploy target after the CUIX group was renamed from HA_CTK to HA
 ! DECISION 2026-11-26 ha-eql-clean-source-layout: Store the clean HA EQL port source in D:\HA_TOOLS\HA_EQL; store the complete project Assets tree at D:\HA_TOOLS\Resources\HA_EQL\Assets; preserve relative Assets paths in build output; exclude bin, obj, and task-local .ai-context from the clean source copy | user (English translation): "Bring the clean source to D:\HA_TOOLS\HA_EQL. Keep the original image/Excel resources organized under D:\HA_TOOLS\Resources per D:\HA_TOOLS rules." | why: establish canonical source and shared-resource locations
 ! DECISION 2026-11-26 ha-eql-build-deploy-authorized: Build HA EQL, fix errors, overwrite-deploy the build output to C:\HA_TOOL\HA EQL, open it for user testing, then commit and push to origin | user (English translation): "Just pushed HA EQL in: build and test, fix any errors met, deploy to C, open it so I can test. Also commit and push." | why: explicit current-task authorization for build and publish, which the previous handover required before any build
+! DECISION 2026-11-26 ha-eql-deploy-target: HA EQL build output is deployed (overwrite) to C:\HA_TOOL\HA EQL; this is the confirmed target folder name for HA_EQL | user (English translation): "The name is correct. Record it in the layout, right?" | why: user confirmed the C deploy folder after the first HA EQL deploy; HA_EQL is already declared user_managed in LAYOUT.json, so the target is recorded here in DECISIONS
 ! DECISION 2026-11-25 ctk-desktop-cleanup-execute: HA_CTK_desktop cleanup runs phases 1 to 3 (phase 4 not performed) on CCU12, commit before each phase, deploy after each phase; only zero-reference code removed | user: "Do all 5 phases, commit before each phase" (translated from Vietnamese) | why: approved design, minimal deletions
 ! DECISION 2026-11-24 ha-tools-resource-root: All apps/AI clients editing HA Tools resource assets must use F:\HA TOOLS\Resources as the canonical source directory. | user: "F:\HA TOOLS\Resources" | why: user explicitly selected the shared resource edit location.
 ! DECISION 2026-11-24 ha-ctk-lisp-shared-context: HA_CTK_lisp uses only the shared project memory at F:\HA TOOLS\.ai-context; no nested context. | user: "ai-context" | why: user clarified HA_CTK_lisp depends on the project-wide context.
