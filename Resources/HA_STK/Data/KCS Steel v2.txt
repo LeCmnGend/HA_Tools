@@ -1,0 +1,1056 @@
+{"label":"Thép góc đều cạnh","typeid":1,"mo":1.85,"size1":40.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":2.42,"size1":40.0,"size2":4.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":2.97,"size1":40.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":2.08,"size1":45.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":2.73,"size1":45.0,"size2":4.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":3.37,"size1":45.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":2.32,"size1":50.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":3.05,"size1":50.0,"size2":4.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":3.77,"size1":50.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":3.44,"size1":56.0,"size2":4.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":4.25,"size1":56.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":3.9,"size1":63.0,"size2":4.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":4.81,"size1":63.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":5.72,"size1":63.0,"size2":6.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":4.87,"size1":70.0,"size2":4.5,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":5.38,"size1":70.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":6.39,"size1":70.0,"size2":6.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":7.39,"size1":70.0,"size2":7.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":8.37,"size1":70.0,"size2":8.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":5.8,"size1":75.0,"size2":5.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":6.89,"size1":75.0,"size2":6.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":7.96,"size1":75.0,"size2":7.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":9.02,"size1":75.0,"size2":8.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":10.1,"size1":75.0,"size2":9.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":6.78,"size1":80.0,"size2":5.5,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":7.36,"size1":80.0,"size2":6.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":8.51,"size1":80.0,"size2":7.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":9.65,"size1":80.0,"size2":8.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":10.1,"size1":100.0,"size2":6.5,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":10.8,"size1":100.0,"size2":7.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":12.2,"size1":100.0,"size2":8.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":15.1,"size1":100.0,"size2":10.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":17.9,"size1":100.0,"size2":12.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":20.6,"size1":100.0,"size2":14.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":23.3,"size1":100.0,"size2":16.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":11.9,"size1":110.0,"size2":7.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":13.5,"size1":110.0,"size2":8.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":15.5,"size1":125.0,"size2":8.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":17.3,"size1":125.0,"size2":9.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":19.1,"size1":125.0,"size2":10.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":22.7,"size1":125.0,"size2":12.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":26.2,"size1":125.0,"size2":14.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":29.6,"size1":125.0,"size2":16.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":19.4,"size1":140.0,"size2":9.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":21.5,"size1":140.0,"size2":10.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":25.5,"size1":140.0,"size2":12.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":24.7,"size1":160.0,"size2":10.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":27.0,"size1":160.0,"size2":11.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":29.4,"size1":160.0,"size2":12.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":34.0,"size1":160.0,"size2":14.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":38.5,"size1":160.0,"size2":16.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":43.0,"size1":160.0,"size2":18.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":47.4,"size1":160.0,"size2":20.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":30.5,"size1":180.0,"size2":11.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":33.1,"size1":180.0,"size2":12.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":37.0,"size1":200.0,"size2":12.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":39.9,"size1":200.0,"size2":13.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":42.8,"size1":200.0,"size2":14.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":48.7,"size1":200.0,"size2":16.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":60.1,"size1":200.0,"size2":20.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":74.0,"size1":200.0,"size2":25.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":87.6,"size1":200.0,"size2":30.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":47.4,"size1":220.0,"size2":14.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":53.8,"size1":220.0,"size2":16.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":61.5,"size1":250.0,"size2":16.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":68.9,"size1":250.0,"size2":18.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":76.1,"size1":250.0,"size2":20.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":83.3,"size1":250.0,"size2":22.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":94.0,"size1":250.0,"size2":25.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":104.5,"size1":250.0,"size2":28.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc đều cạnh","typeid":1,"mo":111.4,"size1":250.0,"size2":30.0,"size3":0.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":2.81,"size1":56.0,"size2":36.0,"size3":4.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":3.46,"size1":56.0,"size2":36.0,"size3":5.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":3.17,"size1":63.0,"size2":40.0,"size3":4.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":3.91,"size1":63.0,"size2":40.0,"size3":5.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":4.63,"size1":63.0,"size2":40.0,"size3":6.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":6.03,"size1":63.0,"size2":40.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":4.39,"size1":70.0,"size2":45.0,"size3":5.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":4.79,"size1":75.0,"size2":50.0,"size3":5.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":5.69,"size1":75.0,"size2":50.0,"size3":6.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":7.43,"size1":75.0,"size2":50.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":4.99,"size1":80.0,"size2":50.0,"size3":5.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":5.92,"size1":80.0,"size2":50.0,"size3":6.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":6.17,"size1":90.0,"size2":56.0,"size3":5.5,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":6.7,"size1":90.0,"size2":56.0,"size3":6.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":8.77,"size1":90.0,"size2":56.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":7.53,"size1":100.0,"size2":63.0,"size3":6.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":8.7,"size1":100.0,"size2":63.0,"size3":7.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":9.87,"size1":100.0,"size2":63.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":12.1,"size1":100.0,"size2":63.0,"size3":10.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":8.98,"size1":110.0,"size2":70.0,"size3":6.5,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":10.9,"size1":110.0,"size2":70.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":11.0,"size1":125.0,"size2":90.0,"size3":7.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":12.5,"size1":125.0,"size2":90.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":15.5,"size1":125.0,"size2":90.0,"size3":10.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":18.3,"size1":125.0,"size2":90.0,"size3":12.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":14.1,"size1":140.0,"size2":90.0,"size3":8.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":17.5,"size1":140.0,"size2":90.0,"size3":10.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":18.0,"size1":160.0,"size2":90.0,"size3":9.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":19.8,"size1":160.0,"size2":90.0,"size3":10.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":23.6,"size1":160.0,"size2":90.0,"size3":12.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":27.3,"size1":160.0,"size2":90.0,"size3":14.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":22.2,"size1":180.0,"size2":110.0,"size3":10.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":26.4,"size1":180.0,"size2":110.0,"size3":12.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":27.2,"size1":200.0,"size2":125.0,"size3":11.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":29.7,"size1":200.0,"size2":125.0,"size3":12.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":34.4,"size1":200.0,"size2":125.0,"size3":14.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":39.1,"size1":200.0,"size2":125.0,"size3":16.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":37.9,"size1":250.0,"size2":160.0,"size3":12.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":49.9,"size1":250.0,"size2":160.0,"size3":16.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":55.8,"size1":250.0,"size2":160.0,"size3":18.0,"size4":0.0}
+{"label":"Thép góc không đều cạnh","typeid":2,"mo":61.7,"size1":250.0,"size2":160.0,"size3":28.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":9.46,"size1":100.0,"size2":55.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":11.5,"size1":120.0,"size2":65.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":13.7,"size1":140.0,"size2":73.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":15.9,"size1":160.0,"size2":81.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":18.4,"size1":180.0,"size2":90.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":19.9,"size1":180.0,"size2":100.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":21.0,"size1":200.0,"size2":100.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":22.7,"size1":200.0,"size2":110.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":24.0,"size1":220.0,"size2":110.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":25.8,"size1":220.0,"size2":120.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":27.3,"size1":240.0,"size2":115.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":29.4,"size1":240.0,"size2":125.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":31.5,"size1":270.0,"size2":125.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":33.9,"size1":270.0,"size2":135.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":36.5,"size1":300.0,"size2":135.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":39.2,"size1":300.0,"size2":145.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":42.2,"size1":330.0,"size2":140.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":48.6,"size1":360.0,"size2":145.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":57.0,"size1":400.0,"size2":155.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":66.5,"size1":450.0,"size2":160.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":78.5,"size1":500.0,"size2":170.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":92.6,"size1":550.0,"size2":180.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ I","typeid":3,"mo":108.0,"size1":600.0,"size2":190.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ H","typeid":4,"mo":17.2,"size1":100.0,"size2":100.0,"size3":6.0,"size4":8.0}
+{"label":"Thép chữ H","typeid":4,"mo":23.8,"size1":125.0,"size2":125.0,"size3":7.0,"size4":9.0}
+{"label":"Thép chữ H","typeid":4,"mo":14.0,"size1":150.0,"size2":75.0,"size3":5.0,"size4":7.0}
+{"label":"Thép chữ H","typeid":4,"mo":21.1,"size1":148.0,"size2":100.0,"size3":6.0,"size4":9.0}
+{"label":"Thép chữ H","typeid":4,"mo":31.5,"size1":150.0,"size2":150.0,"size3":7.0,"size4":10.0}
+{"label":"Thép chữ H","typeid":4,"mo":40.2,"size1":175.0,"size2":175.0,"size3":8.0,"size4":11.0}
+{"label":"Thép chữ H","typeid":4,"mo":18.2,"size1":198.0,"size2":99.0,"size3":5.0,"size4":7.0}
+{"label":"Thép chữ H","typeid":4,"mo":21.3,"size1":200.0,"size2":100.0,"size3":6.0,"size4":8.0}
+{"label":"Thép chữ H","typeid":4,"mo":30.6,"size1":194.0,"size2":150.0,"size3":6.0,"size4":9.0}
+{"label":"Thép chữ H","typeid":4,"mo":49.9,"size1":200.0,"size2":200.0,"size3":8.0,"size4":12.0}
+{"label":"Thép chữ H","typeid":4,"mo":56.2,"size1":200.0,"size2":204.0,"size3":12.0,"size4":12.0}
+{"label":"Thép chữ H","typeid":4,"mo":65.7,"size1":208.0,"size2":202.0,"size3":10.0,"size4":16.0}
+{"label":"Thép chữ H","typeid":4,"mo":25.7,"size1":248.0,"size2":124.0,"size3":5.0,"size4":8.0}
+{"label":"Thép chữ H","typeid":4,"mo":29.6,"size1":250.0,"size2":125.0,"size3":6.0,"size4":9.0}
+{"label":"Thép chữ H","typeid":4,"mo":44.1,"size1":244.0,"size2":175.0,"size3":7.0,"size4":11.0}
+{"label":"Thép chữ H","typeid":4,"mo":64.4,"size1":244.0,"size2":252.0,"size3":11.0,"size4":11.0}
+{"label":"Thép chữ H","typeid":4,"mo":66.5,"size1":248.0,"size2":249.0,"size3":8.0,"size4":13.0}
+{"label":"Thép chữ H","typeid":4,"mo":72.4,"size1":250.0,"size2":250.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":82.2,"size1":250.0,"size2":255.0,"size3":14.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":32.0,"size1":298.0,"size2":149.0,"size3":6.0,"size4":8.0}
+{"label":"Thép chữ H","typeid":4,"mo":36.7,"size1":300.0,"size2":150.0,"size3":7.0,"size4":9.0}
+{"label":"Thép chữ H","typeid":4,"mo":56.8,"size1":294.0,"size2":200.0,"size3":8.0,"size4":12.0}
+{"label":"Thép chữ H","typeid":4,"mo":65.4,"size1":298.0,"size2":201.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":84.5,"size1":294.0,"size2":302.0,"size3":12.0,"size4":12.0}
+{"label":"Thép chữ H","typeid":4,"mo":87.0,"size1":298.0,"size2":299.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":94.0,"size1":300.0,"size2":300.0,"size3":10.0,"size4":15.0}
+{"label":"Thép chữ H","typeid":4,"mo":106.0,"size1":300.0,"size2":305.0,"size3":15.0,"size4":15.0}
+{"label":"Thép chữ H","typeid":4,"mo":106.0,"size1":304.0,"size2":301.0,"size3":11.0,"size4":17.0}
+{"label":"Thép chữ H","typeid":4,"mo":130.0,"size1":310.0,"size2":305.0,"size3":15.0,"size4":20.0}
+{"label":"Thép chữ H","typeid":4,"mo":142.0,"size1":310.0,"size2":310.0,"size3":20.0,"size4":20.0}
+{"label":"Thép chữ H","typeid":4,"mo":41.4,"size1":346.0,"size2":174.0,"size3":6.0,"size4":9.0}
+{"label":"Thép chữ H","typeid":4,"mo":49.6,"size1":350.0,"size2":175.0,"size3":7.0,"size4":11.0}
+{"label":"Thép chữ H","typeid":4,"mo":57.8,"size1":354.0,"size2":176.0,"size3":8.0,"size4":13.0}
+{"label":"Thép chữ H","typeid":4,"mo":69.2,"size1":336.0,"size2":249.0,"size3":8.0,"size4":12.0}
+{"label":"Thép chữ H","typeid":4,"mo":79.7,"size1":340.0,"size2":250.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":106.0,"size1":338.0,"size2":351.0,"size3":13.0,"size4":13.0}
+{"label":"Thép chữ H","typeid":4,"mo":115.0,"size1":344.0,"size2":348.0,"size3":10.0,"size4":16.0}
+{"label":"Thép chữ H","typeid":4,"mo":131.0,"size1":344.0,"size2":354.0,"size3":16.0,"size4":16.0}
+{"label":"Thép chữ H","typeid":4,"mo":137.0,"size1":350.0,"size2":350.0,"size3":12.0,"size4":19.0}
+{"label":"Thép chữ H","typeid":4,"mo":156.0,"size1":350.0,"size2":357.0,"size3":19.0,"size4":19.0}
+{"label":"Thép chữ H","typeid":4,"mo":56.6,"size1":396.0,"size2":199.0,"size3":7.0,"size4":11.0}
+{"label":"Thép chữ H","typeid":4,"mo":66.0,"size1":400.0,"size2":200.0,"size3":8.0,"size4":13.0}
+{"label":"Thép chữ H","typeid":4,"mo":75.5,"size1":404.0,"size2":201.0,"size3":9.0,"size4":15.0}
+{"label":"Thép chữ H","typeid":4,"mo":94.3,"size1":386.0,"size2":299.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":107.0,"size1":390.0,"size2":300.0,"size3":10.0,"size4":16.0}
+{"label":"Thép chữ H","typeid":4,"mo":140.0,"size1":388.0,"size2":402.0,"size3":15.0,"size4":15.0}
+{"label":"Thép chữ H","typeid":4,"mo":147.0,"size1":394.0,"size2":398.0,"size3":11.0,"size4":18.0}
+{"label":"Thép chữ H","typeid":4,"mo":168.0,"size1":294.0,"size2":405.0,"size3":18.0,"size4":18.0}
+{"label":"Thép chữ H","typeid":4,"mo":172.0,"size1":400.0,"size2":400.0,"size3":13.0,"size4":21.0}
+{"label":"Thép chữ H","typeid":4,"mo":197.0,"size1":400.0,"size2":408.0,"size3":21.0,"size4":21.0}
+{"label":"Thép chữ H","typeid":4,"mo":200.0,"size1":406.0,"size2":403.0,"size3":16.0,"size4":24.0}
+{"label":"Thép chữ H","typeid":4,"mo":232.0,"size1":414.0,"size2":405.0,"size3":18.0,"size4":28.0}
+{"label":"Thép chữ H","typeid":4,"mo":283.0,"size1":428.0,"size2":407.0,"size3":20.0,"size4":35.0}
+{"label":"Thép chữ H","typeid":4,"mo":415.0,"size1":458.0,"size2":417.0,"size3":30.0,"size4":50.0}
+{"label":"Thép chữ H","typeid":4,"mo":605.0,"size1":498.0,"size2":432.0,"size3":45.0,"size4":70.0}
+{"label":"Thép chữ H","typeid":4,"mo":66.2,"size1":446.0,"size2":199.0,"size3":8.0,"size4":12.0}
+{"label":"Thép chữ H","typeid":4,"mo":76.0,"size1":450.0,"size2":200.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":106.0,"size1":434.0,"size2":299.0,"size3":10.0,"size4":15.0}
+{"label":"Thép chữ H","typeid":4,"mo":124.0,"size1":440.0,"size2":300.0,"size3":11.0,"size4":18.0}
+{"label":"Thép chữ H","typeid":4,"mo":79.5,"size1":496.0,"size2":199.0,"size3":9.0,"size4":14.0}
+{"label":"Thép chữ H","typeid":4,"mo":89.6,"size1":500.0,"size2":200.0,"size3":10.0,"size4":16.0}
+{"label":"Thép chữ H","typeid":4,"mo":103.0,"size1":506.0,"size2":201.0,"size3":11.0,"size4":19.0}
+{"label":"Thép chữ C","typeid":5,"mo":4.84,"size1":50.0,"size2":32.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":5.9,"size1":65.0,"size2":36.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":7.05,"size1":80.0,"size2":40.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":8.59,"size1":100.0,"size2":46.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":10.4,"size1":120.0,"size2":52.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":12.3,"size1":140.0,"size2":58.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":13.3,"size1":140.0,"size2":62.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":14.2,"size1":160.0,"size2":64.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":15.3,"size1":160.0,"size2":58.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":16.3,"size1":180.0,"size2":70.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":17.4,"size1":180.0,"size2":74.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":18.4,"size1":200.0,"size2":76.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":19.8,"size1":200.0,"size2":80.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":21.0,"size1":220.0,"size2":82.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":22.6,"size1":220.0,"size2":87.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":24.0,"size1":240.0,"size2":90.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":25.8,"size1":240.0,"size2":95.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":27.7,"size1":270.0,"size2":95.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":31.8,"size1":300.0,"size2":100.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":36.5,"size1":330.0,"size2":105.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":41.9,"size1":360.0,"size2":110.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C","typeid":5,"mo":48.3,"size1":400.0,"size2":115.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":4.84,"size1":50.0,"size2":32.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":5.9,"size1":65.0,"size2":32.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":7.05,"size1":80.0,"size2":40.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":8.95,"size1":100.0,"size2":46.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":10.4,"size1":120.0,"size2":52.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":12.3,"size1":140.0,"size2":58.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":13.3,"size1":140.0,"size2":62.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":14.2,"size1":160.0,"size2":64.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":15.3,"size1":160.0,"size2":68.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":16.3,"size1":180.0,"size2":70.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":17.4,"size1":180.0,"size2":74.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":18.4,"size1":200.0,"size2":76.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":19.8,"size1":200.0,"size2":80.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":21.0,"size1":220.0,"size2":82.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":22.6,"size1":220.0,"size2":87.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":24.0,"size1":240.0,"size2":90.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":25.8,"size1":240.0,"size2":95.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":27.7,"size1":270.0,"size2":95.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":31.8,"size1":300.0,"size2":100.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":36.5,"size1":330.0,"size2":105.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":41.9,"size1":360.0,"size2":110.0,"size3":0.0,"size4":0.0}
+{"label":"Thép chữ C biên cánh song song","typeid":6,"mo":48.3,"size1":400.0,"size2":115.0,"size3":0.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.178333333333333,"size1":12.0,"size2":12.0,"size3":0.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.213333333333333,"size1":12.0,"size2":12.0,"size3":0.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.245,"size1":12.0,"size2":12.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.276666666666667,"size1":12.0,"size2":12.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.308333333333333,"size1":12.0,"size2":12.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.338333333333333,"size1":12.0,"size2":12.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.368333333333333,"size1":12.0,"size2":12.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.398333333333333,"size1":12.0,"size2":12.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.21,"size1":14.0,"size2":14.0,"size3":0.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.25,"size1":14.0,"size2":14.0,"size3":0.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.29,"size1":14.0,"size2":14.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.328333333333333,"size1":14.0,"size2":14.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.365,"size1":14.0,"size2":14.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.401666666666667,"size1":14.0,"size2":14.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.438333333333333,"size1":14.0,"size2":14.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.473333333333333,"size1":14.0,"size2":14.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.541666666666667,"size1":14.0,"size2":14.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.241666666666667,"size1":16.0,"size2":16.0,"size3":0.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.288333333333333,"size1":16.0,"size2":16.0,"size3":0.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.333333333333333,"size1":16.0,"size2":16.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.378333333333333,"size1":16.0,"size2":16.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.421666666666667,"size1":16.0,"size2":16.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.465,"size1":16.0,"size2":16.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.506666666666667,"size1":16.0,"size2":16.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.548333333333333,"size1":16.0,"size2":16.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.63,"size1":16.0,"size2":16.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.353333333333333,"size1":13.0,"size2":26.0,"size3":0.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.41,"size1":13.0,"size2":26.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.465,"size1":13.0,"size2":26.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.52,"size1":13.0,"size2":26.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.575,"size1":13.0,"size2":26.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.628333333333333,"size1":13.0,"size2":26.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.68,"size1":13.0,"size2":26.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.783333333333333,"size1":13.0,"size2":26.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.833333333333334,"size1":13.0,"size2":26.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.883333333333333,"size1":13.0,"size2":26.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.363333333333333,"size1":10.0,"size2":30.0,"size3":0.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.421666666666667,"size1":10.0,"size2":30.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.478333333333333,"size1":10.0,"size2":30.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.535,"size1":10.0,"size2":30.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.59,"size1":10.0,"size2":30.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.645,"size1":10.0,"size2":30.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.7,"size1":10.0,"size2":30.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.805,"size1":10.0,"size2":30.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.856666666666666,"size1":10.0,"size2":30.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.908333333333333,"size1":10.0,"size2":30.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.958333333333334,"size1":10.0,"size2":30.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.00833333333333,"size1":10.0,"size2":30.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.05666666666667,"size1":10.0,"size2":30.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.105,"size1":10.0,"size2":30.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.363333333333333,"size1":20.0,"size2":20.0,"size3":0.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.421666666666667,"size1":20.0,"size2":20.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.478333333333333,"size1":20.0,"size2":20.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.535,"size1":20.0,"size2":20.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.59,"size1":20.0,"size2":20.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.645,"size1":20.0,"size2":20.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.7,"size1":20.0,"size2":20.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.805,"size1":20.0,"size2":20.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.856666666666666,"size1":20.0,"size2":20.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.908333333333333,"size1":20.0,"size2":20.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.958333333333334,"size1":20.0,"size2":20.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.00833333333333,"size1":20.0,"size2":20.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.05666666666667,"size1":20.0,"size2":20.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.105,"size1":20.0,"size2":20.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.531666666666667,"size1":20.0,"size2":30.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.603333333333333,"size1":20.0,"size2":30.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.676666666666667,"size1":20.0,"size2":30.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.746666666666667,"size1":20.0,"size2":30.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.818333333333333,"size1":20.0,"size2":30.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.888333333333333,"size1":20.0,"size2":30.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.025,"size1":20.0,"size2":30.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.09333333333333,"size1":20.0,"size2":30.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.16,"size1":20.0,"size2":30.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.225,"size1":20.0,"size2":30.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.29166666666667,"size1":20.0,"size2":30.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.355,"size1":20.0,"size2":30.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.42,"size1":20.0,"size2":30.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.531666666666667,"size1":25.0,"size2":25.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.603333333333333,"size1":25.0,"size2":25.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.676666666666667,"size1":25.0,"size2":25.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.746666666666667,"size1":25.0,"size2":25.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.818333333333333,"size1":25.0,"size2":25.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.888333333333333,"size1":25.0,"size2":25.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.025,"size1":25.0,"size2":25.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.09333333333333,"size1":25.0,"size2":25.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.16,"size1":25.0,"size2":25.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.225,"size1":25.0,"size2":25.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.29166666666667,"size1":25.0,"size2":25.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.355,"size1":25.0,"size2":25.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.42,"size1":25.0,"size2":25.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.641666666666667,"size1":20.0,"size2":40.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.73,"size1":20.0,"size2":40.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.816666666666667,"size1":20.0,"size2":40.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.905,"size1":20.0,"size2":40.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.99,"size1":20.0,"size2":40.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.07666666666667,"size1":20.0,"size2":40.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.245,"size1":20.0,"size2":40.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.32833333333333,"size1":20.0,"size2":40.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.41,"size1":20.0,"size2":40.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.49333333333333,"size1":20.0,"size2":40.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.57333333333333,"size1":20.0,"size2":40.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.65333333333333,"size1":20.0,"size2":40.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.73333333333333,"size1":20.0,"size2":40.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.81666666666667,"size1":20.0,"size2":40.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.88333333333333,"size1":20.0,"size2":40.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.96666666666667,"size1":20.0,"size2":40.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.05,"size1":20.0,"size2":40.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.641666666666667,"size1":30.0,"size2":30.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.73,"size1":30.0,"size2":30.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.816666666666667,"size1":30.0,"size2":30.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.905,"size1":30.0,"size2":30.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.99,"size1":30.0,"size2":30.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.07666666666667,"size1":30.0,"size2":30.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.245,"size1":30.0,"size2":30.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.32833333333333,"size1":30.0,"size2":30.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.41,"size1":30.0,"size2":30.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.49333333333333,"size1":30.0,"size2":30.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.57333333333333,"size1":30.0,"size2":30.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.65333333333333,"size1":30.0,"size2":30.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.73333333333333,"size1":30.0,"size2":30.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.81666666666667,"size1":30.0,"size2":30.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.88333333333333,"size1":30.0,"size2":30.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.96666666666667,"size1":30.0,"size2":30.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.05,"size1":30.0,"size2":30.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.805,"size1":25.0,"size2":50.0,"size3":0.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.918333333333333,"size1":25.0,"size2":50.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.03,"size1":25.0,"size2":50.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.14,"size1":25.0,"size2":50.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.25,"size1":25.0,"size2":50.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.35833333333333,"size1":25.0,"size2":50.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.575,"size1":25.0,"size2":50.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.68333333333333,"size1":25.0,"size2":50.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.78333333333333,"size1":25.0,"size2":50.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.9,"size1":25.0,"size2":50.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.0,"size1":25.0,"size2":50.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.1,"size1":25.0,"size2":50.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.2,"size1":25.0,"size2":50.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.3,"size1":25.0,"size2":50.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.41666666666667,"size1":25.0,"size2":50.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.51666666666667,"size1":25.0,"size2":50.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.61666666666667,"size1":25.0,"size2":50.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.71666666666667,"size1":25.0,"size2":50.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.9,"size1":25.0,"size2":50.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.0,"size1":25.0,"size2":50.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.1,"size1":25.0,"size2":50.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.2,"size1":25.0,"size2":50.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.10666666666667,"size1":30.0,"size2":60.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.24166666666667,"size1":30.0,"size2":60.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.375,"size1":30.0,"size2":60.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.50833333333333,"size1":30.0,"size2":60.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.64166666666667,"size1":30.0,"size2":60.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.9,"size1":30.0,"size2":60.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.03333333333333,"size1":30.0,"size2":60.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.16666666666667,"size1":30.0,"size2":60.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.3,"size1":30.0,"size2":60.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.41666666666667,"size1":30.0,"size2":60.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.55,"size1":30.0,"size2":60.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.68333333333333,"size1":30.0,"size2":60.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.8,"size1":30.0,"size2":60.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.93333333333333,"size1":30.0,"size2":60.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.05,"size1":30.0,"size2":60.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.16666666666667,"size1":30.0,"size2":60.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.3,"size1":30.0,"size2":60.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.53333333333333,"size1":30.0,"size2":60.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.66666666666667,"size1":30.0,"size2":60.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.78333333333333,"size1":30.0,"size2":60.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.9,"size1":30.0,"size2":60.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.01666666666667,"size1":30.0,"size2":60.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.98,"size1":30.0,"size2":50.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.1,"size1":30.0,"size2":50.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.21833333333333,"size1":30.0,"size2":50.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.33666666666667,"size1":30.0,"size2":50.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.45333333333333,"size1":30.0,"size2":50.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.685,"size1":30.0,"size2":50.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.8,"size1":30.0,"size2":50.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.91333333333333,"size1":30.0,"size2":50.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.02666666666667,"size1":30.0,"size2":50.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.13833333333333,"size1":30.0,"size2":50.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.25,"size1":30.0,"size2":50.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.36166666666667,"size1":30.0,"size2":50.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.47166666666667,"size1":30.0,"size2":50.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.58,"size1":30.0,"size2":50.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.69,"size1":30.0,"size2":50.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.79666666666667,"size1":30.0,"size2":50.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.905,"size1":30.0,"size2":50.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.11666666666667,"size1":30.0,"size2":50.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.22166666666667,"size1":30.0,"size2":50.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.325,"size1":30.0,"size2":50.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.42833333333333,"size1":30.0,"size2":50.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.53166666666667,"size1":30.0,"size2":50.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":0.98,"size1":40.0,"size2":40.0,"size3":0.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.1,"size1":40.0,"size2":40.0,"size3":0.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.21833333333333,"size1":40.0,"size2":40.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.33666666666667,"size1":40.0,"size2":40.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.45333333333333,"size1":40.0,"size2":40.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.685,"size1":40.0,"size2":40.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.8,"size1":40.0,"size2":40.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.91333333333333,"size1":40.0,"size2":40.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.02666666666667,"size1":40.0,"size2":40.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.13833333333333,"size1":40.0,"size2":40.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.25,"size1":40.0,"size2":40.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.36166666666667,"size1":40.0,"size2":40.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.47166666666667,"size1":40.0,"size2":40.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.58,"size1":40.0,"size2":40.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.69,"size1":40.0,"size2":40.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.79666666666667,"size1":40.0,"size2":40.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.905,"size1":40.0,"size2":40.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.11666666666667,"size1":40.0,"size2":40.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.22166666666667,"size1":40.0,"size2":40.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.325,"size1":40.0,"size2":40.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.42833333333333,"size1":40.0,"size2":40.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.53166666666667,"size1":40.0,"size2":40.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.53166666666667,"size1":40.0,"size2":60.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.68166666666667,"size1":40.0,"size2":60.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.83,"size1":40.0,"size2":60.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.12333333333333,"size1":40.0,"size2":60.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.27,"size1":40.0,"size2":60.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.415,"size1":40.0,"size2":60.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.56,"size1":40.0,"size2":60.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.70333333333333,"size1":40.0,"size2":60.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.84666666666667,"size1":40.0,"size2":60.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.99,"size1":40.0,"size2":60.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.13,"size1":40.0,"size2":60.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.27166666666667,"size1":40.0,"size2":60.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.41166666666667,"size1":40.0,"size2":60.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.55166666666667,"size1":40.0,"size2":60.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.69,"size1":40.0,"size2":60.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.965,"size1":40.0,"size2":60.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.1,"size1":40.0,"size2":60.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.23666666666667,"size1":40.0,"size2":60.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.37166666666667,"size1":40.0,"size2":60.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.505,"size1":40.0,"size2":60.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.63833333333333,"size1":40.0,"size2":60.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.90166666666667,"size1":40.0,"size2":60.0,"size3":3.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.03333333333333,"size1":40.0,"size2":60.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.53166666666667,"size1":50.0,"size2":50.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.68166666666667,"size1":50.0,"size2":50.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.83,"size1":50.0,"size2":50.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.12333333333333,"size1":50.0,"size2":50.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.27,"size1":50.0,"size2":50.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.415,"size1":50.0,"size2":50.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.56,"size1":50.0,"size2":50.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.70333333333333,"size1":50.0,"size2":50.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.84666666666667,"size1":50.0,"size2":50.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.99,"size1":50.0,"size2":50.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.13,"size1":50.0,"size2":50.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.27166666666667,"size1":50.0,"size2":50.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.41166666666667,"size1":50.0,"size2":50.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.55166666666667,"size1":50.0,"size2":50.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.69,"size1":50.0,"size2":50.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.965,"size1":50.0,"size2":50.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.1,"size1":50.0,"size2":50.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.23666666666667,"size1":50.0,"size2":50.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.37166666666667,"size1":50.0,"size2":50.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.505,"size1":50.0,"size2":50.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.63833333333333,"size1":50.0,"size2":50.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.90166666666667,"size1":50.0,"size2":50.0,"size3":3.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.03333333333333,"size1":50.0,"size2":50.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.84666666666667,"size1":40.0,"size2":80.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.02666666666667,"size1":40.0,"size2":80.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.20666666666667,"size1":40.0,"size2":80.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.56333333333333,"size1":40.0,"size2":80.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.74166666666667,"size1":40.0,"size2":80.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.91833333333333,"size1":40.0,"size2":80.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.09333333333333,"size1":40.0,"size2":80.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.26833333333333,"size1":40.0,"size2":80.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.44333333333333,"size1":40.0,"size2":80.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.61666666666667,"size1":40.0,"size2":80.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.79,"size1":40.0,"size2":80.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.96166666666667,"size1":40.0,"size2":80.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.13333333333333,"size1":40.0,"size2":80.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.305,"size1":40.0,"size2":80.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.475,"size1":40.0,"size2":80.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.81166666666667,"size1":40.0,"size2":80.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.98,"size1":40.0,"size2":80.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.14666666666667,"size1":40.0,"size2":80.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.31333333333333,"size1":40.0,"size2":80.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.47833333333333,"size1":40.0,"size2":80.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.64333333333333,"size1":40.0,"size2":80.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.97,"size1":40.0,"size2":80.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.13166666666667,"size1":40.0,"size2":80.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":1.84666666666667,"size1":60.0,"size2":60.0,"size3":1.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.02666666666667,"size1":60.0,"size2":60.0,"size3":1.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.20666666666667,"size1":60.0,"size2":60.0,"size3":1.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.56333333333333,"size1":60.0,"size2":60.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.74166666666667,"size1":60.0,"size2":60.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":2.91833333333333,"size1":60.0,"size2":60.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.09333333333333,"size1":60.0,"size2":60.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.26833333333333,"size1":60.0,"size2":60.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.44333333333333,"size1":60.0,"size2":60.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.61666666666667,"size1":60.0,"size2":60.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.79,"size1":60.0,"size2":60.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.96166666666667,"size1":60.0,"size2":60.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.13333333333333,"size1":60.0,"size2":60.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.305,"size1":60.0,"size2":60.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.475,"size1":60.0,"size2":60.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.81166666666667,"size1":60.0,"size2":60.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.98,"size1":60.0,"size2":60.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.14666666666667,"size1":60.0,"size2":60.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.31333333333333,"size1":60.0,"size2":60.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.47833333333333,"size1":60.0,"size2":60.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.64333333333333,"size1":60.0,"size2":60.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.97,"size1":60.0,"size2":60.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.13166666666667,"size1":60.0,"size2":60.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.0,"size1":40.0,"size2":100.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.21666666666667,"size1":40.0,"size2":100.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.41666666666667,"size1":40.0,"size2":100.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.63333333333333,"size1":40.0,"size2":100.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.83333333333333,"size1":40.0,"size2":100.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.03333333333333,"size1":40.0,"size2":100.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.25,"size1":40.0,"size2":100.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.45,"size1":40.0,"size2":100.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.65,"size1":40.0,"size2":100.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.85,"size1":40.0,"size2":100.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.06666666666667,"size1":40.0,"size2":100.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.26666666666667,"size1":40.0,"size2":100.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.66666666666667,"size1":40.0,"size2":100.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.86666666666667,"size1":40.0,"size2":100.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.05,"size1":40.0,"size2":100.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.25,"size1":40.0,"size2":100.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.45,"size1":40.0,"size2":100.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.65,"size1":40.0,"size2":100.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.03333333333333,"size1":40.0,"size2":100.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.23333333333333,"size1":40.0,"size2":100.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.61666666666667,"size1":40.0,"size2":100.0,"size3":3.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.81666666666667,"size1":40.0,"size2":100.0,"size3":3.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.0,"size1":40.0,"size2":100.0,"size3":3.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.18333333333333,"size1":40.0,"size2":100.0,"size3":4.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.21666666666667,"size1":50.0,"size2":100.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.45,"size1":50.0,"size2":100.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.66666666666667,"size1":50.0,"size2":100.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.9,"size1":50.0,"size2":100.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.11666666666667,"size1":50.0,"size2":100.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.33333333333333,"size1":50.0,"size2":100.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.55,"size1":50.0,"size2":100.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.78333333333333,"size1":50.0,"size2":100.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.0,"size1":50.0,"size2":100.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.21666666666667,"size1":50.0,"size2":100.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.43333333333333,"size1":50.0,"size2":100.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.65,"size1":50.0,"size2":100.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.08333333333333,"size1":50.0,"size2":100.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.3,"size1":50.0,"size2":100.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.51666666666667,"size1":50.0,"size2":100.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.71666666666667,"size1":50.0,"size2":100.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.93333333333333,"size1":50.0,"size2":100.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.15,"size1":50.0,"size2":100.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.56666666666667,"size1":50.0,"size2":100.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.78333333333333,"size1":50.0,"size2":100.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.2,"size1":50.0,"size2":100.0,"size3":3.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.4,"size1":50.0,"size2":100.0,"size3":3.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.61666666666667,"size1":50.0,"size2":100.0,"size3":3.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.81666666666667,"size1":50.0,"size2":100.0,"size3":4.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":3.88333333333333,"size1":60.0,"size2":120.0,"size3":1.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.15,"size1":60.0,"size2":120.0,"size3":1.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.43333333333333,"size1":60.0,"size2":120.0,"size3":1.6,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.7,"size1":60.0,"size2":120.0,"size3":1.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":4.96666666666667,"size1":60.0,"size2":120.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.23333333333333,"size1":60.0,"size2":120.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.5,"size1":60.0,"size2":120.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.76666666666667,"size1":60.0,"size2":120.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.03333333333333,"size1":60.0,"size2":120.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.3,"size1":60.0,"size2":120.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.56666666666667,"size1":60.0,"size2":120.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.83333333333333,"size1":60.0,"size2":120.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.35,"size1":60.0,"size2":120.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.61666666666667,"size1":60.0,"size2":120.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.88333333333333,"size1":60.0,"size2":120.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.13333333333333,"size1":60.0,"size2":120.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.4,"size1":60.0,"size2":120.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.65,"size1":60.0,"size2":120.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.16666666666666,"size1":60.0,"size2":120.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.43333333333333,"size1":60.0,"size2":120.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.93333333333333,"size1":60.0,"size2":120.0,"size3":3.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.2,"size1":60.0,"size2":120.0,"size3":3.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.45,"size1":60.0,"size2":120.0,"size3":3.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.7,"size1":60.0,"size2":120.0,"size3":4.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.53,"size1":100.0,"size2":100.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":5.83,"size1":100.0,"size2":100.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.13,"size1":100.0,"size2":100.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.42833333333333,"size1":100.0,"size2":100.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.725,"size1":100.0,"size2":100.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.02333333333333,"size1":100.0,"size2":100.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.31833333333333,"size1":100.0,"size2":100.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.615,"size1":100.0,"size2":100.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.20333333333333,"size1":100.0,"size2":100.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.49666666666666,"size1":100.0,"size2":100.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.78833333333333,"size1":100.0,"size2":100.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.08166666666667,"size1":100.0,"size2":100.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.37166666666666,"size1":100.0,"size2":100.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.66166666666667,"size1":100.0,"size2":100.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.24,"size1":100.0,"size2":100.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.5283333333333,"size1":100.0,"size2":100.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.1016666666667,"size1":100.0,"size2":100.0,"size3":3.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.3883333333333,"size1":100.0,"size2":100.0,"size3":3.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.6733333333333,"size1":100.0,"size2":100.0,"size3":3.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.9566666666667,"size1":100.0,"size2":100.0,"size3":4.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":13.3666666666667,"size1":100.0,"size2":100.0,"size3":4.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":14.7583333333333,"size1":100.0,"size2":100.0,"size3":5.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":6.94333333333333,"size1":100.0,"size2":150.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.32166666666667,"size1":100.0,"size2":150.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":7.7,"size1":100.0,"size2":150.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.07666666666666,"size1":100.0,"size2":150.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.45333333333333,"size1":100.0,"size2":150.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.82833333333333,"size1":100.0,"size2":150.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.20333333333333,"size1":100.0,"size2":150.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.57666666666666,"size1":100.0,"size2":150.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.3233333333333,"size1":100.0,"size2":150.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.695,"size1":100.0,"size2":150.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.065,"size1":100.0,"size2":150.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.4366666666667,"size1":100.0,"size2":150.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.805,"size1":100.0,"size2":150.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":12.1733333333333,"size1":100.0,"size2":150.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":12.91,"size1":100.0,"size2":150.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":13.2766666666667,"size1":100.0,"size2":150.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":14.0066666666667,"size1":100.0,"size2":150.0,"size3":3.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":14.3716666666667,"size1":100.0,"size2":150.0,"size3":3.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":14.735,"size1":100.0,"size2":150.0,"size3":3.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":15.0966666666667,"size1":100.0,"size2":150.0,"size3":4.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":16.9,"size1":100.0,"size2":150.0,"size3":4.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":18.6833333333333,"size1":100.0,"size2":150.0,"size3":5.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.35666666666667,"size1":100.0,"size2":200.0,"size3":1.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":8.81333333333334,"size1":100.0,"size2":200.0,"size3":1.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.27,"size1":100.0,"size2":200.0,"size3":2.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":9.725,"size1":100.0,"size2":200.0,"size3":2.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.18,"size1":100.0,"size2":200.0,"size3":2.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":10.6333333333333,"size1":100.0,"size2":200.0,"size3":2.3,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.0866666666667,"size1":100.0,"size2":200.0,"size3":2.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":11.54,"size1":100.0,"size2":200.0,"size3":2.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":12.4416666666667,"size1":100.0,"size2":200.0,"size3":2.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":12.8933333333333,"size1":100.0,"size2":200.0,"size3":2.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":13.3416666666667,"size1":100.0,"size2":200.0,"size3":2.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":13.7916666666667,"size1":100.0,"size2":200.0,"size3":3.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":14.2383333333333,"size1":100.0,"size2":200.0,"size3":3.1,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":14.6866666666667,"size1":100.0,"size2":200.0,"size3":3.2,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":15.5783333333333,"size1":100.0,"size2":200.0,"size3":3.4,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":16.0233333333333,"size1":100.0,"size2":200.0,"size3":3.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":16.9166666666667,"size1":100.0,"size2":200.0,"size3":3.7,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":17.35,"size1":100.0,"size2":200.0,"size3":3.8,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":17.8,"size1":100.0,"size2":200.0,"size3":3.9,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":18.2333333333333,"size1":100.0,"size2":200.0,"size3":4.0,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":20.4333333333333,"size1":100.0,"size2":200.0,"size3":4.5,"size4":0.0}
+{"label":"Thép hộp","typeid":7,"mo":22.6166666666667,"size1":100.0,"size2":200.0,"size3":5.0,"size4":0.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":1.356,"size1":60.0,"size2":30.0,"size3":12.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":1.696,"size1":60.0,"size2":30.0,"size3":12.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.035,"size1":60.0,"size2":30.0,"size3":12.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.261,"size1":60.0,"size2":30.0,"size3":12.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.826,"size1":60.0,"size2":30.0,"size3":12.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.165,"size1":60.0,"size2":30.0,"size3":12.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.391,"size1":60.0,"size2":30.0,"size3":12.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.956,"size1":60.0,"size2":30.0,"size3":12.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.522,"size1":60.0,"size2":30.0,"size3":12.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":1799.0,"size1":75.0,"size2":45.0,"size3":13.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.249,"size1":75.0,"size2":45.0,"size3":13.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.699,"size1":75.0,"size2":45.0,"size3":13.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.999,"size1":75.0,"size2":45.0,"size3":13.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.748,"size1":75.0,"size2":45.0,"size3":13.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.198,"size1":75.0,"size2":45.0,"size3":13.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.498,"size1":75.0,"size2":45.0,"size3":13.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.248,"size1":75.0,"size2":45.0,"size3":13.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.997,"size1":75.0,"size2":45.0,"size3":13.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":1.771,"size1":80.0,"size2":40.0,"size3":14.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.214,"size1":80.0,"size2":40.0,"size3":14.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.656,"size1":80.0,"size2":40.0,"size3":14.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.952,"size1":80.0,"size2":40.0,"size3":14.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.69,"size1":80.0,"size2":40.0,"size3":14.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.132,"size1":80.0,"size2":40.0,"size3":14.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.427,"size1":80.0,"size2":40.0,"size3":14.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.165,"size1":80.0,"size2":40.0,"size3":14.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.903,"size1":80.0,"size2":40.0,"size3":14.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.167,"size1":100.0,"size2":50.0,"size3":15.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.708,"size1":100.0,"size2":50.0,"size3":15.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.25,"size1":100.0,"size2":50.0,"size3":15.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.611,"size1":100.0,"size2":50.0,"size3":15.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.514,"size1":100.0,"size2":50.0,"size3":15.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.055,"size1":100.0,"size2":50.0,"size3":15.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.417,"size1":100.0,"size2":50.0,"size3":15.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.319,"size1":100.0,"size2":50.0,"size3":15.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.222,"size1":100.0,"size2":50.0,"size3":15.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.355,"size1":120.0,"size2":50.0,"size3":15.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.944,"size1":120.0,"size2":50.0,"size3":15.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.533,"size1":120.0,"size2":50.0,"size3":15.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.925,"size1":120.0,"size2":50.0,"size3":15.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.906,"size1":120.0,"size2":50.0,"size3":15.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.495,"size1":120.0,"size2":50.0,"size3":15.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.888,"size1":120.0,"size2":50.0,"size3":15.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.869,"size1":120.0,"size2":50.0,"size3":15.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.85,"size1":120.0,"size2":50.0,"size3":15.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.402,"size1":125.0,"size2":50.0,"size3":15.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.003,"size1":125.0,"size2":50.0,"size3":15.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.603,"size1":125.0,"size2":50.0,"size3":15.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.004,"size1":125.0,"size2":50.0,"size3":15.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.004,"size1":125.0,"size2":50.0,"size3":15.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.605,"size1":125.0,"size2":50.0,"size3":15.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.005,"size1":125.0,"size2":50.0,"size3":15.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.006,"size1":125.0,"size2":50.0,"size3":15.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.007,"size1":125.0,"size2":50.0,"size3":15.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.638,"size1":150.0,"size2":50.0,"size3":15.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.297,"size1":150.0,"size2":50.0,"size3":15.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.956,"size1":150.0,"size2":50.0,"size3":15.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.396,"size1":150.0,"size2":50.0,"size3":15.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.495,"size1":150.0,"size2":50.0,"size3":15.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.154,"size1":150.0,"size2":50.0,"size3":15.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.594,"size1":150.0,"size2":50.0,"size3":15.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.693,"size1":150.0,"size2":50.0,"size3":15.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.792,"size1":150.0,"size2":50.0,"size3":15.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.892,"size1":175.0,"size2":50.0,"size3":16.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.615,"size1":175.0,"size2":50.0,"size3":16.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.338,"size1":175.0,"size2":50.0,"size3":16.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.82,"size1":175.0,"size2":50.0,"size3":16.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.025,"size1":175.0,"size2":50.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.748,"size1":175.0,"size2":50.0,"size3":16.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.23,"size1":175.0,"size2":50.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.435,"size1":175.0,"size2":50.0,"size3":16.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.64,"size1":175.0,"size2":50.0,"size3":16.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.165,"size1":200.0,"size2":50.0,"size3":18.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.956,"size1":200.0,"size2":50.0,"size3":18.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.748,"size1":200.0,"size2":50.0,"size3":18.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.275,"size1":200.0,"size2":50.0,"size3":18.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.594,"size1":200.0,"size2":50.0,"size3":18.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.385,"size1":200.0,"size2":50.0,"size3":18.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.913,"size1":200.0,"size2":50.0,"size3":18.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.232,"size1":200.0,"size2":50.0,"size3":18.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.55,"size1":200.0,"size2":50.0,"size3":18.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.674,"size1":250.0,"size2":50.0,"size3":20.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.592,"size1":250.0,"size2":50.0,"size3":20.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.511,"size1":250.0,"size2":50.0,"size3":20.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.123,"size1":250.0,"size2":50.0,"size3":20.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.654,"size1":250.0,"size2":50.0,"size3":20.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.572,"size1":250.0,"size2":50.0,"size3":20.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.185,"size1":250.0,"size2":50.0,"size3":20.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.715,"size1":250.0,"size2":50.0,"size3":20.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":12.246,"size1":250.0,"size2":50.0,"size3":20.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":2.92,"size1":150.0,"size2":65.0,"size3":15.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.65,"size1":150.0,"size2":65.0,"size3":15.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.38,"size1":150.0,"size2":65.0,"size3":15.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.867,"size1":150.0,"size2":65.0,"size3":15.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.084,"size1":150.0,"size2":65.0,"size3":15.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.814,"size1":150.0,"size2":65.0,"size3":15.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.301,"size1":150.0,"size2":65.0,"size3":15.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.517,"size1":150.0,"size2":65.0,"size3":15.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.734,"size1":150.0,"size2":65.0,"size3":15.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.175,"size1":175.0,"size2":65.0,"size3":16.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.968,"size1":175.0,"size2":65.0,"size3":16.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.762,"size1":175.0,"size2":65.0,"size3":16.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.291,"size1":175.0,"size2":65.0,"size3":16.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.614,"size1":175.0,"size2":65.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.407,"size1":175.0,"size2":65.0,"size3":16.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.936,"size1":175.0,"size2":65.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.259,"size1":175.0,"size2":65.0,"size3":16.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.582,"size1":175.0,"size2":65.0,"size3":16.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.448,"size1":200.0,"size2":65.0,"size3":18.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.31,"size1":200.0,"size2":65.0,"size3":18.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.172,"size1":200.0,"size2":65.0,"size3":18.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.746,"size1":200.0,"size2":65.0,"size3":18.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.183,"size1":200.0,"size2":65.0,"size3":18.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.045,"size1":200.0,"size2":65.0,"size3":18.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.619,"size1":200.0,"size2":65.0,"size3":18.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.056,"size1":200.0,"size2":65.0,"size3":18.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":11.492,"size1":200.0,"size2":65.0,"size3":18.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":3.956,"size1":250.0,"size2":65.0,"size3":20.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.946,"size1":250.0,"size2":65.0,"size3":20.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.935,"size1":250.0,"size2":65.0,"size3":20.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.594,"size1":250.0,"size2":65.0,"size3":20.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.243,"size1":250.0,"size2":65.0,"size3":20.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.232,"size1":250.0,"size2":65.0,"size3":20.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.891,"size1":250.0,"size2":65.0,"size3":20.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":11.54,"size1":250.0,"size2":65.0,"size3":20.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":13.188,"size1":250.0,"size2":65.0,"size3":20.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.465,"size1":300.0,"size2":65.0,"size3":22.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.581,"size1":300.0,"size2":65.0,"size3":22.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.698,"size1":300.0,"size2":65.0,"size3":22.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.442,"size1":300.0,"size2":65.0,"size3":22.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.302,"size1":300.0,"size2":65.0,"size3":22.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.419,"size1":300.0,"size2":65.0,"size3":22.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":11.163,"size1":300.0,"size2":65.0,"size3":22.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":13.023,"size1":300.0,"size2":65.0,"size3":22.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":14.884,"size1":300.0,"size2":65.0,"size3":22.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.145,"size1":250.0,"size2":75.0,"size3":20.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.181,"size1":250.0,"size2":75.0,"size3":20.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.217,"size1":250.0,"size2":75.0,"size3":20.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.908,"size1":250.0,"size2":75.0,"size3":20.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":8.635,"size1":250.0,"size2":75.0,"size3":20.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.671,"size1":250.0,"size2":75.0,"size3":20.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.362,"size1":250.0,"size2":75.0,"size3":20.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":12.089,"size1":250.0,"size2":75.0,"size3":20.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":13.816,"size1":250.0,"size2":75.0,"size3":20.0,"size4":4.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":4.653,"size1":300.0,"size2":75.0,"size3":22.0,"size4":1.2}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":5.817,"size1":300.0,"size2":75.0,"size3":22.0,"size4":1.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":6.98,"size1":300.0,"size2":75.0,"size3":22.0,"size4":1.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":7.756,"size1":300.0,"size2":75.0,"size3":22.0,"size4":2.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":9.695,"size1":300.0,"size2":75.0,"size3":22.0,"size4":2.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":10.858,"size1":300.0,"size2":75.0,"size3":22.0,"size4":2.8}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":11.634,"size1":300.0,"size2":75.0,"size3":22.0,"size4":3.0}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":13.573,"size1":300.0,"size2":75.0,"size3":22.0,"size4":3.5}
+{"label":"Thép xà gồ chữ C","typeid":8,"mo":15.512,"size1":300.0,"size2":75.0,"size3":22.0,"size4":4.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":2.1,"size1":80.0,"size2":40.0,"size3":16.0,"size4":1.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":2.6,"size1":80.0,"size2":40.0,"size3":16.0,"size4":1.8}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":2.9,"size1":80.0,"size2":40.0,"size3":16.0,"size4":2.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.3,"size1":80.0,"size2":40.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.4,"size1":80.0,"size2":40.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.6,"size1":80.0,"size2":40.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":2.4,"size1":100.0,"size2":50.0,"size3":16.0,"size4":1.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":2.8,"size1":100.0,"size2":50.0,"size3":16.0,"size4":1.8}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.2,"size1":100.0,"size2":50.0,"size3":16.0,"size4":2.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.7,"size1":100.0,"size2":50.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.8,"size1":100.0,"size2":50.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.9,"size1":100.0,"size2":50.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.8,"size1":100.0,"size2":50.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.2,"size1":125.0,"size2":50.0,"size3":16.0,"size4":1.8}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":3.6,"size1":125.0,"size2":50.0,"size3":16.0,"size4":2.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.1,"size1":125.0,"size2":50.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.3,"size1":125.0,"size2":50.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.5,"size1":125.0,"size2":50.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.4,"size1":125.0,"size2":50.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.1,"size1":150.0,"size2":50.0,"size3":16.0,"size4":2.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.7,"size1":150.0,"size2":50.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":4.9,"size1":150.0,"size2":50.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.1,"size1":150.0,"size2":50.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":6.1,"size1":150.0,"size2":50.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.2,"size1":180.0,"size2":50.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.4,"size1":180.0,"size2":50.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.69,"size1":180.0,"size2":50.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":6.8,"size1":180.0,"size2":50.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.7,"size1":200.0,"size2":50.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":5.9,"size1":200.0,"size2":50.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":6.2,"size1":200.0,"size2":50.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":7.4,"size1":200.0,"size2":50.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":6.5,"size1":200.0,"size2":65.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":6.7,"size1":200.0,"size2":65.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":7.1,"size1":200.0,"size2":65.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":8.4,"size1":200.0,"size2":65.0,"size3":16.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":7.4,"size1":250.0,"size2":65.0,"size3":15.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":7.7,"size1":250.0,"size2":65.0,"size3":15.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":8.1,"size1":250.0,"size2":65.0,"size3":15.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":9.7,"size1":250.0,"size2":65.0,"size3":15.0,"size4":3.0}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":8.3,"size1":300.0,"size2":65.0,"size3":16.0,"size4":2.3}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":8.7,"size1":300.0,"size2":65.0,"size3":16.0,"size4":2.4}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":9.1,"size1":300.0,"size2":65.0,"size3":16.0,"size4":2.5}
+{"label":"Thép xà gồ chữ Z","typeid":9,"mo":10.9,"size1":300.0,"size2":65.0,"size3":16.0,"size4":3.0}
+{"label":"Thép ống","typeid":10,"mo":0.201,"size1":13.8,"size2":0.6,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.234,"size1":13.8,"size2":0.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.267,"size1":13.8,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.3,"size1":13.8,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.332,"size1":13.8,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.365,"size1":13.8,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.397,"size1":13.8,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.232,"size1":15.9,"size2":0.6,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.271,"size1":15.9,"size2":0.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.309,"size1":15.9,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.347,"size1":15.9,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.384,"size1":15.9,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.422,"size1":15.9,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.459,"size1":15.9,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.534,"size1":15.9,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.571,"size1":15.9,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.208,"size1":19.1,"size2":0.6,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.326,"size1":19.1,"size2":0.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.372,"size1":19.1,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.418,"size1":19.1,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.463,"size1":19.1,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.509,"size1":19.1,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.554,"size1":19.1,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.644,"size1":19.1,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.689,"size1":19.1,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.46,"size1":21.0,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.51,"size1":21.0,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.56,"size1":21.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.61,"size1":21.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.71,"size1":21.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.759,"size1":21.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.858,"size1":21.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.907,"size1":21.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.004,"size1":21.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.326,"size1":22.2,"size2":0.6,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.379,"size1":22.2,"size2":0.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.433,"size1":22.2,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.486,"size1":22.2,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.54,"size1":22.2,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.593,"size1":22.2,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.646,"size1":22.2,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.751,"size1":22.2,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.804,"size1":22.2,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.373,"size1":25.4,"size2":0.6,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.435,"size1":25.4,"size2":0.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.496,"size1":25.4,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.557,"size1":25.4,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.619,"size1":25.4,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.68,"size1":25.4,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.74,"size1":25.4,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.862,"size1":25.4,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.922,"size1":25.4,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.593,"size1":27.0,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.658,"size1":27.0,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.723,"size1":27.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.788,"size1":27.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.917,"size1":27.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.981,"size1":27.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.109,"size1":27.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.173,"size1":27.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.3,"size1":27.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.622,"size1":31.8,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.699,"size1":31.8,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.776,"size1":31.8,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.853,"size1":31.8,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.93,"size1":31.8,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.083,"size1":31.8,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.159,"size1":31.8,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.311,"size1":31.8,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.386,"size1":31.8,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.537,"size1":31.8,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.748,"size1":34.0,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.831,"size1":34.0,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.913,"size1":34.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.995,"size1":34.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.159,"size1":34.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.24,"size1":34.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.403,"size1":34.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.484,"size1":34.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.646,"size1":34.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.887,"size1":34.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.047,"size1":34.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.286,"size1":34.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.445,"size1":34.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.747,"size1":38.1,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.839,"size1":38.1,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.932,"size1":38.1,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.024,"size1":38.1,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.116,"size1":38.1,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.3,"size1":38.1,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.392,"size1":38.1,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.575,"size1":38.1,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.666,"size1":38.1,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.848,"size1":38.1,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.12,"size1":38.1,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.3,"size1":38.1,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.569,"size1":38.1,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.748,"size1":38.1,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.824,"size1":42.0,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.926,"size1":42.0,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.028,"size1":42.0,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.13,"size1":42.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.232,"size1":42.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.435,"size1":42.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.536,"size1":42.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.738,"size1":42.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.839,"size1":42.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.04,"size1":42.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.341,"size1":42.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.54,"size1":42.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.839,"size1":42.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.037,"size1":42.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":0.962,"size1":49.0,"size2":0.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.081,"size1":49.0,"size2":0.9,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.201,"size1":49.0,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.32,"size1":49.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.439,"size1":49.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.676,"size1":49.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.795,"size1":49.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.032,"size1":49.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.15,"size1":49.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.385,"size1":49.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.738,"size1":49.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.972,"size1":49.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.322,"size1":49.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.555,"size1":49.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.472,"size1":60.0,"size2":1.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.618,"size1":60.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":1.764,"size1":60.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.056,"size1":60.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.202,"size1":60.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.493,"size1":60.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.638,"size1":60.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.928,"size1":60.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.362,"size1":60.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.65,"size1":60.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.082,"size1":60.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.368,"size1":60.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.052,"size1":76.0,"size2":1.1,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.238,"size1":76.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.609,"size1":76.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.794,"size1":76.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.164,"size1":76.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.348,"size1":76.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.717,"size1":76.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.269,"size1":76.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.637,"size1":76.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.186,"size1":76.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.552,"size1":76.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":2.652,"size1":90.0,"size2":1.2,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.092,"size1":90.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.312,"size1":90.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.751,"size1":90.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.97,"size1":90.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.408,"size1":90.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.063,"size1":90.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.5,"size1":90.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":6.153,"size1":90.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":6.588,"size1":90.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":3.921,"size1":114.0,"size2":1.4,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.199,"size1":114.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":4.757,"size1":114.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.035,"size1":114.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.591,"size1":114.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":6.425,"size1":114.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":6.979,"size1":114.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":7.81,"size1":114.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":8.364,"size1":114.0,"size2":3.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.161,"size1":140.0,"size2":1.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":5.847,"size1":140.0,"size2":1.7,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":6.189,"size1":140.0,"size2":1.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":6.874,"size1":140.0,"size2":2.0,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":7.899,"size1":140.0,"size2":2.3,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":8.582,"size1":140.0,"size2":2.5,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":9.606,"size1":140.0,"size2":2.8,"size3":0.0,"size4":0.0}
+{"label":"Thép ống","typeid":10,"mo":10.287,"size1":140.0,"size2":3.0,"size3":0.0,"size4":0.0}

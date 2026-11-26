@@ -1,0 +1,57 @@
+{
+ "source": "HA_STK/source C (KCS STK 2026 resources; BAML references found by scanning .baml strings)",
+ "files": {
+  "logo_kcs_cir.png": {
+   "used_by": [
+    "views/vlogin_kcs.baml",
+    "views/vstart_page.baml"
+   ],
+   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_kcs_cir.png"
+  },
+  "logo_kcs_square.png": {
+   "used_by": [
+    "views/vabout.baml"
+   ],
+   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_kcs_square.png"
+  },
+  "logo_wefly_trans.png": {
+   "used_by": [
+    "views/vabout.baml",
+    "views/vshow_image.baml",
+    "func/editor/controls/ctrcontentunit_image.baml",
+    "func/editor/controls/ctrcontentunit_youtube.baml"
+   ],
+   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_wefly_trans.png"
+  },
+  "logo_dsg.png": {
+   "used_by": [],
+   "pack_uri": "/KCS STK;component/Assets/Images/Tools/logo_dsg.png",
+   "note": "no BAML reference found"
+  },
+  "logo_etabs.png": {
+   "used_by": [],
+   "pack_uri": "/KCS STK;component/Assets/Images/Button/logo_etabs.png",
+   "note": "no BAML reference found"
+  },
+  "logo_safe.png": {
+   "used_by": [],
+   "pack_uri": "/KCS STK;component/Assets/Images/Button/logo_safe.png",
+   "note": "no BAML reference found"
+  },
+  "logo_stk_2026.png": {
+   "used_by": [],
+   "pack_uri": "/KCS STK;component/Assets/logo_stk_2026.png",
+   "note": "csproj resource only; no BAML reference; code use OPEN"
+  },
+  "Logo Zalo.png": {
+   "used_by": [
+    "views/vcheckotpforsignin.baml"
+   ],
+   "pack_uri": "/KCS STK;component/Assets/img/Logo Zalo.png",
+   "note": "referenced by BAML but file NOT present in source C; OPEN"
+  }
+ },
+ "outside_this_folder": {
+  "KCS_Logo_20201001": "WinForms license resource (kcs_lisence.Resources); copy already in HA STK/Assets/Images as kcs_lisence.Resources.resources__KCS_Logo_20201001.png"
+ }
+}

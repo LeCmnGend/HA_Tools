@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-25T09:34:44+07:00",
-  "last_event_id": "ha-ctk-stub-delete-blocked-2026-11-25",
+  "created_at": "2026-11-26T10:21:40+07:00",
+  "last_event_id": "ha-stk-desktop-commit-20261126",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -15,28 +15,28 @@
       "size": 218
     },
     "DECISIONS.md": {
-      "sha256": "be294e71a18c96a048ad754d1da3f587390144deb4033974d91279e717026b04",
-      "size": 2977
+      "sha256": "cb175d65550c443b2b632489625e0abd4ef449059d67d132d1396cafc5729adc",
+      "size": 3536
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "07ad5256c72fad7992411fcf3221d4071acc0244fff5894795b0861c3f77851a",
-      "size": 3499
+      "sha256": "fddbefa980c6f7bb7c564a8eb627f968488ea2570da6e244925aa2cb0c3a57b0",
+      "size": 4060
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
       "size": 16
     },
     "PROTOCOL.md": {
-      "sha256": "5397c228b4222614b9dc461c7374049b80bd68f6e507f93d172f03483f5ef256",
-      "size": 9097
+      "sha256": "362ee62330ad1a2ebf1920db17c88d56989130fc22c35aa4431b8d4027a21b96",
+      "size": 9914
     },
     "STATE.json": {
-      "sha256": "e3e74f5a19cdc03b37cb2a9bf9e66f24d74c49a844023b6ae3b5267290c73bb8",
+      "sha256": "2cc630851492168506a630e358c00595c702c8af2f30fb8ad7bda28ce4a9726a",
       "size": 424
     },
     "WORK_LOG.md": {
-      "sha256": "ce1d1c9fabfb934e38c49b11c3aaa60749bb33553fd0644a01cd22f5c961bbc7",
-      "size": 6369
+      "sha256": "47f6af280a960135a7a1607c499723dcc5bc6c94d4b0d6e207655f132647ad7a",
+      "size": 7335
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-25T09:34:44+07:00"
+  "state_updated_at": "2026-11-26T10:21:40+07:00"
 }
