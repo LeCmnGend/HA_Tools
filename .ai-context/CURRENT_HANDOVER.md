@@ -1,4 +1,5 @@
 # Current AI handover
-NOW: HA_CTK_lisp follows only the shared root project memory
-DECISIONS: 2026-11-24 ha-ctk-lisp-shared-context -> no nested context
-NEXT: clients must read root PROTOCOL.md before HA_CTK_lisp work
+NOW: HA EQL is built, deployed to C:\HA_TOOL\HA EQL (name confirmed by user) and open for user testing. HA_EQL is declared user_managed in LAYOUT.json.
+DECISIONS: deploy target C:\HA_TOOL\HA EQL confirmed by user; build, deploy and commit/push authorised for the HA EQL build task.
+LIMIT: no unit-test project; launch smoke test only; MDB/ETABS import and calculation not run. Layout check reports an undeclared root entry docs (not created here; needs user decision).
+NEXT: user tests HA EQL on C and reports issues.
