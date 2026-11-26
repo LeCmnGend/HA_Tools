@@ -35,7 +35,7 @@ namespace HA_STK
         public MainForm()
         {
             Font = new Font("Microsoft Sans Serif", 9F);
-            Text = "HA STK";
+            Text = "HA STK - Phần mềm thống kê thép hình";
             ClientSize = new Size(542, 603);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
@@ -232,7 +232,7 @@ namespace HA_STK
         {
             stkRecords = new List<StkRecord>();
             currentStkPath = null;
-            Text = "HA STK";
+            Text = "HA STK - Phần mềm thống kê thép hình";
             ResetStkView();
         }
 
