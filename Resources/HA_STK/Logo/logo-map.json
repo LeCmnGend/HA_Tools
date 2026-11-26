@@ -6,13 +6,15 @@
     "views/vlogin_kcs.baml",
     "views/vstart_page.baml"
    ],
-   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_kcs_cir.png"
+   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_kcs_cir.png",
+   "note": "replaced by HA icon.png (Logo folder); file removed"
   },
   "logo_kcs_square.png": {
    "used_by": [
     "views/vabout.baml"
    ],
-   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_kcs_square.png"
+   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_kcs_square.png",
+   "note": "replaced by HA icon.png (Logo folder); file removed"
   },
   "logo_wefly_trans.png": {
    "used_by": [
@@ -21,7 +23,13 @@
     "func/editor/controls/ctrcontentunit_image.baml",
     "func/editor/controls/ctrcontentunit_youtube.baml"
    ],
-   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_wefly_trans.png"
+   "pack_uri": "/KCS STK;component/Assets/Images/Global/logo_wefly_trans.png",
+   "note": "replaced by HA icon.png (Logo folder); file removed"
+  },
+  "HA icon.png": {
+   "used_by": [],
+   "pack_uri": "Assets/Logo/HA icon.png",
+   "note": "replacement for the three logos above; copied from Resources/HA icon.png (sha256 0c361bf8...)"
   },
   "logo_dsg.png": {
    "used_by": [],
