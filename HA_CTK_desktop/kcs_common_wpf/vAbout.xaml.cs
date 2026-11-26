@@ -40,11 +40,6 @@ public partial class vAbout : Window, IComponentConnector
 	[AccessedThroughProperty("lblVersion")]
 	private TextBlock textBlockField_1122;
 
-	[AccessedThroughProperty("lblLisenceMode")]
-	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
-	[CompilerGenerated]
-	private TextBlock textBlockField_1123;
-
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState.Never)]
 	[AccessedThroughProperty("stpExpdate")]
@@ -136,21 +131,6 @@ public partial class vAbout : Window, IComponentConnector
 		set
 		{
 			textBlockField_1122 = value;
-		}
-	}
-
-	internal virtual TextBlock HA_LEGACY_lblLisenceMode
-	{
-		[CompilerGenerated]
-		get
-		{
-			return textBlockField_1123;
-		}
-		[MethodImpl(MethodImplOptions.Synchronized)]
-		[CompilerGenerated]
-		set
-		{
-			textBlockField_1123 = value;
 		}
 	}
 

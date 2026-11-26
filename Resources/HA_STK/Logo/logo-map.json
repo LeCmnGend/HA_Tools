@@ -60,6 +60,6 @@
   }
  },
  "outside_this_folder": {
-  "KCS_Logo_20201001": "WinForms license resource (kcs_lisence.Resources); copy already in HA STK/Assets/Images as kcs_lisence.Resources.resources__KCS_Logo_20201001.png"
+  "KCS_Logo_20201001": "WinForms license resource (kcs_lisence.Resources); the five kcs_lisence.* image files were removed from Resources/HA_STK/Images (beta, no license installed)"
  }
 }

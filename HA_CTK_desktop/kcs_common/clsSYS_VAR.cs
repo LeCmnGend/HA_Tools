@@ -26,10 +26,6 @@ public class clsSYS_VAR
 
 	public const string SYS_SERVER_NAME_ForDatabase = "https://database.ketcausoft.com/";
 
-	public const string SYS_SERVER_NAME_ForLisence = "https://kcs-cm.com";
-
-	public const string SYS_SERVER_NAME_ForLisence_Const = "https://kcs-cm.com";
-
 	public const string SYS_SERVER_NAME_KCM_Public = "https://cm.ketcausoft.com/";
 
 	public const string SYS_SERVER_NAME_KPM = "https://pm.ketcausoft.com/";
@@ -68,33 +64,9 @@ public class clsSYS_VAR
 
 	public static string SYS_Link_API_KCS_UploadImage_v1;
 
-	public static string SYS_Link_API_KCS_Login_byLisence;
-
-	public const string SYS_Link_API_Request_Time = "https://kcs-cm.com/api/get-time-v2024";
-
-	public const string SYS_Link_API_ForLisence_Login_KCM = "https://kcs-cm.com/api/login";
-
-	public const string SYS_Link_API_ForLisence_Add_Log_Create_Token = "https://kcs-cm.com/api/add-create-token-log";
-
 	public const string SYS_Link_API_Counter_KCS_Inside = "https://kcs-cm.com/api/counter-kcsinside-v2024-withoutdetail";
 
 	public const string SYS_Link_API_Counter_KCS_Soft = "https://kcs-cm.com/api/counter-soft-v2024";
-
-	public const string SYS_Link_API_Lisence_Online_Login = "https://kcs-cm.com/api/lisence-online-login-v2024-v2";
-
-	public const string SYS_Link_API_Lisence_Online_Check = "https://kcs-cm.com/kcs/api/lisence-online-check-v2023";
-
-	public const string SYS_Link_API_Lisence_Online_Check_ApiToken = "https://kcs-cm.com/api/lisence-online-check-apitoken-v2024";
-
-	public const string SYS_Link_API_Lisence_Online_SignIn = "https://kcs-cm.com/api/lisence-online-signin-v2024-v2";
-
-	public const string SYS_Link_API_Lisence_Online_Check_Email_for_SignIn = "https://kcs-cm.com/api/lisence-online-check-email-for-signin-v2024";
-
-	public const string SYS_Link_API_Lisence_Online_Check_OTP_for_SignIn = "https://kcs-cm.com/api/lisence-online-check-otp-for-signin-v2024";
-
-	public const string SYS_Link_API_Lisence_Online_Reset_Password = "https://kcs-cm.com/api/lisence-online-resetpassword-v2024";
-
-	public const string SYS_Link_API_Lisence_Online_Forget_Password = "https://kcs-cm.com/api/lisence-online-forgetpassword-v2024";
 
 	public const string SYS_Link_API_Save_Invalid_PhoneNumber = "https://kcs-cm.com/api/save-invalid-phonenumber";
 
@@ -293,58 +265,6 @@ public class clsSYS_VAR
 	public const string SYS_SYMBOL_vbCrLf = "$vbCrLf$";
 
 	public const string SYS_SYMBOL_ArraySeparator = "^";
-
-	public const int SYS_ID_KCS_LISENCE_MODE_01_CODE = 1;
-
-	public const int SYS_ID_KCS_LISENCE_MODE_02_ONLINE = 2;
-
-	public const int SYS_ID_KCS_LISENCE_MODE_03_KHOACUNG = 3;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_00_Full_UnLimit = 0;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_01_Full_Limit = 1;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_02_GoiTinhToan = 2;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_03_GoiVe = 3;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_04_GoiNhaDan = 4;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_05_GoiPhuTro = 5;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_06_KetCauThep = 6;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_91_Unlimit_BTCT_Tinhtoan = 91;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_92_Unlimit_BTCT_Ve = 92;
-
-	public const int SYS_ID_KCS_OnlineLisence_TYPE_93_Unlimit_KCT = 93;
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_00_Full_UnLimit = "Không giới hạn thời gian";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_01_Full_Limit = "Trọn bộ phần mềm BTCT";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_02_GoiTinhToan = "Gói BTCT: phần mềm tính toán";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_03_GoiVe = "Gói BTCT: phần mềm vẽ";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_04_GoiNhaDan = "Gói BTCT: nhà dân";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_05_GoiPhuTro = "Các phần mềm phụ trợ";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_06_KetCauThep = "Kết cấu Thép";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_91_UnLimit_BTCT_Tinhtoan = "Không giới hạn thời gian - Gói tính toán BTCT";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_92_UnLimit_BTCT_Ve = "Không giới hạn thời gian - Gói vẽ BTCT";
-
-	public const string SYS_TEXT_KCS_OnlineLisence_TYPE_93_UnLimit_KCT = "Không giới hạn thời gian - Gói KCT";
-
-	public const string SYS_MESSAGE_TRIAL_LISENCE_BLOCK_FUNTION = "Chức năng không thực thi trong phiên bản DÙNG THỬ";
-
-	public const string SYS_MESSAGE_TRIAL_LISENCE_CANT_EXPORT_RebarSchedule = "Bản dùng thử không xuất thống kê thép";
-
-	public const string SYS_TEXT_TRIAL_MAIN_TITLE = " [BẢN DÙNG THỬ]";
 
 	public static DateTime SYS_VALUE_NullTime;
 
@@ -633,7 +553,6 @@ public class clsSYS_VAR
 		SYS_Link_API_KCS_ActiveAccount = SYS_SERVER_NAME + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28128);
 		SYS_Link_API_KCS_VipMemberAddExp = SYS_SERVER_NAME + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28174);
 		SYS_Link_API_KCS_UploadImage_v1 = SYS_SERVER_NAME + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28226);
-		SYS_Link_API_KCS_Login_byLisence = SYS_SERVER_NAME + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28268);
 		SYS_Link_API_Soft_Get_Softlist_Short = SYS_SERVER_NAME + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28318);
 		SYS_Link_API_Soft_Get_SoftInfo = SYS_SERVER_NAME + LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28366);
 		SQL_KCS_ServerName = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28410);
@@ -712,121 +631,6 @@ public class clsSYS_VAR
 		v79HsyoJ0cHiOkSOJLF.Duw7DkFfSeC();
 		// Constructor call supplied by C#.
 
-	}
-
-	public static ArrayList Return_OnlineLisence_Type_Array()
-	{
-		ArrayList arrayList = new ArrayList();
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28992));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29044));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29090));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29150));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29196));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29234));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29278));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29306));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29400));
-		arrayList.Add(LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29480));
-		return arrayList;
-	}
-
-	public static string Return_OnlineLisence_Type_Name_by_ID(int id)
-	{
-		string result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(28992);
-		switch (id)
-		{
-		case 91:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29306);
-			break;
-		case 92:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29400);
-			break;
-		case 93:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29480);
-			break;
-		case 1:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29044);
-			break;
-		case 2:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29090);
-			break;
-		case 3:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29150);
-			break;
-		case 4:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29196);
-			break;
-		case 5:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29234);
-			break;
-		case 6:
-			result = LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29278);
-			break;
-		}
-		return result;
-	}
-
-	public static int Return_OnlineLisence_Type_ID_by_Name(string name)
-	{
-		int result = 0;
-		switch (_003CPrivateImplementationDetails_003E_007B242467CC_002D05D7_002DB056_002D958D_002DF4470D4BDE9E_007D.ComputeStringHash(name))
-		{
-		case 1153314873u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29196), TextCompare: false) == 0)
-			{
-				result = 4;
-			}
-			break;
-		case 858986093u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29400), TextCompare: false) == 0)
-			{
-				result = 92;
-			}
-			break;
-		case 531529272u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29044), TextCompare: false) == 0)
-			{
-				result = 1;
-			}
-			break;
-		case 293509131u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29306), TextCompare: false) == 0)
-			{
-				result = 91;
-			}
-			break;
-		case 3685514229u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29480), TextCompare: false) == 0)
-			{
-				result = 93;
-			}
-			break;
-		case 3507022122u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29150), TextCompare: false) == 0)
-			{
-				result = 3;
-			}
-			break;
-		case 3275945735u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29278), TextCompare: false) == 0)
-			{
-				result = 6;
-			}
-			break;
-		case 2322581160u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29090), TextCompare: false) == 0)
-			{
-				result = 2;
-			}
-			break;
-		case 1215335150u:
-			if (Operators.CompareString(name, LetBIuqOruLeKeHSpX0.MWUqsW1pSe(29234), TextCompare: false) == 0)
-			{
-				result = 5;
-			}
-			break;
-		}
-		return result;
 	}
 
 	internal static bool dPv5Tf6eS6yRRnrhbwYh()

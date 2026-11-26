@@ -55,12 +55,6 @@
                     <!--Unknown connection ID: 6-->
                   </TextBlock>
                 </StackPanel>
-                <StackPanel Margin="0,5,0,0">
-                  <TextBlock Foreground="{StaticResource KCS_TextSecondaryColor}" Text="Hình thức sử dụng: " />
-                  <TextBlock Name="lblLisenceMode" FontWeight="SemiBold" Text="Online">
-                    <!--Unknown connection ID: 7-->
-                  </TextBlock>
-                </StackPanel>
                 <StackPanel Name="stpExpdate" Margin="0,5,0,0" Orientation="Horizontal">
                   <TextBlock Foreground="{StaticResource KCS_TextSecondaryColor}" Text="Hạn sử dụng: " />
                   <TextBlock Name="lblExpdate" FontWeight="SemiBold" Text="Không giới hạn">

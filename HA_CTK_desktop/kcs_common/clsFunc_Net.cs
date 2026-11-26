@@ -32,12 +32,6 @@ public class clsFunc_Net
 
 	}
 
-	public static bool Check_Internet_Connection()
-	{
-		// License time probing is quarantined in archive/license-ipc-20261124.
-		return false;
-	}
-
 	public static string Http_Post_Command(string link, ArrayList value_array)
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
