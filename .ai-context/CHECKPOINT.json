@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-26T21:58:16+07:00",
-  "last_event_id": "ha-tools-merge-ccu12-20261126",
+  "created_at": "2026-11-26T23:11:53+07:00",
+  "last_event_id": "ha-config-rust-publish-prep-20261126",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -11,16 +11,16 @@
       "size": 747
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "4e273ca0896c2e18ab656dc5dca7c8011b4c71bdfc2a1bbf66d804229c2584f2",
-      "size": 442
+      "sha256": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
+      "size": 594
     },
     "DECISIONS.md": {
-      "sha256": "0c4258f05127008bf126820c662ebf5909bfb647ebea5a1291f394ba659ee5a4",
-      "size": 5749
+      "sha256": "07c7d188f7508ea490ebd0ef874487f7c6f71c95f862d8bc67ad865088f2255f",
+      "size": 7880
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "3acb1532a298125fa80a4b9926209bca67c23f7893127a9892ba5adccf9e5511",
-      "size": 6530
+      "sha256": "77f42142f5d37dae59fcf8aedeea2190428ae6c866046a6c74ef294599d7905d",
+      "size": 7302
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
@@ -31,12 +31,12 @@
       "size": 9985
     },
     "STATE.json": {
-      "sha256": "5394961bd3554f06ffe1192a95285c74bdb6481da8e54d96f457dacc86f2f2ef",
-      "size": 458
+      "sha256": "f244b39bff90a25137036a1d82462f317df62a82aa0bbacc228c6661cb72b25d",
+      "size": 541
     },
     "WORK_LOG.md": {
-      "sha256": "a7d81deec2278c0cb4b41482661c2e52af5a4896f31c8939cc931c84e13ce53c",
-      "size": 16563
+      "sha256": "ca0685c227b1068450412ba3fbcdf3ace5ad245281a4c229c8f03b6aa6a9a30a",
+      "size": 26532
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-26T21:58:16+07:00"
+  "state_updated_at": "2026-11-26T23:11:53+07:00"
 }

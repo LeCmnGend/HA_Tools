@@ -1,13 +1,13 @@
 {
-  "active_task": "HA_TOOLS main includes CCU12",
+  "active_task": "Build and deploy HA_CONFIG Rust comparison executable",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Merged origin/CCU12 into main",
-  "next_step": "User tests HA EQL on C; push only when requested",
-  "open_problem_count": 0,
+  "last_completed_item": "Built and copied HA CONFIG 1.exe to the C deployment folder.",
+  "next_step": "Review the bold settings tab after the next explicitly authorized build.",
+  "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "PASS",
-  "updated_at": "2026-11-26T21:58:16+07:00",
+  "status": "PARTIAL",
+  "updated_at": "2026-11-26T23:11:53+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
