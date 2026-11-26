@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-26T10:38:16+07:00",
-  "last_event_id": "ha-ctk-stk-build-style-20261126",
+  "created_at": "2026-11-26T15:04:31+07:00",
+  "last_event_id": "ha-config-cuix-rename-deploy-20261126",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -15,12 +15,12 @@
       "size": 218
     },
     "DECISIONS.md": {
-      "sha256": "cb175d65550c443b2b632489625e0abd4ef449059d67d132d1396cafc5729adc",
-      "size": 3536
+      "sha256": "bd84e4ffb1d295b1cf5e3fad4d2fdf9984b4efa7d6aa488a4801041b7418822a",
+      "size": 3948
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "2fffe434edacfe0232b6287b832fc6317c678a4ff6635569fd716a6427d8669a",
-      "size": 4060
+      "sha256": "10e82cbee2d745c2654828939e85cabc3321b73f0d3688b8abb07fa040228825",
+      "size": 4472
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
@@ -31,12 +31,12 @@
       "size": 9914
     },
     "STATE.json": {
-      "sha256": "55489c5dbbefddc54be505406773befd1785f50fcc0e0a02fb622f1b666c0128",
+      "sha256": "f4a27cc900c680bdbd17c03376f40ff886bd1736bd02a1a68c00906a24ab122e",
       "size": 424
     },
     "WORK_LOG.md": {
-      "sha256": "823fc5dfa3935f8c62b79012104be076e36b6b486f69021f87b071705c81843b",
-      "size": 13327
+      "sha256": "3ed910dad2f584d31a230b01528fb25de3a0b225aa0b997ccdaba0bbaee3d812",
+      "size": 13892
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-26T10:38:16+07:00"
+  "state_updated_at": "2026-11-26T15:04:31+07:00"
 }
