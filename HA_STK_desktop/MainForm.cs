@@ -207,6 +207,8 @@ namespace HA_STK
             picTK.Resize += (s, e) => UpdateStkScroll();
             VScrollBar1.Scroll += (s, e) => picTK.Invalidate();
             UpdateStkScroll();
+            BackColor = Color.White;
+            CtkTheme.Apply(this);
         }
 
         // File > Open: standard Windows open dialog, title "Open", filter "STK File (*.stk)".
@@ -248,7 +250,7 @@ namespace HA_STK
                     var loadedRecords = StkFile.Read(dlg.FileName);
                     stkRecords = loadedRecords;
                     currentStkPath = dlg.FileName;
-                    Text = System.IO.Path.GetFileNameWithoutExtension(dlg.FileName);
+                    Text = "HA STK - " + System.IO.Path.GetFileNameWithoutExtension(dlg.FileName);
                     ResetStkView();
                 }
                 catch (System.Exception ex)
@@ -275,7 +277,7 @@ namespace HA_STK
             {
                 StkFile.Write(targetPath, stkRecords);
                 currentStkPath = targetPath;
-                Text = System.IO.Path.GetFileNameWithoutExtension(targetPath);
+                Text = "HA STK - " + System.IO.Path.GetFileNameWithoutExtension(targetPath);
             }
             catch (System.Exception ex)
             {
@@ -449,11 +451,12 @@ namespace HA_STK
             int viewH = picTK.ClientSize.Height;
             int scroll = VScrollBar1.Enabled ? VScrollBar1.Value : 0;
             var edges = StkEdges(w);
-            using (var pen = new Pen(Color.Black))
+            using (var pen = new Pen(CtkTheme.Border))
             using (var fText = new Font("Microsoft Sans Serif", 9F))
             using (var fHead = new Font("Microsoft Sans Serif", 11F, FontStyle.Bold))
-            using (var brBlue = new SolidBrush(Color.Blue))
-            using (var brBlack = new SolidBrush(Color.Black))
+            using (var brHeaderFill = new SolidBrush(CtkTheme.Dark))
+            using (var brHeaderText = new SolidBrush(CtkTheme.TextOnPrimary))
+            using (var brBlack = new SolidBrush(CtkTheme.Text))
             using (var fLeft = new StringFormat { LineAlignment = StringAlignment.Center, FormatFlags = StringFormatFlags.NoWrap })
             using (var fRight = new StringFormat { Alignment = StringAlignment.Far, LineAlignment = StringAlignment.Center })
             {
@@ -462,16 +465,18 @@ namespace HA_STK
                     var r = stkRecords[i];
                     int y = i * StkRowH - scroll;
                     if (y + StkRowH < 0 || y > viewH) continue;
-                    g.DrawRectangle(pen, 0, y, w - 1, StkRowH);
                     if (r.DataType == 1)
                     {
-                        // Component row: name on the left, Số lượng on the right, blue bold.
-                        g.DrawString(r.Label, fHead, brBlue, new RectangleF(edges[0] + 4, y, edges[4] - edges[0] - 8, StkRowH), fLeft);
-                        g.DrawString(r.SL.ToString(inv), fHead, brBlue, new RectangleF(edges[3], y, edges[4] - edges[3] - 6, StkRowH), fRight);
+                        // Component row: dark green band (CTK style), name on the left, Số lượng on the right, white bold.
+                        g.FillRectangle(brHeaderFill, 0, y, w, StkRowH);
+                        g.DrawRectangle(pen, 0, y, w - 1, StkRowH);
+                        g.DrawString(r.Label, fHead, brHeaderText, new RectangleF(edges[0] + 4, y, edges[4] - edges[0] - 8, StkRowH), fLeft);
+                        g.DrawString(r.SL.ToString(inv), fHead, brHeaderText, new RectangleF(edges[3], y, edges[4] - edges[3] - 6, StkRowH), fRight);
                     }
                     else
                     {
                         // Statistic row: Số hiệu | designation | L | Số lượng.
+                        g.DrawRectangle(pen, 0, y, w - 1, StkRowH);
                         for (int k = 1; k < 4; k++) g.DrawLine(pen, edges[k], y, edges[k], y + StkRowH);
                         string[] cells = { r.Label, RowDesignation(r), r.L.ToString(inv), r.SL.ToString(inv) };
                         for (int k = 0; k < 4; k++)
@@ -479,7 +484,7 @@ namespace HA_STK
                     }
                     if (i == selectedRecord)
                     {
-                        using (var red = new Pen(Color.Red, 3)) g.DrawRectangle(red, 1, y + 1, w - 3, StkRowH - 3);
+                        using (var sel = new Pen(CtkTheme.Accent, 3)) g.DrawRectangle(sel, 1, y + 1, w - 3, StkRowH - 3);
                     }
                 }
             }

@@ -64,6 +64,7 @@ internal sealed class GeneratedType_0006
 			{
 				clsSYS_VAR.SYS_File_Project = fileName;
 				clsCTK.CTK_Save_File_Ex(clsSYS_VAR.SYS_File_Project);
+				((frmMain)GeneratedType_0011.MainFormInstance).lblForm_Title.Text = "HA CTK - " + System.IO.Path.GetFileNameWithoutExtension(clsSYS_VAR.SYS_File_Project);
 			}
 		}
 	}
@@ -81,6 +82,7 @@ internal sealed class GeneratedType_0006
 			openFileDialog = null;
 			clsSYS_VAR.SYS_File_Project = fileName;
 			clsCTK.CTK_Open_File_Ex(clsSYS_VAR.SYS_File_Project);
+			((frmMain)GeneratedType_0011.MainFormInstance).lblForm_Title.Text = "HA CTK - " + System.IO.Path.GetFileNameWithoutExtension(clsSYS_VAR.SYS_File_Project);
 		}
 	}
 

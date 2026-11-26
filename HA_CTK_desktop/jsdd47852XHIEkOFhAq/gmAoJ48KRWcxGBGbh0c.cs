@@ -84,6 +84,7 @@ internal sealed class GeneratedType_0009
 		GeneratedType_0008.QCZ8Z8HBEi(clsCTK.SYS_TK_Type);
 		GeneratedType_0008.bVm80okh8a(clsCTK.SYS_TK_Type);
 		clsSYS_VAR.SYS_File_Project = "";
+		((frmMain)GeneratedType_0011.MainFormInstance).lblForm_Title.Text = "HA CTK - Phần mềm thống kê cốt thép";
 	}
 
 	public static object k0H8WghQSB(decimal P_0, decimal P_1)
