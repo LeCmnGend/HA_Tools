@@ -32,7 +32,7 @@
     <HaConfigAssetOverwrite Include="@(HaConfigAssetAll)" Exclude="@(HaConfigAssetSeed)" />
     <HaConfigImage Include="Assets\Images\**\*" />
     <HaConfigSharedImage Include="..\Resources\Images\**\*" />
-    <HaConfigLogo Include="..\Resources\HA icon.png" />
+    <HaConfigLogo Include="..\Resources\Branding\HA icon.png" />
   </ItemGroup>
   <Target Name="DeployHaConfigAssets" AfterTargets="Build">
     <MakeDir Directories="$(HaConfigDeployDir)" />

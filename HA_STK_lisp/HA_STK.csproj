@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net48;net10.0-windows</TargetFrameworks>
+    <AssemblyName>HA_STK</AssemblyName>
+    <RootNamespace>HA_STK</RootNamespace>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>10.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0-windows'">
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <Reference Include="AcMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acmgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="AcDbMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acdbmgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="AcCoreMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\accoremgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' != 'net48'">
+    <Reference Include="AcMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acmgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="AcDbMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acdbmgd.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="AcCoreMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\accoremgd.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+  <!-- Deploy only to the fixed C:\HA_TOOL\HA_STK_LISP folder. Nothing is written next to the repo,
+       so build outputs never land in the D:\HA_TOOLS root.
+       net48 -> HA_STK.dll + HA_STK.lsp (AutoCAD 2024); net10 -> HA_STK_net10.dll (AutoCAD 2025-2027). -->
+  <Target Name="PublishHaStkLisp" AfterTargets="Build">
+    <PropertyGroup>
+      <HaStkDeployDir>C:\HA_TOOL\HA_STK_LISP</HaStkDeployDir>
+      <HaStkDllName Condition="'$(TargetFramework)' == 'net48'">HA_STK.dll</HaStkDllName>
+      <HaStkDllName Condition="'$(TargetFramework)' != 'net48'">HA_STK_net10.dll</HaStkDllName>
+      <HaStkLspText>$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\HA_STK.lsp').Replace('@HA_STK_LSP_NAME@', 'HA_STK.lsp').Replace('@HA_STK_BUILD_DIR@', 'C:/HA_TOOL/HA_STK_LISP'))</HaStkLspText>
+    </PropertyGroup>
+    <MakeDir Directories="$(HaStkDeployDir)" ContinueOnError="true" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(HaStkDeployDir)\$(HaStkDllName)" ContinueOnError="true" />
+    <WriteLinesToFile Condition="'$(TargetFramework)' == 'net48'" File="$(HaStkDeployDir)\HA_STK.lsp" Lines="$(HaStkLspText)" Overwrite="true" Encoding="UTF-8" ContinueOnError="true" />
+    <Message Importance="high" Text="HA_STK copied: $(HaStkDeployDir)\$(HaStkDllName)" />
+  </Target>
+</Project>

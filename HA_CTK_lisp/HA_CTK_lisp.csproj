@@ -17,7 +17,7 @@
     <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\Forms\CtkQuickCalculator.xaml" LogicalName="HA_CTK.Resources.CtkQuickCalculator.xaml" />
     <!-- Static CTK assets and shared config template are maintained under $(MSBuildProjectDirectory)\..\Resources. -->
     <Content Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\HA_STYLE.dwg" Link="HA_STYLE.dwg" CopyToOutputDirectory="PreserveNewest" />
-    <None Include="$(MSBuildProjectDirectory)\..\Resources\HA_CONFIG.txt" Link="HA_Config.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(MSBuildProjectDirectory)\..\Resources\HA_CONFIG\HA_CONFIG.txt" Link="HA_Config.txt" CopyToOutputDirectory="PreserveNewest" />
     <None Update="HA_CTK.lsp">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
@@ -69,7 +69,7 @@
     </PropertyGroup>
     <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(LispExportDir)\$(LispDllName)" ContinueOnError="true" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\HA_STYLE.dwg" DestinationFiles="$(ConfigExportDir)\HA_STYLE.dwg" ContinueOnError="true" />
-    <Copy SourceFiles="$(MSBuildProjectDirectory)\..\Resources\HA_CONFIG.txt" DestinationFiles="$(ConfigExportDir)\HA_Config.txt" Condition="!Exists('$(ConfigExportDir)\HA_Config.txt')" ContinueOnError="true" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\..\Resources\HA_CONFIG\HA_CONFIG.txt" DestinationFiles="$(ConfigExportDir)\HA_Config.txt" Condition="!Exists('$(ConfigExportDir)\HA_Config.txt')" ContinueOnError="true" />
     <Message Importance="high" Text="HA_CTK copied: $(LispExportDir)\$(LispDllName)" />
   </Target>
 </Project>

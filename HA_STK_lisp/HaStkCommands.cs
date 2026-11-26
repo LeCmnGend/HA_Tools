@@ -1,0 +1,175 @@
+using Autodesk.AutoCAD.ApplicationServices;
+using Autodesk.AutoCAD.DatabaseServices;
+using Autodesk.AutoCAD.EditorInput;
+using Autodesk.AutoCAD.Geometry;
+using Autodesk.AutoCAD.Runtime;
+using System;
+using System.Collections.Generic;
+using WinFormsDialogResult = System.Windows.Forms.DialogResult;
+using WinFormsOpenFileDialog = System.Windows.Forms.OpenFileDialog;
+
+namespace HA_STK;
+
+public sealed class HaStkCommands
+{
+    [CommandMethod("STK1")]
+    public void Stk1() => StartStk1Flow();
+
+    [CommandMethod("Import_STK")]
+    public void ImportStk() => Placeholder("Import_STK");
+
+    [CommandMethod("Import_STK_v2")]
+    public void ImportStkV2() => Placeholder("Import_STK_v2");
+
+    [CommandMethod("hieuchinhstk")]
+    public void AdjustStk() => Placeholder("hieuchinhstk");
+
+    [CommandMethod("chenthongkestk")]
+    public void InsertStatistics() => Placeholder("chenthongkestk");
+
+    [CommandMethod("TongHopThepstk")]
+    public void SteelSummary() => Placeholder("TongHopThepstk");
+
+    [CommandMethod("TongHopThepstk2old")]
+    public void SteelSummaryOld() => Placeholder("TongHopThepstk2old");
+
+    [CommandMethod("TongHopThepstk2")]
+    public void SteelSummaryV2() => Placeholder("TongHopThepstk2");
+
+    private static void Placeholder(string command)
+    {
+        Editor editor = Autodesk.AutoCAD.ApplicationServices.Core.Application.DocumentManager.MdiActiveDocument?.Editor;
+        editor?.WriteMessage($"\nHA_STK: {command} handler is not implemented yet.");
+    }
+
+    private static void StartStk1Flow()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        Editor editor = document?.Editor;
+        if (document == null || editor == null) return;
+
+        using (var dialog = new WinFormsOpenFileDialog
+        {
+            Title = "Open",
+            Filter = "STK File (*.stk)|*.stk",
+            CheckFileExists = true,
+            Multiselect = false
+        })
+        {
+            if (dialog.ShowDialog() != WinFormsDialogResult.OK || string.IsNullOrWhiteSpace(dialog.FileName)) return;
+
+            StkFileReadResult read;
+            try
+            {
+                read = StkFileReader.Read(dialog.FileName);
+            }
+            catch (System.Exception ex)
+            {
+                editor.WriteMessage($"\nHA_STK STK1: cannot read STK file: {ex.Message}");
+                return;
+            }
+
+            decimal scale = StkScale.InitialInsertionScale;
+            PromptPointResult point = editor.GetPoint("\nSelect insertion point: ");
+            if (point.Status != PromptStatus.OK) return;
+
+            List<StkRowPlan.BlockPlan> blockPlan;
+            List<StkRowPlan.TextPlan> textPlan;
+            string planError;
+            if (!StkRowPlan.Build(read, point.Value, out blockPlan, out textPlan, out planError))
+            {
+                editor.WriteMessage($"\nHA_STK STK1: {planError}");
+                return;
+            }
+
+            editor.WriteMessage($"\nHA_STK STK1 build {BuildStamp()}: {read.Groups.Count} cấu kiện, {read.RecordCount} dòng, scale {scale:0.###}, tại {FormatPoint(point.Value)}.");
+
+            using (document.LockDocument())
+            {
+                // Make sure every block the plan uses exists in this drawing before writing.
+                foreach (string name in new[]
+                {
+                    StkBlockNames.SharedStatisticsTitle,
+                    StkBlockNames.SharedStatisticsUnit,
+                    StkBlockNames.SharedStatisticsThickness
+                })
+                {
+                    bool imported;
+                    string[] attributeTags;
+                    string styleError;
+                    try
+                    {
+                        if (!StkBlockInserter.EnsureDefinitionFromStyleDrawing(
+                            document.Database,
+                            StkBlockNames.SharedStyleDrawingPath,
+                            name,
+                            out imported,
+                            out attributeTags,
+                            out styleError))
+                        {
+                            editor.WriteMessage($"\nHA_STK STK1: {styleError}");
+                            return;
+                        }
+                    }
+                    catch (System.Exception ex)
+                    {
+                        editor.WriteMessage($"\nHA_STK STK1: cannot read style drawing for '{name}': {ex.Message}");
+                        return;
+                    }
+                }
+
+                using (Transaction transaction = document.Database.TransactionManager.StartTransaction())
+                {
+                    BlockTable blocks = (BlockTable)transaction.GetObject(
+                        document.Database.BlockTableId,
+                        OpenMode.ForRead);
+                    BlockTableRecord modelSpace = (BlockTableRecord)transaction.GetObject(
+                        blocks[BlockTableRecord.ModelSpace],
+                        OpenMode.ForWrite);
+
+                    int inserted = 0;
+                    foreach (StkRowPlan.BlockPlan item in blockPlan)
+                    {
+                        var position = new Point3d(point.Value.X + item.X, point.Value.Y + item.Y, point.Value.Z);
+                        if (!StkBlockInserter.TryInsertNamed(transaction, blocks, modelSpace, item.BlockName, position, scale, out BlockReference reference))
+                        {
+                            editor.WriteMessage($"\nHA_STK STK1: block '{item.BlockName}' not found; nothing committed.");
+                            return;
+                        }
+                        StkRowPlan.FillAttributes(transaction, reference, item.Values);
+                        inserted++;
+                    }
+
+                    foreach (StkRowPlan.TextPlan text in textPlan)
+                    {
+                        DBText created = StkRowPlan.CreateText(transaction, document.Database, text, point.Value);
+                        modelSpace.AppendEntity(created);
+                        transaction.AddNewlyCreatedDBObject(created, true);
+                    }
+
+                    transaction.Commit();
+                    editor.WriteMessage($"\nHA_STK STK1: đã vẽ {inserted} khối và {textPlan.Count} nhãn.");
+                }
+            }
+        }
+    }
+
+    private static string FormatPoint(Point3d point)
+        => $"({point.X:0.###}, {point.Y:0.###}, {point.Z:0.###})";
+
+    // Shows which DLL file AutoCAD actually loaded, so a stale in-session build is visible.
+    private static string BuildStamp()
+    {
+        try
+        {
+            string path = typeof(HaStkCommands).Assembly.Location;
+            return string.IsNullOrEmpty(path)
+                ? "?"
+                : System.IO.File.GetLastWriteTime(path).ToString("yyyy-MM-dd HH:mm:ss");
+        }
+        catch (System.Exception)
+        {
+            return "?";
+        }
+    }
+}
