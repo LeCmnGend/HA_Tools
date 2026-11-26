@@ -1,14 +1,14 @@
 # tMemory 1.5.1 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: HA EQL user test on C
+active_task: HA_TOOLS main includes CCU12
 status: PASS
-next_step: User tests HA EQL on C
-updated_at: 2026-11-26T17:53:32+07:00
-updated_by: claude
-NOW: HA EQL is built, deployed to C:\HA_TOOL\HA EQL (name confirmed by user) and open for user testing. HA_EQL is declared user_managed in LAYOUT.json.
-DECISIONS: deploy target C:\HA_TOOL\HA EQL confirmed by user; build, deploy and commit/push authorised for the HA EQL build task.
-NEXT: user tests HA EQL on C and reports issues.
+next_step: User tests HA EQL on C; push only when requested
+updated_at: 2026-11-26T21:58:16+07:00
+updated_by: codex
+NOW: origin/CCU12 was merged into main; HA EQL source and its shared assets are present. The HA EQL C deployment was previously smoke-tested and awaits user testing.
+DECISIONS: preserve the chronological union of both branches' shared-memory decisions and work-log events; keep the HA_STK_lisp deploy rule from main and HA EQL records from CCU12.
+NEXT: user tests HA EQL on C; push main only when requested.
 rules_full (global, 15 of 15):
 ! DECISION 2026-11-26 ha-stk-desktop-layout: HA STK desktop code lives at D:\HA_TOOLS\HA_STK_desktop (csproj and .cs files only); its resources live at D:\HA_TOOLS\Resources\HA_STK (Icon, Logo, Images, Data), and the csproj copies them to Assets beside the exe | user (English translation): "Copy the clean code to D:\HA_TOOLS\HA_STK_desktop; save and sort the images and resource files in D:\HA_TOOLS\Resources" | why: user chose separation of code and shared resources; HA_STK_desktop declared in LAYOUT.json user_managed on user approval "Yes, declare it"
 ! DECISION 2026-11-26 ha-config-cuix-deploy-target: HA.cuix for HA_CONFIG is copied (overwrite) to C:\HA_TOOL\HA_CONFIG\HA.cuix; the copy keeps the C: LSPFiles.cui list (C:\HA_TOOL\HA_CTK\HA_lisp.lsp, C:\HA_TOOL\HA_RCB lisp\HA_RCB_LISP.lsp, C:\HA_TOOL\HA_STK\HA_STK.lsp) | user: "Copy to C:" (translated from Vietnamese) | why: user confirmed the deploy target after the CUIX group was renamed from HA_CTK to HA
