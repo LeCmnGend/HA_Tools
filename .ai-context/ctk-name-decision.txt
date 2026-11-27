@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ctk-rust-name-ha-ctk: Name the Rust desktop application HA CTK and deploy it to the established C drive target. | user (English translation): "Close both apps. Rename the Rust version to HA CTK. Build and deploy again. Commit and push too." | why: user changed the comparison application name and requested deployment.

@@ -1,13 +1,13 @@
 {
-  "active_task": "Await user review of the HA STK form",
+  "active_task": "Complete CTK Rust migration",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
   "last_completed_item": "Corrected the form title to HA STK",
-  "next_step": "Build and deploy only when explicitly ordered",
+  "next_step": "Commit and push; continue parity verification and validate TK5 when sample is provided.",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-11-27T23:50:08+07:00",
+  "updated_at": "2026-11-28T06:54:32+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

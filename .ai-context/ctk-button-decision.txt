@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ctk-original-button-icons: Use the original Windows button and icon resources throughout the CTK Rust interface. | user (English translation): "Use the originals for all buttons. You are still inventing icons." | why: user corrected the button and icon fidelity requirement.

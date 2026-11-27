@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ctk-original-resources: Reuse the original CTK resources, including logo, images, PDF and Excel assets, instead of recreating them. | user (English translation): "Where is the logo? Restore all original resources, including images, PDF and Excel; why recreate them?" | why: user corrected the resource reuse requirement.
