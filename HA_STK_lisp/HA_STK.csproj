@@ -11,6 +11,11 @@
   <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0-windows'">
     <UseWindowsForms>true</UseWindowsForms>
   </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\Resources\HA_STK\Images\KCS_STK.g.resources__resources_t*.png">
+      <LogicalName>HA_STK.Images.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
     <Reference Include="AcMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acmgd.dll</HintPath><Private>False</Private></Reference>
     <Reference Include="AcDbMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acdbmgd.dll</HintPath><Private>False</Private></Reference>
@@ -25,7 +30,7 @@
   <!-- Deploy only to the fixed C:\HA_TOOL\HA_STK_LISP folder. Nothing is written next to the repo,
        so build outputs never land in the D:\HA_TOOLS root.
        net48 -> HA_STK.dll + HA_STK.lsp (AutoCAD 2024); net10 -> HA_STK_net10.dll (AutoCAD 2025-2027). -->
-  <Target Name="PublishHaStkLisp" AfterTargets="Build">
+  <Target Name="PublishHaStkLisp" AfterTargets="Build" Condition="'$(SkipHaStkDeploy)' != 'true'">
     <PropertyGroup>
       <HaStkDeployDir>C:\HA_TOOL\HA_STK_LISP</HaStkDeployDir>
       <HaStkDllName Condition="'$(TargetFramework)' == 'net48'">HA_STK.dll</HaStkDllName>

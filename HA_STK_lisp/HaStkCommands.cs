@@ -21,7 +21,8 @@ public sealed class HaStkCommands
     [CommandMethod("Import_STK_v21")]
     public void ImportStkV2() => StartStk1Flow();
 
-    [CommandMethod("hieuchinhstk1")]
+    [CommandMethod("hieuchinhstk1", CommandFlags.UsePickSet)]
+    [CommandMethod("STM1", CommandFlags.UsePickSet)]
     public void AdjustStk()
     {
         Document document = Application.DocumentManager.MdiActiveDocument;
@@ -32,14 +33,29 @@ public sealed class HaStkCommands
     [CommandMethod("chenthongkestk1")]
     public void InsertStatistics() => Placeholder("chenthongkestk1");
 
-    [CommandMethod("TongHopThepstk1")]
-    public void SteelSummary() => Placeholder("TongHopThepstk1");
+    [CommandMethod("TongHopThepstk1", CommandFlags.UsePickSet)]
+    [CommandMethod("TST1", CommandFlags.UsePickSet)]
+    public void SteelSummary()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        if (document != null) StkSummaryFlow.Run(document);
+    }
 
-    [CommandMethod("TongHopThepstk2old1")]
-    public void SteelSummaryOld() => Placeholder("TongHopThepstk2old1");
+    [CommandMethod("TongHopThepstk2old1", CommandFlags.UsePickSet)]
+    [CommandMethod("TST21", CommandFlags.UsePickSet)]
+    public void SteelSummaryOld()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        if (document != null) StkShapeSummary.Run(document);
+    }
 
-    [CommandMethod("TongHopThepstk21")]
-    public void SteelSummaryV2() => Placeholder("TongHopThepstk21");
+    [CommandMethod("TongHopThepstk21", CommandFlags.UsePickSet)]
+    [CommandMethod("TST31", CommandFlags.UsePickSet)]
+    public void SteelSummaryV2()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        if (document != null) StkShapeSummary.Run(document, true);
+    }
 
     private static void Placeholder(string command)
     {

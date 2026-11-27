@@ -19,12 +19,7 @@
 (defun c:ha_stk1 () (command "STK1") (princ))
 (defun c:import_stk1 () (command "Import_STK1") (princ))
 (defun c:import_stk_v21 () (command "Import_STK_v21") (princ))
-(defun c:hieuchinhstk1 () (command "hieuchinhstk1") (princ))
-(defun c:stm1 () (command "hieuchinhstk1") (princ))
 (defun c:chenthongkestk1 () (command "chenthongkestk1") (princ))
-(defun c:tonghopthepstk1 () (command "TongHopThepstk1") (princ))
-(defun c:tonghopthepstk2old1 () (command "TongHopThepstk2old1") (princ))
-(defun c:tonghopthepstk21 () (command "TongHopThepstk21") (princ))
 
 (c:HA_STK_LOAD)
 (princ)

@@ -118,7 +118,7 @@ internal static class StkAdjustFlow
         bool hasNumericBaseLabel = !single &&
             values.TryGetValue("SH", out string baseLabelText) &&
             TryParseShBase(baseLabelText, out baseLabel);
-        double[] sortedElevations = rows.Select(row => row.Elevation).OrderByDescending(value => value).ToArray();
+        var orderedRows = rows.OrderByDescending(row => row.Elevation).ToArray();
 
         using (document.LockDocument())
         using (Transaction transaction = document.Database.TransactionManager.StartTransaction())
@@ -135,13 +135,37 @@ internal static class StkAdjustFlow
                         effective[item.Key] = item.Value;
                 }
 
+                if (single || (values.TryGetValue("SL1", out string changedSl1) && !string.IsNullOrWhiteSpace(changedSl1)) ||
+                    (values.TryGetValue("SLCK", out string changedCount) && !string.IsNullOrWhiteSpace(changedCount)))
+                {
+                    if (!row.Values.TryGetValue("SL1", out string oldSl1Text) ||
+                        !row.Values.TryGetValue("SLA", out string oldSlaText) ||
+                        !effective.TryGetValue("SL1", out string newSl1Text) ||
+                        !StkAdjustForm.TryParseDecimal(oldSl1Text, out decimal oldSl1) ||
+                        !StkAdjustForm.TryParseDecimal(oldSlaText, out decimal oldSla) ||
+                        !StkAdjustForm.TryParseDecimal(newSl1Text, out decimal newSl1) || oldSl1 <= 0)
+                        throw new InvalidOperationException("Không đọc được SL1 và SLA để xác định số cấu kiện.");
+                    decimal count = decimal.Floor(oldSla / oldSl1);
+                    if (!single && values.TryGetValue("SLCK", out string countText) && !string.IsNullOrWhiteSpace(countText) &&
+                        StkAdjustForm.TryParseDecimal(countText, out decimal enteredCount)) count = enteredCount;
+                    effective["SLA"] = (newSl1 * count).ToString("0.###", CultureInfo.InvariantCulture);
+                }
+
+                bool recalculate = single || (values.TryGetValue("SL1", out string editedSl1) && !string.IsNullOrWhiteSpace(editedSl1)) ||
+                    (values.TryGetValue("SLCK", out string editedCount) && !string.IsNullOrWhiteSpace(editedCount));
+                if (recalculate && effective.TryGetValue("SLA", out string totalText) &&
+                    effective.TryGetValue("DAI", out string lengthText) &&
+                    StkAdjustForm.TryParseDecimal(totalText, out decimal total) &&
+                    StkAdjustForm.TryParseDecimal(lengthText, out decimal length))
+                    effective["TCD"] = (length * total / 1000m).ToString("0.###", CultureInfo.InvariantCulture);
+
                 if (!single && hasNumericBaseLabel && effective.ContainsKey("SH"))
                 {
-                    int rank = Array.FindIndex(sortedElevations, elevation => Math.Floor(elevation) == Math.Floor(row.Elevation));
+                    int rank = Array.IndexOf(orderedRows, row);
                     effective["SH"] = (baseLabel + Math.Max(0, rank)).ToString("0.###", CultureInfo.CurrentCulture);
                 }
 
-                if (!single && TryCalculateMass(effective, out string calculatedMass))
+                if (recalculate && TryCalculateMass(effective, out string calculatedMass))
                     effective["TL"] = calculatedMass;
 
                 foreach (ObjectId attributeId in block.AttributeCollection)
@@ -228,15 +252,10 @@ internal static class StkAdjustFlow
         {
             get
             {
-                var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
-                {
-                    ["SHOW"] = _show.Text
-                };
+                var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                if (_single) result["SHOW"] = _show.Text;
                 if (_single || _typeChanged) result["TYPE"] = _typeCode.ToString(CultureInfo.InvariantCulture);
                 foreach (var item in _inputs) result[item.Key] = item.Value.Text;
-                string moText = _mo.Text;
-                if (TryParseMassInputs(moText, out decimal mass))
-                    result["TL"] = mass.ToString("0.0", CultureInfo.InvariantCulture);
                 return result;
             }
         }
@@ -246,18 +265,42 @@ internal static class StkAdjustFlow
             _single = single;
             _typeCode = ReadTypeCode(rows);
             Text = "HA STK";
-            ClientSize = single ? new System.Drawing.Size(380, 285) : new System.Drawing.Size(300, 250);
+            ClientSize = new System.Drawing.Size(380, 285);
             FormBorderStyle = Forms.FormBorderStyle.FixedDialog;
             StartPosition = Forms.FormStartPosition.CenterScreen;
             MaximizeBox = false;
             MinimizeBox = false;
             ShowInTaskbar = false;
 
+            if (!single)
+            {
+                Text = "Hieu chinh thong ke";
+                ClientSize = new System.Drawing.Size(265, 145);
+                var panel = new Forms.Panel { Location = new System.Drawing.Point(12, 8), Size = new System.Drawing.Size(116, 128), BorderStyle = Forms.BorderStyle.FixedSingle };
+                string[] names = { "SH", "SL1", "SLCK" };
+                for (int i = 0; i < names.Length; i++)
+                {
+                    panel.Controls.Add(new Forms.Label { Text = names[i], Location = new System.Drawing.Point(10, 14 + 27 * i), AutoSize = true });
+                    var box = new Forms.TextBox { Location = new System.Drawing.Point(50, 10 + 27 * i), Size = new System.Drawing.Size(48, 21) };
+                    _inputs[names[i]] = box;
+                    panel.Controls.Add(box);
+                }
+                Controls.Add(panel);
+                var accept = new Forms.Button { Text = "Chấp nhận", Location = new System.Drawing.Point(173, 20), Size = new System.Drawing.Size(78, 29) };
+                accept.Click += (sender, e) => { if (ValidateInput()) DialogResult = Forms.DialogResult.OK; };
+                var clear = new Forms.Button { Text = "Hủy nhập", Location = new System.Drawing.Point(173, 56), Size = new System.Drawing.Size(78, 29) };
+                clear.Click += (sender, e) => { foreach (var box in _inputs.Values) box.Clear(); };
+                var cancel = new Forms.Button { Text = "Thoát", Location = new System.Drawing.Point(173, 92), Size = new System.Drawing.Size(78, 29), DialogResult = Forms.DialogResult.Cancel };
+                Controls.Add(accept); Controls.Add(clear); Controls.Add(cancel);
+                AcceptButton = accept; CancelButton = cancel;
+                return;
+            }
+
             var group = new Forms.GroupBox
             {
                 Text = "Thống Kê",
                 Location = new System.Drawing.Point(10, 8),
-                Size = new System.Drawing.Size(single ? 360 : 280, single ? 210 : 175)
+                Size = new System.Drawing.Size(360, 210)
             };
 
             _icon = new Forms.PictureBox
@@ -284,7 +327,7 @@ internal static class StkAdjustFlow
             group.Controls.Add(_show);
 
             AddField(group, rows, "Số hiệu", "SH", new System.Drawing.Point(10, 120), 48);
-            AddField(group, rows, "Số lượng", "SLA", new System.Drawing.Point(10, 156), 48);
+            AddField(group, rows, "Số lượng", "SL1", new System.Drawing.Point(10, 156), 48);
             _mo = AddReadOnlyField(group, "mo (kg/m) ....", ResolveMo(showValue), new System.Drawing.Point(180, 120), 82);
             AddField(group, rows, "L ..............", "DAI", new System.Drawing.Point(180, 156), 82);
             Controls.Add(group);
@@ -292,7 +335,7 @@ internal static class StkAdjustFlow
             var update = new Forms.Button
             {
                 Text = "Cập nhật",
-                Location = new System.Drawing.Point(single ? 155 : 105, single ? 245 : 210),
+                Location = new System.Drawing.Point(155, 245),
                 Size = new System.Drawing.Size(95, 34)
             };
             update.Click += (sender, e) =>
@@ -302,7 +345,7 @@ internal static class StkAdjustFlow
             var exit = new Forms.Button
             {
                 Text = "Thoát",
-                Location = new System.Drawing.Point(single ? 265 : 205, single ? 245 : 210),
+                Location = new System.Drawing.Point(265, 245),
                 Size = new System.Drawing.Size(95, 34)
             };
             exit.Click += (sender, e) => DialogResult = Forms.DialogResult.Cancel;
@@ -314,22 +357,14 @@ internal static class StkAdjustFlow
 
         private static System.Drawing.Image LoadTypeIcon(int typeCode)
         {
-            string directory = System.IO.Path.Combine(
-                AppDomain.CurrentDomain.BaseDirectory,
-                "Assets",
-                "Images");
-            if (!System.IO.Directory.Exists(directory)) return null;
+            var assembly = typeof(StkAdjustForm).Assembly;
             string prefix = typeCode.ToString("00", CultureInfo.InvariantCulture);
-            string[] files = System.IO.Directory.GetFiles(
-                directory,
-                "KCS_STK.g.resources__resources_t" + prefix + "_*.png");
-            if (files.Length == 0) return null;
+            string resourcePrefix = "HA_STK.Images.KCS_STK.g.resources__resources_t" + prefix + "_";
+            string resourceName = Array.Find(assembly.GetManifestResourceNames(),
+                name => name.StartsWith(resourcePrefix, StringComparison.OrdinalIgnoreCase));
+            if (resourceName == null) return null;
 
-            using (var stream = new System.IO.FileStream(
-                files[0],
-                System.IO.FileMode.Open,
-                System.IO.FileAccess.Read,
-                System.IO.FileShare.Read))
+            using (var stream = assembly.GetManifestResourceStream(resourceName))
             using (var source = System.Drawing.Image.FromStream(stream))
             {
                 return new System.Drawing.Bitmap(source);
@@ -381,7 +416,7 @@ internal static class StkAdjustFlow
                 Size = new System.Drawing.Size(width, 21),
                 Text = value,
                 ReadOnly = true,
-                BackColor = System.Drawing.SystemColors.Window,
+                Enabled = false,
                 TextAlign = Forms.HorizontalAlignment.Right
             };
             parent.Controls.Add(box);
@@ -507,18 +542,6 @@ internal static class StkAdjustFlow
             return string.Empty;
         }
 
-        private bool TryParseMassInputs(string moText, out decimal mass)
-        {
-            mass = 0m;
-            if (!TryParseDecimal(moText, out decimal mo) ||
-                !TryParseDecimal(_inputs["SLA"].Text, out decimal quantity) ||
-                !TryParseDecimal(_inputs["DAI"].Text, out decimal length))
-                return false;
-
-            mass = Math.Round(mo * length * quantity / 1000m, 1, MidpointRounding.AwayFromZero);
-            return true;
-        }
-
         internal static bool TryParseDecimal(string text, out decimal value)
         {
             return decimal.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) ||
@@ -599,13 +622,21 @@ internal static class StkAdjustFlow
 
         private bool ValidateInput()
         {
-            foreach (string tag in new[] { "SLA", "DAI" })
+            if (!_single && !string.IsNullOrWhiteSpace(_inputs["SH"].Text) &&
+                (!TryParseDecimal(_inputs["SH"].Text, out decimal sh) || sh <= 1 || sh != decimal.Truncate(sh)))
+            {
+                Forms.MessageBox.Show("SH phải là số nguyên > 1!", "Lỗi:", Forms.MessageBoxButtons.OK, Forms.MessageBoxIcon.Error);
+                _inputs["SH"].Focus();
+                return false;
+            }
+            foreach (string tag in (_single ? new[] { "SL1", "DAI" } : new[] { "SL1", "SLCK" }))
             {
                 string text = _inputs[tag].Text.Trim();
                 if (!_single && text.Length == 0) continue;
-                if (decimal.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out _) ||
-                    decimal.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out _)) continue;
-                Forms.MessageBox.Show(tag + " phải là số.", "Lỗi", Forms.MessageBoxButtons.OK, Forms.MessageBoxIcon.Warning);
+                if (TryParseDecimal(text, out decimal number) && number > (_single ? 0 : 1) &&
+                    (tag == "DAI" || number == decimal.Truncate(number))) continue;
+                string message = !_single ? tag + " phải là số nguyên > 1!" : tag + " phải là số dương hợp lệ.";
+                Forms.MessageBox.Show(message, "Lỗi:", Forms.MessageBoxButtons.OK, Forms.MessageBoxIcon.Error);
                 _inputs[tag].Focus();
                 return false;
             }

@@ -1,0 +1,161 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Linq;
+using Autodesk.AutoCAD.ApplicationServices;
+using Autodesk.AutoCAD.DatabaseServices;
+using Autodesk.AutoCAD.EditorInput;
+using Autodesk.AutoCAD.Geometry;
+
+namespace HA_STK;
+
+// Initial reconstruction from the supplied TST2 example; validate against the original.
+internal static class StkShapeSummary
+{
+    private sealed class Totals { internal decimal Mass, Length, Area; internal bool HasArea; internal int Type; }
+
+    internal static void Run(Document document, bool byLine = false)
+    {
+        var editor = document.Editor;
+        var selected = editor.SelectImplied();
+        if (selected.Status != PromptStatus.OK || selected.Value == null || selected.Value.Count == 0)
+            selected = editor.GetSelection(new PromptSelectionOptions { MessageForAdding = "\nChọn các block thống kê STK_UNIT: " },
+                new SelectionFilter(new[] { new TypedValue((int)DxfCode.Start, "INSERT") }));
+        if (selected.Status != PromptStatus.OK || selected.Value == null) return;
+        try
+        {
+            var groups = new Dictionary<string, Totals>(StringComparer.OrdinalIgnoreCase);
+            var order = new List<string>();
+            using (var tr = document.Database.TransactionManager.StartTransaction())
+            {
+                foreach (ObjectId id in selected.Value.GetObjectIds())
+                {
+                    var block = tr.GetObject(id, OpenMode.ForRead) as BlockReference;
+                    if (block == null) continue;
+                    var definition = tr.GetObject(block.BlockTableRecord, OpenMode.ForRead) as BlockTableRecord;
+                    if (definition == null || !definition.Name.Equals(StkBlockNames.SharedStatisticsUnit, StringComparison.OrdinalIgnoreCase)) continue;
+                    var fields = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                    foreach (ObjectId aid in block.AttributeCollection)
+                    {
+                        var a = tr.GetObject(aid, OpenMode.ForRead) as AttributeReference;
+                        if (a != null) fields[a.Tag.Trim()] = a.TextString.Trim();
+                    }
+                    if (!fields.TryGetValue("SHOW", out string name) || string.IsNullOrWhiteSpace(name) ||
+                        !TryNumber(fields, "TL", out decimal mass) || !TryNumber(fields, "TCD", out decimal length))
+                        throw new InvalidOperationException("Block thiếu loại thép hoặc có TL/TCD không hợp lệ.");
+                    if (!fields.TryGetValue("TYPE", out string typeText) || !int.TryParse(typeText, NumberStyles.Integer, CultureInfo.InvariantCulture, out int type))
+                        throw new InvalidOperationException("Block thiếu mã TYPE hợp lệ; không thể sắp xếp loại thép.");
+                    if (!groups.TryGetValue(name, out Totals total)) { groups.Add(name, total = new Totals { Type = type }); order.Add(name); }
+                    else if (total.Type != type) throw new InvalidOperationException("Cùng tên thép có nhiều mã TYPE; không thể sắp xếp.");
+                    total.Mass += mass; total.Length += length;
+                    if (TryNumber(fields, "TDT", out decimal area)) { total.Area += area; total.HasArea = true; }
+                }
+                tr.Commit();
+            }
+            if (groups.Count == 0) { editor.WriteMessage("\nHA_STK: không có block STK_UNIT trong lựa chọn."); return; }
+            var point = editor.GetPoint("\nChọn điểm chèn bảng tổng hợp: ");
+            if (point.Status != PromptStatus.OK) return;
+            if (byLine)
+            {
+                DrawLines(document, point.Value, groups, order);
+                editor.WriteMessage($"\nHA_STK: đã tạo tổng hợp {groups.Count} loại thép.");
+                return;
+            }
+            using (document.LockDocument())
+            using (var tr = document.Database.TransactionManager.StartTransaction())
+            {
+                var space = (BlockTableRecord)tr.GetObject(document.Database.CurrentSpaceId, OpenMode.ForWrite);
+                var styles = (TextStyleTable)tr.GetObject(document.Database.TextStyleTableId, OpenMode.ForRead);
+                var layers = (LayerTable)tr.GetObject(document.Database.LayerTableId, OpenMode.ForRead);
+                if (!styles.Has("KCS_SMTEXT") || !layers.Has("KCS_THONGKE"))
+                    throw new InvalidOperationException("Thiếu layer KCS_THONGKE hoặc text style KCS_SMTEXT.");
+                Point3d P(double x, double y) => new Point3d(point.Value.X + x, point.Value.Y - y, point.Value.Z);
+                void LineAt(double x1, double y1, double x2, double y2)
+                {
+                    var line = new Line(P(x1, y1), P(x2, y2));
+                    line.SetDatabaseDefaults(); line.Layer = "KCS_THONGKE";
+                    space.AppendEntity(line); tr.AddNewlyCreatedDBObject(line, true);
+                }
+                void TextAt(double x, double y, string value, double height, bool left, short color)
+                {
+                    var text = new DBText(); text.SetDatabaseDefaults();
+                    text.Layer = "KCS_THONGKE"; text.TextStyleId = styles["KCS_SMTEXT"];
+                    text.TextString = value; text.Height = height; text.WidthFactor = height == 4.5 ? 1 : 0.75;
+                    text.ColorIndex = color; text.HorizontalMode = left ? TextHorizontalMode.TextLeft : TextHorizontalMode.TextCenter;
+                    text.VerticalMode = TextVerticalMode.TextVerticalMid;
+                    space.AppendEntity(text); tr.AddNewlyCreatedDBObject(text, true);
+                    text.AlignmentPoint = P(x, y); text.AdjustAlignment(document.Database);
+                }
+                double bottom = 22 + 7 * (groups.Count + 1);
+                LineAt(0, 0, 198.5, 0); LineAt(0, 0, 0, bottom); LineAt(198.5, 0, 198.5, bottom);
+                LineAt(0, 12, 198.5, 12); LineAt(0, 22, 198.5, 22);
+                double[] boundaries = { 0, 48.5, 78.5, 108.5, 138.5, 168.5, 198.5 };
+                for (int c = 1; c < boundaries.Length - 1; c++) LineAt(boundaries[c], 12, boundaries[c], bottom - 7);
+                for (int r = 1; r <= groups.Count + 1; r++) LineAt(0, 22 + 7 * r, 198.5, 22 + 7 * r);
+                TextAt(99.25, 6, "BẢNG TỔNG HỢP THÉP HÌNH", 4.5, false, 4);
+                string[] headers = { "LOẠI THÉP", "DIỆN TÍCH (m2)", "KHỐI LƯỢNG (KG)", "CHIỀU DÀI (m)", "SỐ LƯỢNG", "SỐ CÂY" };
+                for (int c = 0; c < headers.Length; c++) TextAt((boundaries[c] + boundaries[c + 1]) / 2, 17, headers[c], 2.5, false, 256);
+                decimal massSum = 0; int row = 0;
+                foreach (string name in order.OrderBy(name => groups[name].Type).ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
+                {
+                    Totals t = groups[name]; massSum += t.Mass;
+                    string[] cells = { name, t.HasArea ? t.Area.ToString("0.###", CultureInfo.InvariantCulture) : "-", t.Mass.ToString("0.0", CultureInfo.InvariantCulture), t.Length.ToString("0.###", CultureInfo.InvariantCulture), "-", Math.Ceiling(t.Length / 6m).ToString(CultureInfo.InvariantCulture) };
+                    for (int c = 0; c < cells.Length; c++) TextAt((boundaries[c] + boundaries[c + 1]) / 2, 25.5 + 7 * row, cells[c], 2.5, false, 256);
+                    row++;
+                }
+                TextAt(2, 25.5 + 7 * row, "TỔNG HỢP KHỐI LƯỢNG : " + massSum.ToString("0.0", CultureInfo.InvariantCulture) + " (KG)", 2.5, true, 256);
+                tr.Commit();
+            }
+            editor.WriteMessage($"\nHA_STK: đã tạo bảng tổng hợp {groups.Count} loại thép.");
+        }
+        catch (Exception ex) { editor.WriteMessage("\nHA_STK: không tạo được bảng tổng hợp: " + ex.Message); }
+    }
+
+    private static void DrawLines(Document document, Point3d point, Dictionary<string, Totals> groups, List<string> order)
+    {
+        using (document.LockDocument())
+        using (var tr = document.Database.TransactionManager.StartTransaction())
+        {
+            var db = document.Database;
+            var space = (BlockTableRecord)tr.GetObject(db.CurrentSpaceId, OpenMode.ForWrite);
+            var layers = (LayerTable)tr.GetObject(db.LayerTableId, OpenMode.ForRead);
+            var styles = (TextStyleTable)tr.GetObject(db.TextStyleTableId, OpenMode.ForRead);
+            if (!layers.Has("KCS_BORDER") || !layers.Has("KCS_THONGKE") || !styles.Has("KCS_SMTEXT"))
+                throw new InvalidOperationException("Thiếu layer hoặc text style của bảng STK.");
+            Point3d P(double x, double y) => new Point3d(point.X + x, point.Y - y, point.Z);
+            void Edge(double x1, double y1, double x2, double y2)
+            {
+                var line = new Line(P(x1, y1), P(x2, y2)); line.SetDatabaseDefaults(); line.Layer = "KCS_BORDER";
+                space.AppendEntity(line); tr.AddNewlyCreatedDBObject(line, true);
+            }
+            void Write(int row, string value)
+            {
+                var text = new DBText(); text.SetDatabaseDefaults(); text.Layer = "KCS_THONGKE";
+                text.TextStyleId = styles["KCS_SMTEXT"]; text.Height = 2.5; text.WidthFactor = 0.75;
+                text.Position = P(1, 5 + row * 6); text.TextString = value;
+                space.AppendEntity(text); tr.AddNewlyCreatedDBObject(text, true);
+            }
+            double bottom = 7 + groups.Count * 6;
+            Edge(0, 0, 198.5, 0); Edge(0, bottom, 198.5, bottom);
+            Edge(0, 0, 0, bottom); Edge(198.5, 0, 198.5, bottom);
+            decimal sum = groups.Values.Sum(t => t.Mass);
+            Write(0, "TỔNG HỢP KHỐI LƯỢNG (KG): " + sum.ToString("0.0", CultureInfo.InvariantCulture));
+            int row = 1;
+            foreach (string name in order.OrderBy(name => groups[name].Type).ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
+            {
+                Totals t = groups[name];
+                Write(row++, "TỔNG CHIỀU DÀI " + name + " (m): " + t.Length.ToString("0.###", CultureInfo.InvariantCulture) +
+                    ";   TỔNG KHỐI LƯỢNG " + name + " (KG): " + t.Mass.ToString("0.0", CultureInfo.InvariantCulture));
+            }
+            tr.Commit();
+        }
+    }
+
+    private static bool TryNumber(Dictionary<string, string> values, string tag, out decimal number)
+    {
+        number = 0;
+        return values.TryGetValue(tag, out string text) &&
+            (decimal.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out number) ||
+             decimal.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out number));
+    }
+}

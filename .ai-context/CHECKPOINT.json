@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-27T19:16:24+07:00",
-  "last_event_id": "codex-ha-stk-stm1-sh-writeback-hardening-20261127-01",
+  "created_at": "2026-11-27T23:50:08+07:00",
+  "last_event_id": "20261127-stk-user-accepted",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -19,7 +19,7 @@
       "size": 7880
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "b41ae491a0787181744c79d5dfc7d2c04b7fe14216818cd42be0a83c108c044f",
+      "sha256": "fcb28df14e5e0498a25ce931f3a947be710e1ab3a0184d69d7b5d408c4cfba56",
       "size": 7258
     },
     "OPEN_PROBLEMS.md": {
@@ -31,12 +31,12 @@
       "size": 9985
     },
     "STATE.json": {
-      "sha256": "5996adbc460877661bf7c9b7f8dc97f0de27ead774a641b42a3931d9472fa98a",
+      "sha256": "ded9289f569519ec959620d8ad8cbd2e123b543a667ce61757eb0b392fae7a3f",
       "size": 471
     },
     "WORK_LOG.md": {
-      "sha256": "b77f85674430775707f87aede0b982b72cce279220557c7bfa96dbe9fa534f90",
-      "size": 38451
+      "sha256": "5cc52b4224e373f2488c200c9cb45ec0fd87547e19c159e8150d35a779603748",
+      "size": 48135
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-27T19:16:24+07:00"
+  "state_updated_at": "2026-11-27T23:50:08+07:00"
 }
