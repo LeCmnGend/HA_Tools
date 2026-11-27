@@ -30,6 +30,25 @@ public sealed class HaStkCommands
         StkAdjustFlow.Run(document);
     }
 
+    [CommandMethod("STKCONFIG")]
+    public void OpenStkConfig()
+    {
+        const string path = @"C:\HA_TOOL\HA_CONFIG\HA CONFIG.exe";
+        try
+        {
+            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
+            {
+                FileName = path,
+                WorkingDirectory = System.IO.Path.GetDirectoryName(path),
+                UseShellExecute = true
+            });
+        }
+        catch (System.Exception ex)
+        {
+            Application.DocumentManager.MdiActiveDocument?.Editor.WriteMessage("\nHA_STK: không mở được HA CONFIG: " + ex.Message);
+        }
+    }
+
     [CommandMethod("chenthongkestk1")]
     public void InsertStatistics() => Placeholder("chenthongkestk1");
 
@@ -97,7 +116,10 @@ public sealed class HaStkCommands
             List<StkRowPlan.BlockPlan> blockPlan;
             List<StkRowPlan.TextPlan> textPlan;
             string planError;
-            if (!StkRowPlan.Build(read, point.Value, out blockPlan, out textPlan, out planError))
+            int roundingDigits;
+            try { roundingDigits = StkRoundingSettings.Load().Statistics; }
+            catch (System.Exception ex) { editor.WriteMessage("\nHA_STK: không đọc được cấu hình làm tròn: " + ex.Message); return; }
+            if (!StkRowPlan.Build(read, point.Value, roundingDigits, out blockPlan, out textPlan, out planError))
             {
                 editor.WriteMessage($"\nHA_STK STK1: {planError}");
                 return;

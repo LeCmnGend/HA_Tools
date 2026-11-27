@@ -640,9 +640,8 @@ namespace HA_CTK
         }
 
         private static void AddThongKeRow(DataTable table, ThongKeInfo row, int componentId, int componentCount, decimal y,
-            int? slaOverride, int? daiOverride, decimal? dtOverride, decimal? tlOverride)
+            int? slaOverride, int? daiOverride, decimal? dtOverride, decimal? tlOverride, HaCtkSettings settings)
         {
-            var settings = new HaCtkSettings();
             int length = daiOverride ?? (row.TryGetDrawingLength(out int rawLength) ? CtkBlockDrawing.AdjustLength(rawLength, row.D_Fi, settings.LapFactor) : 0);
             int sla = slaOverride ?? checked((row.C_Type == 67 ? 1 : row.E_SL) * componentCount);
             decimal dt = dtOverride ?? new decimal((double)checked(length * sla) / 1000.0);
@@ -689,6 +688,10 @@ namespace HA_CTK
             var selection = editor.GetSelection(new SelectionFilter(new[] { new TypedValue(0, "INSERT") }));
             if (selection.Status != PromptStatus.OK) return;
 
+            HaCtkSettings settings;
+            try { settings = HaCtkSettings.Load(@"C:\HA_TOOL\HA_CONFIG\HA_Config.txt"); }
+            catch (Exception ex) { editor.WriteMessage("\nHA_CTK: không đọc được cấu hình: " + ex.Message); return; }
+
             int blocks = 0, attributes = 0, rows = 0;
             var thongKe = CreateThongKeTable();
             var tkRows = new List<ThongKeInfo> { default(ThongKeInfo) };
@@ -706,7 +709,7 @@ namespace HA_CTK
                     int? dai = values.ContainsKey("DAI") ? ReadIntAttribute(values, "DAI") : (int?)null;
                     decimal? dt = ReadDecimalAttribute(values, "DT");
                     decimal? tl = ReadDecimalAttribute(values, "TL");
-                    AddThongKeRow(thongKe, row, componentId, 1, new decimal(block.Position.Y), sla, dai, dt, tl);
+                    AddThongKeRow(thongKe, row, componentId, 1, new decimal(block.Position.Y), sla, dai, dt, tl, settings);
                     tkRows.Add(row);
                     rows++;
                 }
@@ -725,6 +728,7 @@ namespace HA_CTK
             string[] dimensionTags = { "L1", "L2", "L3", "L4", "L5", "L6", "L7", "M", "R", "D", "H" };
             try
             {
+                var settings = HaCtkSettings.Load(@"C:\HA_TOOL\HA_CONFIG\HA_Config.txt");
                 using (document.LockDocument())
                 using (var transaction = document.Database.TransactionManager.StartTransaction())
                 {
@@ -788,8 +792,8 @@ namespace HA_CTK
                             switch (attribute.Tag)
                             {
                                 case "DAI": value = length; break;
-                                case "DT": value = Math.Round(dt, 1); break;
-                                case "TL": value = Math.Round(tl, 1); break;
+                                case "DT": value = Math.Round(dt, settings.RoundingDigits); break;
+                                case "TL": value = Math.Round(tl, settings.RoundingDigits); break;
                                 default: continue;
                             }
                             attribute.UpgradeOpen();

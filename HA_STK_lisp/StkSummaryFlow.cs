@@ -31,6 +31,7 @@ internal static class StkSummaryFlow
 
         try
         {
+            int roundingDigits = StkRoundingSettings.Load().Statistics;
             var items = new List<Item>();
             double textHeight = 0;
             using (document.LockDocument())
@@ -85,7 +86,7 @@ internal static class StkSummaryFlow
                         {
                             if (rows == 0) throw new InvalidOperationException("Block tổng không có dòng STK_UNIT phía trên trong lựa chọn.");
                             var attribute = (AttributeReference)transaction.GetObject(item.Attribute, OpenMode.ForWrite);
-                            attribute.TextString = "TỔNG KHỐI LƯỢNG (kG): " + sum.ToString("0.0", CultureInfo.InvariantCulture);
+                            attribute.TextString = "TỔNG KHỐI LƯỢNG (kG): " + StkRoundingSettings.Format(sum, roundingDigits);
                             updated++;
                             afterSummary = true;
                         }

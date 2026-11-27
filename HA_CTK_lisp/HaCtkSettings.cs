@@ -30,6 +30,7 @@ namespace HA_CTK
             var result = new HaCtkSettings();
             if (!File.Exists(path)) throw new FileNotFoundException("HA_CONFIG settings file not found.", path);
             string text = File.ReadAllText(path);
+            bool hasStatisticsRounding = false, hasSummaryRounding = false;
             foreach (Match match in Regex.Matches(text, @"\{(SYS_[^:{}]+):([^{}]*)\}"))
             {
                 string value = match.Groups[2].Value.Trim();
@@ -38,8 +39,8 @@ namespace HA_CTK
                     case "SYS_KCS_CONFIG_Detail_ChieuDaiNoiChong": result.LapFactor = int.Parse(value, CultureInfo.InvariantCulture); break;
                     case "SYS_KCS_CONFIG_Detail_StirrupDoanBeMoc": result.StirrupHookFactor = int.Parse(value, CultureInfo.InvariantCulture); break;
                     case "SYS_KCS_CONFIG_Detail_Cover_PhanThan": result.BodyCover = int.Parse(value, CultureInfo.InvariantCulture); break;
-                    case "SYS_KCS_CONFIG_THONGKE_Lamtron_TK": result.RoundingDigits = int.Parse(value, CultureInfo.InvariantCulture); break;
-                    case "SYS_KCS_CONFIG_THONGKE_Lamtron_THT": result.SummaryRoundingDigits = int.Parse(value, CultureInfo.InvariantCulture); break;
+                    case "SYS_KCS_CONFIG_THONGKE_Lamtron_TK": result.RoundingDigits = int.Parse(value, CultureInfo.InvariantCulture); hasStatisticsRounding = true; break;
+                    case "SYS_KCS_CONFIG_THONGKE_Lamtron_THT": result.SummaryRoundingDigits = int.Parse(value, CultureInfo.InvariantCulture); hasSummaryRounding = true; break;
                     case "SYS_KCS_CONFIG_THONGKE_TongHopCotThep_HaoHut": result.SteelWastePercent = decimal.Parse(value, CultureInfo.InvariantCulture); break;
                     case "SYS_KCS_CONFIG_THONGKE_Scale": result.Scale = int.Parse(value, CultureInfo.InvariantCulture); break;
                     case "SYS_KCS_CONFIG_THONGKE_TongHopTungCauKien": result.ComponentSummary = bool.Parse(value); break;
@@ -54,7 +55,7 @@ namespace HA_CTK
                     case "SYS_TextStyle": result.TextStyle = value; break;
                 }
             }
-            if (result.LapFactor < 0 || result.RoundingDigits < 0 || result.RoundingDigits > 28 || result.SummaryRoundingDigits < 0 || result.SummaryRoundingDigits > 15 || result.Scale <= 0)
+            if (!hasStatisticsRounding || !hasSummaryRounding || result.LapFactor < 0 || result.RoundingDigits < 0 || result.RoundingDigits > 28 || result.SummaryRoundingDigits < 0 || result.SummaryRoundingDigits > 15 || result.Scale <= 0)
                 throw new InvalidDataException("Invalid HA_CONFIG statistics settings.");
             return result;
         }
