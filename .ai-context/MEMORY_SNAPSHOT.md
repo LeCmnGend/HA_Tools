@@ -3,8 +3,8 @@ cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
 active_task: Build and deploy HA_CONFIG Rust comparison executable
 status: PASS
-next_step: none
-updated_at: 2026-11-27T15:23:12+07:00
+next_step: Build only on explicit user request
+updated_at: 2026-11-27T15:36:08+07:00
 updated_by: codex
 NOW: Rust source is in HA_CONFIG. The WPF source and visual baseline are in archive/HA_CONFIG and .ai-context/evidence/ha-config-wpf-baseline.png. The user confirmed 95 percent visual similarity. The latest bold tab label is source only.
 DECISIONS: Keep the established config format. The Rust app defaults to HA_Config.txt next to the executable. Deploy the Rust app as HA CONFIG.exe to the confirmed C drive app folder. Build only on explicit user request.

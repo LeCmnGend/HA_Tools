@@ -300,15 +300,6 @@ impl ConfigApp {
             ("Chiều cao chữ", "SYS_KCS_CONFIG_TEXT_HEIGHT", ""),
         ]);
 
-        paint_text(ui, origin, 12.0, 768.0, "Tên dữ liệu online", Color32::from_gray(190));
-        ui.add_enabled_ui(false, |ui| {
-            for (x, width, symbol) in [(110.0, 150.0, "▾"), (265.0, 12.0, "+"), (282.0, 16.0, "✎")] {
-                let button = egui::Button::new(symbol)
-                    .fill(Color32::from_gray(238))
-                    .stroke(Stroke::new(1.0, Color32::from_gray(190)));
-                ui.place(panel_rect(origin, x, 755.0, width, 25.0), button);
-            }
-        });
     }
 
     fn draw_fields(

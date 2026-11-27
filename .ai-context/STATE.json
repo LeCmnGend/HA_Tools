@@ -2,12 +2,12 @@
   "active_task": "Build and deploy HA_CONFIG Rust comparison executable",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
   "last_completed_item": "Built and copied HA CONFIG 1.exe to the C deployment folder.",
-  "next_step": "none",
+  "next_step": "Build only on explicit user request",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PASS",
-  "updated_at": "2026-11-27T15:23:12+07:00",
+  "updated_at": "2026-11-27T15:36:08+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
