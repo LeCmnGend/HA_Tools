@@ -25,21 +25,30 @@ internal static class StkAdjustFlow
     internal static void Run(Document document)
     {
         Editor editor = document.Editor;
-        var options = new PromptSelectionOptions
+        ObjectId[] selectedIds;
+        PromptSelectionResult implied = editor.SelectImplied();
+        if (implied.Status == PromptStatus.OK && implied.Value != null && implied.Value.Count > 0)
         {
-            MessageForAdding = "\nChọn các block thống kê STK_UNIT cần hiệu chỉnh: "
-        };
-        var selection = editor.GetSelection(
-            options,
-            new SelectionFilter(new[] { new TypedValue((int)DxfCode.Start, "INSERT") }));
-
-        if (selection.Status != PromptStatus.OK || selection.Value.Count == 0) return;
+            selectedIds = implied.Value.GetObjectIds();
+        }
+        else
+        {
+            var options = new PromptSelectionOptions
+            {
+                MessageForAdding = "\nChọn các block thống kê STK_UNIT cần hiệu chỉnh: "
+            };
+            PromptSelectionResult selection = editor.GetSelection(
+                options,
+                new SelectionFilter(new[] { new TypedValue((int)DxfCode.Start, "INSERT") }));
+            if (selection.Status != PromptStatus.OK || selection.Value == null || selection.Value.Count == 0) return;
+            selectedIds = selection.Value.GetObjectIds();
+        }
 
         List<StkAdjustRow> rows;
         int ignored;
         try
         {
-            rows = ReadRows(document.Database, selection.Value.GetObjectIds(), out ignored);
+            rows = ReadRows(document.Database, selectedIds, out ignored);
         }
         catch (System.Exception ex)
         {
@@ -93,7 +102,7 @@ internal static class StkAdjustFlow
                 foreach (ObjectId attributeId in block.AttributeCollection)
                 {
                     var attribute = transaction.GetObject(attributeId, OpenMode.ForRead) as AttributeReference;
-                    if (attribute != null) values[attribute.Tag] = attribute.TextString ?? string.Empty;
+                    if (attribute != null) values[attribute.Tag.Trim()] = attribute.TextString ?? string.Empty;
                 }
 
                 rows.Add(new StkAdjustRow(id, block.Position.Y, values));
@@ -105,6 +114,12 @@ internal static class StkAdjustFlow
 
     private static void WriteRows(Document document, IReadOnlyList<StkAdjustRow> rows, IReadOnlyDictionary<string, string> values, bool single)
     {
+        decimal baseLabel = 0m;
+        bool hasNumericBaseLabel = !single &&
+            values.TryGetValue("SH", out string baseLabelText) &&
+            TryParseShBase(baseLabelText, out baseLabel);
+        double[] sortedElevations = rows.Select(row => row.Elevation).OrderByDescending(value => value).ToArray();
+
         using (document.LockDocument())
         using (Transaction transaction = document.Database.TransactionManager.StartTransaction())
         {
@@ -113,17 +128,55 @@ internal static class StkAdjustFlow
                 var block = transaction.GetObject(row.Id, OpenMode.ForRead) as BlockReference;
                 if (block == null) continue;
 
+                var effective = new Dictionary<string, string>(row.Values, StringComparer.OrdinalIgnoreCase);
+                foreach (var item in values)
+                {
+                    if (single || !string.IsNullOrWhiteSpace(item.Value))
+                        effective[item.Key] = item.Value;
+                }
+
+                if (!single && hasNumericBaseLabel && effective.ContainsKey("SH"))
+                {
+                    int rank = Array.FindIndex(sortedElevations, elevation => Math.Floor(elevation) == Math.Floor(row.Elevation));
+                    effective["SH"] = (baseLabel + Math.Max(0, rank)).ToString("0.###", CultureInfo.CurrentCulture);
+                }
+
+                if (!single && TryCalculateMass(effective, out string calculatedMass))
+                    effective["TL"] = calculatedMass;
+
                 foreach (ObjectId attributeId in block.AttributeCollection)
                 {
                     var attribute = transaction.GetObject(attributeId, OpenMode.ForWrite) as AttributeReference;
-                    if (attribute == null || !EditableTags.Contains(attribute.Tag, StringComparer.OrdinalIgnoreCase)) continue;
-                    if (!values.TryGetValue(attribute.Tag, out string text)) continue;
+                    if (attribute == null || !EditableTags.Contains(attribute.Tag.Trim(), StringComparer.OrdinalIgnoreCase)) continue;
+                    if (!effective.TryGetValue(attribute.Tag.Trim(), out string text)) continue;
                     if (!single && string.IsNullOrWhiteSpace(text)) continue;
                     attribute.TextString = text;
                 }
             }
             transaction.Commit();
         }
+    }
+
+    private static bool TryCalculateMass(IReadOnlyDictionary<string, string> values, out string mass)
+    {
+        mass = string.Empty;
+        if (!values.TryGetValue("SHOW", out string show) ||
+            !values.TryGetValue("SLA", out string quantityText) ||
+            !values.TryGetValue("DAI", out string lengthText)) return false;
+        if (!StkAdjustFlow.StkAdjustForm.TryParseDecimal(quantityText, out decimal quantity) ||
+            !StkAdjustFlow.StkAdjustForm.TryParseDecimal(lengthText, out decimal length) ||
+            !StkAdjustFlow.StkAdjustForm.TryParseDecimal(StkAdjustFlow.StkAdjustForm.ResolveMo(show), out decimal mo)) return false;
+
+        mass = Math.Round(mo * length * quantity / 1000m, 1, MidpointRounding.AwayFromZero)
+            .ToString("0.0", CultureInfo.InvariantCulture);
+        return true;
+    }
+
+    private static bool TryParseShBase(string text, out decimal value)
+    {
+        value = 0m;
+        return decimal.TryParse(text.Trim(), NumberStyles.Float, CultureInfo.CurrentCulture, out value) ||
+               decimal.TryParse(text.Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value);
     }
 
     private sealed class StkAdjustRow
@@ -142,7 +195,32 @@ internal static class StkAdjustFlow
 
     private sealed class StkAdjustForm : Forms.Form
     {
+        private static readonly int[][] PickerLayout =
+        {
+            new[] { 1, 2, 3 }, new[] { 2, 60, 3 }, new[] { 3, 118, 3 }, new[] { 4, 176, 3 }, new[] { 5, 234, 3 }, new[] { 6, 292, 3 },
+            new[] { 7, 2, 61 }, new[] { 8, 60, 61 }, new[] { 9, 118, 61 }, new[] { 10, 176, 61 },
+            new[] { 11, 2, 119 },
+            new[] { 12, 2, 177 }, new[] { 98, 60, 177 },
+            new[] { 13, 2, 235 },
+            new[] { 99, 2, 293 }, new[] { 91, 60, 293 }
+        };
+
+        private static readonly Dictionary<int, string> PickerResourceNames =
+            new Dictionary<int, string>
+            {
+                [1] = "T01_GOC_DEU_CANH", [2] = "T02_GOC_KHONG_DEU_CANH", [3] = "T03_THEP_I",
+                [4] = "T04_THEP_H", [5] = "T05_THEP_C", [6] = "T06_THEP_C_CANH_SONG_CONG",
+                [7] = "T07_THEP_HOP", [8] = "T08_XA_GO_C", [9] = "T09_XA_GO_Z", [10] = "T10_THEP_ONG",
+                [11] = "T11_THEP_TO_HOP", [12] = "T12_THEP_BAN", [13] = "T13_BU_LONG",
+                [91] = "T91_USER_DEFINE2", [98] = "T98_ST", [99] = "T99_USER_DEFINE"
+            };
+
         private readonly bool _single;
+        private int _typeCode;
+        private bool _typeChanged;
+        private readonly Forms.ComboBox _show;
+        private readonly Forms.PictureBox _icon;
+        private readonly Forms.TextBox _mo;
         private readonly Dictionary<string, Forms.TextBox> _inputs =
             new Dictionary<string, Forms.TextBox>(StringComparer.OrdinalIgnoreCase);
 
@@ -150,8 +228,15 @@ internal static class StkAdjustFlow
         {
             get
             {
-                var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+                {
+                    ["SHOW"] = _show.Text
+                };
+                if (_single || _typeChanged) result["TYPE"] = _typeCode.ToString(CultureInfo.InvariantCulture);
                 foreach (var item in _inputs) result[item.Key] = item.Value.Text;
+                string moText = _mo.Text;
+                if (TryParseMassInputs(moText, out decimal mass))
+                    result["TL"] = mass.ToString("0.0", CultureInfo.InvariantCulture);
                 return result;
             }
         }
@@ -159,79 +244,372 @@ internal static class StkAdjustFlow
         internal StkAdjustForm(IReadOnlyList<StkAdjustRow> rows, bool single)
         {
             _single = single;
-            Text = single ? "Hiệu chỉnh thống kê" : "Hiệu chỉnh nhiều thống kê";
-            Width = single ? 520 : 300;
-            Height = single ? 390 : 300;
+            _typeCode = ReadTypeCode(rows);
+            Text = "HA STK";
+            ClientSize = single ? new System.Drawing.Size(380, 285) : new System.Drawing.Size(300, 250);
+            FormBorderStyle = Forms.FormBorderStyle.FixedDialog;
             StartPosition = Forms.FormStartPosition.CenterScreen;
             MaximizeBox = false;
             MinimizeBox = false;
             ShowInTaskbar = false;
 
-            var grid = new Forms.TableLayoutPanel
+            var group = new Forms.GroupBox
             {
-                Dock = Forms.DockStyle.Fill,
-                AutoScroll = true,
-                Padding = new Forms.Padding(10),
-                ColumnCount = 2
+                Text = "Thống Kê",
+                Location = new System.Drawing.Point(10, 8),
+                Size = new System.Drawing.Size(single ? 360 : 280, single ? 210 : 175)
             };
-            grid.ColumnStyles.Add(new Forms.ColumnStyle(Forms.SizeType.Absolute, 70));
-            grid.ColumnStyles.Add(new Forms.ColumnStyle(Forms.SizeType.Percent, 100));
 
-            foreach (string tag in EditableTags)
+            _icon = new Forms.PictureBox
             {
-                int row = grid.RowCount;
-                grid.RowCount = row + 1;
-                grid.RowStyles.Add(new Forms.RowStyle(Forms.SizeType.AutoSize));
-                grid.Controls.Add(new Forms.Label
-                {
-                    Text = tag,
-                    AutoSize = true,
-                    Anchor = Forms.AnchorStyles.Left,
-                    Margin = new Forms.Padding(0, 5, 4, 5)
-                }, 0, row);
-
-                string value = single && rows[0].Values.TryGetValue(tag, out string found) ? found : string.Empty;
-                var box = new Forms.TextBox
-                {
-                    Dock = Forms.DockStyle.Fill,
-                    Text = value,
-                    Margin = new Forms.Padding(0, 2, 0, 2)
-                };
-                _inputs[tag] = box;
-                grid.Controls.Add(box, 1, row);
-            }
-
-            var ok = new Forms.Button { Text = "Cập nhật", DialogResult = Forms.DialogResult.OK, Width = 90 };
-            var cancel = new Forms.Button { Text = "Hủy", DialogResult = Forms.DialogResult.Cancel, Width = 90 };
-            ok.Click += ValidateInput;
-            var buttons = new Forms.FlowLayoutPanel
-            {
-                Dock = Forms.DockStyle.Bottom,
-                Height = 45,
-                FlowDirection = Forms.FlowDirection.RightToLeft,
-                Padding = new Forms.Padding(8)
+                Location = new System.Drawing.Point(10, 24),
+                Size = new System.Drawing.Size(52, 52),
+                BorderStyle = Forms.BorderStyle.Fixed3D,
+                SizeMode = Forms.PictureBoxSizeMode.Zoom,
+                Image = LoadTypeIcon(_typeCode)
             };
-            buttons.Controls.Add(cancel);
-            buttons.Controls.Add(ok);
-            Controls.Add(grid);
-            Controls.Add(buttons);
-            AcceptButton = ok;
-            CancelButton = cancel;
+            _icon.Click += (sender, e) => ShowTypePicker();
+            group.Controls.Add(_icon);
+
+            string showValue = GetCommonValue(rows, "SHOW");
+            _show = new Forms.ComboBox
+            {
+                Location = new System.Drawing.Point(10, 80),
+                Size = new System.Drawing.Size(155, 23),
+                DropDownStyle = Forms.ComboBoxStyle.DropDown,
+                Text = showValue
+            };
+            _show.TextChanged += (sender, e) => RefreshMassUnit();
+            LoadShowOptions(_typeCode, showValue);
+            group.Controls.Add(_show);
+
+            AddField(group, rows, "Số hiệu", "SH", new System.Drawing.Point(10, 120), 48);
+            AddField(group, rows, "Số lượng", "SLA", new System.Drawing.Point(10, 156), 48);
+            _mo = AddReadOnlyField(group, "mo (kg/m) ....", ResolveMo(showValue), new System.Drawing.Point(180, 120), 82);
+            AddField(group, rows, "L ..............", "DAI", new System.Drawing.Point(180, 156), 82);
+            Controls.Add(group);
+
+            var update = new Forms.Button
+            {
+                Text = "Cập nhật",
+                Location = new System.Drawing.Point(single ? 155 : 105, single ? 245 : 210),
+                Size = new System.Drawing.Size(95, 34)
+            };
+            update.Click += (sender, e) =>
+            {
+                if (ValidateInput()) DialogResult = Forms.DialogResult.OK;
+            };
+            var exit = new Forms.Button
+            {
+                Text = "Thoát",
+                Location = new System.Drawing.Point(single ? 265 : 205, single ? 245 : 210),
+                Size = new System.Drawing.Size(95, 34)
+            };
+            exit.Click += (sender, e) => DialogResult = Forms.DialogResult.Cancel;
+            Controls.Add(update);
+            Controls.Add(exit);
+            AcceptButton = update;
+            CancelButton = exit;
         }
 
-        private void ValidateInput(object sender, EventArgs e)
+        private static System.Drawing.Image LoadTypeIcon(int typeCode)
         {
-            foreach (string tag in NumericTags)
+            string directory = System.IO.Path.Combine(
+                AppDomain.CurrentDomain.BaseDirectory,
+                "Assets",
+                "Images");
+            if (!System.IO.Directory.Exists(directory)) return null;
+            string prefix = typeCode.ToString("00", CultureInfo.InvariantCulture);
+            string[] files = System.IO.Directory.GetFiles(
+                directory,
+                "KCS_STK.g.resources__resources_t" + prefix + "_*.png");
+            if (files.Length == 0) return null;
+
+            using (var stream = new System.IO.FileStream(
+                files[0],
+                System.IO.FileMode.Open,
+                System.IO.FileAccess.Read,
+                System.IO.FileShare.Read))
+            using (var source = System.Drawing.Image.FromStream(stream))
+            {
+                return new System.Drawing.Bitmap(source);
+            }
+        }
+
+        private static string GetCommonValue(IReadOnlyList<StkAdjustRow> rows, string tag)
+        {
+            if (rows.Count == 0 || !rows[0].Values.TryGetValue(tag, out string first)) return string.Empty;
+            for (int i = 1; i < rows.Count; i++)
+                if (!rows[i].Values.TryGetValue(tag, out string current) || !current.Equals(first, StringComparison.OrdinalIgnoreCase))
+                    return string.Empty;
+            return first ?? string.Empty;
+        }
+
+        private void AddField(Forms.Control parent, IReadOnlyList<StkAdjustRow> rows, string label, string tag, System.Drawing.Point location, int width)
+        {
+            parent.Controls.Add(new Forms.Label
+            {
+                Text = label,
+                Location = location,
+                AutoSize = true
+            });
+            string value = tag.Equals("SH", StringComparison.OrdinalIgnoreCase) && !_single
+                ? string.Empty
+                : GetCommonValue(rows, tag);
+            var box = new Forms.TextBox
+            {
+                Location = new System.Drawing.Point(location.X + 78, location.Y - 3),
+                Size = new System.Drawing.Size(width, 21),
+                Text = value,
+                TextAlign = Forms.HorizontalAlignment.Right
+            };
+            _inputs[tag] = box;
+            parent.Controls.Add(box);
+        }
+
+        private static Forms.TextBox AddReadOnlyField(Forms.Control parent, string label, string value, System.Drawing.Point location, int width)
+        {
+            parent.Controls.Add(new Forms.Label
+            {
+                Text = label,
+                Location = location,
+                AutoSize = true
+            });
+            var box = new Forms.TextBox
+            {
+                Location = new System.Drawing.Point(location.X + 100, location.Y - 3),
+                Size = new System.Drawing.Size(width, 21),
+                Text = value,
+                ReadOnly = true,
+                BackColor = System.Drawing.SystemColors.Window,
+                TextAlign = Forms.HorizontalAlignment.Right
+            };
+            parent.Controls.Add(box);
+            return box;
+        }
+
+        private static int ReadTypeCode(IReadOnlyList<StkAdjustRow> rows)
+        {
+            if (rows.Count == 0 || !rows[0].Values.TryGetValue("TYPE", out string typeText)) return 1;
+            return int.TryParse(typeText, NumberStyles.Integer, CultureInfo.InvariantCulture, out int type) && PickerResourceNames.ContainsKey(type)
+                ? type
+                : 1;
+        }
+
+        private void ShowTypePicker()
+        {
+            using (var picker = new StkTypePickerForm(_typeCode))
+            {
+                if (picker.ShowDialog(this) != Forms.DialogResult.OK) return;
+                ApplyTypeSelection(picker.SelectedTypeCode);
+            }
+        }
+
+        private void ApplyTypeSelection(int typeCode)
+        {
+            if (!PickerResourceNames.ContainsKey(typeCode)) return;
+            _typeCode = typeCode;
+            _typeChanged = true;
+            var old = _icon.Image;
+            _icon.Image = LoadTypeIcon(typeCode);
+            if (old != null) old.Dispose();
+            LoadShowOptions(typeCode, _show.Text);
+            RefreshMassUnit();
+        }
+
+        private void LoadShowOptions(int typeCode, string preferred)
+        {
+            List<string> options = LoadCatalogDesignations(typeCode);
+            if (typeCode == 91) options = LoadUserDesignations();
+            _show.BeginUpdate();
+            try
+            {
+                _show.Items.Clear();
+                foreach (string option in options) _show.Items.Add(option);
+                _show.DropDownStyle = options.Count > 0 ? Forms.ComboBoxStyle.DropDownList : Forms.ComboBoxStyle.DropDown;
+                int selected = options.FindIndex(option => option.Equals(preferred, StringComparison.OrdinalIgnoreCase));
+                if (selected >= 0) _show.SelectedIndex = selected;
+                else if (options.Count > 0) _show.SelectedIndex = 0;
+                else _show.Text = preferred ?? string.Empty;
+            }
+            finally
+            {
+                _show.EndUpdate();
+            }
+        }
+
+        private static List<string> LoadCatalogDesignations(int typeCode)
+        {
+            var result = new List<string>();
+            if (typeCode < 1 || typeCode > 10) return result;
+            string path = StkRowPlan.CatalogPath.Replace("user_define.txt", "KCS Steel v2.txt");
+            if (!System.IO.File.Exists(path)) return result;
+            foreach (string line in System.IO.File.ReadLines(path))
+            {
+                if (ReadJsonInt(line, "typeid") != typeCode) continue;
+                string designation = BuildDesignation(line);
+                if (designation.Length > 0 && !result.Contains(designation, StringComparer.OrdinalIgnoreCase)) result.Add(designation);
+            }
+            return result;
+        }
+
+        private static List<string> LoadUserDesignations()
+        {
+            var result = new List<string>();
+            string path = StkRowPlan.CatalogPath;
+            if (!System.IO.File.Exists(path)) return result;
+            foreach (string line in System.IO.File.ReadLines(path))
+            {
+                string[] parts = line.Split('$');
+                if (parts.Length < 3) continue;
+                string designation = parts[1].Trim();
+                if (designation.Length > 0 && !result.Contains(designation, StringComparer.OrdinalIgnoreCase)) result.Add(designation);
+            }
+            return result;
+        }
+
+        private void RefreshMassUnit()
+        {
+            if (_mo != null) _mo.Text = ResolveMo(_show.Text);
+        }
+
+        internal static string ResolveMo(string show)
+        {
+            if (string.IsNullOrWhiteSpace(show)) return string.Empty;
+            string path = StkRowPlan.CatalogPath.Replace("user_define.txt", "KCS Steel v2.txt");
+            if (!System.IO.File.Exists(path)) return string.Empty;
+            string normalized = show.Trim().ToUpperInvariant().Replace(" ", string.Empty);
+            foreach (string line in System.IO.File.ReadLines(path))
+            {
+                string[] parts = line.Split(new[] { '"', ':' , ',' });
+                if (parts.Length < 2 || !line.Contains("\"mo\"")) continue;
+                string designation = BuildDesignation(line);
+                if (!designation.Equals(normalized, StringComparison.OrdinalIgnoreCase)) continue;
+                int marker = line.IndexOf("\"mo\":", StringComparison.OrdinalIgnoreCase);
+                string number = line.Substring(marker + 5).TrimStart();
+                int end = 0;
+                while (end < number.Length && (char.IsDigit(number[end]) || number[end] == '.' || number[end] == '-')) end++;
+                if (decimal.TryParse(number.Substring(0, end), NumberStyles.Float, CultureInfo.InvariantCulture, out decimal mo))
+                    return mo.ToString("0.##", CultureInfo.InvariantCulture);
+            }
+
+            string customPath = StkRowPlan.CatalogPath;
+            if (System.IO.File.Exists(customPath))
+            {
+                foreach (string line in System.IO.File.ReadLines(customPath))
+                {
+                    string[] parts = line.Split('$');
+                    if (parts.Length < 3 || !parts[1].Trim().Equals(show.Trim(), StringComparison.OrdinalIgnoreCase)) continue;
+                    if (decimal.TryParse(parts[2].Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out decimal mo))
+                        return mo.ToString("0.##", CultureInfo.InvariantCulture);
+                }
+            }
+            return string.Empty;
+        }
+
+        private bool TryParseMassInputs(string moText, out decimal mass)
+        {
+            mass = 0m;
+            if (!TryParseDecimal(moText, out decimal mo) ||
+                !TryParseDecimal(_inputs["SLA"].Text, out decimal quantity) ||
+                !TryParseDecimal(_inputs["DAI"].Text, out decimal length))
+                return false;
+
+            mass = Math.Round(mo * length * quantity / 1000m, 1, MidpointRounding.AwayFromZero);
+            return true;
+        }
+
+        internal static bool TryParseDecimal(string text, out decimal value)
+        {
+            return decimal.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) ||
+                   decimal.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value);
+        }
+
+        private static string BuildDesignation(string line)
+        {
+            int type = ReadJsonInt(line, "typeid");
+            double[] size = { ReadJsonDouble(line, "size1"), ReadJsonDouble(line, "size2"), ReadJsonDouble(line, "size3"), ReadJsonDouble(line, "size4") };
+            string prefix = type == 1 || type == 2 ? "L-" : type == 3 || type == 4 ? "H-" :
+                type == 5 || type == 6 || type == 8 ? "C-" : type == 7 ? "Hộp-" :
+                type == 9 ? "Z-" : type == 10 ? "Pile-" : string.Empty;
+            if (prefix.Length == 0) return string.Empty;
+            var values = size.Where(value => Math.Abs(value) > 0.000001).Select(value => value.ToString("0.###", CultureInfo.InvariantCulture));
+            return prefix + string.Join("x", values).ToUpperInvariant();
+        }
+
+        private static int ReadJsonInt(string line, string key)
+        {
+            return int.TryParse(ReadJsonNumber(line, key), NumberStyles.Integer, CultureInfo.InvariantCulture, out int value) ? value : 0;
+        }
+
+        private static double ReadJsonDouble(string line, string key)
+        {
+            return double.TryParse(ReadJsonNumber(line, key), NumberStyles.Float, CultureInfo.InvariantCulture, out double value) ? value : 0;
+        }
+
+        private static string ReadJsonNumber(string line, string key)
+        {
+            int marker = line.IndexOf("\"" + key + "\":", StringComparison.OrdinalIgnoreCase);
+            if (marker < 0) return string.Empty;
+            string number = line.Substring(marker + key.Length + 3).TrimStart();
+            int end = 0;
+            while (end < number.Length && (char.IsDigit(number[end]) || number[end] == '.' || number[end] == '-')) end++;
+            return number.Substring(0, end);
+        }
+
+        private sealed class StkTypePickerForm : Forms.Form
+        {
+            internal int SelectedTypeCode { get; private set; }
+
+            internal StkTypePickerForm(int currentTypeCode)
+            {
+                Text = "Chọn loại thép";
+                Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
+                FormBorderStyle = Forms.FormBorderStyle.FixedSingle;
+                MaximizeBox = false;
+                MinimizeBox = false;
+                ShowIcon = false;
+                StartPosition = Forms.FormStartPosition.CenterParent;
+                ClientSize = new System.Drawing.Size(347, 348);
+                SelectedTypeCode = currentTypeCode;
+
+                foreach (int[] item in PickerLayout)
+                {
+                    int typeCode = item[0];
+                    var button = new Forms.PictureBox
+                    {
+                        Name = "picType" + typeCode.ToString("00", CultureInfo.InvariantCulture),
+                        Location = new System.Drawing.Point(item[1], item[2]),
+                        Size = new System.Drawing.Size(52, 52),
+                        SizeMode = Forms.PictureBoxSizeMode.Zoom,
+                        BorderStyle = Forms.BorderStyle.Fixed3D,
+                        Image = LoadTypeIcon(typeCode),
+                        Cursor = Forms.Cursors.Hand,
+                        TabStop = false
+                    };
+                    button.Click += (sender, e) =>
+                    {
+                        SelectedTypeCode = typeCode;
+                        DialogResult = Forms.DialogResult.OK;
+                    };
+                    Controls.Add(button);
+                }
+            }
+        }
+
+        private bool ValidateInput()
+        {
+            foreach (string tag in new[] { "SLA", "DAI" })
             {
                 string text = _inputs[tag].Text.Trim();
                 if (!_single && text.Length == 0) continue;
                 if (decimal.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out _) ||
                     decimal.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out _)) continue;
-                DialogResult = Forms.DialogResult.None;
                 Forms.MessageBox.Show(tag + " phải là số.", "Lỗi", Forms.MessageBoxButtons.OK, Forms.MessageBoxIcon.Warning);
                 _inputs[tag].Focus();
-                return;
+                return false;
             }
+            return true;
         }
     }
 }

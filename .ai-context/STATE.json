@@ -1,13 +1,13 @@
 {
-  "active_task": "Await CAD test feedback for stm1 and hieuchinhstk1",
+  "active_task": "Await user review of the HA STK form",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Built and copied HA_STK net48 test package to C deployment folder",
-  "next_step": "User opens CAD, runs stm1, and supplies missing STK logic or runtime errors",
+  "last_completed_item": "Corrected the form title to HA STK",
+  "next_step": "Build and deploy only when explicitly ordered",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "PASS",
-  "updated_at": "2026-11-27T18:59:20+07:00",
+  "status": "PARTIAL",
+  "updated_at": "2026-11-27T19:16:24+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
