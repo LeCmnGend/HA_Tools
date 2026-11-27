@@ -2,12 +2,12 @@
   "active_task": "HA EQL user test on C",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
   "last_completed_item": "HA EQL deploy target confirmed and recorded",
-  "next_step": "User tests HA EQL on C",
+  "next_step": "none",
   "open_problem_count": 0,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PASS",
-  "updated_at": "2026-11-26T17:53:32+07:00",
-  "updated_by": "claude",
+  "updated_at": "2026-11-27T13:00:14+07:00",
+  "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

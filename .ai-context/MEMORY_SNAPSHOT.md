@@ -3,9 +3,9 @@ cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
 active_task: HA EQL user test on C
 status: PASS
-next_step: User tests HA EQL on C
-updated_at: 2026-11-26T17:53:32+07:00
-updated_by: claude
+next_step: none
+updated_at: 2026-11-27T13:00:14+07:00
+updated_by: codex
 NOW: HA EQL is built, deployed to C:\HA_TOOL\HA EQL (name confirmed by user) and open for user testing. HA_EQL is declared user_managed in LAYOUT.json.
 DECISIONS: deploy target C:\HA_TOOL\HA EQL confirmed by user; build, deploy and commit/push authorised for the HA EQL build task.
 NEXT: user tests HA EQL on C and reports issues.
