@@ -15,26 +15,26 @@ public sealed class HaStkCommands
     [CommandMethod("STK1")]
     public void Stk1() => StartStk1Flow();
 
-    [CommandMethod("Import_STK")]
-    public void ImportStk() => Placeholder("Import_STK");
+    [CommandMethod("Import_STK1")]
+    public void ImportStk() => Placeholder("Import_STK1");
 
-    [CommandMethod("Import_STK_v2")]
-    public void ImportStkV2() => Placeholder("Import_STK_v2");
+    [CommandMethod("Import_STK_v21")]
+    public void ImportStkV2() => Placeholder("Import_STK_v21");
 
-    [CommandMethod("hieuchinhstk")]
-    public void AdjustStk() => Placeholder("hieuchinhstk");
+    [CommandMethod("hieuchinhstk1")]
+    public void AdjustStk() => Placeholder("hieuchinhstk1");
 
-    [CommandMethod("chenthongkestk")]
-    public void InsertStatistics() => Placeholder("chenthongkestk");
+    [CommandMethod("chenthongkestk1")]
+    public void InsertStatistics() => Placeholder("chenthongkestk1");
 
-    [CommandMethod("TongHopThepstk")]
-    public void SteelSummary() => Placeholder("TongHopThepstk");
+    [CommandMethod("TongHopThepstk1")]
+    public void SteelSummary() => Placeholder("TongHopThepstk1");
 
-    [CommandMethod("TongHopThepstk2old")]
-    public void SteelSummaryOld() => Placeholder("TongHopThepstk2old");
+    [CommandMethod("TongHopThepstk2old1")]
+    public void SteelSummaryOld() => Placeholder("TongHopThepstk2old1");
 
-    [CommandMethod("TongHopThepstk2")]
-    public void SteelSummaryV2() => Placeholder("TongHopThepstk2");
+    [CommandMethod("TongHopThepstk21")]
+    public void SteelSummaryV2() => Placeholder("TongHopThepstk21");
 
     private static void Placeholder(string command)
     {
