@@ -1,5 +1,4 @@
 # Current AI handover
-NOW: HA EQL is built, deployed to C:\HA_TOOL\HA EQL (name confirmed by user) and open for user testing. HA_EQL is declared user_managed in LAYOUT.json.
-DECISIONS: deploy target C:\HA_TOOL\HA EQL confirmed by user; build, deploy and commit/push authorised for the HA EQL build task.
-LIMIT: no unit-test project; launch smoke test only; MDB/ETABS import and calculation not run. Layout check reports an undeclared root entry docs (not created here; needs user decision).
-NEXT: user tests HA EQL on C and reports issues.
+NOW: Rust source is in HA_CONFIG. The WPF source and visual baseline are in archive/HA_CONFIG and .ai-context/evidence/ha-config-wpf-baseline.png. The user confirmed 95 percent visual similarity. The latest bold tab label is source only.
+DECISIONS: Keep the established config format. The Rust app defaults to HA_Config.txt next to the executable. Deploy the Rust app as HA CONFIG.exe to the confirmed C drive app folder. Build only on explicit user request.
+NEXT: Include the bold tab label in the next explicitly authorized build. Config save parity remains unverified.

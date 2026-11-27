@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-27T13:00:14+07:00",
-  "last_event_id": "codex-fetch-20261127-01",
+  "created_at": "2026-11-27T15:23:12+07:00",
+  "last_event_id": "codex-merge-origin-main-20261127-01",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -11,32 +11,32 @@
       "size": 747
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "b958b5ea9c08bc4270db3e240f7eb285a9ba4e1be087dde9ce33f12a3058d2c4",
-      "size": 540
+      "sha256": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
+      "size": 594
     },
     "DECISIONS.md": {
-      "sha256": "e13ee6cc2d4636ae27ffc6ffa25f873fbef4f3d27ddb54adbea35bcbf8849021",
-      "size": 5380
+      "sha256": "07c7d188f7508ea490ebd0ef874487f7c6f71c95f862d8bc67ad865088f2255f",
+      "size": 7880
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "4dea50c191d84e40674e9696137010333905022b72df76f215a5ff3306487e18",
-      "size": 6033
+      "sha256": "0b8c041fd3eed5c737642935151b8f624fa9e5b03663163f9c520b47da6ed654",
+      "size": 7231
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
       "size": 16
     },
     "PROTOCOL.md": {
-      "sha256": "362ee62330ad1a2ebf1920db17c88d56989130fc22c35aa4431b8d4027a21b96",
-      "size": 9914
+      "sha256": "6ccb9e24c8d78a271fd8256b2e7f54a0e0d4eee0c64abcc2233e00b57d2e0d43",
+      "size": 9985
     },
     "STATE.json": {
-      "sha256": "37c3a789821f846e032778bfc5da253649ac88aa44e4802016e79a0b2dc4d9ef",
-      "size": 421
+      "sha256": "f75922ca0942fdc672af13acc79d7f5cb0de7a80b675bd6ab07f2da4d0768558",
+      "size": 470
     },
     "WORK_LOG.md": {
-      "sha256": "13d79a5a56b11380d6e62b2bb3b2e563899e723422b01bea15023ce80b2e8e27",
-      "size": 16399
+      "sha256": "60c1a2df683f089301bde5a8dc4f03cd0292483ddb49efb33102881a460e1a6e",
+      "size": 26980
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-27T13:00:14+07:00"
+  "state_updated_at": "2026-11-27T15:23:12+07:00"
 }
