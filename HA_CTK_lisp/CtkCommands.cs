@@ -30,6 +30,8 @@ namespace HA_CTK
         }
 
         [CommandMethod("HA_CTK_ADJUST_STATISTICS", CommandFlags.UsePickSet)]
+        [CommandMethod("TKMM1", CommandFlags.UsePickSet)]
+        [CommandMethod("TKM1", CommandFlags.UsePickSet)]
         public void AdjustStatistics() => CtkCommandHandlers.AdjustStatistics();
 
         [CommandMethod("HA_CTK_TONGHOPTHEP")]

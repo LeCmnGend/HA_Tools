@@ -2,24 +2,19 @@
 (setq ha-stk-build-dir "@HA_STK_BUILD_DIR@")
 (setq ha-stk-publish-dir "C:/HA_TOOL/HA_STK_LISP")
 
-(defun c:HA_STK_LOAD (/ lsp-path dll-path)
-  (setq lsp-path (findfile ha-stk-lsp-name))
-  (if (not lsp-path) (setq lsp-path (findfile (strcat ha-stk-build-dir "/" ha-stk-lsp-name))))
-  (if (not lsp-path) (setq lsp-path (findfile (strcat ha-stk-publish-dir "/" ha-stk-lsp-name))))
-  (if lsp-path
-    (progn
-      (setq dll-path (strcat (vl-filename-directory lsp-path) "/" (vl-filename-base lsp-path) ".dll"))
-      (if (findfile dll-path)
-        (command "_.NETLOAD" dll-path)
-        (prompt (strcat "\nHA_STK: matching DLL not found: " dll-path))))
-    (prompt "\nHA_STK: cannot locate the LSP or its published folder."))
+(defun c:HA_STK_LOAD (/ ver dll-path)
+  (setq ver (getvar "ACADVER"))
+  (cond
+    ((wcmatch ver "24*") (setq dll-path (strcat ha-stk-publish-dir "/HA_STK.dll")))
+    ((wcmatch ver "25*,26*") (setq dll-path (strcat ha-stk-publish-dir "/HA_STK_net10.dll")))
+    (T (setq dll-path nil)))
+  (cond
+    ((null dll-path) (prompt (strcat "\nHA_STK: AutoCAD version " ver " has no matching DLL.")))
+    ((not (findfile dll-path)) (prompt (strcat "\nHA_STK: DLL not found: " dll-path)))
+    (T (command "_.NETLOAD" dll-path)))
   (princ))
 
-(defun c:stk1 () (command "STK1") (princ))
 (defun c:ha_stk1 () (command "STK1") (princ))
-(defun c:import_stk1 () (command "Import_STK1") (princ))
-(defun c:import_stk_v21 () (command "Import_STK_v21") (princ))
-(defun c:chenthongkestk1 () (command "chenthongkestk1") (princ))
 
 (c:HA_STK_LOAD)
 (princ)

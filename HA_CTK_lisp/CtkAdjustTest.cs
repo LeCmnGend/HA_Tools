@@ -317,7 +317,7 @@ namespace HA_CTK
             // Apply the configured statistics precision to both selection paths.
             int digits = settings.RoundingDigits;
             fields["DT"] = Math.Round(dt, digits).ToString(CultureInfo.CurrentCulture);
-            fields["TL"] = Math.Round(tl, digits).ToString(CultureInfo.CurrentCulture);
+            fields["TL"] = Math.Round(tl, digits).ToString("F" + digits, CultureInfo.CurrentCulture);
         }
     }
 }

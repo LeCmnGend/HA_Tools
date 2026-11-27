@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using Autodesk.AutoCAD.Geometry;
 using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
@@ -91,7 +92,7 @@ namespace HA_CTK
                         // concatenation of "symbol + diameter + ': ' + rounded mass".
                         var entries = new List<string>();
                         foreach (var pair in masses)
-                            entries.Add(settings.DiameterSymbol + Conversions.ToString(pair.Key) + ": " + Conversions.ToString(Math.Round(pair.Value, settings.SummaryRoundingDigits)));
+                            entries.Add(settings.DiameterSymbol + Conversions.ToString(pair.Key) + ": " + Math.Round(pair.Value, settings.SummaryRoundingDigits).ToString("F" + settings.SummaryRoundingDigits, CultureInfo.CurrentCulture));
                         UpdateByDiameter(document, blockIds[item], string.Join("^", entries));
                     }
                     updated++;
@@ -163,9 +164,9 @@ namespace HA_CTK
                     var attribute = (AttributeReference)transaction.GetObject(id, OpenMode.ForWrite);
                     switch (attribute.Tag)
                     {
-                        case "TL1": attribute.TextString = Conversions.ToString(Math.Round(mass1, digits)); break;
-                        case "TL2": attribute.TextString = Conversions.ToString(Math.Round(mass2, digits)); break;
-                        case "TL3": attribute.TextString = Conversions.ToString(Math.Round(mass3, digits)); break;
+                        case "TL1": attribute.TextString = Math.Round(mass1, digits).ToString("F" + digits, CultureInfo.CurrentCulture); break;
+                        case "TL2": attribute.TextString = Math.Round(mass2, digits).ToString("F" + digits, CultureInfo.CurrentCulture); break;
+                        case "TL3": attribute.TextString = Math.Round(mass3, digits).ToString("F" + digits, CultureInfo.CurrentCulture); break;
                     }
                 }
                 transaction.Commit();

@@ -4,7 +4,7 @@ authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_
 active_task: Await user review of the HA STK form
 status: PARTIAL
 next_step: Build and deploy only when explicitly ordered
-updated_at: 2026-11-28T00:15:03+07:00
+updated_at: 2026-11-28T00:27:00+07:00
 updated_by: codex
 NOW: Rust source is in HA_CONFIG. The WPF source and visual baseline are in archive/HA_CONFIG and .ai-context/evidence/ha-config-wpf-baseline.png. The user confirmed 95 percent visual similarity. The latest bold tab label is source only.
 DECISIONS: Keep the established config format. The Rust app defaults to HA_Config.txt next to the executable. Deploy the Rust app as HA CONFIG.exe to the confirmed C drive app folder. Build only on explicit user request.
