@@ -1,10 +1,10 @@
 # tMemory 1.5.1 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: Build and deploy HA_CONFIG Rust comparison executable
+active_task: Await CAD test feedback for stm1 and hieuchinhstk1
 status: PASS
-next_step: Reload HA.cuix and HA_STK in AutoCAD, then test commands
-updated_at: 2026-11-27T18:45:12+07:00
+next_step: User opens CAD, runs stm1, and supplies missing STK logic or runtime errors
+updated_at: 2026-11-27T18:59:20+07:00
 updated_by: codex
 NOW: Rust source is in HA_CONFIG. The WPF source and visual baseline are in archive/HA_CONFIG and .ai-context/evidence/ha-config-wpf-baseline.png. The user confirmed 95 percent visual similarity. The latest bold tab label is source only.
 DECISIONS: Keep the established config format. The Rust app defaults to HA_Config.txt next to the executable. Deploy the Rust app as HA CONFIG.exe to the confirmed C drive app folder. Build only on explicit user request.

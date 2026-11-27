@@ -16,13 +16,18 @@ public sealed class HaStkCommands
     public void Stk1() => StartStk1Flow();
 
     [CommandMethod("Import_STK1")]
-    public void ImportStk() => Placeholder("Import_STK1");
+    public void ImportStk() => StartStk1Flow();
 
     [CommandMethod("Import_STK_v21")]
-    public void ImportStkV2() => Placeholder("Import_STK_v21");
+    public void ImportStkV2() => StartStk1Flow();
 
     [CommandMethod("hieuchinhstk1")]
-    public void AdjustStk() => Placeholder("hieuchinhstk1");
+    public void AdjustStk()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        if (document == null) return;
+        StkAdjustFlow.Run(document);
+    }
 
     [CommandMethod("chenthongkestk1")]
     public void InsertStatistics() => Placeholder("chenthongkestk1");
