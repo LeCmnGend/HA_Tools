@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-28T00:27:00+07:00",
-  "last_event_id": "20261128-ctk-stk-loader-deploy",
+  "created_at": "2026-11-28T00:31:44+07:00",
+  "last_event_id": "20261128-cuix-loader-supersession",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -11,16 +11,16 @@
       "size": 747
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
-      "size": 594
+      "sha256": "11c95d5ce89fd6649d091f9b249a6ac9e39cc5083cf35c1f3c9fe1cf7cb30eb9",
+      "size": 1037
     },
     "DECISIONS.md": {
-      "sha256": "07c7d188f7508ea490ebd0ef874487f7c6f71c95f862d8bc67ad865088f2255f",
-      "size": 7880
+      "sha256": "a6341cbae98078ebd948fb653014ab8dcd6162b7d446581474dcbb6a8abb9677",
+      "size": 11112
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "036d25d9d2f1e2756c9f15b1469b2ac8070e99a31783685cef4c4ffc4ac03324",
-      "size": 7258
+      "sha256": "c2a0841fcffcdcdda48eb8a523a1ce2600a438f9c268fd660c188598cdeee4ac",
+      "size": 7503
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
@@ -31,12 +31,12 @@
       "size": 9985
     },
     "STATE.json": {
-      "sha256": "1dfdcc03713b8a702799e97ec824761964d103a0c55db2488cca5b345d36f6ea",
-      "size": 471
+      "sha256": "207e311ad0376cc644c917667fa5f6bf5810e414252d7bd1892855e32168f405",
+      "size": 529
     },
     "WORK_LOG.md": {
-      "sha256": "f11db04bd5bd7c6a03e3ae9278225b58b77657b1a47a62270a716ff6d708e277",
-      "size": 52453
+      "sha256": "11f19a87c8c1e08cfdf99a6702ac6ee6fd0cc7e9dddc062cd994416b874247f4",
+      "size": 53169
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-28T00:27:00+07:00"
+  "state_updated_at": "2026-11-28T00:31:44+07:00"
 }
