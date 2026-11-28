@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ebcdd5d0dbb6bf7206af3215822b77e2c40a43846a69fd198b34e772ea64f22a",
+    "MEMORY_SNAPSHOT.md": "73890f773465874a15f183102aa6711dc2abf268f2ee0c84618503615a4b762a",
+    "STATE.json": "2930081d5b890249b4ab62e6a48a2ae50661a6181f73f44749d6aa81d2d209fd",
+    "WORK_LOG.md": "1d0efc36f0c235e2455ff23676f5e50c6b55e1cb0e32bb9dab80b69dea66401c"
+  },
+  "approval_reason": "Connected STM1 update flow to the existing STK mass calculation.",
+  "before": {
+    "CHECKPOINT.json": "168e3ae68c4163e778dc35ac3761d2c5e8da9db15bd5f254d9beaa78d456eadb",
+    "MEMORY_SNAPSHOT.md": "076f14e71a85ec819a19b996643e106567e387c75943cccba37452c802b702dd",
+    "STATE.json": "e529839adff27b51543a8b893fdb194e2e188c615679f398c73e37a50a291a5c",
+    "WORK_LOG.md": "f3b9561007bfcd3e5b626ad34a46f06e258a8c6572dd6dff45259f6911114305"
+  },
+  "created_at": "2026-11-27T19:08:00+07:00",
+  "event_id": "codex-ha-stk-stm1-recalculate-mass-20261127-01",
+  "finished_at": "2026-11-27T19:08:00+07:00",
+  "status": "COMMITTED",
+  "token": "f22fe34bb3874d7a9126c31f95c73de0"
+}

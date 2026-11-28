@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "855fecc03f34d8f239b67a2369ec28e2728d6a4a63b7a60053598f29413abbfe",
+    "DECISIONS.md": "ce7f352b3a7dd30d3c262cc6bdc3486c3e34826de1e418c1941c1ec8546a9f7c",
+    "MEMORY_SNAPSHOT.md": "dceb5657266183beab6404ccbacfaf755105a47cce40e9fad298d1e2c9cdcde5",
+    "STATE.json": "dadc54c498be70b58b82f1b9ff2116b99b41c5d542dfff6216ac0b1f8e571785",
+    "WORK_LOG.md": "498ceed459471eb22fcf1a4f40f44e4701b7bba2dde7a1de8b4507cd060730a9"
+  },
+  "approval_reason": "User accepted committing HA_CTK_desktop lib DLLs to the repo",
+  "before": {
+    "CHECKPOINT.json": "89dd7d246a254fce225234438fbb1ba282a30a9f618f46c93a8108eeeb7a1a13",
+    "DECISIONS.md": "51f5b027fcb3c5ae173ca65844f08460dd976d491ba4a6d08ea0611bacda8720",
+    "MEMORY_SNAPSHOT.md": "249cfa4ec2f94c6c72b7315635bb54910069c1bd1fbd65e48c1f894759a17d6b",
+    "STATE.json": "14e5631e032cfc54ba4dbbfaeb88b3cd503797ec69beefbb1a9dbf97c7aff551",
+    "WORK_LOG.md": "f16693a3cbace1fbf6790e3bbf6164bdf95937eb58994d243d6f6a19109a0bf6"
+  },
+  "created_at": "2026-11-24T23:43:50+07:00",
+  "event_id": "ha-ctk-desktop-lib-commit-2026-11-24",
+  "finished_at": "2026-11-24T23:43:50+07:00",
+  "status": "COMMITTED",
+  "token": "4df8775180774773ae39f989c38de257"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f64fed5ad2823aaaa3c0a056c549b0c62fe60da6abfb9b53505eee471535aaf1",
+    "DECISIONS.md": "901a0a4a5e8d2ab85de233f4908915ead17ae75e3afd84af6f63c4d036ae66b6",
+    "MEMORY_SNAPSHOT.md": "1b3e2637bba41c9dba52691d65c1c4806072e563f096685cf0d7695ee62d4174",
+    "STATE.json": "79b4f5752277879da8a5a74189121620b86f064ef23204005a61dee3774437bd",
+    "WORK_LOG.md": "b5fa62a47b42d742e1299883313c1cd60d52b525907cf7aa643e3568c379f987"
+  },
+  "approval_reason": "User corrected the resource requirement.",
+  "before": {
+    "CHECKPOINT.json": "214a345e2ec7b6b173b5d299a3c148bd7041be4e29c367255bbe46a82f997e6d",
+    "DECISIONS.md": "20cdd87f8faec9dece939c7c6f638f167ad0f6318f2ef5511eb3bb9e33e3c845",
+    "MEMORY_SNAPSHOT.md": "0412d9d330eae2489a9aaf1c6b084c7d8612816c42f9e4bb60804fa5999b9313",
+    "STATE.json": "a7eef066ffa6a00d24f5f545494e222901719cc19cf8c0efafdb72b863df546c",
+    "WORK_LOG.md": "88ddf9b0095d8dceb87b1a76b4e6e22a944fb5c0f9fc57c149620153132dde1d"
+  },
+  "created_at": "2026-11-28T00:46:53+07:00",
+  "event_id": "ctk-original-resources-20261128",
+  "finished_at": "2026-11-28T00:46:53+07:00",
+  "status": "COMMITTED",
+  "token": "9d3d2df8efd04ad9b4606161f4f2b7f4"
+}

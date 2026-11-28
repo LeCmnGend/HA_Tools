@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ea8b390e4e20fcf88d2c9be5c1fa98b587e22964ff77e8516fb57370f0fd22d7",
+    "MEMORY_SNAPSHOT.md": "b33bda9ba6e1fc75cd01574d083978907da40adfaa300559ac637307e3bf5320",
+    "STATE.json": "e31110afe6d24b971b478207fa929a89c2256052cc21b0ec5e160e287ac11b61",
+    "WORK_LOG.md": "412112c9803ee4eb68d904a1c58ff1d28b833a793b58f4113585ec2e334f658c"
+  },
+  "approval_reason": "Verified debug executable copied with matching SHA-256 and deployed process is responding with HA CONFIG window title",
+  "before": {
+    "CHECKPOINT.json": "290aeff10434ee3f8268c1b3e97682a7b14613188422d766b983e43e79a87669",
+    "MEMORY_SNAPSHOT.md": "99488a1207250cc4efc3bd51c243431f17bf2bf4401f985dea2590042f9ddd2a",
+    "STATE.json": "ab4f4830c0fe8ac231153fff2c603c23cca825139ca138bd455cfedb3eff0483",
+    "WORK_LOG.md": "26d1ba0c08879543c3ea4f14ee5e8ffa9be7d9b34ddb3ec3125de4f0692f5981"
+  },
+  "created_at": "2026-11-27T15:34:43+07:00",
+  "event_id": "codex-ha-config-deploy-launch-20261127-01",
+  "finished_at": "2026-11-27T15:34:43+07:00",
+  "status": "COMMITTED",
+  "token": "1b350d171f6a45c08c541ecbe0ed1416"
+}

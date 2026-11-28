@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "fd9606d8223f9fb74650fed697ed7ce7a3a1c35a8d6b51127feb2d7d663b34f8",
+    "DECISIONS.md": "a04da84297c7f9cff57011bd429e460ca8d2ee9f8bfb85444babf6e2c8019317",
+    "MEMORY_SNAPSHOT.md": "b6440919a1630a87c06944cbc14c89dfce4e99ac9e99ebd581d3e2bbf59b3336",
+    "STATE.json": "99631d69718d8a61574a572308cd45c6f98064eec0553928a18d49ad04ce2db9",
+    "WORK_LOG.md": "5f74abb375ddd921939826c6fa5a9c6c8a94f06ce774102c4b573ad003bb639f"
+  },
+  "approval_reason": "User corrected resource sharing.",
+  "before": {
+    "CHECKPOINT.json": "462d2eb39e8ba9532747452dbb8bf5fa0f681c4177cbfef1f0745d7f1f773783",
+    "DECISIONS.md": "2a816f270536e5fb5dde99b27f4ff37dbba6faf8ee01d54158af6283339af2ec",
+    "MEMORY_SNAPSHOT.md": "34246d2ed2c73bda06e46624469e44ebe3fb086f1fc4242c9ccbdbd1d2737534",
+    "STATE.json": "9b79cc616e000e4a62b4b637dd72e21ea1056eb59fa0e1e78b851ab516d3e1be",
+    "WORK_LOG.md": "d0a1e1e5995d579fcf34cce2a7be751b2bbd408dd72e58e39d326512cf0ea9d6"
+  },
+  "created_at": "2026-11-28T07:20:15+07:00",
+  "event_id": "stk-shared-assets-20261128",
+  "finished_at": "2026-11-28T07:20:15+07:00",
+  "status": "COMMITTED",
+  "token": "e14abbbe75a1450da7ae06dabf62110b"
+}

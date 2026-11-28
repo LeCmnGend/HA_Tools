@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5250fddc7870c01335a5141ab2f65185859d3d14308b0092fa10792b1bc99c94",
+    "MEMORY_SNAPSHOT.md": "33f8613a8ca979d7302359ea7c9c2ad54b5ab732d3ba1d06da2c11ad77783029",
+    "STATE.json": "b12a1fddd7fda9807ade714a1d3d8ec2b89f4d27be4d82f4b3da41879424f8de",
+    "WORK_LOG.md": "a4f5cdc3b9d6e440db8ae04aea2183f8f8196857ecd02c471b01babd4cdd29b6"
+  },
+  "approval_reason": "Observed original UI with test rows and verified order in a unit test.",
+  "before": {
+    "CHECKPOINT.json": "09ef4027e2e35c024573c4ba865bc8c520bd3a43612e4e58d2d4538c17f40050",
+    "MEMORY_SNAPSHOT.md": "7edf6852792712688c67181e384caff012901b728007617a4a9ce87121c98207",
+    "STATE.json": "4f9ba9bcc2deb12ff573c7f8a040dacf11be474c9b4606d8d986281c59772220",
+    "WORK_LOG.md": "e2caf9d2b2d4b7f3e9325e23321d0c81961e304d6cce4139d819d7ce7837afdb"
+  },
+  "created_at": "2026-11-28T07:08:51+07:00",
+  "event_id": "stk-original-power-insert-20261128",
+  "finished_at": "2026-11-28T07:08:51+07:00",
+  "status": "COMMITTED",
+  "token": "0a459427c1b4452eb0a3cde319c6286e"
+}

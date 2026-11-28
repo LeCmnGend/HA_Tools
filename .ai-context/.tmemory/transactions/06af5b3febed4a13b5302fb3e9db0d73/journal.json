@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d312b8af41bcdd2c3f27b96a87bf24b5c1c95789ea3e33a5d4ff28629e2eaa91",
+    "MEMORY_SNAPSHOT.md": "35dd8e7ccde1f9fc81bbf208d09fe2df5ba5f9e599ecf5a5aa96854e02499e80",
+    "STATE.json": "78c1dcdabeb3d51cab5c2a89a97254866ef060e30cd0c9e2aa9dc90b0c164ae8",
+    "WORK_LOG.md": "bb8bd66e49373d6667390f1f368e0352ecfe593f600b42f600bea15462bae5c8"
+  },
+  "approval_reason": "Reviewed all HA_STK source files; only STK1 pipeline exists, so import commands were routed to it while summary/edit handlers remain unimplemented",
+  "before": {
+    "CHECKPOINT.json": "d1eda5222757f4bd49a664f772cb766da4d44cdfc999b0f65293aeb36188b9ed",
+    "MEMORY_SNAPSHOT.md": "b2c056b81dc6fb4c70e83315c7d34a92864065ea58e20c39b9e8abdfe1eaa545",
+    "STATE.json": "9a5fbfd1c425fb1514b8a303aea9aaf462dfe817a909eca2954361d69d4c9035",
+    "WORK_LOG.md": "26197ccb9567e581f49288a1757b4534916766e1dc40c45e3d838dc2f93ca16b"
+  },
+  "created_at": "2026-11-27T18:48:20+07:00",
+  "event_id": "codex-ha-stk-import-routes-20261127-01",
+  "finished_at": "2026-11-27T18:48:20+07:00",
+  "status": "COMMITTED",
+  "token": "06af5b3febed4a13b5302fb3e9db0d73"
+}

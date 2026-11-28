@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "89dd7d246a254fce225234438fbb1ba282a30a9f618f46c93a8108eeeb7a1a13",
+    "DECISIONS.md": "51f5b027fcb3c5ae173ca65844f08460dd976d491ba4a6d08ea0611bacda8720",
+    "MEMORY_SNAPSHOT.md": "249cfa4ec2f94c6c72b7315635bb54910069c1bd1fbd65e48c1f894759a17d6b",
+    "STATE.json": "14e5631e032cfc54ba4dbbfaeb88b3cd503797ec69beefbb1a9dbf97c7aff551",
+    "WORK_LOG.md": "f16693a3cbace1fbf6790e3bbf6164bdf95937eb58994d243d6f6a19109a0bf6"
+  },
+  "approval_reason": "User chose Costura.Fody embedding for HA_CTK_desktop",
+  "before": {
+    "CHECKPOINT.json": "6576bb9be34dc7727f74284232a64f4a73693e1e6c5fb9e80a2b211f19861795",
+    "DECISIONS.md": "34dc14fc4e4f15d166cab2f8463753fcd64591735603511a31d85b00a2ca136f",
+    "MEMORY_SNAPSHOT.md": "b6f49400db9d5794b10145f08d1f930e2531aecbcc028a7fc921c2ce0b81efc6",
+    "STATE.json": "4afdd50361a2c6bedaa8b768004747afd51a3928b048c3620df3dbe3913fe546",
+    "WORK_LOG.md": "fa964481d37df84bb5671a0ec7b4dfeb5974f857462f5c4ac1b26417dad2bbef"
+  },
+  "created_at": "2026-11-24T23:30:03+07:00",
+  "event_id": "ha-ctk-desktop-costura-2026-11-24",
+  "finished_at": "2026-11-24T23:30:03+07:00",
+  "status": "COMMITTED",
+  "token": "bbdd45575a5046a6b6443cede8555f36"
+}

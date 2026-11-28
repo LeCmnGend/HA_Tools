@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2bda417dcba9b060dcd204618fea44bd71c03aacd790050157c3bbd19518187c",
+    "MEMORY_SNAPSHOT.md": "7125b5c75d5b80391c5516897f90808ccc677881d0cf84c7116ca682ba8e45dd",
+    "STATE.json": "0e88def4363ea7babdc5f1cda1a18764de63d1fea77ee732313b02c6ae502d00",
+    "WORK_LOG.md": "145d218239c9406f167056bc07def62c0ee0fcbb9073d952dd96c93ff752ceda"
+  },
+  "approval_reason": "Ported the reusable CTK SH numbering behavior into STM1.",
+  "before": {
+    "CHECKPOINT.json": "5e647784f26aa43f3cf7a75bb5b4e3b1c812606180105f43c8fcfeae66fb7b2a",
+    "MEMORY_SNAPSHOT.md": "4b4ffd2aee11782996e2f6909442fb34bfaf7e3a1baddd48ee9c06e8a06a6a56",
+    "STATE.json": "492b27aee017594e683769439c736260cc78ef376153e23525873c4147233214",
+    "WORK_LOG.md": "a90675814a9db4cdd4b1c6facd78d8a928c28a14f4d34031404c6ad87e936576"
+  },
+  "created_at": "2026-11-27T19:10:45+07:00",
+  "event_id": "codex-ha-stk-stm1-sh-ctk-port-20261127-01",
+  "finished_at": "2026-11-27T19:10:45+07:00",
+  "status": "COMMITTED",
+  "token": "f01452e1dcd74f72a59711bde855d599"
+}

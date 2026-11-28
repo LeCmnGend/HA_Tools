@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d5d4e1cf71a4d951eb8472ae9c8c5bcdd5c1b76ba765bb8cc0bb17c28e206c66",
+    "MEMORY_SNAPSHOT.md": "54c05c0c1c960800fcacb710be0d8b0086b42639f6f9433bb2ce800d40fc8e78",
+    "STATE.json": "2164efc3045712b1c6cd4e086d69b0e36c3bc8fb7fa8105127456c27eb0bf39d",
+    "WORK_LOG.md": "252f0635e5110a8c768034a3c026cb6e99417de39cdb0e839f9c0975d458c67d"
+  },
+  "approval_reason": "Reviewed source and inspected managed original with REA and decompiler",
+  "before": {
+    "CHECKPOINT.json": "942b3e044e856ba5e7cc6bf4da35e02647c23d51ef1b97d25d2233d67dfa44b3",
+    "MEMORY_SNAPSHOT.md": "877530cabf1d4e9a2a3098d7dcab89f32097477b3f6813bc39ed07aa785376f4",
+    "STATE.json": "0d7836ea107a9c57ea6a429f5e3dfe58b17440d89b39f7480e7436c16d12176a",
+    "WORK_LOG.md": "f60ab6c696099f10640512beb9bc428fe12670b4bb9303ad494a8d8949d42150"
+  },
+  "created_at": "2026-11-28T07:26:45+07:00",
+  "event_id": "ha-eql-independence-analysis-20261128",
+  "finished_at": "2026-11-28T07:26:45+07:00",
+  "status": "COMMITTED",
+  "token": "5abd08784d684dc48abe82a4bad0d7a5"
+}

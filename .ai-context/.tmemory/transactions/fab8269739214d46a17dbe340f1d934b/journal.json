@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "215c0fde926b6fc54b95c3fc90abc8e07e839a1433caea5027406f1c6df9002e",
+    "MEMORY_SNAPSHOT.md": "fa79360f65f102ccf8a0ac7f9c05b19f084763b9224aa1b4c1cee132f375a505",
+    "STATE.json": "a3e3c6acfb72797fb1ed8d47a57182818e31685c36251ad36e4430149b653494",
+    "WORK_LOG.md": "950843cba56f0f90d86acbf5ce75bd62d972df2d1964406e1121976e46f7b885"
+  },
+  "approval_reason": "user asked HA STK empty-file title to include its description",
+  "before": {
+    "CHECKPOINT.json": "a741208d051aaf434d9d9e05a6996399c6eeadbb7400e432bfcada3e069579ef",
+    "MEMORY_SNAPSHOT.md": "33faec1a046623a905f81202425f7b03c10ed5d364256c7cb7596eb0a8875342",
+    "STATE.json": "1639a0c8ee2f64aedb272b2d0f1f1657a4453dba74e914e4577179d254b1d7f2",
+    "WORK_LOG.md": "1e22c91f398f929533c59079f7f3e9ee283537d80e916a5f054e299c819fa792"
+  },
+  "created_at": "2026-11-26T10:30:16+07:00",
+  "event_id": "ha-stk-empty-title-20261126",
+  "finished_at": "2026-11-26T10:30:16+07:00",
+  "status": "COMMITTED",
+  "token": "fab8269739214d46a17dbe340f1d934b"
+}

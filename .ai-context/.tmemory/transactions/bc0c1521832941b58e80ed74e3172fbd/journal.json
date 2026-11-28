@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8fa4f3ea63e359f3c713d06f6ef73f486e00d6d4501d672e86183f620324bc88",
+    "MEMORY_SNAPSHOT.md": "920efc397af35af60117a3eef60f5991c59713cb0590beee3387d2b3bfb38108",
+    "STATE.json": "ddb08a0ae5b302636bbf9e373b46e9caf7267b4dcfd96847b79443125213ab1d",
+    "WORK_LOG.md": "6b249b67dc7204eda6d3bde1390401f81e054a6a04c8a393d46345ae671a2c2c"
+  },
+  "approval_reason": "TK6 round trip and length unit tests reviewed",
+  "before": {
+    "CHECKPOINT.json": "5bf2bc0673d099e193a2c1d4dc8374fbd243b7c64271e6b6f450a00b58f7e73e",
+    "MEMORY_SNAPSHOT.md": "396a3625854f27a73100317045c50f88384cd4b8f424094354fa37d3e97e39d6",
+    "STATE.json": "4bc5ef3a00f3142f4857013e4134e81580b10921c6c372f4c7d2638026a8da91",
+    "WORK_LOG.md": "c12e08ff6469c1c953b38632713afeb227f249656bc270b42b281506e5612bf7"
+  },
+  "created_at": "2026-11-28T00:05:12+07:00",
+  "event_id": "ctk-rust-core-partial-20261128",
+  "finished_at": "2026-11-28T00:05:12+07:00",
+  "status": "COMMITTED",
+  "token": "bc0c1521832941b58e80ed74e3172fbd"
+}

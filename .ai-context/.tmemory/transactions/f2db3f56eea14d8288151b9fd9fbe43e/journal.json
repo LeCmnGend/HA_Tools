@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "424f39dcc48f1221e01e7d9901c08013f3de396baed7662398704ed1c069209e",
+    "DECISIONS.md": "70b826aa4884742d9d2eaf3cdf3ee18f5c992b04bb983b66d8530dec1e03361f",
+    "MEMORY_SNAPSHOT.md": "24815b332db570a48928564eba5f1718188376145015ec71b0cf4497b3853971",
+    "STATE.json": "61d9e988bbc684c4fad2080a8dd79fd275f1a62e29297237e7321f8396144283",
+    "WORK_LOG.md": "06713a325dc4e669cfe7512751c89f70d810cb27522fa2f687401bfe83d542c3"
+  },
+  "approval_reason": "User selected STK desktop for the same migration workflow.",
+  "before": {
+    "CHECKPOINT.json": "a5be6442cd739e65236d23d29aebc078d4226a6bc30cdb8aaf0d388a9c31e498",
+    "DECISIONS.md": "aa76d8d114a821fb6fbb687972e47095508e3ca925b975b81451cd2b46f2481d",
+    "MEMORY_SNAPSHOT.md": "b030a8335f1796f7c3a184360b25d3786f2bd374ab5b0468576d84d8d3903920",
+    "STATE.json": "3d395c121f5111a33877ce9f70dc936b6bbc873429bc40d208e5fab80395521d",
+    "WORK_LOG.md": "a8fe4c4fd8a82cba8c06b0026e5f9e582fd981ae5d3f66071e227fa6d80c23b4"
+  },
+  "created_at": "2026-11-28T06:56:28+07:00",
+  "event_id": "stk-desktop-rust-20261128",
+  "finished_at": "2026-11-28T06:56:28+07:00",
+  "status": "COMMITTED",
+  "token": "f2db3f56eea14d8288151b9fd9fbe43e"
+}

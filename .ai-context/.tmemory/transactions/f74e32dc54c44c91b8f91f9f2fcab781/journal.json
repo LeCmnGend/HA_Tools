@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "53e57ee151a5a714b82facb995eacf166ac4c364f2e3fc4f610f6eee36d401ce",
+    "DECISIONS.md": "782f6f74066488355fe15d5fa871554bade6478983e8d005c46459eec388fd03",
+    "MEMORY_SNAPSHOT.md": "90792e8f4dde2e912ae7b0c7a2fadc8fed1d5def248aa3fee037c771aee6df88",
+    "STATE.json": "c59a8fd94ff10f8666b96d82906279eca5b44c07bc4d0983fe6318beac7e6af6",
+    "WORK_LOG.md": "1fcd2a0bd83e6239f73717feafed0f42aa54b528d0d1e4df7eed231cd784d19e"
+  },
+  "approval_reason": "User asked to write sub-app build copy rule directly into PROTOCOL.md",
+  "before": {
+    "CHECKPOINT.json": "e31665435008333df0b7d2d7283bb82cbd1688c7a71323debde5c07f73464b84",
+    "DECISIONS.md": "b8b6831871a90dbb83ed44aa14eb1d2d0141a6ef291cf2bc452287dd94cb5cbe",
+    "MEMORY_SNAPSHOT.md": "ff56098504adb342fbb0c3029308a8ce253c4dae039f34f693bdabca35c34a36",
+    "STATE.json": "a15bad3d9f34cb2515d7bfff2a11f8853e8a37b5c83794cef1bb66124f984d68",
+    "WORK_LOG.md": "bdce2e32036a7704cf5e4cdb42be045d041eb254fab4482724f27908a486e3eb"
+  },
+  "created_at": "2026-11-24T23:10:02+07:00",
+  "event_id": "ha-tools-sub-app-build-copy-protocol-2026-11-24",
+  "finished_at": "2026-11-24T23:10:02+07:00",
+  "status": "COMMITTED",
+  "token": "f74e32dc54c44c91b8f91f9f2fcab781"
+}

@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-shared-assets: HA STK1 and the Windows comparison app use shared original STK resources, including images, icons and user-defined data. | user (English translation): "Use shared resources. Did you invent new image icons?" | why: user corrected the resource sharing requirement.

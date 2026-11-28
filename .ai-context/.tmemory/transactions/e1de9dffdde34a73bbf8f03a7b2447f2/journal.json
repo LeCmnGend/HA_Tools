@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e0719303c74233b418542e709fcf17a48b68cf510bf1773ad7e61ebcf00e52e9",
+    "MEMORY_SNAPSHOT.md": "01adfdfa722ba52322e6672815f64f05597151c4897219b45a8d69042a43c256",
+    "STATE.json": "a3e063d49ebc7922fe6b02d4db02df1b0aaa0d71f46732c1667b194464cd1b13",
+    "WORK_LOG.md": "7859f7eeb577fc9f55181b2eba45cb8f0468c80523cb39be85f68e4969352f74"
+  },
+  "approval_reason": "Editor and storage checks reviewed",
+  "before": {
+    "CHECKPOINT.json": "8fa4f3ea63e359f3c713d06f6ef73f486e00d6d4501d672e86183f620324bc88",
+    "MEMORY_SNAPSHOT.md": "920efc397af35af60117a3eef60f5991c59713cb0590beee3387d2b3bfb38108",
+    "STATE.json": "ddb08a0ae5b302636bbf9e373b46e9caf7267b4dcfd96847b79443125213ab1d",
+    "WORK_LOG.md": "6b249b67dc7204eda6d3bde1390401f81e054a6a04c8a393d46345ae671a2c2c"
+  },
+  "created_at": "2026-11-28T00:08:13+07:00",
+  "event_id": "ctk-editor-partial-20261128",
+  "finished_at": "2026-11-28T00:08:13+07:00",
+  "status": "COMMITTED",
+  "token": "e1de9dffdde34a73bbf8f03a7b2447f2"
+}

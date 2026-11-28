@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "95706436d093d09d80261d220e937ca17d7660aba823ebcf974f127d9e019dbe",
+    "MEMORY_SNAPSHOT.md": "9f5a92f2769e10b1ecb36128c190cea84d9949cad058bd849ebd08598f2ed1fb",
+    "STATE.json": "1570fe846c5262a9397c2f05f84c4a8f458ab52b302c2a740cd9340b42f10e47",
+    "WORK_LOG.md": "cde0a5b040cd83223eb20d1694c24b8fc6239b2730ab0d0cacd0ba95fa6fc46c"
+  },
+  "approval_reason": "user asked where license is still embedded in source during beta",
+  "before": {
+    "CHECKPOINT.json": "66ee13522dcaae6ec56ec9feb793309ecd20b2050dacd186f013b900f7623c59",
+    "MEMORY_SNAPSHOT.md": "8d04282363866b780ee97d03fce2ef1b68f217f0ff587c179eecb98178e2e853",
+    "STATE.json": "c0ca1b197f8f985358fe0694f6bd40526f16dd13fac6e24d9f5b4f330805eb84",
+    "WORK_LOG.md": "a82a5ee92b149dbcf4bc1210883a72e702ced5ca362839428cfb534555484a9b"
+  },
+  "created_at": "2026-11-26T10:24:20+07:00",
+  "event_id": "ha-stk-remove-license-resources-20261126",
+  "finished_at": "2026-11-26T10:24:20+07:00",
+  "status": "COMMITTED",
+  "token": "4af2c7674c144821a124b2c8e691a55b"
+}

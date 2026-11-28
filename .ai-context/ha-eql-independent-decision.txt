@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-independent: Replace HA EQL runtime dependencies on the original EQL application with independent implementation, preserving functionality and validating results. | user (English translation): "Separate out any parts that still depend on the original." | why: user requested independent operation.

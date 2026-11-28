@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "a96451e66b5b07ca5e185f754667a468bf571744abe07db5aa46a690efda3e3b",
+    "MEMORY_SNAPSHOT.md": "ff56098504adb342fbb0c3029308a8ce253c4dae039f34f693bdabca35c34a36",
+    "STATE.json": "a15bad3d9f34cb2515d7bfff2a11f8853e8a37b5c83794cef1bb66124f984d68",
+    "WORK_LOG.md": "bdce2e32036a7704cf5e4cdb42be045d041eb254fab4482724f27908a486e3eb"
+  },
+  "approval_reason": "Correction: prior work-log entry ha-tools-layout-shared-rules-2026-11-24 was off md-style schema",
+  "before": {
+    "CHECKPOINT.json": "657a570642c40d2155bceddd6d40b396f828191db8b4df54f05080d4f92c550c",
+    "MEMORY_SNAPSHOT.md": "3f1f92c092297da36af2005136cfdd55ff9a2460200f2b145197f0796cec8118",
+    "STATE.json": "f5f24a8cb3c1171d85fbb0cd04a251840e5ee74d15564477aecd6ad1b7aba52c",
+    "WORK_LOG.md": "feca815f9bd9612a918e6b6ff08afd45ee75b9e92ba064734cad51f90b1e2e24"
+  },
+  "created_at": "2026-11-24T23:07:58+07:00",
+  "event_id": "ha-tools-layout-shared-rules-fix-20261124",
+  "finished_at": "2026-11-24T23:07:58+07:00",
+  "status": "COMMITTED",
+  "token": "87f0ba9ab49748a09aafcc40ebdb31ca"
+}

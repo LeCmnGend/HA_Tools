@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "231c07fe3d94810ea825280d43a367fdb3ee01755b8508fb6cbf47f3bbd39033",
+    "DECISIONS.md": "78ef8b5d76059f00a14fad8a665f1fdc6eb67316ebf5e7befd09b36f73b4b6b9",
+    "MEMORY_SNAPSHOT.md": "7dccc822f806a4cba3781b4eaf663aa9bdda34d22933c48176ac28843bdcb79f",
+    "STATE.json": "cb8b30c59669363052b6cc99e1021be444d22a47b6318ab90590bafae4dcd09b",
+    "WORK_LOG.md": "8a44dfdd73262812596c96d8ff134b92207b7730a059c28e2fdab8e011b624d4"
+  },
+  "approval_reason": "User clarified translation policy",
+  "before": {
+    "CHECKPOINT.json": "6a5284a07b791086ced7456de2026d278c47dbd8ebdb773883e7e9c103c08dd4",
+    "DECISIONS.md": "42260fca7aacfb51c69e9b6dfad627f6c1c46a9d7a5d6dbcb166cc2437981cfc",
+    "MEMORY_SNAPSHOT.md": "0ddafb15c276d1592ba0f451f65decc9c4090e82a0430064a38e66de01fc11bb",
+    "STATE.json": "a645c2c03253e4bdae55dd312b63a0b1b35f9cad4d5b6e8063fb6f1591123792",
+    "WORK_LOG.md": "232c09daa9519d2cc11a99590629dffc4ebb7f3288d0f0170cb8fa2dde31a0ae"
+  },
+  "created_at": "2026-11-28T00:00:55+07:00",
+  "event_id": "tmemory-translation-20261128",
+  "finished_at": "2026-11-28T00:00:55+07:00",
+  "status": "COMMITTED",
+  "token": "8c31b93f350b45eba5cf0d48c4b6824f"
+}

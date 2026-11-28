@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "6576bb9be34dc7727f74284232a64f4a73693e1e6c5fb9e80a2b211f19861795",
+    "DECISIONS.md": "34dc14fc4e4f15d166cab2f8463753fcd64591735603511a31d85b00a2ca136f",
+    "MEMORY_SNAPSHOT.md": "b6f49400db9d5794b10145f08d1f930e2531aecbcc028a7fc921c2ce0b81efc6",
+    "STATE.json": "4afdd50361a2c6bedaa8b768004747afd51a3928b048c3620df3dbe3913fe546",
+    "WORK_LOG.md": "fa964481d37df84bb5671a0ec7b4dfeb5974f857462f5c4ac1b26417dad2bbef"
+  },
+  "approval_reason": "User chose C:\\HA_TOOL\\HA_CTK as HA_CTK_desktop target; _desktop folder removed",
+  "before": {
+    "CHECKPOINT.json": "94a3fe0b57c773f867fea28e334ff48cee7500cbeaf645d65ebc0dd306e76894",
+    "DECISIONS.md": "782f6f74066488355fe15d5fa871554bade6478983e8d005c46459eec388fd03",
+    "MEMORY_SNAPSHOT.md": "800187e44001c9b9ec76d6909fac444d78b77ec29804ef1d9fd7914955b5fc00",
+    "STATE.json": "459077c3e7bd3e69801b6040ab0a7bb79efe090f122e6481a2183088026dec6b",
+    "WORK_LOG.md": "317901a7d202ee5ddefb62b471fc1b26770fa2baf6b2cd1d1457c89ec47f61e0"
+  },
+  "created_at": "2026-11-24T23:14:57+07:00",
+  "event_id": "ha-ctk-desktop-target-HA_CTK-2026-11-24",
+  "finished_at": "2026-11-24T23:14:57+07:00",
+  "status": "COMMITTED",
+  "token": "b74c2a8441394ac5a532a000bf57faa2"
+}

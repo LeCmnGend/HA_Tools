@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3c6b27a9d6e64d8738f565abdbff3240a628eef5feaa4102ca47428203da98c0",
+    "MEMORY_SNAPSHOT.md": "4f1861db7055dd99868a15b9575b2e50ab7cfef3a90dc02423fcd450048c3934",
+    "STATE.json": "177f63ec01d958ba2e2dad0a7e6929ef5c537cd133c88da5d8303d92f916db84",
+    "WORK_LOG.md": "2711fa7367fbe9e262f7c8a1c5af85f09c81437288142fafbd45cc72afcd0918"
+  },
+  "approval_reason": "Synthetic legacy record test reviewed",
+  "before": {
+    "CHECKPOINT.json": "e0719303c74233b418542e709fcf17a48b68cf510bf1773ad7e61ebcf00e52e9",
+    "MEMORY_SNAPSHOT.md": "01adfdfa722ba52322e6672815f64f05597151c4897219b45a8d69042a43c256",
+    "STATE.json": "a3e063d49ebc7922fe6b02d4db02df1b0aaa0d71f46732c1667b194464cd1b13",
+    "WORK_LOG.md": "7859f7eeb577fc9f55181b2eba45cb8f0468c80523cb39be85f68e4969352f74"
+  },
+  "created_at": "2026-11-28T00:08:40+07:00",
+  "event_id": "ctk-tk5-inference-prototype-20261128",
+  "finished_at": "2026-11-28T00:08:40+07:00",
+  "status": "COMMITTED",
+  "token": "26c3cedf599c429fa7ca3dbc66e25615"
+}

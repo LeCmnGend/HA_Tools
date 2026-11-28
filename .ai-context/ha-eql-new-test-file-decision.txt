@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-new-test-file: Create a new EQL26 file in KCS EQL and load it in HA EQL for comparison. | user (English translation): "Create a new file in KCS EQL and then load it in HA EQL." | why: user selected the test data workflow.

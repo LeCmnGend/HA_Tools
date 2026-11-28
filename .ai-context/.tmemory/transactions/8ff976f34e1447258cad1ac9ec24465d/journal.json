@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9694fbe9cc538a608d570c6c51bc8dab77e031be096aa7a928d8b58251054665",
+    "MEMORY_SNAPSHOT.md": "2a993ee8426f1fc81abc9c30cbbb0025d38834e808fa3acca6caebc829a2748b",
+    "STATE.json": "c1e545c609429fd0a2bf04bc3b369563abc00d95aa99e650b0d5ebe4445e27bf",
+    "WORK_LOG.md": "eec8147b170fb0430374e69dfbbf254d89ce5f673929e8b7267c03c32f58462e"
+  },
+  "approval_reason": "Verified shared image hashes, build and deployment.",
+  "before": {
+    "CHECKPOINT.json": "3852e2bda8d4e602adeb8bdbe48aa1490b67c6a3ba916175bdcb9da1d59db2b9",
+    "MEMORY_SNAPSHOT.md": "9294a76ff4d40d052de053f1b6aea614430d955f1385e6554b54947cb5b0c9f2",
+    "STATE.json": "e2f806c018d8bdaa3f3818a2fede4a52931fcdebb0bdbe0d6e3086560001f003",
+    "WORK_LOG.md": "9fbc8ba9dec9cf584c0d01aa9504c6226b24036dd6d1b7b13e2f887bd68decac"
+  },
+  "created_at": "2026-11-28T07:21:07+07:00",
+  "event_id": "stk-shared-assets-deployed-20261128",
+  "finished_at": "2026-11-28T07:21:07+07:00",
+  "status": "COMMITTED",
+  "token": "8ff976f34e1447258cad1ac9ec24465d"
+}

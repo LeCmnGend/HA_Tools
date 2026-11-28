@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a681a8a5b9cbc9053925c4482c76830aea04bf9c6dc11d9af34bb377e89380c2",
+    "MEMORY_SNAPSHOT.md": "e580f44058b26b0213e376eee27ed686bfc4fdd666e10666f4caf05f9f3be7ae",
+    "STATE.json": "8c185a6fa2fe6347939d2dc940f5a035bc2454d7286e4cac10c9f2ba36fdd764",
+    "WORK_LOG.md": "762b38063e55a570dd92a21991e873f5a53e74e3fc13d2974d19b797f885b668"
+  },
+  "approval_reason": "Release build, deployment and clipboard contents checked",
+  "before": {
+    "CHECKPOINT.json": "fe6700cb96cdc0bec9852922344e32cfce75c4646ee92211e2823c6e8095abdf",
+    "MEMORY_SNAPSHOT.md": "5b19b918478958e609b3fbc7cdc31cb7fe15dc610f17fda7868ff040fee4a4fa",
+    "STATE.json": "6ef360842d130ddb8ccd6866bacaa527d56dc7875bb1feb3f60303cbf73b6701",
+    "WORK_LOG.md": "7f1c60ebba03a87aa7e4d365009f347bc6912878be29945f35290f871782cae2"
+  },
+  "created_at": "2026-11-28T07:30:15+07:00",
+  "event_id": "ha-eql-copy-spectrum-20261128",
+  "finished_at": "2026-11-28T07:30:15+07:00",
+  "status": "COMMITTED",
+  "token": "a685daac890841878f6ced569b8db70b"
+}

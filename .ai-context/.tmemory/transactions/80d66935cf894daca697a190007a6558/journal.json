@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b6ba94f8315f18b3bcd2c0f8ae5da69624404ef469fe4f12b02e062529825741",
+    "DECISIONS.md": "a1d36c77f5c63d74e585ba9d3b84c4326da464df7a151b3b6078f6a7891f6623",
+    "MEMORY_SNAPSHOT.md": "005b708ba97ad63bcc1a600c50b9f38a4a16824be06aff981513b2a3de7aa4f8",
+    "STATE.json": "e957c48faa03fc8036855e221c44936a325df35f9ca6d40e0fc3ec220c4bdac5",
+    "WORK_LOG.md": "0798c96fe0602410a52df96541ca51ad35347d4c5af41c2246dadd4eadc9713e"
+  },
+  "approval_reason": "User selected a test name.",
+  "before": {
+    "CHECKPOINT.json": "e2cfe5a1f1160016de6121ce993f7353d6245a0a3db5274c9178312ba9b2a6eb",
+    "DECISIONS.md": "70b826aa4884742d9d2eaf3cdf3ee18f5c992b04bb983b66d8530dec1e03361f",
+    "MEMORY_SNAPSHOT.md": "d58cebc80810927ed47260f750f5d872d8180dec7a74cc85a693abdc5e81e86a",
+    "STATE.json": "6406bf04d09e7b2dc050827bafa77283a1bd33fd79cb11eeb97a64ea20970102",
+    "WORK_LOG.md": "121fa6e9f94c0b812f1df855265ec2fd8dcccf96bb1f0018de087642d2c5cdc3"
+  },
+  "created_at": "2026-11-28T06:58:08+07:00",
+  "event_id": "stk-rust-test-name-20261128",
+  "finished_at": "2026-11-28T06:58:08+07:00",
+  "status": "COMMITTED",
+  "token": "80d66935cf894daca697a190007a6558"
+}

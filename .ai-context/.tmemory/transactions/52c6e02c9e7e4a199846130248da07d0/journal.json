@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "60fc48bc687ac5dfe291d0b2193395c888e6169bc098bde10188487432f037cb",
+    "DECISIONS.md": "3f0713d5d5ae9eecde3b2ae47bfbfc070e7155b472a6a5ccc5dd071d359ab2cf",
+    "MEMORY_SNAPSHOT.md": "25a9de76605254df446bc05ff9bd81231ee6fb7e32286535091d767cdbb956e8",
+    "STATE.json": "306bf108ecd4039c6726c5414a55598d00cb716649349a4e4bfd187bfdb2641d",
+    "WORK_LOG.md": "b6f847bb4f9baaebe4509a30d9b1b789fa2f64c4ae08722cd2ecbb1e933bbd4a"
+  },
+  "approval_reason": "User authorized real EQL26 data tests",
+  "before": {
+    "CHECKPOINT.json": "600696084ef5b86515d1e323d831434387237ef16d786841ca873982a6c0a57f",
+    "DECISIONS.md": "37a4e25b94fef48f3df9a77ee157f5676d51933e287f42c2451ec4ab75c790dd",
+    "MEMORY_SNAPSHOT.md": "288f6aef6f1380967030373644b5d81fb7ee09f83571c8d0cb5ebc8324128c74",
+    "STATE.json": "9bab682b71f7266c709200da7fb1676283217270859a12990638e34f2f416670",
+    "WORK_LOG.md": "b7a5615da9a3eb0a0029b5d606e2c438a5786ab6a3b1c39fafd9fa6102294333"
+  },
+  "created_at": "2026-11-28T07:38:13+07:00",
+  "event_id": "ha-eql-real-data-authorized-20261128",
+  "finished_at": "2026-11-28T07:38:13+07:00",
+  "status": "COMMITTED",
+  "token": "52c6e02c9e7e4a199846130248da07d0"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "7e5c2f6d8b7a361c13bd964640aab02d7cf69ed53123aeb263e7d538845c1ef7",
+    "DECISIONS.md": "7f00eebf1198ab1b0166d0c9e0702b39066593e4bb46396c6f7338938958a54b",
+    "MEMORY_SNAPSHOT.md": "389de4cca78eed3c287fe23e35b6e6529a7a33180b705691c58491e5604a914c",
+    "STATE.json": "e7712bb32738d2f63e1e98a32ec079d4cf4efe9cf1727a6f8b180bcce79684b3",
+    "WORK_LOG.md": "bb046ea122fa5854cdf93e3ab4757643d2bfe97679aeaec8d8e5ee539ebb4958"
+  },
+  "approval_reason": "User approved HA_STK_desktop layout and LAYOUT.json entry",
+  "before": {
+    "CHECKPOINT.json": "b59ede29e85b30e8c323e9edbdc722e8488c923da4059dc95afae2f1972c78f6",
+    "DECISIONS.md": "5cc0bde6630bbf3e0297a68612b433d5381dbc2ffcbd9d60e84947c3affc84f6",
+    "MEMORY_SNAPSHOT.md": "07ad5256c72fad7992411fcf3221d4071acc0244fff5894795b0861c3f77851a",
+    "STATE.json": "e3e74f5a19cdc03b37cb2a9bf9e66f24d74c49a844023b6ae3b5267290c73bb8",
+    "WORK_LOG.md": "1c3b170d77bfa7fb2027d65d3aa0dd85b04dc0a33fd83f46ac055d2468eccf3a"
+  },
+  "created_at": "2026-11-26T10:19:26+07:00",
+  "event_id": "ha-stk-desktop-layout-20261126",
+  "finished_at": "2026-11-26T10:19:26+07:00",
+  "status": "COMMITTED",
+  "token": "066e4ed25acb40c7bd7802194f0022a8"
+}

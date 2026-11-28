@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-archive-windows: Move the HA STK Windows desktop source into archive/HA_STK_desktop and place the Rust project at HA_STK_desktop, like CTK. | user (English translation): "Archive the Windows source in the archive folder like CTK." | why: user selected the STK project layout.

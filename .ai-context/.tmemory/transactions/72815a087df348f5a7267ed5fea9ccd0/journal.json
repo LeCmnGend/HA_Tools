@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "3b3b59724b93ba30856ce77164db60327aa0dfd0aa0bc120e8fbc311e7356cf5",
+    "MEMORY_SNAPSHOT.md": "800187e44001c9b9ec76d6909fac444d78b77ec29804ef1d9fd7914955b5fc00",
+    "STATE.json": "459077c3e7bd3e69801b6040ab0a7bb79efe090f122e6481a2183088026dec6b",
+    "WORK_LOG.md": "317901a7d202ee5ddefb62b471fc1b26770fa2baf6b2cd1d1457c89ec47f61e0"
+  },
+  "approval_reason": "Built HA_CTK_desktop and deployed to C:\\HA_TOOL\\HA_CTK_desktop",
+  "before": {
+    "CHECKPOINT.json": "53e57ee151a5a714b82facb995eacf166ac4c364f2e3fc4f610f6eee36d401ce",
+    "MEMORY_SNAPSHOT.md": "90792e8f4dde2e912ae7b0c7a2fadc8fed1d5def248aa3fee037c771aee6df88",
+    "STATE.json": "c59a8fd94ff10f8666b96d82906279eca5b44c07bc4d0983fe6318beac7e6af6",
+    "WORK_LOG.md": "1fcd2a0bd83e6239f73717feafed0f42aa54b528d0d1e4df7eed231cd784d19e"
+  },
+  "created_at": "2026-11-24T23:13:17+07:00",
+  "event_id": "ha-ctk-desktop-build-deploy-2026-11-24",
+  "finished_at": "2026-11-24T23:13:17+07:00",
+  "status": "COMMITTED",
+  "token": "72815a087df348f5a7267ed5fea9ccd0"
+}

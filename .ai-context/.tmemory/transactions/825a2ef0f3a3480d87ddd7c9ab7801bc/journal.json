@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a5be6442cd739e65236d23d29aebc078d4226a6bc30cdb8aaf0d388a9c31e498",
+    "MEMORY_SNAPSHOT.md": "b030a8335f1796f7c3a184360b25d3786f2bd374ab5b0468576d84d8d3903920",
+    "STATE.json": "3d395c121f5111a33877ce9f70dc936b6bbc873429bc40d208e5fab80395521d",
+    "WORK_LOG.md": "a8fe4c4fd8a82cba8c06b0026e5f9e582fd981ae5d3f66071e227fa6d80c23b4"
+  },
+  "approval_reason": "Verified 20 tests, executable and 210 deployed resources.",
+  "before": {
+    "CHECKPOINT.json": "37bd8f5acdbac22ef47ab6e87347197aa14e0d5856086a320d49a436035470ce",
+    "MEMORY_SNAPSHOT.md": "47cf51b778fa08fa0f79aab187f87f95e67d2be79e6edad1305ea04fe074699f",
+    "STATE.json": "2edc2fbb6f2f2e1944708fe569c735c7afdc72907a08409291d7b0fb48a3e138",
+    "WORK_LOG.md": "0b35cf3021170e6d47f1a48a2edb00d013a98246fb91b61c0750844f3b053a58"
+  },
+  "created_at": "2026-11-28T06:54:32+07:00",
+  "event_id": "ctk-ha-ctk-deploy-20261128",
+  "finished_at": "2026-11-28T06:54:32+07:00",
+  "status": "COMMITTED",
+  "token": "825a2ef0f3a3480d87ddd7c9ab7801bc"
+}

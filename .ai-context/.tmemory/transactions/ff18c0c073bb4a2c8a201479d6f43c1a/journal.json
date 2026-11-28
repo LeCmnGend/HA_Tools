@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7c49c5d879f88a4963bbce7ae1220293717ff101405219688152ea8ee3ae3371",
+    "MEMORY_SNAPSHOT.md": "7b020987f78cac4665a6d9a474ab22c3def2f552ab9649f852bfeeebfbb9e75d",
+    "STATE.json": "e11e3a5b3a10e73819b8ab827874c7797e240d9c47119fb3944710c08f3d5ce6",
+    "WORK_LOG.md": "6b65da986cf31b2244c347291a6b4982e903b8c1122bb893252df5f67ac5b445"
+  },
+  "approval_reason": "Hardened HA STK adjustment form commit/cancel behavior.",
+  "before": {
+    "CHECKPOINT.json": "7421ab6133f4df930e813d949e8a8bc1768daf525b00f1a6835bfc3b3848e53f",
+    "MEMORY_SNAPSHOT.md": "b1c9d9194e1d9baa5606e7004c7cccc39fd0387fdf924c26add9ed4b5a54061a",
+    "STATE.json": "701736466bcdbad6803417fa78b7b798920f1bc6ef98059d256a5447eeed8840",
+    "WORK_LOG.md": "2e1786648fdffd00c6e19241f29aa56ec29b73d538facc6db63ff23d5c2a58e6"
+  },
+  "created_at": "2026-11-27T19:06:47+07:00",
+  "event_id": "codex-ha-stk-adjust-transaction-20261127-01",
+  "finished_at": "2026-11-27T19:06:47+07:00",
+  "status": "COMMITTED",
+  "token": "ff18c0c073bb4a2c8a201479d6f43c1a"
+}

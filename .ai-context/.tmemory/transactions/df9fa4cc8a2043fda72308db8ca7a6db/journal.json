@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7421ab6133f4df930e813d949e8a8bc1768daf525b00f1a6835bfc3b3848e53f",
+    "MEMORY_SNAPSHOT.md": "b1c9d9194e1d9baa5606e7004c7cccc39fd0387fdf924c26add9ed4b5a54061a",
+    "STATE.json": "701736466bcdbad6803417fa78b7b798920f1bc6ef98059d256a5447eeed8840",
+    "WORK_LOG.md": "2e1786648fdffd00c6e19241f29aa56ec29b73d538facc6db63ff23d5c2a58e6"
+  },
+  "approval_reason": "Inspected HA_STK_desktop type picker for STK adjustment integration.",
+  "before": {
+    "CHECKPOINT.json": "ed0ed77f2338c51299907cdcd0508ca9dd88d481c6d554516f87ff897c015c8f",
+    "MEMORY_SNAPSHOT.md": "2a48344eaad8ff3610ef424b290f8563b91aa18ce790def8bbcdac9ef73edf1c",
+    "STATE.json": "00b625e0e000caa9475dba62d29508f2d498d6e3e0770655911ba54f19374bbe",
+    "WORK_LOG.md": "cc6d520db6a6a36091ecbf73b1bc274e890f21b50915fb8ed02c7d2a1baf28e7"
+  },
+  "created_at": "2026-11-27T19:06:04+07:00",
+  "event_id": "codex-ha-stk-type-picker-reuse-20261127-01",
+  "finished_at": "2026-11-27T19:06:04+07:00",
+  "status": "COMMITTED",
+  "token": "df9fa4cc8a2043fda72308db8ca7a6db"
+}

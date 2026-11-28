@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "11bdfa15d8119e410926b9f66edcbaf8ab922e6c5c4cf8447d7b407bf7f89306",
+    "MEMORY_SNAPSHOT.md": "07ad5256c72fad7992411fcf3221d4071acc0244fff5894795b0861c3f77851a",
+    "STATE.json": "e3e74f5a19cdc03b37cb2a9bf9e66f24d74c49a844023b6ae3b5267290c73bb8",
+    "WORK_LOG.md": "1c3b170d77bfa7fb2027d65d3aa0dd85b04dc0a33fd83f46ac055d2468eccf3a"
+  },
+  "approval_reason": "Stub deletion broke runtime token resolution; reverted",
+  "before": {
+    "CHECKPOINT.json": "65db646d412e0c0d64c8e8aef8acca84b11216c493ce64a1f96ec3bf8397b1f9",
+    "MEMORY_SNAPSHOT.md": "c8a34bdcc1fcbfddd77783fc011430132c47dfb758dda0cacb8726f191617f7b",
+    "STATE.json": "e6d090d7d01a31fa0de64855a2a855c3efabcf2e82519c1dc23b7fdaef1edafa",
+    "WORK_LOG.md": "a704f1f6d518f6e6880ed94388d2ab38f7f083d15015724dd319c354d9665c76"
+  },
+  "created_at": "2026-11-25T09:34:44+07:00",
+  "event_id": "ha-ctk-stub-delete-blocked-2026-11-25",
+  "finished_at": "2026-11-25T09:34:44+07:00",
+  "status": "COMMITTED",
+  "token": "c839004442af4fd28b6f9638772a63e4"
+}

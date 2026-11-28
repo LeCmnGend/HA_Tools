@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3852e2bda8d4e602adeb8bdbe48aa1490b67c6a3ba916175bdcb9da1d59db2b9",
+    "DECISIONS.md": "96e1038897270e276b19e6280df7ae17e6eb05fea4b0f9ca122484d7522a6cc3",
+    "MEMORY_SNAPSHOT.md": "9294a76ff4d40d052de053f1b6aea614430d955f1385e6554b54947cb5b0c9f2",
+    "STATE.json": "e2f806c018d8bdaa3f3818a2fede4a52931fcdebb0bdbe0d6e3086560001f003",
+    "WORK_LOG.md": "9fbc8ba9dec9cf584c0d01aa9504c6226b24036dd6d1b7b13e2f887bd68decac"
+  },
+  "approval_reason": "User corrected comparison scope",
+  "before": {
+    "CHECKPOINT.json": "fd9606d8223f9fb74650fed697ed7ce7a3a1c35a8d6b51127feb2d7d663b34f8",
+    "DECISIONS.md": "a04da84297c7f9cff57011bd429e460ca8d2ee9f8bfb85444babf6e2c8019317",
+    "MEMORY_SNAPSHOT.md": "b6440919a1630a87c06944cbc14c89dfce4e99ac9e99ebd581d3e2bbf59b3336",
+    "STATE.json": "99631d69718d8a61574a572308cd45c6f98064eec0553928a18d49ad04ce2db9",
+    "WORK_LOG.md": "5f74abb375ddd921939826c6fa5a9c6c8a94f06ce774102c4b573ad003bb639f"
+  },
+  "created_at": "2026-11-28T07:21:02+07:00",
+  "event_id": "ha-eql-omit-ksm-correction-20261128",
+  "finished_at": "2026-11-28T07:21:02+07:00",
+  "status": "COMMITTED",
+  "token": "c7b500f0712642bd89b7ae55c63a50a1"
+}

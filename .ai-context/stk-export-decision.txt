@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-export-read: Permit exporting and reading STK files during the KCS STK comparison. | user (English translation): "I allow exporting and reading STK files." | why: user authorized file-based verification.

@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-omit-ksm: Omit KSM from HA EQL; its absence is intentional and is not a visual defect. | user (English translation): "I already decided to remove KSM." | why: user corrected the comparison scope.

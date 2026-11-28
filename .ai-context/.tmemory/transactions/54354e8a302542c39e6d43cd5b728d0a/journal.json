@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e578b928fb6973a11df7580f830adc604ff2660e7fff352bb66b1d200b9756a0",
+    "DECISIONS.md": "b159504d0590d5b78610cf688c31b2478f8d7a2fa88ed2e97aa4f334f4c8f26e",
+    "MEMORY_SNAPSHOT.md": "7ed1e1fd80dc3f589bb7f1d989dead06ed98ed4182d7660b9287f32996b34de8",
+    "STATE.json": "cc22e6f55ae2450ff7264472f76551cf5f5e11a2af40286d847b5dc02a7afeba",
+    "WORK_LOG.md": "1ca8a5fc579b29aba49ed736097fc8add4344a12cbf495edc2c7f06e7c77fdb9"
+  },
+  "approval_reason": "User selected original-created test file workflow",
+  "before": {
+    "CHECKPOINT.json": "c8d22ad4b19b51e1f8f3f5d850f004dea440899c966016c7cda14a45c91e99b9",
+    "DECISIONS.md": "3f0713d5d5ae9eecde3b2ae47bfbfc070e7155b472a6a5ccc5dd071d359ab2cf",
+    "MEMORY_SNAPSHOT.md": "503f157af0138a8cf4e8ef6c61e637ad4e6e9d17768ae6034347e48bf7011716",
+    "STATE.json": "99add2b74fcc2fbb3a34e6a4f04cfb805ba8b936b89da8163c96ba81f9e6949c",
+    "WORK_LOG.md": "9a98c925b88e24b82807ad2d3ffbf014af5c555c706d206d7f8992330db8f291"
+  },
+  "created_at": "2026-11-28T07:40:58+07:00",
+  "event_id": "ha-eql-new-test-file-authorized-20261128",
+  "finished_at": "2026-11-28T07:40:58+07:00",
+  "status": "COMMITTED",
+  "token": "54354e8a302542c39e6d43cd5b728d0a"
+}

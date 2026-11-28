@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "855d653134ef32124b2d7b76b4f6d71f4a4991695fefebcfe6b955d236ddb1e5",
+    "MEMORY_SNAPSHOT.md": "ae2d50de6185be7532af47742ad57a89ba0c7a463c4d1df154539603129d6815",
+    "STATE.json": "6566244e32d58dede3b92a2cdb4c5d8e614853dd51deda1a538aea2523e03fb1",
+    "WORK_LOG.md": "27fccd2e860233257a23bb66881cae41e00e0a0018ecb14bdef4ccdd29dfdb46"
+  },
+  "approval_reason": "Verified original assets, tests, deployed binaries and visible logo.",
+  "before": {
+    "CHECKPOINT.json": "f64fed5ad2823aaaa3c0a056c549b0c62fe60da6abfb9b53505eee471535aaf1",
+    "MEMORY_SNAPSHOT.md": "1b3e2637bba41c9dba52691d65c1c4806072e563f096685cf0d7695ee62d4174",
+    "STATE.json": "79b4f5752277879da8a5a74189121620b86f064ef23204005a61dee3774437bd",
+    "WORK_LOG.md": "b5fa62a47b42d742e1299883313c1cd60d52b525907cf7aa643e3568c379f987"
+  },
+  "created_at": "2026-11-28T00:48:18+07:00",
+  "event_id": "ctk-original-assets-deployed-20261128",
+  "finished_at": "2026-11-28T00:48:18+07:00",
+  "status": "COMMITTED",
+  "token": "075e6248dab74615909239a55a4342e1"
+}

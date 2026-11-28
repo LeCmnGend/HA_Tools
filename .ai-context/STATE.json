@@ -1,13 +1,13 @@
 {
-  "active_task": "Complete CTK Rust migration",
+  "active_task": "Migrate HA STK desktop to Rust",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
   "last_completed_item": "Corrected the form title to HA STK",
-  "next_step": "Commit and push; continue parity verification and validate TK5 when sample is provided.",
+  "next_step": "Inspect original features and finish STK1.",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "PARTIAL",
-  "updated_at": "2026-11-28T06:54:32+07:00",
+  "status": "IN_PROGRESS",
+  "updated_at": "2026-11-28T07:44:55+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

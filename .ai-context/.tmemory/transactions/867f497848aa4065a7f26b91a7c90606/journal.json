@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f5467994e8c1fa4fafe667917b70d871da64b72e96c5db0316bbd801da1af80c",
+    "MEMORY_SNAPSHOT.md": "bf3670df9e7bcfaf3d6a399db57a70fe50ccd3e641431c7711e84a09d3cf878a",
+    "STATE.json": "2e3f4a64a700a36ede597023481472c1006c0bc8c09b86a77ea869c3372215c4",
+    "WORK_LOG.md": "22d0ab535940c0d80f16775d035fb6d9595652cdd25747f49b17ccedf6e1c6db"
+  },
+  "approval_reason": "Implemented the STK multi-statistics adjustment flow using the CTK writeback pattern.",
+  "before": {
+    "CHECKPOINT.json": "2bda417dcba9b060dcd204618fea44bd71c03aacd790050157c3bbd19518187c",
+    "MEMORY_SNAPSHOT.md": "7125b5c75d5b80391c5516897f90808ccc677881d0cf84c7116ca682ba8e45dd",
+    "STATE.json": "0e88def4363ea7babdc5f1cda1a18764de63d1fea77ee732313b02c6ae502d00",
+    "WORK_LOG.md": "145d218239c9406f167056bc07def62c0ee0fcbb9073d952dd96c93ff752ceda"
+  },
+  "created_at": "2026-11-27T19:11:44+07:00",
+  "event_id": "codex-ha-stk-stm1-multi-adjust-20261127-01",
+  "finished_at": "2026-11-27T19:11:44+07:00",
+  "status": "COMMITTED",
+  "token": "867f497848aa4065a7f26b91a7c90606"
+}

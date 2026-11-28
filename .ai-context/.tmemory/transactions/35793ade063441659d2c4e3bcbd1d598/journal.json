@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "66ee13522dcaae6ec56ec9feb793309ecd20b2050dacd186f013b900f7623c59",
+    "MEMORY_SNAPSHOT.md": "8d04282363866b780ee97d03fce2ef1b68f217f0ff587c179eecb98178e2e853",
+    "STATE.json": "c0ca1b197f8f985358fe0694f6bd40526f16dd13fac6e24d9f5b4f330805eb84",
+    "WORK_LOG.md": "a82a5ee92b149dbcf4bc1210883a72e702ced5ca362839428cfb534555484a9b"
+  },
+  "approval_reason": "user asked to replace STK logos with HA icon",
+  "before": {
+    "CHECKPOINT.json": "c6a97e1358985133175ef10e1305f78ad6434fa80dfe8d1c727898dbc5c1f10b",
+    "MEMORY_SNAPSHOT.md": "fddbefa980c6f7bb7c564a8eb627f968488ea2570da6e244925aa2cb0c3a57b0",
+    "STATE.json": "2cc630851492168506a630e358c00595c702c8af2f30fb8ad7bda28ce4a9726a",
+    "WORK_LOG.md": "b6630b0f22ac8f9e18fd098b98bb0b9494b426269fc0fe921c53ccf37f62afbb"
+  },
+  "created_at": "2026-11-26T10:23:10+07:00",
+  "event_id": "ha-stk-logo-ha-icon-20261126",
+  "finished_at": "2026-11-26T10:23:10+07:00",
+  "status": "COMMITTED",
+  "token": "35793ade063441659d2c4e3bcbd1d598"
+}

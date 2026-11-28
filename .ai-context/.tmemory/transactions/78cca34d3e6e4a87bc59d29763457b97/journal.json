@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "942b3e044e856ba5e7cc6bf4da35e02647c23d51ef1b97d25d2233d67dfa44b3",
+    "DECISIONS.md": "831b7149c442288cee08c5daac665c537d3fb33c02616acf46e8d5a87b373efb",
+    "MEMORY_SNAPSHOT.md": "877530cabf1d4e9a2a3098d7dcab89f32097477b3f6813bc39ed07aa785376f4",
+    "STATE.json": "0d7836ea107a9c57ea6a429f5e3dfe58b17440d89b39f7480e7436c16d12176a",
+    "WORK_LOG.md": "f60ab6c696099f10640512beb9bc428fe12670b4bb9303ad494a8d8949d42150"
+  },
+  "approval_reason": "User requested removal of original runtime dependencies",
+  "before": {
+    "CHECKPOINT.json": "6ff9c07999c48860aca59df388fedc88de8946fa292469a058ed7cbae0988b53",
+    "DECISIONS.md": "96e1038897270e276b19e6280df7ae17e6eb05fea4b0f9ca122484d7522a6cc3",
+    "MEMORY_SNAPSHOT.md": "ca8c5c61393d947635b93d6fe3d92f69ac837155bc64568d69a9c802ff1b788a",
+    "STATE.json": "80a8103bedd496678ef624ebc2fd9e6029f5f0a2b96d64c24c26fc6ec407e4cd",
+    "WORK_LOG.md": "feb2ed49f40fa900518dace03bdc102ba9e71111b47f55e16922f0619d2d7299"
+  },
+  "created_at": "2026-11-28T07:26:19+07:00",
+  "event_id": "ha-eql-independent-scope-20261128",
+  "finished_at": "2026-11-28T07:26:19+07:00",
+  "status": "COMMITTED",
+  "token": "78cca34d3e6e4a87bc59d29763457b97"
+}

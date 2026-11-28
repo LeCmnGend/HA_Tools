@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-rust-test-name: Name the Rust comparison application HA STK1 for testing alongside the Windows version. | user (English translation): "Give the current Rust version the suffix 1 for testing first." | why: user selected a distinct test name.

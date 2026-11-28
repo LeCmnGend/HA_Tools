@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "fd6ee463bef4d3bd4b70138001d22d7b9c3ef5ff4369b074ea2414ebb161ccc9",
+    "MEMORY_SNAPSHOT.md": "ad7dc9ceb0ac90d3fb8b24c6f878e14651ad282dc9fe2c59445cd14c035f4947",
+    "STATE.json": "0878482e7f9e73b7546bfe0c0acd281a1de32eefe429d6abe32b1097d4803eda",
+    "WORK_LOG.md": "bd834f230a2167b62e3c8987761b99cebfa17b99b5b1bfb6e33a1b2318b6f045"
+  },
+  "approval_reason": "Release build, tests and process inspection reviewed",
+  "before": {
+    "CHECKPOINT.json": "3c6b27a9d6e64d8738f565abdbff3240a628eef5feaa4102ca47428203da98c0",
+    "MEMORY_SNAPSHOT.md": "4f1861db7055dd99868a15b9575b2e50ab7cfef3a90dc02423fcd450048c3934",
+    "STATE.json": "177f63ec01d958ba2e2dad0a7e6929ef5c537cd133c88da5d8303d92f916db84",
+    "WORK_LOG.md": "2711fa7367fbe9e262f7c8a1c5af85f09c81437288142fafbd45cc72afcd0918"
+  },
+  "created_at": "2026-11-28T00:22:50+07:00",
+  "event_id": "ctk-rust-feature-comparison-20261128",
+  "finished_at": "2026-11-28T00:22:50+07:00",
+  "status": "COMMITTED",
+  "token": "57c613b244f648e1a5d08c06d5f3fa23"
+}

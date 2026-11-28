@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "081ba72c74b0e4d9fd79b684c8526b76aee9d6035b199c0aab46258cbd110199",
+    "MEMORY_SNAPSHOT.md": "8ac766ab958bf53dec67a3ccd2145e8cb7323566b5f17825cdbf114afd96433c",
+    "STATE.json": "faadecee8785bc0ba5567a7a6b6d7620a8b65dbde8c7683db4569bdd5d26b392",
+    "WORK_LOG.md": "cbc4c71d1659f03af42e3787471c1a441b90641cc2b66acb9bdf3c162531eed4"
+  },
+  "approval_reason": "Archive and partial parser verified",
+  "before": {
+    "CHECKPOINT.json": "b59e46d12b6f47c5bab14306283c3e1dc0ab06cc84456cfd52c9082190350e32",
+    "MEMORY_SNAPSHOT.md": "6abcdb514696b0807b75aa529a797a7d084d9774fdfeadf10201e9e36b7e228b",
+    "STATE.json": "4c2d58357b1f265abbf10c4365acd2d69a02ef4a117d3a776aa096abf73a94bd",
+    "WORK_LOG.md": "c11d8dff3669e3094f259f5a226fe3df3015c8880451f266ea8cf2bd6b430474"
+  },
+  "created_at": "2026-11-28T00:02:44+07:00",
+  "event_id": "ctk-rust-start-20261128",
+  "finished_at": "2026-11-28T00:02:44+07:00",
+  "status": "COMMITTED",
+  "token": "aba4c32553444f9d805920b1cf1f4942"
+}

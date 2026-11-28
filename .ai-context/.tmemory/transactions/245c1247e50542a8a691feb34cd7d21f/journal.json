@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "595799e7d316ca7ec9e231a9a7fcd01a1e41f4458980f14122113fb8ddb3a352",
+    "MEMORY_SNAPSHOT.md": "31b220c58948e2237424b193611e10fe842f341903e4efdfa9ee53967eea1aeb",
+    "STATE.json": "081775fd933be1d4bb6bfd30bf798d06b98d1a34f791be815a07efed7ab79686",
+    "WORK_LOG.md": "d45f4ebea3ed2b682595d4f6e5932a646ca72f1c05c8d0b802f833783e233bd3"
+  },
+  "approval_reason": "Verified build and isolated asset deployment.",
+  "before": {
+    "CHECKPOINT.json": "6ea8323765a00778b22f6766521ce66eb93e75bf38c10023f0aa6e8055a34867",
+    "MEMORY_SNAPSHOT.md": "7f6632fc579415d18527cc88f5f028b8594d7fd3454395d01787597241f2f4b3",
+    "STATE.json": "0dc779c7f1218cc5fb1987d5dbf74e048dbbd57a5402a34d565cc32ec80e7161",
+    "WORK_LOG.md": "e44cccaf3b6ed91b23f003d171ae32b8d6021a4df9512cacde8fef3b06ee51a7"
+  },
+  "created_at": "2026-11-28T07:15:48+07:00",
+  "event_id": "stk1-isolated-assets-20261128",
+  "finished_at": "2026-11-28T07:15:48+07:00",
+  "status": "COMMITTED",
+  "token": "245c1247e50542a8a691feb34cd7d21f"
+}

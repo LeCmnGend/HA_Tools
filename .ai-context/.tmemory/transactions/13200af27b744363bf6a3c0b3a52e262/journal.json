@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "65db646d412e0c0d64c8e8aef8acca84b11216c493ce64a1f96ec3bf8397b1f9",
+    "DECISIONS.md": "5cc0bde6630bbf3e0297a68612b433d5381dbc2ffcbd9d60e84947c3affc84f6",
+    "MEMORY_SNAPSHOT.md": "c8a34bdcc1fcbfddd77783fc011430132c47dfb758dda0cacb8726f191617f7b",
+    "STATE.json": "e6d090d7d01a31fa0de64855a2a855c3efabcf2e82519c1dc23b7fdaef1edafa",
+    "WORK_LOG.md": "a704f1f6d518f6e6880ed94388d2ab38f7f083d15015724dd319c354d9665c76"
+  },
+  "approval_reason": "Executed HA_CTK_desktop cleanup phases 1 to 3 per approved design",
+  "before": {
+    "CHECKPOINT.json": "855fecc03f34d8f239b67a2369ec28e2728d6a4a63b7a60053598f29413abbfe",
+    "DECISIONS.md": "ce7f352b3a7dd30d3c262cc6bdc3486c3e34826de1e418c1941c1ec8546a9f7c",
+    "MEMORY_SNAPSHOT.md": "dceb5657266183beab6404ccbacfaf755105a47cce40e9fad298d1e2c9cdcde5",
+    "STATE.json": "dadc54c498be70b58b82f1b9ff2116b99b41c5d542dfff6216ac0b1f8e571785",
+    "WORK_LOG.md": "498ceed459471eb22fcf1a4f40f44e4701b7bba2dde7a1de8b4507cd060730a9"
+  },
+  "created_at": "2026-11-25T09:15:52+07:00",
+  "event_id": "ha-ctk-desktop-cleanup-2026-11-25",
+  "finished_at": "2026-11-25T09:15:52+07:00",
+  "status": "COMMITTED",
+  "token": "13200af27b744363bf6a3c0b3a52e262"
+}

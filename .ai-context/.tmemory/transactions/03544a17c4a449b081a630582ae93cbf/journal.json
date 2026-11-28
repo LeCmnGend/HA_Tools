@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "99674f95de2eed58c54162451b294a9ebb5916ec0347e1cbdde5bb4b242ca788",
+    "MEMORY_SNAPSHOT.md": "e708990710dfc9dd78d67c6cdf56366ea561b16eb5d2ad028a898b6f5697a3ba",
+    "STATE.json": "a025cce0e5c9968b972d214c9022fb0bfc14b953c900569f45693b524b08ab97",
+    "WORK_LOG.md": "14b617c44cbdc7de702013d7f5f816dc7270ef3954edba32bd6a3835e53ce210"
+  },
+  "approval_reason": "Started the authorized independent CTK-to-HA_STK port",
+  "before": {
+    "CHECKPOINT.json": "348d96d24a0ee6c4ace46df42cbd1090aef5fc8fc1b6a7394fa5f4dac7084a0d",
+    "MEMORY_SNAPSHOT.md": "05a3d5b964cb005f9ef67d7e4336f3b7373ea07e3c17754dfae287fe320c5da9",
+    "STATE.json": "9b7ea92f5358a6a98ad9dae2b3a6be7aedb074413fc2e387130128e1ae67d41b",
+    "WORK_LOG.md": "fb8baa9cf94e5f16c2e880fb066c1c3ab9e13ee3dda45a6c19bf1e9c60e5ef42"
+  },
+  "created_at": "2026-11-27T18:58:05+07:00",
+  "event_id": "codex-ha-stk-ctk-adapter-port-start-20261127-01",
+  "finished_at": "2026-11-27T18:58:05+07:00",
+  "status": "COMMITTED",
+  "token": "03544a17c4a449b081a630582ae93cbf"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "600696084ef5b86515d1e323d831434387237ef16d786841ca873982a6c0a57f",
+    "DECISIONS.md": "37a4e25b94fef48f3df9a77ee157f5676d51933e287f42c2451ec4ab75c790dd",
+    "MEMORY_SNAPSHOT.md": "288f6aef6f1380967030373644b5d81fb7ee09f83571c8d0cb5ebc8324128c74",
+    "STATE.json": "9bab682b71f7266c709200da7fb1676283217270859a12990638e34f2f416670",
+    "WORK_LOG.md": "b7a5615da9a3eb0a0029b5d606e2c438a5786ab6a3b1c39fafd9fa6102294333"
+  },
+  "approval_reason": "User authorized export and STK file inspection",
+  "before": {
+    "CHECKPOINT.json": "e5b2c1cb42c2a661933d499ccd970f5c37d24f0ec219dd17b516435687df6e1f",
+    "DECISIONS.md": "6a2bdd632f3bd09ad19624adf36fc6ab002a079212191aef2044d5ce63a593e3",
+    "MEMORY_SNAPSHOT.md": "0ac108f4b1c02cc10449d1b4bc824b716332c90f395647bf8aa6c159b30ee698",
+    "STATE.json": "092ccf4671bfce5ca2b7ed675c03696f6e43f1ca7ee7dc812173ed7f55dec9a3",
+    "WORK_LOG.md": "714a1787733f882f3be869b8915d30e3adb1822f8505df530f3372b3086fb7dd"
+  },
+  "created_at": "2026-11-28T07:36:47+07:00",
+  "event_id": "stk-export-read-20261128",
+  "finished_at": "2026-11-28T07:36:47+07:00",
+  "status": "COMMITTED",
+  "token": "86a92ae698eb4f50805a9a3a789e8dd9"
+}

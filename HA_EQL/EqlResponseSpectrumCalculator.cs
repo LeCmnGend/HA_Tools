@@ -31,6 +31,29 @@ internal static class EqlResponseSpectrumCalculator
 {
     private const decimal Gravity = 9.81m;
 
+    public static EqlCalculationSnapshot CalculateSpectrum(EqlResponseSpectrumParameters p)
+    {
+        if (p.TB <= 0m || p.TC <= 0m || p.TD <= 0m || p.Q <= 0m)
+            throw new InvalidOperationException("Thông số phổ không hợp lệ.");
+
+        var result = new EqlCalculationSnapshot { Method = "GIA_TRI_PHO" };
+        for (int i = 0; i <= 100; i++)
+        {
+            decimal period = i / 10m;
+            decimal value;
+            if (period < p.TB)
+                value = p.DesignAcceleration * p.S * (2m / 3m + period / p.TB * (2.5m / p.Q - 2m / 3m));
+            else if (period < p.TC)
+                value = p.DesignAcceleration * p.S * 2.5m / p.Q;
+            else if (period < p.TD)
+                value = Math.Max(p.DesignAcceleration * p.S * 2.5m / p.Q * p.TC / period, 0.2m * p.DesignAcceleration);
+            else
+                value = Math.Max(p.DesignAcceleration * p.S * 2.5m / p.Q * p.TC * p.TD / (period * period), 0.2m * p.DesignAcceleration);
+            result.SpectrumPoints.Add(new EqlResponseSpectrumPoint { Period = period, Sd = value });
+        }
+        return result;
+    }
+
     public static EqlResponseSpectrumParameters CalculateParameters(
         EqlProvinceRecord province,
         EqlDistrictRecord district,

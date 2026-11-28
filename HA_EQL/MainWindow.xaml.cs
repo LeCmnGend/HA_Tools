@@ -478,23 +478,7 @@ public partial class MainWindow : Window
 
             _lastCalculation = null;
             DisplayLastCalculation();
-            EqlProvinceRecord province = (EqlProvinceRecord)ProvinceComboBox.SelectedItem;
-            EqlDistrictRecord district = (EqlDistrictRecord)DistrictComboBox.SelectedItem;
-            _lastCalculation = EqlOriginalCalculationBridge.Calculate(
-                _selectedMethod,
-                _importedStructuralModel,
-                province.Id,
-                district.Id,
-                GetSelectedText(SoilTypeComboBox),
-                GetSelectedText(ConsequenceClassComboBox),
-                GetSelectedText(DuctilityClassComboBox),
-                GetSelectedText(StructuralCharacteristicComboBox),
-                decimal.Parse(KwTextBox.Text, NumberStyles.Number, CultureInfo.InvariantCulture),
-                _regularityByElevation,
-                _regularityByPlan,
-                _accelerationUseDefault,
-                _accelerationIsRealValue,
-                _accelerationValue);
+            _lastCalculation = EqlResponseSpectrumCalculator.CalculateSpectrum(GetResponseSpectrumParameters());
 
             DisplayLastCalculation();
         }
@@ -517,6 +501,13 @@ public partial class MainWindow : Window
                 return;
             }
 
+            EqlProvinceRecord province = (EqlProvinceRecord)ProvinceComboBox.SelectedItem;
+            EqlDistrictRecord district = (EqlDistrictRecord)DistrictComboBox.SelectedItem;
+            EqlOriginalCalculationBridge.Calculate(_selectedMethod, _importedStructuralModel, province.Id, district.Id,
+                GetSelectedText(SoilTypeComboBox), GetSelectedText(ConsequenceClassComboBox),
+                GetSelectedText(DuctilityClassComboBox), GetSelectedText(StructuralCharacteristicComboBox),
+                decimal.Parse(KwTextBox.Text, NumberStyles.Number, CultureInfo.InvariantCulture),
+                _regularityByElevation, _regularityByPlan, _accelerationUseDefault, _accelerationIsRealValue, _accelerationValue);
             string result = EqlOriginalCalculationBridge.ExportResult();
             if (string.Equals(result, "Success", StringComparison.OrdinalIgnoreCase))
             {
@@ -530,6 +521,28 @@ public partial class MainWindow : Window
         catch (Exception ex)
         {
             ShowToast(ex.Message, ToastKind.Error);
+        }
+    }
+
+    private void CopyResults_Click(object sender, RoutedEventArgs e)
+    {
+        if (_lastCalculation is null || _lastCalculation.Method != "GIA_TRI_PHO" || _lastCalculation.SpectrumPoints.Count < 41)
+        {
+            ShowToast("Hãy tính giá trị phổ trước khi sao chép", ToastKind.Warning);
+            return;
+        }
+
+        try
+        {
+            var rows = _lastCalculation.SpectrumPoints.Take(41).Select(point =>
+                point.Period.ToString("0.0000", CultureInfo.InvariantCulture) + "\t" +
+                Math.Round(point.Sd, 4).ToString("0.0000", CultureInfo.InvariantCulture));
+            Clipboard.SetText(string.Join("\n", rows));
+            ShowToast("Đã sao chép số liệu phổ", ToastKind.Success);
+        }
+        catch (System.Runtime.InteropServices.ExternalException ex)
+        {
+            ShowToast("Không thể sao chép số liệu: " + ex.Message, ToastKind.Error);
         }
     }
 

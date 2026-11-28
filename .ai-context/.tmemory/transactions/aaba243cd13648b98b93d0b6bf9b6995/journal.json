@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6cf5a877555e64127fd520bd91da5d6e5e07a1d4ab3a98797bc68a19df000f26",
+    "MEMORY_SNAPSHOT.md": "b41ae491a0787181744c79d5dfc7d2c04b7fe14216818cd42be0a83c108c044f",
+    "STATE.json": "5996adbc460877661bf7c9b7f8dc97f0de27ead774a641b42a3931d9472fa98a",
+    "WORK_LOG.md": "2fea33a5d6744c2aafc381f70dc4712c57987b5cfedb3151d0f7aec0e798fcb1"
+  },
+  "approval_reason": "Hardened multi-block SH writeback after user testing.",
+  "before": {
+    "CHECKPOINT.json": "f5467994e8c1fa4fafe667917b70d871da64b72e96c5db0316bbd801da1af80c",
+    "MEMORY_SNAPSHOT.md": "bf3670df9e7bcfaf3d6a399db57a70fe50ccd3e641431c7711e84a09d3cf878a",
+    "STATE.json": "2e3f4a64a700a36ede597023481472c1006c0bc8c09b86a77ea869c3372215c4",
+    "WORK_LOG.md": "22d0ab535940c0d80f16775d035fb6d9595652cdd25747f49b17ccedf6e1c6db"
+  },
+  "created_at": "2026-11-27T19:16:24+07:00",
+  "event_id": "codex-ha-stk-stm1-sh-writeback-hardening-20261127-01",
+  "finished_at": "2026-11-27T19:16:24+07:00",
+  "status": "COMMITTED",
+  "token": "aaba243cd13648b98b93d0b6bf9b6995"
+}

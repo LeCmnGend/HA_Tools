@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "af7cc6594306a2be77bf3c984c4c119eea7f1f65626f805210b428f3960147da",
+    "DECISIONS.md": "66b908cecbc4dc65ff372c459ffecb1d09e8423b23d0317787cc04837abd5258",
+    "MEMORY_SNAPSHOT.md": "a0f6954435b649e339b21ad4f94ff24a51c5c67dd29e9e218c258083d62cac9c",
+    "STATE.json": "250ecb85664b6293e645f7ee523010407bae6e1c9af4aa6961797abb1d8f1aec",
+    "WORK_LOG.md": "a590237f3a61f7aaca335cd6bb98230f3ef53b36a6f017200f108fd4b992c97f"
+  },
+  "approval_reason": "User confirmed the clean-source destination; the source and resource file sets were inventoried.",
+  "before": {
+    "CHECKPOINT.json": "753fa5fcf78364a5fe8d7c33cb203ecab2150ab2905aaaa9f8ba2088522585fe",
+    "DECISIONS.md": "174cb4c8e97c3a0d61006f0c72556cc2fa3a0a7899f587b60ed37a0d3b248a16",
+    "MEMORY_SNAPSHOT.md": "10e82cbee2d745c2654828939e85cabc3321b73f0d3688b8abb07fa040228825",
+    "STATE.json": "f4a27cc900c680bdbd17c03376f40ff886bd1736bd02a1a68c00906a24ab122e",
+    "WORK_LOG.md": "17c3a340105cd52a7d893ed37bf3a06e43501a1cec5ca56541c0683d8bd65847"
+  },
+  "created_at": "2026-11-26T17:45:56+07:00",
+  "event_id": "ha-eql-clean-source-authorized-20261126",
+  "finished_at": "2026-11-26T17:45:56+07:00",
+  "status": "COMMITTED",
+  "token": "56dde4b288b34ce6b4aab6674789d767"
+}

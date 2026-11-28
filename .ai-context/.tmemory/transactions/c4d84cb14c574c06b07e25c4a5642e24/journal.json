@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "168e3ae68c4163e778dc35ac3761d2c5e8da9db15bd5f254d9beaa78d456eadb",
+    "MEMORY_SNAPSHOT.md": "076f14e71a85ec819a19b996643e106567e387c75943cccba37452c802b702dd",
+    "STATE.json": "e529839adff27b51543a8b893fdb194e2e188c615679f398c73e37a50a291a5c",
+    "WORK_LOG.md": "f3b9561007bfcd3e5b626ad34a46f06e258a8c6572dd6dff45259f6911114305"
+  },
+  "approval_reason": "Replaced the hand-drawn HA STK form icon with the existing desktop STK resource.",
+  "before": {
+    "CHECKPOINT.json": "7c49c5d879f88a4963bbce7ae1220293717ff101405219688152ea8ee3ae3371",
+    "MEMORY_SNAPSHOT.md": "7b020987f78cac4665a6d9a474ab22c3def2f552ab9649f852bfeeebfbb9e75d",
+    "STATE.json": "e11e3a5b3a10e73819b8ab827874c7797e240d9c47119fb3944710c08f3d5ce6",
+    "WORK_LOG.md": "6b65da986cf31b2244c347291a6b4982e903b8c1122bb893252df5f67ac5b445"
+  },
+  "created_at": "2026-11-27T19:07:14+07:00",
+  "event_id": "codex-ha-stk-use-desktop-type-icon-20261127-01",
+  "finished_at": "2026-11-27T19:07:14+07:00",
+  "status": "COMMITTED",
+  "token": "c4d84cb14c574c06b07e25c4a5642e24"
+}

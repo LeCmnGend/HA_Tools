@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "0349cd6fadba0242ef533a7ddf18a8b7d82a90467621b690da65414d9e491376",
+    "MEMORY_SNAPSHOT.md": "a1436ae26563981ffa2802831c66b2872ef98ca5fe10fc7ae06e01ca6d06e9bd",
+    "STATE.json": "9788009de5998c54744f30c487e6020c14a29d41ca039aa33dfbc0596215895e",
+    "WORK_LOG.md": "63f63075c7cd3c6cb0a1dc26f3b342421f360cbb6cc40aa81c943c1a2c34fe55"
+  },
+  "approval_reason": "user asked to strip license leftovers from HA_CTK_desktop during beta",
+  "before": {
+    "CHECKPOINT.json": "95706436d093d09d80261d220e937ca17d7660aba823ebcf974f127d9e019dbe",
+    "MEMORY_SNAPSHOT.md": "9f5a92f2769e10b1ecb36128c190cea84d9949cad058bd849ebd08598f2ed1fb",
+    "STATE.json": "1570fe846c5262a9397c2f05f84c4a8f458ab52b302c2a740cd9340b42f10e47",
+    "WORK_LOG.md": "cde0a5b040cd83223eb20d1694c24b8fc6239b2730ab0d0cacd0ba95fa6fc46c"
+  },
+  "created_at": "2026-11-26T10:26:12+07:00",
+  "event_id": "ha-ctk-strip-license-20261126",
+  "finished_at": "2026-11-26T10:26:12+07:00",
+  "status": "COMMITTED",
+  "token": "b6bd2b11fd89467f9f436d3219e14c9c"
+}

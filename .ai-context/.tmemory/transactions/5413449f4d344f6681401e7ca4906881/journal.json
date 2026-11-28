@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "753fa5fcf78364a5fe8d7c33cb203ecab2150ab2905aaaa9f8ba2088522585fe",
+    "DECISIONS.md": "174cb4c8e97c3a0d61006f0c72556cc2fa3a0a7899f587b60ed37a0d3b248a16",
+    "MEMORY_SNAPSHOT.md": "10e82cbee2d745c2654828939e85cabc3321b73f0d3688b8abb07fa040228825",
+    "STATE.json": "f4a27cc900c680bdbd17c03376f40ff886bd1736bd02a1a68c00906a24ab122e",
+    "WORK_LOG.md": "17c3a340105cd52a7d893ed37bf3a06e43501a1cec5ca56541c0683d8bd65847"
+  },
+  "approval_reason": "HA_CONFIG CUIX group rename and deploy to C",
+  "before": {
+    "CHECKPOINT.json": "48b9dd9c7888b75a92e3ebc3065da05899b862cca8e80cf0c310f772d69038b3",
+    "DECISIONS.md": "7f00eebf1198ab1b0166d0c9e0702b39066593e4bb46396c6f7338938958a54b",
+    "MEMORY_SNAPSHOT.md": "2fffe434edacfe0232b6287b832fc6317c678a4ff6635569fd716a6427d8669a",
+    "STATE.json": "55489c5dbbefddc54be505406773befd1785f50fcc0e0a02fb622f1b666c0128",
+    "WORK_LOG.md": "3d49b11e4eda99717e6e4521da5f35dd9a93956f2b2f51fc05c75dbb25aaa930"
+  },
+  "created_at": "2026-11-26T15:04:31+07:00",
+  "event_id": "ha-config-cuix-rename-deploy-20261126",
+  "finished_at": "2026-11-26T15:04:31+07:00",
+  "status": "COMMITTED",
+  "token": "5413449f4d344f6681401e7ca4906881"
+}

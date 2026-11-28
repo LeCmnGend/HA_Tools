@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-original-mouse: Permit mouse interaction with original KCS STK to inspect missing functionality. | user (English translation): "I allow mouse use to inspect original KCS STK. Complete the remaining features, then build, deploy to C and open both versions." | why: user authorized direct UI inspection and completion.

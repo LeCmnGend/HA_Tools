@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-real-data-tests: Permit reading and writing real EQL26 data for output verification. | user (English translation): "I allow reading and writing real EQL26 data to check the output." | why: user authorized data-based verification.

@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-desktop-rust: Apply the CTK Rust migration workflow to HA STK desktop, preserving the original desktop source and resources for comparison. | user (English translation): "Continue with STK." "STK desktop." | why: user selected the desktop Rust migration.

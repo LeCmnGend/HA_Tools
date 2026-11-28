@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f27d9924c6ce721faa856573a2b14c0a26b0ae7aa48074b2b9a872db8017ee76",
+    "MEMORY_SNAPSHOT.md": "3f823289b98a65a1c78763d56c81a968d4f4615af49b64d8947de99fa9660233",
+    "STATE.json": "4cf665cdb6cdc93ebfeaab8ef58bc9d033db9a2177979fdec7d06df38b9aff44",
+    "WORK_LOG.md": "1cbf72c45921824e03ad950525d1d9313432bf2655e00f2787972c8fecdbba74"
+  },
+  "approval_reason": "Verified seven source files, resource paths and Rust sample tests.",
+  "before": {
+    "CHECKPOINT.json": "3ed7c3e79d5e9dae6055e8fbd458d9537c799802a5fa146e18f1cb49f418b368",
+    "MEMORY_SNAPSHOT.md": "d363e7481fd1b8c59ee6fcd9bef5d4a6942809cd6cfd7a9d99ca1a3c159e0c3e",
+    "STATE.json": "5d45c77ee53268bd4e1931709e51d75ce80547593bc0f4173e1062df6af9ad38",
+    "WORK_LOG.md": "6d0ca6ba0c8d6198c511fa9a9ed510661bcde074d5064d0def053ef25d26a7a7"
+  },
+  "created_at": "2026-11-28T06:59:08+07:00",
+  "event_id": "stk-archive-moved-20261128",
+  "finished_at": "2026-11-28T06:59:08+07:00",
+  "status": "COMMITTED",
+  "token": "9d658ed03c004d4682e84c1018332882"
+}

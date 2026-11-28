@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5bf2bc0673d099e193a2c1d4dc8374fbd243b7c64271e6b6f450a00b58f7e73e",
+    "MEMORY_SNAPSHOT.md": "396a3625854f27a73100317045c50f88384cd4b8f424094354fa37d3e97e39d6",
+    "STATE.json": "4bc5ef3a00f3142f4857013e4134e81580b10921c6c372f4c7d2638026a8da91",
+    "WORK_LOG.md": "c12e08ff6469c1c953b38632713afeb227f249656bc270b42b281506e5612bf7"
+  },
+  "approval_reason": "Release build deployed and both processes observed",
+  "before": {
+    "CHECKPOINT.json": "081ba72c74b0e4d9fd79b684c8526b76aee9d6035b199c0aab46258cbd110199",
+    "MEMORY_SNAPSHOT.md": "8ac766ab958bf53dec67a3ccd2145e8cb7323566b5f17825cdbf114afd96433c",
+    "STATE.json": "faadecee8785bc0ba5567a7a6b6d7620a8b65dbde8c7683db4569bdd5d26b392",
+    "WORK_LOG.md": "cbc4c71d1659f03af42e3787471c1a441b90641cc2b66acb9bdf3c162531eed4"
+  },
+  "created_at": "2026-11-28T00:03:53+07:00",
+  "event_id": "ctk1-comparison-build-20261128",
+  "finished_at": "2026-11-28T00:03:53+07:00",
+  "status": "COMMITTED",
+  "token": "2dc4b26d3fb9418c8e94d24b80ea24f3"
+}

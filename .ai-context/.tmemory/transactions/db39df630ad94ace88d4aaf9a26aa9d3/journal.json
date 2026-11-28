@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6a5284a07b791086ced7456de2026d278c47dbd8ebdb773883e7e9c103c08dd4",
+    "DECISIONS.md": "42260fca7aacfb51c69e9b6dfad627f6c1c46a9d7a5d6dbcb166cc2437981cfc",
+    "MEMORY_SNAPSHOT.md": "0ddafb15c276d1592ba0f451f65decc9c4090e82a0430064a38e66de01fc11bb",
+    "STATE.json": "a645c2c03253e4bdae55dd312b63a0b1b35f9cad4d5b6e8063fb6f1591123792",
+    "WORK_LOG.md": "232c09daa9519d2cc11a99590629dffc4ebb7f3288d0f0170cb8fa2dde31a0ae"
+  },
+  "approval_reason": "User authorized migration and English translation",
+  "before": {
+    "CHECKPOINT.json": "1169d759f4300ed3679ecd890f1f5a762772df1661adac591bf8f2edfceb2b7a",
+    "DECISIONS.md": "b5cdb27e51cdcd46cb523c6801da2158d066f00b2a8dc16e7ed94db4c900e5b9",
+    "MEMORY_SNAPSHOT.md": "38b98a656e76a5f1df3afce9cbe560dd173a870c760c914d52e8e8dda96dbf22",
+    "STATE.json": "faffe7706fcf6f09c6d0749a821fb17dcc2ae99c002382c2c988eaac198cf3c2",
+    "WORK_LOG.md": "1eafd7bcf7c25b1080c86aa7d9549d26bc3c53e9b3ddf0b598e2da988db8e12c"
+  },
+  "created_at": "2026-11-28T00:00:52+07:00",
+  "event_id": "ctk-rust-migration-20261128",
+  "finished_at": "2026-11-28T00:00:52+07:00",
+  "status": "COMMITTED",
+  "token": "db39df630ad94ace88d4aaf9a26aa9d3"
+}

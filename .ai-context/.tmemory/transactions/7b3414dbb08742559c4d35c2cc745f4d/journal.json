@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "09ef4027e2e35c024573c4ba865bc8c520bd3a43612e4e58d2d4538c17f40050",
+    "DECISIONS.md": "2a816f270536e5fb5dde99b27f4ff37dbba6faf8ee01d54158af6283339af2ec",
+    "MEMORY_SNAPSHOT.md": "7edf6852792712688c67181e384caff012901b728007617a4a9ce87121c98207",
+    "STATE.json": "4f9ba9bcc2deb12ff573c7f8a040dacf11be474c9b4606d8d986281c59772220",
+    "WORK_LOG.md": "e2caf9d2b2d4b7f3e9325e23321d0c81961e304d6cce4139d819d7ce7837afdb"
+  },
+  "approval_reason": "User permitted opening the original KCS STK UI.",
+  "before": {
+    "CHECKPOINT.json": "3c9c1eeffbc54748d10f37f038238e18a2fe0c639e198b2781e78ac9d373c08e",
+    "DECISIONS.md": "016edde60560054e7d0bc2dfa5eccd65791df753abd7f27de2505e970b929a4c",
+    "MEMORY_SNAPSHOT.md": "309d30d71d8c0c8bcf9a37854c315b4bf5058ad90d1ab073662ebeb1af2c0dd7",
+    "STATE.json": "1d0d1dc659a3d75401e3c867e7065e8f3f60f01edca8ed2b298de90b9a6083c3",
+    "WORK_LOG.md": "dd2d76f000764970b5389db8bdd7eb1ec9366f787a8bfcd5f70bf7effde68245"
+  },
+  "created_at": "2026-11-28T07:06:34+07:00",
+  "event_id": "stk-original-ui-authorized-20261128",
+  "finished_at": "2026-11-28T07:06:34+07:00",
+  "status": "COMMITTED",
+  "token": "7b3414dbb08742559c4d35c2cc745f4d"
+}

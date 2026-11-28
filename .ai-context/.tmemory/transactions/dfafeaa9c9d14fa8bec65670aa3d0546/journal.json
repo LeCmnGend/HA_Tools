@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c650d2b85fe4622c8475f277cb56c877207f0457f05ddbd1a9a47a5b8b27c9ae",
+    "CURRENT_HANDOVER.md": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
+    "MEMORY_SNAPSHOT.md": "0b8c041fd3eed5c737642935151b8f624fa9e5b03663163f9c520b47da6ed654",
+    "STATE.json": "f75922ca0942fdc672af13acc79d7f5cb0de7a80b675bd6ab07f2da4d0768558",
+    "WORK_LOG.md": "92a051fd74606aef575520098c8097d6880958ebe12dbbfe26a56f7835b67442"
+  },
+  "approval_reason": "Resolved merge conflicts by retaining origin/main shared-memory history; verified HA_CONFIG Rust migration files are present",
+  "before": {
+    "CHECKPOINT.json": "49d86d5dab671651c88651f5cd513e4c9464425bd507ba6ef9e53c50885a02de",
+    "CURRENT_HANDOVER.md": "e2e7e17e59c42cf3a9ea7b271b7071aaa450c6e8d2dd18cc773a9345c0260409",
+    "MEMORY_SNAPSHOT.md": "88d352385b5eaf377ecd7e05e5f2bd3a805aaab1eeb83a91e6951c8accf56a90",
+    "STATE.json": "811efaf40649d099ca705d2f158058a733a79ed67b37856af1c929a4ba3e66ce",
+    "WORK_LOG.md": "4b91e6d9da8deaee23005902ffc9a7f2fb0b5f942c61d1cc95fc1ccec21ce273"
+  },
+  "created_at": "2026-11-27T15:23:12+07:00",
+  "event_id": "codex-merge-origin-main-20261127-01",
+  "finished_at": "2026-11-27T15:23:12+07:00",
+  "status": "COMMITTED",
+  "token": "dfafeaa9c9d14fa8bec65670aa3d0546"
+}

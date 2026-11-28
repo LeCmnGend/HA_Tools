@@ -1,0 +1,25 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "bbfe623f27417e88bc0efd14abb7a918675ea0f7c60e5333ce5205660ca8f976",
+    "CURRENT_HANDOVER.md": "b958b5ea9c08bc4270db3e240f7eb285a9ba4e1be087dde9ce33f12a3058d2c4",
+    "DECISIONS.md": "a6d68c37706c0ca77742d63ddacb2e48b77192ce225ff94f370d050c0b57b1fa",
+    "MEMORY_SNAPSHOT.md": "c73a3501e22f24723b1d5da2be4d431ee1e8209d64b6142971d28fe377162f81",
+    "STATE.json": "03edd10b7469ec256fe17b0c58dac7ba0b2c23f0850a8eff7443e3c8e9a9199b",
+    "WORK_LOG.md": "42e2667e7d83a40071519e44515bae7e295d98a802b30570ed536f46f539c0cf"
+  },
+  "approval_reason": "Record user-confirmed HA EQL deploy target",
+  "before": {
+    "CHECKPOINT.json": "78009bcbc46b1e3a941cde89f392e9d8d87c770f87649832a1e25e8489c5964d",
+    "CURRENT_HANDOVER.md": "f8be7f9f59749835ce93be4d850018285842409fbd17c1c53e153cff35bc91dc",
+    "DECISIONS.md": "15b317d286ea5e1fa949b76bff52b4f80893075a8628f0ecdc29339636cfe040",
+    "MEMORY_SNAPSHOT.md": "64f76ac47727b782b37a937a2fd0b80284dbeac339c97ecdac00859966265d41",
+    "STATE.json": "49ec25d15b01cd9cb46e1c324877e0111aa3725987d15a635f773abc32f7eb0a",
+    "WORK_LOG.md": "6ecef5d2fef9e6d99f85bda04af886c122cfbaa866a223a54dc2ee6747c555dd"
+  },
+  "created_at": "2026-11-26T17:53:32+07:00",
+  "event_id": "ha-eql-deploy-target-20261126",
+  "finished_at": "2026-11-26T17:53:32+07:00",
+  "status": "COMMITTED",
+  "token": "cb7ef59d454048778fa79d12d227339f"
+}

@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-original-ui-authorized: Permit launching the original KCS STK user interface to observe button behavior for the Rust migration. | user (English translation): "I now allow it." | why: user lifted the earlier UI startup restriction for this investigation.

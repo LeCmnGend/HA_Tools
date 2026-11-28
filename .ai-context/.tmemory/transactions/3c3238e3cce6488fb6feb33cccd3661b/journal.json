@@ -1,0 +1,25 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "78009bcbc46b1e3a941cde89f392e9d8d87c770f87649832a1e25e8489c5964d",
+    "CURRENT_HANDOVER.md": "f8be7f9f59749835ce93be4d850018285842409fbd17c1c53e153cff35bc91dc",
+    "DECISIONS.md": "15b317d286ea5e1fa949b76bff52b4f80893075a8628f0ecdc29339636cfe040",
+    "MEMORY_SNAPSHOT.md": "64f76ac47727b782b37a937a2fd0b80284dbeac339c97ecdac00859966265d41",
+    "STATE.json": "49ec25d15b01cd9cb46e1c324877e0111aa3725987d15a635f773abc32f7eb0a",
+    "WORK_LOG.md": "6ecef5d2fef9e6d99f85bda04af886c122cfbaa866a223a54dc2ee6747c555dd"
+  },
+  "approval_reason": "HA EQL build, deploy to C and launch smoke test",
+  "before": {
+    "CHECKPOINT.json": "f4958724665366617b831e662179b52eb201d46dee9e1ee42b0ad9c53c1d5be5",
+    "CURRENT_HANDOVER.md": "75173a5997a79768fc1238294cfa79ef941f6484b65af6d47e7644b2cd0fc2f5",
+    "DECISIONS.md": "66b908cecbc4dc65ff372c459ffecb1d09e8423b23d0317787cc04837abd5258",
+    "MEMORY_SNAPSHOT.md": "e3439f5fe86be5b1ca30743191bec4a2163dc65aeeaef77173393f565d052913",
+    "STATE.json": "92e58f1c0a133ca9bdf932ec05e8e6bc83eb3dbd7ab8f6ff3d98ef6d2a09df4e",
+    "WORK_LOG.md": "90bb155731a6cbe2a94379b20655d03ac31768113b9aca2d493b1c52656deae6"
+  },
+  "created_at": "2026-11-26T17:52:21+07:00",
+  "event_id": "ha-eql-build-deploy-20261126",
+  "finished_at": "2026-11-26T17:52:21+07:00",
+  "status": "COMMITTED",
+  "token": "3c3238e3cce6488fb6feb33cccd3661b"
+}

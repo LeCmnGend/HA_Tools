@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0e124bb8485730d3c3132064093794a3d3d0035af5e714af095db690e467771a",
+    "MEMORY_SNAPSHOT.md": "e623e6f304041c2163a386ab4861138103d1b94342568546b72444f6bc29490d",
+    "STATE.json": "db462fb57917f5d26f754452e00ee76b92ac1b9880e7d3c6dcb0bf785bb0bc93",
+    "WORK_LOG.md": "80d8207296a07a100deafab80f4e8d4c00d336d9fb2a07a1dd8cc71b75ea9375"
+  },
+  "approval_reason": "Release build, deploy and live windows verified",
+  "before": {
+    "CHECKPOINT.json": "595799e7d316ca7ec9e231a9a7fcd01a1e41f4458980f14122113fb8ddb3a352",
+    "MEMORY_SNAPSHOT.md": "31b220c58948e2237424b193611e10fe842f341903e4efdfa9ee53967eea1aeb",
+    "STATE.json": "081775fd933be1d4bb6bfd30bf798d06b98d1a34f791be815a07efed7ab79686",
+    "WORK_LOG.md": "d45f4ebea3ed2b682595d4f6e5932a646ca72f1c05c8d0b802f833783e233bd3"
+  },
+  "created_at": "2026-11-28T07:17:15+07:00",
+  "event_id": "ha-eql-deploy-compare-blocked-20261128",
+  "finished_at": "2026-11-28T07:17:15+07:00",
+  "status": "COMMITTED",
+  "token": "5a85fdb498d640e488e311357eb0a52e"
+}

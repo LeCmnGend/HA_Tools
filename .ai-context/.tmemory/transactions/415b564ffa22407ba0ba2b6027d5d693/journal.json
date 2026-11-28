@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "fce4b74332fb25e06f4acb31d5f13396695149405abcdfa7acbc4292234675c4",
+    "MEMORY_SNAPSHOT.md": "2469a6e71a611e5d58dac415f84e5b54775cc5a0547e2a6066622c40f8dee7b0",
+    "STATE.json": "22cae68e3bc738ef73941f275992ce04b774d86c2077050b18333f55d168c4fe",
+    "WORK_LOG.md": "a39384f484ea419a25aa1ca87becaaa19e9907e60f4eae7c39f4a191eee7d55e"
+  },
+  "approval_reason": "UI screenshot, tests and deployed hash reviewed",
+  "before": {
+    "CHECKPOINT.json": "e12b016d587ae8d4d59a67c9df4b488ab02cdb68690a87730fba1ea350bec90f",
+    "MEMORY_SNAPSHOT.md": "fc6a88e1ca5071191e08e35d0e5c6f6f2aa718600dca8b77c49d2dbb240fa672",
+    "STATE.json": "c6c3c41f43b343a03936101eaf1e47b2e1cc8b4bf3508a1d73daada55acf865b",
+    "WORK_LOG.md": "d83ea8459aeec0b720038dd5e80c728c9a1d931b9f63d97f1b2e629319cf11b8"
+  },
+  "created_at": "2026-11-28T00:28:27+07:00",
+  "event_id": "ctk-ui-main-rebuild-20261128",
+  "finished_at": "2026-11-28T00:28:27+07:00",
+  "status": "COMMITTED",
+  "token": "415b564ffa22407ba0ba2b6027d5d693"
+}

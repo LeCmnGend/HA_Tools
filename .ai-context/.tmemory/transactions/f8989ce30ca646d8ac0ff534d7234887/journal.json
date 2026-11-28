@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "657a570642c40d2155bceddd6d40b396f828191db8b4df54f05080d4f92c550c",
+    "DECISIONS.md": "b8b6831871a90dbb83ed44aa14eb1d2d0141a6ef291cf2bc452287dd94cb5cbe",
+    "MEMORY_SNAPSHOT.md": "3f1f92c092297da36af2005136cfdd55ff9a2460200f2b145197f0796cec8118",
+    "STATE.json": "f5f24a8cb3c1171d85fbb0cd04a251840e5ee74d15564477aecd6ad1b7aba52c",
+    "WORK_LOG.md": "feca815f9bd9612a918e6b6ff08afd45ee75b9e92ba064734cad51f90b1e2e24"
+  },
+  "approval_reason": "User-defined rule: copy sub-app build outputs over C:\\HA_TOOL after build",
+  "before": {
+    "CHECKPOINT.json": "c2dec8eff7a002e221ef4df8d7ffef0f997b4878c58e81892a6f9d2e6371ff82",
+    "DECISIONS.md": "8c459715d9f76300a054f553ec49bff5dccfcebdc9fa8e5ed52bd669249b68c0",
+    "MEMORY_SNAPSHOT.md": "3099a9bc84a28e1adc761e6dc358300a9bc8963233fc99572958ec363f5b7de0",
+    "STATE.json": "e490cfa9aea3b32e740bc1d4efa14f2d820210adca19af1239a5ad3c1dacf2eb",
+    "WORK_LOG.md": "e766511e1a9543a6b37dcc2a30b805979c31032190b114d41f2d7af8dae82eac"
+  },
+  "created_at": "2026-11-24T23:07:54+07:00",
+  "event_id": "ha-tools-sub-app-build-copy-2026-11-24",
+  "finished_at": "2026-11-24T23:07:54+07:00",
+  "status": "COMMITTED",
+  "token": "f8989ce30ca646d8ac0ff534d7234887"
+}

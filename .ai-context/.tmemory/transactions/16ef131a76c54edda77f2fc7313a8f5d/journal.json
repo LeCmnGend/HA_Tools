@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d396f2b56e659a32bc14922294c1c84f8d866cc0ee763b57c663b3b7bd3347ca",
+    "MEMORY_SNAPSHOT.md": "5af559e85934c9f0b1d6fa8ca94858689bef5f302293a35d38fe4b0e798bcfe2",
+    "STATE.json": "7454d59667aea385dae7e5e3493c242ba45c0e1a79225ee17d07b47a0645c266",
+    "WORK_LOG.md": "29edc8ad774c981515b76d6c9a76ca997f1279d4e1c6c6c92b8dbff98957eaa4"
+  },
+  "approval_reason": "Adjusted stm1 single-block form to match the supplied KCS STK reference layout",
+  "before": {
+    "CHECKPOINT.json": "bab85b4b3d3f2df678119fcdbc21284d0653811cc550b5003f085a35d35ccfa8",
+    "MEMORY_SNAPSHOT.md": "67bdd85eaec5f6a0b81b4251b0e0d0a84dbde290b1c46d92e0fa7a2a7e7da6eb",
+    "STATE.json": "72098b7b4124bbc632fcc7d193b3b2199e0c4be69fc03338736425ddda7d0161",
+    "WORK_LOG.md": "78ae38ccb8d17f51a80c77fb707611bd630581051cf9edd47585a32a66efae55"
+  },
+  "created_at": "2026-11-27T19:04:11+07:00",
+  "event_id": "codex-ha-stk-stm1-form-kcs-layout-20261127-01",
+  "finished_at": "2026-11-27T19:04:11+07:00",
+  "status": "COMMITTED",
+  "token": "16ef131a76c54edda77f2fc7313a8f5d"
+}
