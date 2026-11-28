@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-28T07:44:55+07:00",
-  "last_event_id": "ha-eql-original-created-roundtrip-20261128",
+  "created_at": "2026-11-28T07:47:50+07:00",
+  "last_event_id": "stk-final-name-built-20261128",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -15,12 +15,12 @@
       "size": 594
     },
     "DECISIONS.md": {
-      "sha256": "005004431b2baeb1e0ad034b128070d30e0f25811ae3322b78f0da549a8bb056",
-      "size": 13679
+      "sha256": "16a5828b9a0568f4c49616c1f7c4f6f2b94c36b752d05a7343abc02606366bef",
+      "size": 13892
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "959c65c4a84d20bbb5724f9854d91d81cd8eeb7c44cad66024b543d07071e80b",
-      "size": 7403
+      "sha256": "2b1ffade52bae48cb553c02f8a7273cc3f6199b12a2b09259a833eef8f2e6913",
+      "size": 7424
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
@@ -31,12 +31,12 @@
       "size": 9985
     },
     "STATE.json": {
-      "sha256": "64e451ba8f7cded009d52e7c652846f657e878fb2d9b41cb1e4e8b4956e8aa15",
+      "sha256": "ac8855a7b1697fa93d6d4993f93f1642121b43d2e309c214beb423e7c6e1b0e4",
       "size": 466
     },
     "WORK_LOG.md": {
-      "sha256": "29e0b63baa2221c9880543adfaa36f13a340437f7a32f8ea8001cc94bdf4ed6d",
-      "size": 67429
+      "sha256": "4c39431002894121db172010166fb97db1f04427cfb5e11894e3310a5954c090",
+      "size": 68022
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-28T07:44:55+07:00"
+  "state_updated_at": "2026-11-28T07:47:50+07:00"
 }

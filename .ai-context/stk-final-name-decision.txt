@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 stk-rust-final-name: Rename the Rust application HA STK1 to HA STK. | user (English translation): "Rename Rust HA STK1 to HA STK. Commit and push." | why: user selected the application name.

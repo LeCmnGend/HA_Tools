@@ -1,0 +1,13 @@
+[package]
+name = "ha_stk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+encoding_rs = "0.8.35"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+eframe = { version = "0.37.0", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25.10", default-features = false, features = ["png", "ico"] }
+rfd = "0.15"
+tempfile = "3.27"

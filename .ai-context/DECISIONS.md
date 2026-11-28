@@ -39,3 +39,4 @@
 ! DECISION 2026-11-28 stk-export-read: Permit exporting and reading STK files during the KCS STK comparison. | user (English translation): "I allow exporting and reading STK files." | why: user authorized file-based verification.
 ! DECISION 2026-11-28 ha-eql-real-data-tests: Permit reading and writing real EQL26 data for output verification. | user (English translation): "I allow reading and writing real EQL26 data to check the output." | why: user authorized data-based verification.
 ! DECISION 2026-11-28 ha-eql-new-test-file: Create a new EQL26 file in KCS EQL and load it in HA EQL for comparison. | user (English translation): "Create a new file in KCS EQL and then load it in HA EQL." | why: user selected the test data workflow.
+! DECISION 2026-11-28 stk-rust-final-name: Rename the Rust application HA STK1 to HA STK. | user (English translation): "Rename Rust HA STK1 to HA STK. Commit and push." | why: user selected the application name.

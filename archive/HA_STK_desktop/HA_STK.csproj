@@ -8,23 +8,23 @@
     <LangVersion>11.0</LangVersion>
     <RootNamespace>HA_STK</RootNamespace>
     <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
-    <ApplicationIcon>..\Resources\HA_STK\Logo\HA_STK.ico</ApplicationIcon>
+    <ApplicationIcon>..\..\Resources\HA_STK\Logo\HA_STK.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <!-- Shared HA STK resources live in D:\HA_TOOLS\Resources\HA_STK and are copied to Assets\ beside the exe. -->
-    <None Include="..\Resources\HA_STK\Icon\**\*">
+    <None Include="..\..\Resources\HA_STK\Icon\**\*">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <Link>Assets\Icon\%(RecursiveDir)%(Filename)%(Extension)</Link>
     </None>
-    <None Include="..\Resources\HA_STK\Logo\**\*">
+    <None Include="..\..\Resources\HA_STK\Logo\**\*">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <Link>Assets\Logo\%(RecursiveDir)%(Filename)%(Extension)</Link>
     </None>
-    <None Include="..\Resources\HA_STK\Images\**\*">
+    <None Include="..\..\Resources\HA_STK\Images\**\*">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <Link>Assets\Images\%(RecursiveDir)%(Filename)%(Extension)</Link>
     </None>
-    <None Include="..\Resources\HA_STK\Data\*">
+    <None Include="..\..\Resources\HA_STK\Data\*">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <Link>Assets\%(Filename)%(Extension)</Link>
     </None>
