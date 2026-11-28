@@ -8,16 +8,16 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
-    <ApplicationIcon>..\Resources\HA_EQL\Assets\embedded\assets\logo\icon_eql_2026.ico</ApplicationIcon>
+    <ApplicationIcon>..\..\Resources\HA_EQL\Assets\embedded\assets\logo\icon_eql_2026.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="..\Resources\HA_EQL\Assets\**\*"
+    <None Include="..\..\Resources\HA_EQL\Assets\**\*"
           Link="Assets\%(RecursiveDir)%(Filename)%(Extension)"
           TargetPath="Assets\%(RecursiveDir)%(Filename)%(Extension)"
           CopyToOutputDirectory="PreserveNewest" />
     <Reference Include="MaterialDesignThemes.Wpf">
-      <HintPath>..\Resources\HA_EQL\Assets\embedded\MaterialDesignThemes.Wpf.dll</HintPath>
+      <HintPath>..\..\Resources\HA_EQL\Assets\embedded\MaterialDesignThemes.Wpf.dll</HintPath>
       <Private>true</Private>
     </Reference>
     <Reference Include="System.Web.Extensions" />

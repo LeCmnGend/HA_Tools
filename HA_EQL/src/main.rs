@@ -1,0 +1,1560 @@
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+use eframe::egui::{self, Color32};
+use serde_json::Value;
+use std::{
+    collections::{HashMap, HashSet},
+    fs,
+    io::{Cursor, Read, Write},
+    path::{Path, PathBuf},
+};
+
+const QC02: &str = include_str!("../../Resources/HA_EQL/Assets/original/data/QC022022 Default.txt");
+const EMPTY_PROJECT: &str =
+    include_str!("../../Resources/HA_EQL/Assets/original/data/forms/default-project.eql26");
+const SPECTRUM_TEMPLATE: &[u8] =
+    include_bytes!("../../Resources/HA_EQL/Assets/original/data/forms/FORM_GIA_TRI_PHO.xlsx");
+
+#[derive(Clone)]
+struct Province {
+    id: i64,
+    name: String,
+    spectrum: i32,
+}
+#[derive(Clone)]
+struct District {
+    id: i64,
+    province: i64,
+    name: String,
+    ag: f64,
+}
+#[derive(Clone, Debug)]
+struct StructuralStory {
+    id: i64,
+    name: String,
+    mass: f64,
+}
+#[derive(Clone, Debug)]
+struct StructuralMode {
+    id: i64,
+    direction: String,
+    period: f64,
+    shapes: HashMap<i64, f64>,
+}
+#[derive(Clone, Debug)]
+struct StructuralModel {
+    stories: Vec<StructuralStory>,
+    modes: Vec<StructuralMode>,
+}
+fn locations() -> (Vec<Province>, Vec<District>) {
+    let (mut ps, mut ds, mut section) = (Vec::new(), Vec::new(), "");
+    for line in QC02.lines() {
+        let line = line.trim_start_matches('\u{feff}');
+        if let Some(name) = line.strip_prefix("TABLE*") {
+            section = name.trim();
+            continue;
+        }
+        let f: Vec<_> = line.split('$').collect();
+        if section == "Tinh thanh" && f.len() >= 3 {
+            if let (Ok(id), Ok(spectrum)) = (f[0].parse(), f[2].parse()) {
+                ps.push(Province {
+                    id,
+                    name: f[1].into(),
+                    spectrum,
+                });
+            }
+        } else if section == "Quan huyen" && f.len() >= 6 {
+            if let (Ok(id), Ok(ag), Ok(province)) = (f[0].parse(), f[3].parse(), f[5].parse()) {
+                let name = if f[2].is_empty() {
+                    f[1].to_owned()
+                } else {
+                    format!("{} — {}", f[1], f[2])
+                };
+                ds.push(District {
+                    id,
+                    province,
+                    name,
+                    ag,
+                });
+            }
+        }
+    }
+    (ps, ds)
+}
+
+struct App {
+    provinces: Vec<Province>,
+    districts: Vec<District>,
+    province: i64,
+    district: i64,
+    soil: usize,
+    consequence: usize,
+    ductility: usize,
+    structural: usize,
+    kw: String,
+    regular_elevation: bool,
+    regular_plan: bool,
+    acceleration_g: Option<f64>,
+    acceleration_dialog: bool,
+    acceleration_custom: bool,
+    acceleration_real: bool,
+    acceleration_input: String,
+    method: usize,
+    results: Vec<(f64, f64)>,
+    path: Option<PathBuf>,
+    tables: Option<Vec<(String, Vec<String>)>>,
+    model: Option<StructuralModel>,
+    status: String,
+    icons: Vec<egui::TextureHandle>,
+}
+impl Default for App {
+    fn default() -> Self {
+        let (provinces, districts) = locations();
+        Self {
+            provinces,
+            districts,
+            province: 1,
+            district: 1,
+            soil: 2,
+            consequence: 3,
+            ductility: 0,
+            structural: 0,
+            kw: "1".into(),
+            regular_elevation: true,
+            regular_plan: true,
+            acceleration_g: None,
+            acceleration_dialog: false,
+            acceleration_custom: false,
+            acceleration_real: false,
+            acceleration_input: "0.1".into(),
+            method: 0,
+            results: Vec::new(),
+            path: None,
+            tables: None,
+            model: None,
+            status: String::new(),
+            icons: Vec::new(),
+        }
+    }
+}
+const SOILS: [&str; 5] = ["A", "B", "C", "D", "E"];
+const CONSEQUENCES: [&str; 4] = ["C1", "C2", "C3-a", "C3-b"];
+const DUCTILITIES: [&str; 3] = ["DCL", "DCM", "DCH"];
+const STRUCTURES: [&str; 5] = [
+    "Hệ khung, hoặc tương đương",
+    "Hệ tường, hoặc tương đương",
+    "Hệ con lắc ngược",
+    "Hệ tường không ghép",
+    "Hệ dễ xoắn",
+];
+fn spectrum_display(value: f64) -> String {
+    let scaled = (value * 10_000.0 * 100_000_000.0).round() / 100_000_000.0;
+    format!("{:.4}", scaled.round_ties_even() / 10_000.0)
+}
+fn number(v: &Value, key: &str) -> Result<i64, String> {
+    v.get(key)
+        .and_then(Value::as_i64)
+        .ok_or_else(|| format!("Thiếu hoặc sai trường {key}"))
+}
+fn id_index(id: i64, values: &[i64]) -> Result<usize, String> {
+    values
+        .iter()
+        .position(|&x| x == id)
+        .ok_or_else(|| format!("Mã không hỗ trợ: {id}"))
+}
+fn parse_tables(content: &str) -> Result<Vec<(String, Vec<String>)>, String> {
+    let mut tables: Vec<(String, Vec<String>)> = Vec::new();
+    for line in content.lines() {
+        let line = line.trim_start_matches('\u{feff}');
+        if let Some(name) = line.strip_prefix("TABLE*") {
+            if name.trim().is_empty() {
+                return Err("Thiếu tên bảng".into());
+            }
+            tables.push((name.to_owned(), Vec::new()));
+        } else if !line.is_empty() {
+            tables
+                .last_mut()
+                .ok_or("Dữ liệu trước tiêu đề bảng")?
+                .1
+                .push(line.to_owned());
+        }
+    }
+    Ok(tables)
+}
+fn parse_structural_model(
+    tables: &[(String, Vec<String>)],
+) -> Result<Option<StructuralModel>, String> {
+    let rows = |name: &str| -> Result<Vec<Value>, String> {
+        let matches: Vec<_> = tables
+            .iter()
+            .filter(|(n, _)| n.eq_ignore_ascii_case(name))
+            .collect();
+        if matches.len() > 1 {
+            return Err(format!("Bảng {name} bị trùng"));
+        }
+        matches.first().map_or(Ok(Vec::new()), |(_, rows)| {
+            rows.iter()
+                .map(|row| serde_json::from_str(row).map_err(|e| format!("{name}: {e}")))
+                .collect()
+        })
+    };
+    let raw_stories = rows("cSTR_Story_byMass")?;
+    let raw_modes = rows("cSTR_Mode_Info")?;
+    let raw_shapes = rows("cSTR_Building_Mode")?;
+    if raw_stories.is_empty() && raw_modes.is_empty() && raw_shapes.is_empty() {
+        return Ok(None);
+    }
+    if raw_stories.is_empty() || raw_modes.is_empty() || raw_shapes.is_empty() {
+        return Err("Dữ liệu tầng, mode hoặc dạng dao động chưa đầy đủ".into());
+    }
+    let mut stories = Vec::new();
+    let mut story_ids = HashSet::new();
+    for row in raw_stories {
+        let id = number(&row, "id")?;
+        let name = row
+            .get("label")
+            .and_then(Value::as_str)
+            .ok_or("Thiếu tên tầng")?
+            .to_owned();
+        let mass = row
+            .get("Mass")
+            .and_then(Value::as_f64)
+            .ok_or("Thiếu khối lượng tầng")?;
+        if id <= 0 || name.is_empty() || !mass.is_finite() || mass < 0. || !story_ids.insert(id) {
+            return Err("Dữ liệu tầng không hợp lệ hoặc trùng mã".into());
+        }
+        stories.push(StructuralStory { id, name, mass });
+    }
+    stories.sort_by_key(|s| s.id);
+    let mut shapes: HashMap<i64, HashMap<i64, f64>> = HashMap::new();
+    for row in raw_shapes {
+        let mode = number(&row, "mode_id")?;
+        let story = number(&row, "order_id")?;
+        let value = row
+            .get("u")
+            .and_then(Value::as_f64)
+            .ok_or("Thiếu dạng dao động")?;
+        if !value.is_finite()
+            || !story_ids.contains(&story)
+            || shapes
+                .entry(mode)
+                .or_default()
+                .insert(story, value)
+                .is_some()
+        {
+            return Err("Dạng dao động không hợp lệ hoặc bị trùng".into());
+        }
+    }
+    let mut modes = Vec::new();
+    let mut mode_ids = HashSet::new();
+    for row in raw_modes {
+        let id = number(&row, "mode_id")?;
+        let direction = match row.get("dir") {
+            Some(Value::String(s)) if s.eq_ignore_ascii_case("X") => "X",
+            Some(Value::String(s)) if s.eq_ignore_ascii_case("Y") => "Y",
+            Some(v) if v.as_i64() == Some(1) => "X",
+            Some(v) if v.as_i64() == Some(2) => "Y",
+            _ => return Err("Phương dao động không hợp lệ".into()),
+        }
+        .to_owned();
+        let period = row
+            .get("period")
+            .and_then(Value::as_f64)
+            .ok_or("Thiếu chu kỳ")?;
+        let shape = shapes.remove(&id).ok_or("Thiếu dạng dao động")?;
+        if id <= 0
+            || !mode_ids.insert(id)
+            || !period.is_finite()
+            || period <= 0.
+            || shape.len() != stories.len()
+        {
+            return Err("Mode hoặc dạng dao động không hợp lệ".into());
+        }
+        modes.push(StructuralMode {
+            id,
+            direction,
+            period,
+            shapes: shape,
+        });
+    }
+    if !shapes.is_empty() {
+        return Err("Dạng dao động không có mode tương ứng".into());
+    }
+    modes.sort_by_key(|m| m.id);
+    Ok(Some(StructuralModel { stories, modes }))
+}
+fn set_excel_cell(
+    xml: &mut String,
+    address: &str,
+    text: &str,
+    numeric: bool,
+) -> Result<(), String> {
+    let pattern = format!(
+        r#"<c\s+r="{}"([^>]*?)(?:/>|>.*?</c>)"#,
+        regex::escape(address)
+    );
+    let re = regex::Regex::new(&pattern).map_err(|e| e.to_string())?;
+    let caps = re
+        .captures(xml)
+        .ok_or_else(|| format!("Mẫu thiếu ô {address}"))?;
+    let mut attrs = caps[1].to_owned();
+    let type_re = regex::Regex::new(r#"\s+t="[^"]*""#).unwrap();
+    attrs = type_re.replace_all(&attrs, "").into_owned();
+    let escaped = text
+        .replace('&', "&amp;")
+        .replace('<', "&lt;")
+        .replace('>', "&gt;");
+    let replacement = if numeric {
+        format!("<c r=\"{address}\"{attrs}><v>{escaped}</v></c>")
+    } else {
+        format!(
+            "<c r=\"{address}\"{attrs} t=\"inlineStr\"><is><t xml:space=\"preserve\">{escaped}</t></is></c>"
+        )
+    };
+    *xml = re
+        .replacen(xml, 1, regex::NoExpand(&replacement))
+        .into_owned();
+    Ok(())
+}
+impl App {
+    fn load(&mut self, path: PathBuf) -> Result<(), String> {
+        let content = fs::read_to_string(&path).map_err(|e| e.to_string())?;
+        let tables = parse_tables(&content)?;
+        let model = parse_structural_model(&tables)?;
+        let parse_table = |name: &str| -> Result<Value, String> {
+            let rows: Vec<_> = tables.iter().filter(|t| t.0 == name).collect();
+            if rows.len() != 1 || rows[0].1.len() != 1 {
+                return Err(format!("Bảng {name} không hợp lệ"));
+            }
+            serde_json::from_str(&rows[0].1[0]).map_err(|e| e.to_string())
+        };
+        let design = parse_table("DESIGN CONFIG")?;
+        let general = parse_table("PROJECT CONFIG")?;
+        let loc = design.get("Building_Location").ok_or("Thiếu địa điểm")?;
+        let province = number(loc, "TinhThanh_ID")?;
+        let district = number(loc, "QuanHuyen_ID")?;
+        if !self.provinces.iter().any(|p| p.id == province)
+            || !self
+                .districts
+                .iter()
+                .any(|d| d.id == district && d.province == province)
+        {
+            return Err("Không tìm thấy địa điểm trong QC02".into());
+        }
+        let soil = id_index(number(&general, "C_LoaiNenDat_ID")?, &[1, 2, 3, 4, 5])?;
+        let consequence = id_index(number(&general, "D_Gamma_ID")?, &[0, 1, 2, 3])?;
+        let ductility = id_index(number(&general, "E_CapDeo_ID")?, &[3, 1, 2])?;
+        let structural = id_index(number(&general, "F_DacDiemKetCau_ID")?, &[1, 2, 5, 3, 4])?;
+        let method = id_index(number(&general, "K_Method_ID")?, &[0, 1, 2])?;
+        let kw = general
+            .get("G_Kw")
+            .and_then(Value::as_f64)
+            .ok_or("Thiếu hệ số kw")?
+            .to_string();
+        let option = general
+            .get("L_TuyChonGiaToc")
+            .ok_or("Thiếu tùy chọn gia tốc")?;
+        let acceleration_g = if option
+            .get("A_isDefault")
+            .and_then(Value::as_bool)
+            .unwrap_or(true)
+        {
+            None
+        } else {
+            let v = option
+                .get("C_Value")
+                .and_then(Value::as_f64)
+                .ok_or("Thiếu gia tốc")?;
+            Some(
+                if option
+                    .get("B_isRealValue")
+                    .and_then(Value::as_bool)
+                    .unwrap_or(false)
+                {
+                    v / 9.81
+                } else {
+                    v
+                },
+            )
+        };
+        self.province = province;
+        self.district = district;
+        self.soil = soil;
+        self.consequence = consequence;
+        self.ductility = ductility;
+        self.structural = structural;
+        self.method = method;
+        self.kw = kw;
+        self.regular_elevation = general
+            .get("H_Deudantheomatdung")
+            .and_then(Value::as_bool)
+            .unwrap_or(true);
+        self.regular_plan = general
+            .get("I_Deudantheomatbang")
+            .and_then(Value::as_bool)
+            .unwrap_or(true);
+        self.acceleration_g = acceleration_g;
+        self.tables = Some(tables);
+        self.model = model;
+        self.path = Some(path);
+        self.results.clear();
+        self.status = match &self.model {
+            Some(m) => format!("Đã đọc {} tầng và {} mode", m.stories.len(), m.modes.len()),
+            None => "Đã đọc tệp; chưa có dữ liệu tầng và mode".into(),
+        };
+        if self.method == 0 {
+            self.calculate()?;
+        }
+        Ok(())
+    }
+    fn save(&mut self, path: PathBuf) -> Result<(), String> {
+        self.parameters()?;
+        let mut tables = match &self.tables {
+            Some(t) => t.clone(),
+            None => parse_tables(EMPTY_PROJECT)?,
+        };
+        for (name, rows) in &mut tables {
+            if name != "DESIGN CONFIG" && name != "PROJECT CONFIG" {
+                continue;
+            }
+            if rows.len() != 1 {
+                return Err(format!("Bảng {name} không hợp lệ"));
+            }
+            let mut value: Value = serde_json::from_str(&rows[0]).map_err(|e| e.to_string())?;
+            if name == "DESIGN CONFIG" {
+                let location = value
+                    .get_mut("Building_Location")
+                    .and_then(Value::as_object_mut)
+                    .ok_or("Thiếu địa điểm")?;
+                location.insert("TinhThanh_ID".into(), self.province.into());
+                location.insert("QuanHuyen_ID".into(), self.district.into());
+            } else {
+                let fields = value.as_object_mut().ok_or("Cấu hình không hợp lệ")?;
+                fields.insert("C_LoaiNenDat_ID".into(), [1, 2, 3, 4, 5][self.soil].into());
+                fields.insert("D_Gamma_ID".into(), [0, 1, 2, 3][self.consequence].into());
+                fields.insert("E_CapDeo_ID".into(), [3, 1, 2][self.ductility].into());
+                fields.insert(
+                    "F_DacDiemKetCau_ID".into(),
+                    [1, 2, 5, 3, 4][self.structural].into(),
+                );
+                let kw: f64 = self.kw.parse().map_err(|_| "Hệ số kw không hợp lệ")?;
+                fields.insert("G_Kw".into(), serde_json::json!(kw));
+                fields.insert("K_Method_ID".into(), self.method.into());
+                fields.insert("H_Deudantheomatdung".into(), self.regular_elevation.into());
+                fields.insert("I_Deudantheomatbang".into(), self.regular_plan.into());
+                let option = fields
+                    .get_mut("L_TuyChonGiaToc")
+                    .and_then(Value::as_object_mut)
+                    .ok_or("Thiếu tùy chọn gia tốc")?;
+                option.insert("A_isDefault".into(), self.acceleration_g.is_none().into());
+                if let Some(v) = self.acceleration_g {
+                    option.insert("B_isRealValue".into(), false.into());
+                    option.insert("C_Value".into(), serde_json::json!(v));
+                }
+            }
+            rows[0] = serde_json::to_string(&value).map_err(|e| e.to_string())?;
+        }
+        let mut data = String::new();
+        for (name, rows) in &tables {
+            data.push_str("TABLE*");
+            data.push_str(name);
+            data.push('\n');
+            for row in rows {
+                data.push_str(row);
+                data.push('\n');
+            }
+        }
+        let directory = path.parent().ok_or("Đường dẫn không hợp lệ")?;
+        let mut temporary =
+            tempfile::NamedTempFile::new_in(directory).map_err(|e| e.to_string())?;
+        temporary
+            .write_all(data.as_bytes())
+            .and_then(|_| temporary.as_file().sync_all())
+            .map_err(|e| e.to_string())?;
+        temporary.persist(&path).map_err(|e| e.to_string())?;
+        self.tables = Some(tables);
+        self.path = Some(path);
+        Ok(())
+    }
+    fn parameters(&self) -> Result<(f64, f64, f64, f64, f64, f64, f64), String> {
+        let p = self
+            .provinces
+            .iter()
+            .find(|x| x.id == self.province)
+            .ok_or("Chưa chọn tỉnh")?;
+        let d = self
+            .districts
+            .iter()
+            .find(|x| x.id == self.district && x.province == self.province)
+            .ok_or("Chưa chọn huyện")?;
+        let (s, tb, tc, td) = match (p.spectrum, self.soil) {
+            (1, 0) => (1., 0.05, 0.25, 1.2),
+            (1, 1) => (1.35, 0.05, 0.25, 1.2),
+            (1, 2) => (1.15, 0.2, 0.6, 2.),
+            (1, 3) => (1.8, 0.1, 0.3, 2.),
+            (1, 4) => (1.4, 0.15, 0.5, 2.),
+            (2, 0) => (1., 0.05, 0.25, 1.2),
+            (2, 1) => (1.2, 0.15, 0.5, 2.),
+            (2, 2) => (1.15, 0.2, 0.8, 2.),
+            (2, 3) => (1.35, 0.2, 0.8, 2.),
+            (2, 4) => (1.6, 0.05, 0.25, 1.2),
+            _ => return Err("Thiếu thông số phổ".into()),
+        };
+        let kw: f64 = self.kw.parse().map_err(|_| "Hệ số kw không hợp lệ")?;
+        if !kw.is_finite() || kw <= 0. {
+            return Err("Hệ số kw không hợp lệ".into());
+        }
+        let mut alpha = match (self.ductility, self.structural) {
+            (1 | 2, 0) => 1.3,
+            (1, 1) => 1.2,
+            (2, 1 | 3) => 1.1,
+            _ => 1.,
+        };
+        if self.ductility > 0 && !self.regular_plan {
+            alpha = (1. + alpha) / 2.;
+        }
+        let mut q: f64 = match (self.ductility, self.structural) {
+            (0, _) => 1.5,
+            (1, 0 | 1) => 3. * alpha,
+            (1, 2) => 1.5,
+            (1, 3) => 3.,
+            (1, 4) => 2.,
+            (2, 0 | 1) => 4.5 * alpha,
+            (2, 2) => 2.,
+            (2, 3) => 4. * alpha,
+            (2, 4) => 3.,
+            _ => return Err("Hệ kết cấu không hợp lệ".into()),
+        };
+        if self.ductility > 0 && !self.regular_elevation {
+            q *= 0.8;
+        }
+        q = (q * kw).max(1.5);
+        let ag = self.acceleration_g.unwrap_or(d.ag) * 9.81;
+        let gamma = [0.8, 1., 1.2, 1.4][self.consequence];
+        Ok((ag, gamma, s, tb, tc, td, q))
+    }
+    fn calculate(&mut self) -> Result<(), String> {
+        if self.method != 0 {
+            return Err("Phương pháp này chưa được hỗ trợ".into());
+        }
+        let (ag, gamma, s, tb, tc, td, q) = self.parameters()?;
+        let a = ag * gamma;
+        self.results = (0..=100)
+            .map(|i| {
+                let t = i as f64 / 10.;
+                let v = if t < tb {
+                    a * s * (2. / 3. + t / tb * (2.5 / q - 2. / 3.))
+                } else if t < tc {
+                    a * s * 2.5 / q
+                } else if t < td {
+                    (a * s * 2.5 / q * tc / t).max(0.2 * a)
+                } else {
+                    (a * s * 2.5 / q * tc * td / (t * t)).max(0.2 * a)
+                };
+                (t, v)
+            })
+            .collect();
+        Ok(())
+    }
+    fn export_spectrum(&mut self, path: &Path) -> Result<(), String> {
+        self.calculate()?;
+        let stem = path
+            .file_stem()
+            .and_then(|v| v.to_str())
+            .ok_or("Tên tệp không hợp lệ")?;
+        let txt_path = path.with_file_name(format!("{stem} Pho.txt"));
+        if txt_path.exists() {
+            return Err(format!(
+                "Tệp phổ đã tồn tại: {}. Hãy chọn tên khác.",
+                txt_path.display()
+            ));
+        }
+        let (ag, gamma, s, tb, tc, td, q) = self.parameters()?;
+        let province = self
+            .provinces
+            .iter()
+            .find(|p| p.id == self.province)
+            .ok_or("Thiếu tỉnh")?;
+        let district = self
+            .districts
+            .iter()
+            .find(|d| d.id == self.district)
+            .ok_or("Thiếu huyện")?;
+        let mut archive =
+            zip::ZipArchive::new(Cursor::new(SPECTRUM_TEMPLATE)).map_err(|e| e.to_string())?;
+        let mut output = Cursor::new(Vec::new());
+        {
+            let mut writer = zip::ZipWriter::new(&mut output);
+            for index in 0..archive.len() {
+                let mut file = archive.by_index(index).map_err(|e| e.to_string())?;
+                let name = file.name().to_owned();
+                if name == "xl/calcChain.xml" {
+                    continue;
+                }
+                let mut bytes = Vec::new();
+                file.read_to_end(&mut bytes).map_err(|e| e.to_string())?;
+                if name == "xl/_rels/workbook.xml.rels" {
+                    let xml = String::from_utf8(bytes).map_err(|e| e.to_string())?;
+                    let re =
+                        regex::Regex::new(r#"<Relationship\b[^>]*Type="[^"]*/calcChain"[^>]*/>"#)
+                            .unwrap();
+                    if !re.is_match(&xml) {
+                        return Err("Không tìm thấy liên kết chuỗi tính toán".into());
+                    }
+                    bytes = re.replace(&xml, "").into_owned().into_bytes();
+                } else if name == "[Content_Types].xml" {
+                    let xml = String::from_utf8(bytes).map_err(|e| e.to_string())?;
+                    let re =
+                        regex::Regex::new(r#"<Override\b[^>]*PartName="/xl/calcChain.xml"[^>]*/>"#)
+                            .unwrap();
+                    if !re.is_match(&xml) {
+                        return Err("Không tìm thấy khai báo chuỗi tính toán".into());
+                    }
+                    bytes = re.replace(&xml, "").into_owned().into_bytes();
+                } else if name == "xl/worksheets/sheet1.xml" {
+                    let mut xml = String::from_utf8(bytes).map_err(|e| e.to_string())?;
+                    let texts = [
+                        ("F5", province.name.as_str()),
+                        ("F6", district.name.as_str()),
+                        ("F7", SOILS[self.soil]),
+                        ("F10", DUCTILITIES[self.ductility]),
+                        ("F11", STRUCTURES[self.structural]),
+                    ];
+                    for (cell, value) in texts {
+                        set_excel_cell(&mut xml, cell, value, false)?;
+                    }
+                    set_excel_cell(
+                        &mut xml,
+                        "F8",
+                        &format!("Loại {}", province.spectrum),
+                        false,
+                    )?;
+                    set_excel_cell(
+                        &mut xml,
+                        "F12",
+                        &format!(
+                            "Đứng: {}; Mặt bằng: {}",
+                            if self.regular_elevation {
+                                "Có"
+                            } else {
+                                "Không"
+                            },
+                            if self.regular_plan { "Có" } else { "Không" }
+                        ),
+                        false,
+                    )?;
+                    for (cell, value) in [
+                        ("F9", gamma),
+                        ("F13", self.kw.parse().map_err(|_| "kw không hợp lệ")?),
+                        ("E17", ag / 9.81),
+                        ("E18", ag),
+                        ("E19", ag * gamma),
+                        ("E20", s),
+                        ("E21", tb),
+                        ("E22", tc),
+                        ("E23", td),
+                        ("E24", q),
+                    ] {
+                        set_excel_cell(&mut xml, cell, &value.to_string(), true)?;
+                    }
+                    for i in 0..21 {
+                        set_excel_cell(
+                            &mut xml,
+                            &format!("C{}", 39 + i),
+                            &self.results[i].1.to_string(),
+                            true,
+                        )?;
+                    }
+                    for i in 21..41 {
+                        set_excel_cell(
+                            &mut xml,
+                            &format!("F{}", 39 + i - 21),
+                            &self.results[i].1.to_string(),
+                            true,
+                        )?;
+                    }
+                    set_excel_cell(&mut xml, "F59", &self.results[100].1.to_string(), true)?;
+                    bytes = xml.into_bytes();
+                } else if name == "xl/worksheets/sheet3.xml" {
+                    let mut xml = String::from_utf8(bytes).map_err(|e| e.to_string())?;
+                    for i in 0..41 {
+                        set_excel_cell(
+                            &mut xml,
+                            &format!("B{}", i + 1),
+                            &self.results[i].1.to_string(),
+                            true,
+                        )?;
+                    }
+                    bytes = xml.into_bytes();
+                } else if name == "xl/charts/chart1.xml" {
+                    let mut xml = String::from_utf8(bytes).map_err(|e| e.to_string())?;
+                    let start = xml.find("<c:yVal>").ok_or("Thiếu dữ liệu biểu đồ")?;
+                    let end = xml[start..]
+                        .find("</c:yVal>")
+                        .ok_or("Thiếu dữ liệu biểu đồ")?
+                        + start;
+                    let mut segment = xml[start..end].to_owned();
+                    for i in 0..41 {
+                        let re = regex::Regex::new(&format!(
+                            r#"(<c:pt idx="{}"><c:v>)[^<]*(</c:v></c:pt>)"#,
+                            i
+                        ))
+                        .unwrap();
+                        if !re.is_match(&segment) {
+                            return Err(format!("Thiếu điểm biểu đồ {i}"));
+                        }
+                        segment = re
+                            .replace(&segment, format!("${{1}}{}${{2}}", self.results[i].1))
+                            .into_owned();
+                    }
+                    xml.replace_range(start..end, &segment);
+                    bytes = xml.into_bytes();
+                }
+                let options =
+                    zip::write::SimpleFileOptions::default().compression_method(file.compression());
+                writer
+                    .start_file(name, options)
+                    .map_err(|e| e.to_string())?;
+                writer.write_all(&bytes).map_err(|e| e.to_string())?;
+            }
+            writer.finish().map_err(|e| e.to_string())?;
+        }
+        let mut temporary =
+            tempfile::NamedTempFile::new_in(path.parent().ok_or("Đường dẫn không hợp lệ")?)
+                .map_err(|e| e.to_string())?;
+        temporary
+            .write_all(output.get_ref())
+            .and_then(|_| temporary.as_file().sync_all())
+            .map_err(|e| e.to_string())?;
+        let text = self
+            .results
+            .iter()
+            .enumerate()
+            .map(|(i, (t, v))| {
+                format!(
+                    "{}\t{}",
+                    if i == 100 {
+                        "10".to_owned()
+                    } else {
+                        format!("{t:.4}")
+                    },
+                    spectrum_display(*v)
+                )
+            })
+            .collect::<Vec<_>>()
+            .join("\r\n")
+            + "\r\n";
+        let mut txt =
+            tempfile::NamedTempFile::new_in(path.parent().ok_or("Đường dẫn không hợp lệ")?)
+                .map_err(|e| e.to_string())?;
+        txt.write_all(text.as_bytes())
+            .and_then(|_| txt.as_file().sync_all())
+            .map_err(|e| e.to_string())?;
+        txt.persist_noclobber(&txt_path)
+            .map_err(|e| e.to_string())?;
+        if let Err(e) = temporary.persist(path) {
+            let _ = fs::remove_file(&txt_path);
+            return Err(e.to_string());
+        }
+        Ok(())
+    }
+}
+
+fn combo(ui: &mut egui::Ui, id: &str, idx: &mut usize, labels: &[&str]) -> bool {
+    let mut changed = false;
+    egui::ComboBox::from_id_salt(id)
+        .selected_text(labels[*idx])
+        .width(135.)
+        .truncate()
+        .show_ui(ui, |ui| {
+            for (i, label) in labels.iter().enumerate() {
+                changed |= ui.selectable_value(idx, i, *label).changed();
+            }
+        });
+    changed
+}
+fn icon_button(
+    ui: &mut egui::Ui,
+    icons: &[egui::TextureHandle],
+    index: usize,
+    label: &str,
+) -> egui::Response {
+    if let Some(icon) = icons.get(index) {
+        ui.add(egui::Button::image(
+            egui::Image::new(icon).fit_to_exact_size(egui::vec2(22., 22.)),
+        ))
+        .on_hover_text(label)
+    } else {
+        ui.button(label)
+    }
+}
+fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip: &str) {
+    if let Some(icon) = icons.get(9) {
+        if ui
+            .add(
+                egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(16., 16.)))
+                    .frame(false),
+            )
+            .on_hover_text(tip)
+            .clicked()
+        {
+            ui.ctx().open_url(egui::OpenUrl::new_tab(url));
+        }
+    }
+}
+// Exact path data from MaterialDesignThemes.Wpf.PackIconDataFactory used by the archived WPF view.
+fn wpf_icon(ctx: &egui::Context, name: &str, path: &str, color: &str) -> egui::TextureHandle {
+    let svg = format!(
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 24 24\"><path fill=\"{color}\" d=\"{path}\"/></svg>"
+    );
+    let tree = resvg::usvg::Tree::from_str(&svg, &resvg::usvg::Options::default())
+        .expect("WPF icon geometry");
+    let mut pixmap = resvg::tiny_skia::Pixmap::new(48, 48).expect("icon size");
+    resvg::render(
+        &tree,
+        resvg::tiny_skia::Transform::identity(),
+        &mut pixmap.as_mut(),
+    );
+    ctx.load_texture(
+        name,
+        egui::ColorImage::from_rgba_premultiplied([48, 48], pixmap.data()),
+        egui::TextureOptions::LINEAR,
+    )
+}
+fn original_bitmap(ctx: &egui::Context, name: &str, data: &[u8]) -> egui::TextureHandle {
+    let image = image::load_from_memory(data)
+        .expect("original EQL resource")
+        .to_rgba8();
+    ctx.load_texture(
+        name,
+        egui::ColorImage::from_rgba_unmultiplied(
+            [image.width() as usize, image.height() as usize],
+            image.as_raw(),
+        ),
+        egui::TextureOptions::LINEAR,
+    )
+}
+impl eframe::App for App {
+    fn ui(&mut self, ui: &mut egui::Ui, _: &mut eframe::Frame) {
+        if self.icons.is_empty() {
+            let ctx = ui.ctx();
+            self.icons.push(wpf_icon(ctx,"new","M13,9V3.5L18.5,9M6,2C4.89,2 4,2.89 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2H6Z","#388e3c"));
+            self.icons.push(wpf_icon(ctx,"open","M19,20H4C2.89,20 2,19.1 2,18V6C2,4.89 2.89,4 4,4H10L12,6H19A2,2 0 0,1 21,8H21L4,8V18L6.14,10H23.21L20.93,18.5C20.7,19.37 19.92,20 19,20Z","#ff8c00"));
+            self.icons.push(wpf_icon(ctx,"save","M15,9H5V5H15M12,19A3,3 0 0,1 9,16A3,3 0 0,1 12,13A3,3 0 0,1 15,16A3,3 0 0,1 12,19M17,3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V7L17,3Z","#094bac"));
+            self.icons.push(wpf_icon(
+                ctx,
+                "run",
+                "M8,5.14V19.14L19,12.14L8,5.14Z",
+                "#094bac",
+            ));
+            self.icons.push(wpf_icon(ctx,"excel","M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M15.8,20H14L12,16.6L10,20H8.2L11.1,15.5L8.2,11H10L12,14.4L14,11H15.8L12.9,15.5L15.8,20M13,9V3.5L18.5,9H13Z","#388e3c"));
+            self.icons.push(wpf_icon(ctx,"copy","M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z","#388e3c"));
+            self.icons.push(original_bitmap(
+                ctx,
+                "logo",
+                include_bytes!(
+                    "../../Resources/HA_EQL/Assets/embedded/assets/logo/icon_eql_2026.ico"
+                ),
+            ));
+            self.icons.push(original_bitmap(
+                ctx,
+                "etabs",
+                include_bytes!(
+                    "../../Resources/HA_EQL/Assets/embedded/assets/images/button/load_etabs_sap.png"
+                ),
+            ));
+            self.icons.push(wpf_icon(ctx,"mdb","M12,3C7.58,3 4,4.79 4,7C4,9.21 7.58,11 12,11C16.42,11 20,9.21 20,7C20,4.79 16.42,3 12,3M4,9V12C4,14.21 7.58,16 12,16C16.42,16 20,14.21 20,12V9C20,11.21 16.42,13 12,13C7.58,13 4,11.21 4,9M4,14V17C4,19.21 7.58,21 12,21C16.42,21 20,19.21 20,17V14C20,16.21 16.42,18 12,18C7.58,18 4,16.21 4,14Z","#388e3c"));
+            self.icons.push(original_bitmap(
+                ctx,
+                "info",
+                include_bytes!(
+                    "../../Resources/HA_EQL/Assets/embedded/assets/images/button/info-32.png"
+                ),
+            ));
+        }
+        egui::Panel::top("top").show(ui, |ui| {
+            egui::Frame::new()
+                .fill(Color32::from_rgb(56, 142, 60))
+                .inner_margin(egui::Margin::symmetric(7, 3))
+                .show(ui, |ui| {
+                    ui.set_min_width(ui.available_width());
+                    ui.horizontal(|ui| {
+                        if let Some(logo) = self.icons.get(6) {
+                            ui.add(egui::Image::new(logo).fit_to_exact_size(egui::vec2(17., 17.)));
+                        }
+                        let title = self
+                            .path
+                            .as_ref()
+                            .and_then(|p| p.file_name())
+                            .map(|n| n.to_string_lossy().into_owned())
+                            .unwrap_or_else(|| "Unsaved File".into());
+                        let response = ui.add(
+                            egui::Label::new(
+                                egui::RichText::new(format!("HA EQL1 - File = [{title}]"))
+                                    .color(Color32::WHITE),
+                            )
+                            .sense(egui::Sense::click_and_drag()),
+                        );
+                        if response.drag_started() {
+                            ui.ctx().send_viewport_cmd(egui::ViewportCommand::StartDrag);
+                        }
+                        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                            if ui
+                                .add(
+                                    egui::Button::new(
+                                        egui::RichText::new("X").color(Color32::WHITE),
+                                    )
+                                    .frame(false),
+                                )
+                                .clicked()
+                            {
+                                ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
+                            }
+                            if ui
+                                .add(
+                                    egui::Button::new(
+                                        egui::RichText::new("—").color(Color32::WHITE),
+                                    )
+                                    .frame(false),
+                                )
+                                .clicked()
+                            {
+                                ui.ctx()
+                                    .send_viewport_cmd(egui::ViewportCommand::Minimized(true));
+                            }
+                        });
+                    });
+                });
+            egui::MenuBar::new().ui(ui, |ui| {
+                ui.menu_button("File", |ui| {
+                    if ui.button("New").clicked() {
+                        *self = Self::default();
+                        ui.close();
+                    }
+                    if ui.button("Open").clicked() {
+                        if let Some(p) = rfd::FileDialog::new()
+                            .add_filter("EQL 2026", &["eql26"])
+                            .pick_file()
+                        {
+                            if let Err(e) = self.load(p) {
+                                self.status = e;
+                            }
+                        }
+                        ui.close();
+                    }
+                    if ui.button("Save").clicked() {
+                        let path = self.path.clone().or_else(|| {
+                            rfd::FileDialog::new()
+                                .add_filter("EQL 2026", &["eql26"])
+                                .set_file_name("Untitled.eql26")
+                                .save_file()
+                        });
+                        if let Some(path) = path {
+                            self.status = match self.save(path) {
+                                Ok(()) => "Đã lưu tệp".into(),
+                                Err(e) => e,
+                            };
+                        }
+                        ui.close();
+                    }
+                    if ui.button("Save As").clicked() {
+                        if let Some(path) = rfd::FileDialog::new()
+                            .add_filter("EQL 2026", &["eql26"])
+                            .set_file_name("Untitled.eql26")
+                            .save_file()
+                        {
+                            self.status = match self.save(path) {
+                                Ok(()) => "Đã lưu tệp".into(),
+                                Err(e) => e,
+                            };
+                        }
+                        ui.close();
+                    }
+                    if ui.button("Thoát").clicked() {
+                        ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
+                    }
+                });
+            });
+            ui.horizontal(|ui| {
+                if icon_button(ui, &self.icons, 0, "Tạo file mới").clicked() {
+                    *self = Self::default();
+                }
+                if icon_button(ui, &self.icons, 1, "Mở file cũ").clicked() {
+                    if let Some(p) = rfd::FileDialog::new()
+                        .add_filter("EQL 2026", &["eql26"])
+                        .pick_file()
+                    {
+                        if let Err(e) = self.load(p) {
+                            self.status = e;
+                        }
+                    }
+                }
+                if icon_button(ui, &self.icons, 2, "Lưu file").clicked() {
+                    let path = self.path.clone().or_else(|| {
+                        rfd::FileDialog::new()
+                            .add_filter("EQL 2026", &["eql26"])
+                            .set_file_name("Untitled.eql26")
+                            .save_file()
+                    });
+                    if let Some(path) = path {
+                        self.status = match self.save(path) {
+                            Ok(()) => "Đã lưu tệp".into(),
+                            Err(e) => e,
+                        };
+                    }
+                }
+                ui.separator();
+                ui.add_enabled_ui(false, |ui| {
+                    icon_button(ui, &self.icons, 7, "Đọc dữ liệu từ ETABS - SAP2000");
+                    icon_button(ui, &self.icons, 8, "Đọc dữ liệu từ MDB / ACCDB");
+                });
+                ui.separator();
+                if icon_button(ui, &self.icons, 3, "Tính toán").clicked() {
+                    self.status = match self.calculate() {
+                        Ok(()) => "Đã tính phổ".into(),
+                        Err(e) => e,
+                    };
+                }
+                if icon_button(ui, &self.icons, 4, "Xuất thuyết minh").clicked() {
+                    if let Some(path) = rfd::FileDialog::new()
+                        .add_filter("Excel", &["xlsx"])
+                        .set_file_name("10 04 Dong Dat.xlsx")
+                        .save_file()
+                    {
+                        self.status = match self.export_spectrum(&path) {
+                            Ok(()) => "Đã xuất thuyết minh phổ".into(),
+                            Err(e) => e,
+                        };
+                    }
+                }
+                if icon_button(ui, &self.icons, 5, "Copy số liệu").clicked() {
+                    if self.results.len() >= 41 {
+                        ui.ctx().copy_text(
+                            self.results
+                                .iter()
+                                .take(41)
+                                .map(|(t, v)| format!("{t:.4}\t{}", spectrum_display(*v)))
+                                .collect::<Vec<_>>()
+                                .join("\n"),
+                        );
+                        self.status = "Đã sao chép".into();
+                    } else {
+                        self.status = "Hãy tính giá trị phổ trước khi sao chép".into();
+                    }
+                }
+            });
+        });
+        egui::CentralPanel::default().show(ui, |ui| {
+            ui.columns(2, |cols| {
+                let left = &mut cols[0];
+                left.group(|ui| {
+                    ui.label("Địa điểm xây dựng công trình");
+                    egui::Grid::new("location")
+                        .num_columns(3)
+                        .spacing([5., 5.])
+                        .show(ui, |ui| {
+                            ui.add_sized([165., 22.], egui::Label::new("Tỉnh, thành phố"));
+                            let title = self
+                                .provinces
+                                .iter()
+                                .find(|p| p.id == self.province)
+                                .map(|p| p.name.as_str())
+                                .unwrap_or("Chọn tỉnh");
+                            egui::ComboBox::from_id_salt("province")
+                                .selected_text(title)
+                                .width(145.)
+                                .show_ui(ui, |ui| {
+                                    for p in &self.provinces {
+                                        if ui
+                                            .selectable_value(&mut self.province, p.id, &p.name)
+                                            .changed()
+                                        {
+                                            self.district = self
+                                                .districts
+                                                .iter()
+                                                .find(|d| d.province == p.id)
+                                                .map(|d| d.id)
+                                                .unwrap_or(0);
+                                            self.results.clear();
+                                        }
+                                    }
+                                });
+                            ui.label(""); ui.end_row();
+                            ui.label("Quận, Huyện");
+                            let title = self
+                                .districts
+                                .iter()
+                                .find(|d| d.id == self.district)
+                                .map(|d| d.name.as_str())
+                                .unwrap_or("Chọn huyện");
+                            egui::ComboBox::from_id_salt("district")
+                                .selected_text(title)
+                                .width(145.)
+                                .show_ui(ui, |ui| {
+                                    for d in self
+                                        .districts
+                                        .iter()
+                                        .filter(|d| d.province == self.province)
+                                    {
+                                        if ui
+                                            .selectable_value(&mut self.district, d.id, &d.name)
+                                            .changed()
+                                        {
+                                            self.results.clear();
+                                        }
+                                    }
+                                });
+                            ui.label(""); ui.end_row();
+                            ui.label("Loại phổ áp dụng");
+                            ui.label(
+                                self.provinces
+                                    .iter()
+                                    .find(|p| p.id == self.province)
+                                    .map(|p| p.spectrum.to_string())
+                                    .unwrap_or_default(),
+                            );
+                            info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/danh-sach-tinh-thanh-moi","Danh sách tỉnh, thành phố");
+                            ui.end_row();
+                            ui.label("Loại nền đất");
+                            if combo(ui, "soil", &mut self.soil, &SOILS) {
+                                self.results.clear();
+                            }
+                            info_button(ui,&self.icons,"https://ketcausoft.com/huong-dan/posts/loai-nen-dat-trong-thiet-ke-khang-chan?soft=3","Loại nền đất");
+                            ui.end_row();
+                            ui.label("Gia tốc nền");
+                            if ui
+                                .link(
+                                    self.acceleration_g
+                                        .map(|x| format!("{x:.4} g"))
+                                        .unwrap_or_else(|| "Theo địa danh".into()),
+                                )
+                                .clicked()
+                            {
+                                self.acceleration_custom = self.acceleration_g.is_some();
+                                self.acceleration_real = false;
+                                self.acceleration_input =
+                                    self.acceleration_g.unwrap_or(0.1).to_string();
+                                self.acceleration_dialog = true;
+                            }
+                            info_button(ui,&self.icons,"https://ketcausoft.com/huong-dan/posts/gia-tri-gia-toc-tuy-chinh?soft=3","Giá trị gia tốc tùy chỉnh");
+                            ui.end_row();
+                        });
+                });
+                left.group(|ui| {
+                    ui.label("Đặc điểm công trình");
+                    egui::Grid::new("building")
+                        .num_columns(3)
+                        .spacing([5., 5.])
+                        .show(ui, |ui| {
+                            ui.add_sized([165., 22.], egui::Label::new("Cấp hậu quả công trình"));
+                            ui.allocate_ui_with_layout(egui::vec2(135.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                                egui::ComboBox::from_id_salt("consequence").selected_text(CONSEQUENCES[self.consequence]).width(66.).show_ui(ui,|ui|{for (i,label) in CONSEQUENCES.iter().enumerate(){if ui.selectable_value(&mut self.consequence,i,*label).changed(){self.results.clear();}}});
+                                ui.add_enabled(false,egui::TextEdit::singleline(&mut [0.8,1.,1.2,1.4][self.consequence].to_string()).desired_width(55.));
+                            });
+                            info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/cap-hau-qua-cong-trinh-xay-dung","Cấp hậu quả công trình xây dựng");
+                            ui.end_row();
+                            ui.label("Cấp dẻo công trình");
+                            if combo(ui, "ductility", &mut self.ductility, &DUCTILITIES) {
+                                self.results.clear();
+                            }
+                            ui.label("");
+                            ui.end_row();
+                            ui.label("Đặc điểm hệ kết cấu");
+                            ui.allocate_ui_with_layout(egui::vec2(135.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                                ui.add_enabled_ui(self.ductility > 0, |ui| {
+                                    if combo(ui, "structural", &mut self.structural, &STRUCTURES) {self.results.clear();}
+                                });
+                            });
+                            ui.label("");
+                            ui.end_row();
+                            ui.label("Hệ số phản ánh dạng phá hoại, kw");
+                            if ui
+                                .add_enabled(
+                                    self.ductility > 0,
+                                    egui::TextEdit::singleline(&mut self.kw).desired_width(80.),
+                                )
+                                .changed()
+                            {
+                                self.results.clear();
+                            }
+                            ui.label("");
+                            ui.end_row();
+                        });
+                    if ui
+                        .add_enabled(
+                            self.ductility > 0,
+                            egui::Checkbox::new(
+                                &mut self.regular_elevation,
+                                "Công trình đều đặn theo mặt đứng",
+                            ),
+                        )
+                        .changed()
+                    {
+                        self.results.clear();
+                    }
+                    if ui
+                        .add_enabled(
+                            self.ductility > 0,
+                            egui::Checkbox::new(
+                                &mut self.regular_plan,
+                                "Công trình đều đặn theo mặt bằng",
+                            ),
+                        )
+                        .changed()
+                    {
+                        self.results.clear();
+                    }
+                });
+                left.group(|ui| {
+                    ui.label("Tổng hợp các thông số");
+                    if let Ok((ag, g, s, tb, tc, td, q)) = self.parameters() {
+                        let rows = [
+                            ("Gia tốc nền quy đổi", ag / 9.81, "g"),
+                            ("Gia tốc nền", ag, "m/s²"),
+                            ("Hệ số tầm quan trọng", g, "-"),
+                            ("Gia tốc nền thiết kế", ag * g, "m/s²"),
+                            ("Thông số xác định phổ, S", s, "-"),
+                            ("Thông số xác định phổ, TB", tb, "s"),
+                            ("Thông số xác định phổ, TC", tc, "s"),
+                            ("Thông số xác định phổ, TD", td, "s"),
+                            ("Hệ số ứng xử, q", q, "-"),
+                        ];
+                        ui.visuals_mut().faint_bg_color = Color32::from_rgb(199,230,200);
+                        egui::Grid::new("summary").striped(true).min_row_height(28.).min_col_width(70.).show(ui, |ui| {
+                            ui.label("Thông số");
+                            ui.label("Giá trị");
+                            ui.label("Đơn vị");
+                            ui.end_row();
+                            for (name, value, unit) in rows {
+                                ui.label(name);
+                                ui.label(format!("{value:.4}"));
+                                ui.label(unit);
+                                ui.end_row();
+                            }
+                        });
+                    }
+                });
+                let right = &mut cols[1];
+                right.group(|ui| {
+                    ui.label("Phương pháp tính toán");
+                    for (i, label) in [
+                        "Tính giá trị phổ phản ứng",
+                        "Tĩnh lực ngang tương đương",
+                        "Phân tích phổ phản ứng dạng dao động",
+                    ]
+                    .iter()
+                    .enumerate()
+                    {
+                        if ui.radio_value(&mut self.method, i, *label).changed() {
+                            self.results.clear();
+                        }
+                    }
+                });
+                right.group(|ui| {
+                    ui.label("Kết quả tính toán");
+                    ui.set_min_height(550.);
+                    if self.method != 0 {
+                        if let Some(model) = &self.model {
+                            ui.label(format!(
+                                "{} tầng; {} mode",
+                                model.stories.len(),
+                                model.modes.len()
+                            ));
+                            egui::ScrollArea::vertical()
+                                .max_height(180.)
+                                .show(ui, |ui| {
+                                    for story in &model.stories {
+                                        ui.label(format!(
+                                            "{} — khối lượng {:.4}",
+                                            story.name, story.mass
+                                        ));
+                                    }
+                                    for mode in &model.modes {
+                                        ui.label(format!(
+                                            "Mode {} — {} — T={:.4} s — {} tầng",
+                                            mode.id,
+                                            mode.direction,
+                                            mode.period,
+                                            mode.shapes.len()
+                                        ));
+                                    }
+                                });
+                        } else {
+                            ui.label("Chưa có dữ liệu tầng và dao động.");
+                        }
+                    }
+                    egui::ScrollArea::vertical()
+                        .max_height(510.)
+                        .show(ui, |ui| {
+                            egui::Grid::new("results")
+                                .striped(true)
+                                .min_col_width(125.)
+                                .show(ui, |ui| {
+                                    ui.label("Chu kỳ (s)");
+                                    ui.label("Sd (m/s²)");
+                                    ui.end_row();
+                                    for (t, v) in &self.results {
+                                        ui.label(format!("{t:.1}"));
+                                        ui.label(spectrum_display(*v));
+                                        ui.end_row();
+                                    }
+                                });
+                        });
+                });
+            });
+            ui.label(&self.status);
+        });
+        if self.acceleration_dialog {
+            let mut open = true;
+            egui::Window::new("Tùy chọn gia tốc nền tham chiếu")
+                .open(&mut open)
+                .collapsible(false)
+                .resizable(false)
+                .show(ui.ctx(), |ui| {
+                    ui.radio_value(
+                        &mut self.acceleration_custom,
+                        false,
+                        "Mặc định theo địa danh hành chính",
+                    );
+                    ui.radio_value(&mut self.acceleration_custom, true, "Giá trị tùy chỉnh");
+                    ui.add_enabled_ui(self.acceleration_custom, |ui| {
+                        ui.radio_value(&mut self.acceleration_real, true, "Giá trị thực (m/s²)");
+                        ui.radio_value(&mut self.acceleration_real, false, "Giá trị quy đổi (g)");
+                        ui.horizontal(|ui| {
+                            ui.label("Giá trị");
+                            ui.text_edit_singleline(&mut self.acceleration_input);
+                        });
+                    });
+                    ui.horizontal(|ui| {
+                        if ui.button("Hoàn thành").clicked() {
+                            if !self.acceleration_custom {
+                                self.acceleration_g = None;
+                                self.acceleration_dialog = false;
+                                self.results.clear();
+                            } else if let Ok(value) = self.acceleration_input.parse::<f64>() {
+                                if value.is_finite() && value >= 0. {
+                                    self.acceleration_g = Some(if self.acceleration_real {
+                                        value / 9.81
+                                    } else {
+                                        value
+                                    });
+                                    self.acceleration_dialog = false;
+                                    self.results.clear();
+                                } else {
+                                    self.status = "Gia tốc không hợp lệ".into();
+                                }
+                            } else {
+                                self.status = "Gia tốc không hợp lệ".into();
+                            }
+                        }
+                        if ui.button("Hủy bỏ").clicked() {
+                            self.acceleration_dialog = false;
+                        }
+                    });
+                });
+            if !open {
+                self.acceleration_dialog = false;
+            }
+        }
+    }
+}
+fn main() -> eframe::Result {
+    let icon = image::load_from_memory(include_bytes!(
+        "../../Resources/HA_EQL/Assets/embedded/assets/logo/icon_eql_2026.ico"
+    ))
+    .ok()
+    .map(|image| {
+        let image = image.to_rgba8();
+        egui::IconData {
+            width: image.width(),
+            height: image.height(),
+            rgba: image.into_raw(),
+        }
+    });
+    let mut viewport = egui::ViewportBuilder::default()
+        .with_inner_size([830., 866.])
+        .with_decorations(false);
+    if let Some(icon) = icon {
+        viewport = viewport.with_icon(icon);
+    }
+    eframe::run_native(
+        "HA EQL1",
+        eframe::NativeOptions {
+            viewport,
+            ..Default::default()
+        },
+        Box::new(|cc| {
+            cc.egui_ctx.set_theme(egui::Theme::Light);
+            let mut style = (*cc.egui_ctx.style_of(egui::Theme::Light)).clone();
+            style.visuals.panel_fill = Color32::WHITE;
+            style.visuals.extreme_bg_color = Color32::WHITE;
+            style
+                .text_styles
+                .insert(egui::TextStyle::Body, egui::FontId::proportional(12.));
+            style
+                .text_styles
+                .insert(egui::TextStyle::Button, egui::FontId::proportional(12.));
+            cc.egui_ctx.set_style_of(egui::Theme::Light, style);
+            if let Some(root) = std::env::var_os("SystemRoot") {
+                if let Ok(bytes) = fs::read(PathBuf::from(root).join("Fonts/segoeui.ttf")) {
+                    let mut fonts = egui::FontDefinitions::default();
+                    fonts.font_data.insert(
+                        "windows-ui".into(),
+                        egui::FontData::from_owned(bytes).into(),
+                    );
+                    fonts
+                        .families
+                        .get_mut(&egui::FontFamily::Proportional)
+                        .unwrap()
+                        .insert(0, "windows-ui".into());
+                    cc.egui_ctx.set_fonts(fonts);
+                }
+            }
+            Ok(Box::new(App::default()))
+        }),
+    )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn original_eql26_spectrum_matches_observed_values() {
+        let mut app = App::default();
+        app.load(PathBuf::from(
+            "../.ai-context/evidence/kcs-eql-new-20261128.eql26",
+        ))
+        .unwrap();
+        app.calculate().unwrap();
+        assert_eq!(app.results.len(), 101);
+        let expected_values = [
+            1.0529, 1.8426, 2.6324, 2.6324, 2.6324, 2.6324, 2.6324, 2.2563, 1.9743, 1.7549, 1.5794,
+            1.4358, 1.3162, 1.2149, 1.1282, 1.0529, 0.9871, 0.9291, 0.8774, 0.8313, 0.7897, 0.7163,
+            0.6526, 0.5971, 0.5484, 0.5054, 0.4673, 0.4333, 0.4029, 0.3756, 0.3510, 0.3287, 0.3085,
+            0.2901, 0.2747, 0.2747, 0.2747, 0.2747, 0.2747, 0.2747, 0.2747,
+        ];
+        for (index, expected) in expected_values.into_iter().enumerate() {
+            assert!(
+                spectrum_display(app.results[index].1) == format!("{expected:.4}"),
+                "index {index}: {}",
+                app.results[index].1
+            );
+        }
+    }
+    #[test]
+    fn eql26_save_preserves_unrelated_tables_and_custom_acceleration() {
+        let dir = tempfile::tempdir().unwrap();
+        let target = dir.path().join("roundtrip.eql26");
+        let mut app = App::default();
+        app.load(PathBuf::from(
+            "../.ai-context/evidence/kcs-eql-new-20261128.eql26",
+        ))
+        .unwrap();
+        app.tables
+            .as_mut()
+            .unwrap()
+            .push(("OTHER DATA".into(), vec!["keep-this-row".into()]));
+        app.acceleration_g = Some(0.2);
+        app.save(target.clone()).unwrap();
+        let mut reopened = App::default();
+        reopened.load(target).unwrap();
+        assert!((reopened.acceleration_g.unwrap() - 0.2).abs() < 1e-12);
+        assert!(
+            reopened
+                .tables
+                .unwrap()
+                .iter()
+                .any(|(name, rows)| name == "OTHER DATA" && rows == &["keep-this-row"])
+        );
+    }
+    #[test]
+    fn real_and_normalized_acceleration_load_equivalently() {
+        let input = PathBuf::from("../.ai-context/evidence/kcs-eql-new-20261128.eql26");
+        let mut base = App::default();
+        base.load(input).unwrap();
+        let directory = tempfile::tempdir().unwrap();
+        let saved = directory.path().join("custom.eql26");
+        base.acceleration_g = Some(0.2);
+        base.save(saved.clone()).unwrap();
+        let mut content = fs::read_to_string(&saved).unwrap();
+        content = content.replace(
+            "\"B_isRealValue\":false,\"C_Value\":0.2",
+            "\"B_isRealValue\":true,\"C_Value\":1.962",
+        );
+        assert!(content.contains("\"B_isRealValue\":true,\"C_Value\":1.962"));
+        fs::write(&saved, content).unwrap();
+        let mut reopened = App::default();
+        reopened.load(saved).unwrap();
+        assert!((reopened.acceleration_g.unwrap() - 0.2).abs() < 1e-12);
+        assert!((reopened.parameters().unwrap().0 - 1.962).abs() < 1e-12);
+    }
+    #[test]
+    fn spectrum_export_contains_current_values_and_chart() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("report.xlsx");
+        let mut app = App::default();
+        app.export_spectrum(&path).unwrap();
+        let output_txt = fs::read_to_string(dir.path().join("report Pho.txt")).unwrap();
+        let original_txt =
+            fs::read_to_string("../.ai-context/evidence/kcs-eql-export/10 04 Dong Dat Pho.txt")
+                .unwrap();
+        assert_eq!(
+            output_txt.lines().collect::<Vec<_>>(),
+            original_txt.lines().collect::<Vec<_>>()
+        );
+        let mut zip = zip::ZipArchive::new(fs::File::open(path).unwrap()).unwrap();
+        let mut sheet = String::new();
+        zip.by_name("xl/worksheets/sheet1.xml")
+            .unwrap()
+            .read_to_string(&mut sheet)
+            .unwrap();
+        assert!(sheet.contains("Thành phố Hà Nội"));
+        let cell = regex::Regex::new(r#"<c r="C39"[^>]*><v>([^<]+)</v></c>"#)
+            .unwrap()
+            .captures(&sheet)
+            .unwrap();
+        assert!((cell[1].parse::<f64>().unwrap() - 1.05294).abs() < 1e-10);
+        let mut chart = String::new();
+        zip.by_name("xl/charts/chart1.xml")
+            .unwrap()
+            .read_to_string(&mut chart)
+            .unwrap();
+        let y = chart.split("<c:yVal>").nth(1).unwrap();
+        let point = regex::Regex::new(r#"<c:pt idx="0"><c:v>([^<]+)</c:v>"#)
+            .unwrap()
+            .captures(y)
+            .unwrap();
+        assert!((point[1].parse::<f64>().unwrap() - 1.05294).abs() < 1e-10);
+        if let Some(target) = std::env::var_os("HA_EQL_REPORT_EVIDENCE") {
+            fs::copy(dir.path().join("report.xlsx"), PathBuf::from(target)).unwrap();
+        }
+    }
+    #[test]
+    fn structural_tables_validate_complete_mode_shapes() {
+        let tables = vec![
+            (
+                "cSTR_Story_byMass".into(),
+                vec![
+                    r#"{"id":1,"label":"T1","Mass":100.0}"#.into(),
+                    r#"{"id":2,"label":"T2","Mass":80.0}"#.into(),
+                ],
+            ),
+            (
+                "cSTR_Mode_Info".into(),
+                vec![r#"{"mode_id":1,"dir":1,"period":0.8}"#.into()],
+            ),
+            (
+                "cSTR_Building_Mode".into(),
+                vec![
+                    r#"{"mode_id":1,"order_id":1,"u":0.4}"#.into(),
+                    r#"{"mode_id":1,"order_id":2,"u":1.0}"#.into(),
+                ],
+            ),
+        ];
+        let model = parse_structural_model(&tables).unwrap().unwrap();
+        assert_eq!(model.stories.len(), 2);
+        assert_eq!(model.modes[0].shapes.len(), 2);
+        let mut incomplete = tables;
+        incomplete[2].1.pop();
+        assert!(parse_structural_model(&incomplete).is_err());
+    }
+}
