@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-rust-name: Name the Rust application HA EQL and deploy it to the established HA EQL target. | user (English translation): "Rename it HA EQL and commit and push." | why: user selected the final application name.

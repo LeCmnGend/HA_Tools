@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0e2b219f7222170017978fa1579058d931f0b95bd509d2a68b0d209e82f55d59",
+    "DECISIONS.md": "86bad62a73a179fe23b6b13bf4c5770c303198ed8a2d03af784658d7faf2eaeb",
+    "MEMORY_SNAPSHOT.md": "07e8aacb0aefe6d74fda6821eb8bec7148569a2f354ab40ad94b822a38d1f5f7",
+    "STATE.json": "4c41d184dff51fa96315525d330673f7a1c93f5a387650e76bc6705977e927eb",
+    "WORK_LOG.md": "6bd067b7ec6c20cb8c4d3da156712199edd371274135a6d1aec6903a864ef5a9"
+  },
+  "approval_reason": "User requested rename; release build and tests passed",
+  "before": {
+    "CHECKPOINT.json": "bdc2aeabc71e66c927ae20d42ebfb361e7443a8d2460207b45c3232de72f7943",
+    "DECISIONS.md": "21914f8ae8b37cc3dba4be71e58a398258609cbf46e062d73a98e038b3c00b5b",
+    "MEMORY_SNAPSHOT.md": "561a4d4846ae0543ea9cf23cff507beed0633003dc135d4d2fa4c0ea37ef6f0a",
+    "STATE.json": "befea92259881dc6f0eb87d714cf5835ca52bb14382923366dc94f39cd622831",
+    "WORK_LOG.md": "db43553bef9b065a98dd5f61caa6880abfc6008ffac32cdf0e6114072857ac2c"
+  },
+  "created_at": "2026-11-28T11:26:14+07:00",
+  "event_id": "ha-eql-rust-name-20261128",
+  "finished_at": "2026-11-28T11:26:14+07:00",
+  "status": "COMMITTED",
+  "token": "4f5986d65cd340f0b8b28ef479de9a0d"
+}

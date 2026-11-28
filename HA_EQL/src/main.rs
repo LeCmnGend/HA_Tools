@@ -889,7 +889,7 @@ impl eframe::App for App {
                             .unwrap_or_else(|| "Unsaved File".into());
                         let response = ui.add(
                             egui::Label::new(
-                                egui::RichText::new(format!("HA EQL1 - File = [{title}]"))
+                                egui::RichText::new(format!("HA EQL - File = [{title}]"))
                                     .color(Color32::WHITE),
                             )
                             .sense(egui::Sense::click_and_drag()),
@@ -1377,7 +1377,7 @@ fn main() -> eframe::Result {
         viewport = viewport.with_icon(icon);
     }
     eframe::run_native(
-        "HA EQL1",
+        "HA EQL",
         eframe::NativeOptions {
             viewport,
             ..Default::default()

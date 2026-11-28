@@ -1076,7 +1076,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ha_eql1"
+name = "ha_eql"
 version = "0.1.0"
 dependencies = [
  "eframe",
