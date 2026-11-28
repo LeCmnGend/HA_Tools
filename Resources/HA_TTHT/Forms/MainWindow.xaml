@@ -1,0 +1,337 @@
+<Window x:Class="HA_TTHT.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:hc="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+        Title="HA TTHT"
+        Icon="Assets/icon.ico"
+        Width="1000"
+        Height="680"
+        MinWidth="900"
+        MinHeight="600"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanResize"
+        WindowStyle="SingleBorderWindow"
+        Background="White">
+  <Window.Resources>
+    <SolidColorBrush x:Key="TmtGreen" Color="#16A05D" />
+    <SolidColorBrush x:Key="TmtGreenDark" Color="#11874F" />
+    <SolidColorBrush x:Key="TmtBorder" Color="#0FA05A" />
+    <SolidColorBrush x:Key="TmtText" Color="#1E1E1E" />
+    <SolidColorBrush x:Key="TmtMuted" Color="#666666" />
+    <Style x:Key="ToolbarButton" TargetType="Button">
+      <Setter Property="Width" Value="25" />
+      <Setter Property="Height" Value="25" />
+      <Setter Property="Padding" Value="0" />
+      <Setter Property="Margin" Value="6,0,0,0" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderThickness" Value="0" />
+    </Style>
+    <Style x:Key="ListActionButton" TargetType="Button">
+      <Setter Property="Width" Value="24" />
+      <Setter Property="Height" Value="24" />
+      <Setter Property="Margin" Value="0,0,7,0" />
+      <Setter Property="Padding" Value="0" />
+      <Setter Property="Foreground" Value="White" />
+      <Setter Property="FontSize" Value="16" />
+      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border Background="{TemplateBinding Background}" CornerRadius="12">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="AddActionButton" TargetType="Button" BasedOn="{StaticResource ListActionButton}"><Setter Property="Background" Value="#17A34A" /></Style>
+    <Style x:Key="OpenActionButton" TargetType="Button" BasedOn="{StaticResource ListActionButton}"><Setter Property="Background" Value="#21A9E0" /></Style>
+    <Style x:Key="EditActionButton" TargetType="Button" BasedOn="{StaticResource ListActionButton}"><Setter Property="Background" Value="#F4C542" /><Setter Property="Foreground" Value="#5B4500" /></Style>
+    <Style x:Key="DeleteActionButton" TargetType="Button" BasedOn="{StaticResource ListActionButton}"><Setter Property="Background" Value="#F23B4A" /></Style>
+    <Style x:Key="MoveActionButton" TargetType="Button" BasedOn="{StaticResource ListActionButton}"><Setter Property="Background" Value="#21A9E0" /></Style>
+    <Style x:Key="RootMenuItem" TargetType="MenuItem">
+      <Setter Property="Foreground" Value="White" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+      <Setter Property="Padding" Value="10,0" />
+      <Setter Property="Height" Value="34" />
+    </Style>
+    <Style x:Key="SectionHeader" TargetType="Border">
+      <Setter Property="Background" Value="{StaticResource TmtGreen}" />
+      <Setter Property="BorderBrush" Value="{StaticResource TmtGreen}" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="3,3,0,0" />
+    </Style>
+    <Style x:Key="SectionTitle" TargetType="TextBlock">
+      <Setter Property="Foreground" Value="White" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="HorizontalAlignment" Value="Center" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+    <Style x:Key="FieldLabel" TargetType="TextBlock">
+      <Setter Property="Margin" Value="0,0,8,0" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+      <Setter Property="Foreground" Value="{StaticResource TmtText}" />
+    </Style>
+    <Style x:Key="LocationComboBox" TargetType="ComboBox">
+      <Setter Property="Height" Value="28" />
+      <Setter Property="Margin" Value="0,3,0,3" />
+      <Setter Property="Padding" Value="8,0" />
+      <Setter Property="FontSize" Value="12" />
+      <Setter Property="Foreground" Value="{StaticResource TmtText}" />
+      <Setter Property="Background" Value="White" />
+      <Setter Property="BorderBrush" Value="#D7D7D7" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="HorizontalContentAlignment" Value="Left" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
+    <Style x:Key="SectionBody" TargetType="Border">
+      <Setter Property="Background" Value="White" />
+      <Setter Property="BorderBrush" Value="{StaticResource TmtBorder}" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="4" />
+      <Setter Property="Padding" Value="8" />
+    </Style>
+  </Window.Resources>
+
+  <Grid>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="8" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <Menu Grid.Row="0" Background="{StaticResource TmtGreen}" Foreground="White" Height="34" VerticalContentAlignment="Center">
+      <Menu.Resources>
+        <Style TargetType="MenuItem">
+          <Setter Property="Foreground" Value="#212121" />
+          <Setter Property="Background" Value="White" />
+          <Setter Property="Height" Value="26" />
+          <Setter Property="Padding" Value="8,0" />
+          <Setter Property="VerticalContentAlignment" Value="Center" />
+        </Style>
+      </Menu.Resources>
+      <MenuItem Style="{StaticResource RootMenuItem}" Header="File">
+        <MenuItem Header="New file" Click="NewFile_Click" />
+        <MenuItem Header="Open file" Click="OpenFile_Click" />
+        <Separator />
+        <MenuItem Header="Save" Click="Save_Click" />
+        <MenuItem Header="Save As" Click="SaveAs_Click" />
+        <Separator />
+        <MenuItem Header="Exit" Click="Exit_Click" />
+      </MenuItem>
+      <MenuItem Style="{StaticResource RootMenuItem}" Header="Công cụ">
+        <MenuItem Header="Thiết lập vật liệu" Click="MaterialSettings_Click" />
+        <MenuItem Header="Thiết lập hoạt tải" Click="LiveLoadSettings_Click" />
+        <MenuItem Header="Nhập danh mục vật liệu" Click="ImportMaterials_Click" />
+        <MenuItem Header="Xuất danh mục vật liệu" Click="ExportMaterials_Click" />
+        <Separator />
+        <MenuItem Header="Nhập danh mục hoạt tải" Click="ImportLiveLoads_Click" />
+        <MenuItem Header="Xuất danh mục hoạt tải" Click="ExportLiveLoads_Click" />
+        <Separator />
+        <MenuItem Header="Mở thư mục Assets" Click="OpenAssets_Click" />
+      </MenuItem>
+      <MenuItem Style="{StaticResource RootMenuItem}" Header="Trợ giúp">
+        <MenuItem Header="Về HA TTHT" Click="About_Click" />
+      </MenuItem>
+    </Menu>
+
+    <Border Grid.Row="1" Height="30" Background="White" BorderThickness="0" Padding="0">
+      <StackPanel Orientation="Horizontal">
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="New file" Click="NewFile_Click"><Image Source="Assets/icons/newfile.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Open file" Click="OpenFile_Click"><Image Source="Assets/icons/openfile.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Save" Click="Save_Click"><Image Source="Assets/icons/save.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export Excel" Click="Excel_Click"><Image Source="Assets/icons/excel-48.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export PDF" Click="Pdf_Click"><Image Source="Assets/icons/pdf-48.png" Stretch="Uniform" /></Button>
+    <Button Style="{StaticResource ToolbarButton}" ToolTip="Tổng hợp tải trọng tường" Click="WallLoadSummary_Click"><Image Source="Assets/icons/list.png" Stretch="Uniform" /></Button>
+      </StackPanel>
+    </Border>
+
+    <TextBlock Grid.Row="3" x:Name="StatusText" Visibility="Collapsed" Text="Sẵn sàng — HA TTHT" />
+
+    <hc:TabControl Grid.Row="3" x:Name="MainTabs" Margin="0" IsScrollable="True" HorizontalContentAlignment="Stretch" SelectionChanged="MainTabs_SelectionChanged">
+      <hc:TabItem Header="Thông tin chung">
+          <Grid Margin="0,0,0,5">
+            <Grid.RowDefinitions><RowDefinition Height="200" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+            <Grid Grid.Row="0" Margin="0,0,0,10">
+              <Grid.ColumnDefinitions><ColumnDefinition Width="1.02*" /><ColumnDefinition Width="1*" /></Grid.ColumnDefinitions>
+              <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+              <Border Grid.ColumnSpan="2" Style="{StaticResource SectionHeader}" Height="25"><TextBlock Text="Địa điểm xây dựng công trình" Style="{StaticResource SectionTitle}" /></Border>
+              <Border Grid.Row="1" Grid.ColumnSpan="2" Style="{StaticResource SectionBody}" MinHeight="164">
+                <Grid>
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="100" /><ColumnDefinition Width="300" /><ColumnDefinition Width="50" /><ColumnDefinition Width="250" /></Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions><RowDefinition Height="32" /><RowDefinition Height="32" /><RowDefinition Height="32" /><RowDefinition Height="32" /></Grid.RowDefinitions>
+                  <TextBlock Grid.Row="0" Grid.Column="0" Text="Tỉnh/Thành phố" Style="{StaticResource FieldLabel}" />
+                  <ComboBox Grid.Row="0" Grid.Column="1" x:Name="ProvinceComboBox" Margin="2,2,40,2" Style="{StaticResource LocationComboBox}" DisplayMemberPath="Name" SelectedIndex="0" SelectionChanged="ProvinceComboBox_SelectionChanged" />
+                  <TextBlock Grid.Row="1" Grid.Column="0" Text="Quận/Huyện" Style="{StaticResource FieldLabel}" />
+                  <ComboBox Grid.Row="1" Grid.Column="1" x:Name="DistrictComboBox" Margin="2,2,40,2" Style="{StaticResource LocationComboBox}" DisplayMemberPath="Name" SelectedIndex="0" SelectionChanged="DistrictComboBox_SelectionChanged" />
+                  <TextBlock Grid.Row="2" Grid.Column="0" Text="Khu vực" Style="{StaticResource FieldLabel}" />
+                  <TextBlock Grid.Row="2" Grid.Column="1" x:Name="KhuVucValue" Text="Tất cả các khu vực" VerticalAlignment="Center" />
+                  <Grid Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="2">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="140" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Vùng gió" Style="{StaticResource FieldLabel}" />
+                    <TextBlock x:Name="WindZoneValue" Grid.Column="1" Text="—" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  </Grid>
+                  <Grid Grid.Row="1" Grid.Column="2" Grid.ColumnSpan="2">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="140" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Áp lực gió W₀ (daN/m²)" Style="{StaticResource FieldLabel}" />
+                    <TextBlock x:Name="WindPressureValue" Grid.Column="1" Text="—" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  </Grid>
+                  <Grid Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="2">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="140" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Vận tốc gió V₃₀,₅₀ (m/s)" Style="{StaticResource FieldLabel}" />
+                    <TextBlock x:Name="WindVelocityValue" Grid.Column="1" Text="—" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  </Grid>
+                  <Grid Grid.Row="3" Grid.Column="2" Grid.ColumnSpan="2">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="140" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Gia tốc nền quy đổi (m/s²)" Style="{StaticResource FieldLabel}" />
+                    <TextBlock x:Name="GroundAccelerationValue" Grid.Column="1" Text="—" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  </Grid>
+                </Grid>
+              </Border>
+            </Grid>
+
+            <Grid Grid.Row="1">
+              <Grid.ColumnDefinitions><ColumnDefinition Width="1*" /><ColumnDefinition Width="1*" /></Grid.ColumnDefinitions>
+              <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+              <Border Grid.Column="0" Style="{StaticResource SectionHeader}" Height="25" Margin="0,0,5,0"><TextBlock Text="Đặc trưng công trình" Style="{StaticResource SectionTitle}" /></Border>
+              <Border Grid.Row="1" Grid.Column="0" Style="{StaticResource SectionBody}" Margin="0,0,5,0">
+                <Grid Margin="8" VerticalAlignment="Top">
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="260" /><ColumnDefinition Width="100" /><ColumnDefinition Width="100" /></Grid.ColumnDefinitions>
+                  <TextBlock Grid.Column="0" Text="Hệ số tầm quan trọng (Động đất)" Style="{StaticResource FieldLabel}" Margin="2" VerticalAlignment="Center" />
+                  <ComboBox Grid.Column="1" x:Name="ImportanceClassComboBox" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" SelectionChanged="ImportanceClassComboBox_SelectionChanged"><ComboBoxItem Content="C1" /><ComboBoxItem Content="C2" /><ComboBoxItem Content="C3-a" /><ComboBoxItem Content="C3-b" /></ComboBox>
+                  <ComboBox Grid.Column="2" x:Name="ImportanceFactorComboBox" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" IsEnabled="False"><ComboBoxItem Content="0.8" /><ComboBoxItem Content="1.0" /><ComboBoxItem Content="1.2" /></ComboBox>
+                </Grid>
+              </Border>
+              <Border Grid.Column="1" Style="{StaticResource SectionHeader}" Height="25" Margin="5,0,0,0"><TextBlock Text="Loại nền đất" Style="{StaticResource SectionTitle}" /></Border>
+              <Border Grid.Row="1" Grid.Column="1" Style="{StaticResource SectionBody}" Margin="5,0,0,0">
+                <StackPanel>
+                  <RadioButton x:Name="SoilTypeA" Content="Loại A (Đá)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,3" />
+                  <RadioButton x:Name="SoilTypeB" Content="Loại B (SPT &gt; 50)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,8,0,3" />
+                  <RadioButton x:Name="SoilTypeC" Content="Loại C (SPT từ 15 đến 50)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,8,0,3" />
+                  <RadioButton x:Name="SoilTypeD" Content="Loại D (SPT &lt; 15)" GroupName="SoilType" IsChecked="True" Checked="SoilType_Changed" Margin="0,8,0,3" />
+                  <TextBlock Text="SPT được lấy trung bình của 30m đất trên bề mặt" Foreground="#E53935" Margin="0,12,0,0" TextWrapping="Wrap" />
+                </StackPanel>
+              </Border>
+            </Grid>
+          </Grid>
+      </hc:TabItem>
+
+      <hc:TabItem Header="Tải trọng thường xuyên">
+        <Grid Margin="0,8,0,0">
+          <Grid.ColumnDefinitions><ColumnDefinition Width="1.02*" /><ColumnDefinition Width="1*" /></Grid.ColumnDefinitions>
+          <Grid.RowDefinitions><RowDefinition Height="25" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+          <Border Grid.Column="0" Style="{StaticResource SectionHeader}" Height="25" Margin="0,0,5,0"><TextBlock Text="Các loại sàn" Style="{StaticResource SectionTitle}" /></Border>
+          <Border Grid.Column="0" Grid.Row="1" Style="{StaticResource SectionBody}" Margin="0,0,5,0">
+            <Grid>
+              <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+              <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
+                <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm sàn" Tag="Add" Click="SlabAction_Click" />
+                <Button Style="{StaticResource OpenActionButton}" Content="▯" ToolTip="Mở cấu tạo sàn" Tag="Open" Click="SlabAction_Click" />
+                <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tên sàn" Tag="Edit" Click="SlabAction_Click" />
+                <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa sàn" Tag="Delete" Click="SlabAction_Click" />
+                <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa sàn lên" Tag="Up" Click="SlabAction_Click" />
+                <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa sàn xuống" Tag="Down" Click="SlabAction_Click" />
+              </StackPanel>
+                  <ListBox x:Name="SlabListBox" Grid.Row="1" BorderBrush="#DADADA" Background="White" Padding="3" DisplayMemberPath="Name" MouseDoubleClick="SlabListBox_MouseDoubleClick" />
+            </Grid>
+          </Border>
+
+          <Grid Grid.Column="1" Grid.RowSpan="2" Margin="5,0,0,0">
+            <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="230" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+            <Border Grid.Row="0" Style="{StaticResource SectionHeader}" Height="25"><TextBlock Text="Các loại tường" Style="{StaticResource SectionTitle}" /></Border>
+            <Border Grid.Row="1" Style="{StaticResource SectionBody}">
+              <Grid>
+                <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
+                  <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm tường" Tag="Add" Click="WallAction_Click" />
+                  <Button Style="{StaticResource OpenActionButton}" Content="▯" ToolTip="Mở cấu tạo tường" Tag="Open" Click="WallAction_Click" />
+                  <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tên tường" Tag="Edit" Click="WallAction_Click" />
+                  <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa tường" Tag="Delete" Click="WallAction_Click" />
+                  <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa tường lên" Tag="Up" Click="WallAction_Click" />
+                  <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tường xuống" Tag="Down" Click="WallAction_Click" />
+                </StackPanel>
+                <ListBox x:Name="WallListBox" Grid.Row="1" BorderBrush="#DADADA" Background="White" Padding="3" DisplayMemberPath="Name" />
+              </Grid>
+            </Border>
+            <Border Grid.Row="2" Style="{StaticResource SectionHeader}" Height="25" Margin="0,10,0,0"><TextBlock Text="Chiều cao tường" Style="{StaticResource SectionTitle}" /></Border>
+            <Border Grid.Row="3" Style="{StaticResource SectionBody}" Padding="10,10,10,0">
+              <Grid>
+                <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
+                  <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm tầng" Tag="Add" Click="StoryAction_Click" />
+                  <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tầng" Tag="Edit" Click="StoryAction_Click" />
+                  <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa tầng" Tag="Delete" Click="StoryAction_Click" />
+                  <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa tầng lên" Tag="Up" Click="StoryAction_Click" />
+                  <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tầng xuống" Tag="Down" Click="StoryAction_Click" />
+                </StackPanel>
+                <DataGrid x:Name="HeightGrid" Grid.Row="1" AutoGenerateColumns="False" HeadersVisibility="Column" IsReadOnly="True" CanUserAddRows="False" Margin="2,0,2,0">
+                  <DataGrid.Columns><DataGridTextColumn Header="Chiều cao (mm)" Binding="{Binding Height}" Width="*" /><DataGridTextColumn Header="Hệ số lỗ mở cửa" Binding="{Binding HSLoMoCua}" Width="*" /></DataGrid.Columns>
+                </DataGrid>
+              </Grid>
+            </Border>
+          </Grid>
+        </Grid>
+      </hc:TabItem>
+      <hc:TabItem Header="Tải trọng tạm thời">
+        <Grid Margin="5,0,5,0">
+          <Grid.RowDefinitions><RowDefinition Height="25" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+          <Border Grid.Row="0" Style="{StaticResource SectionHeader}" Height="25">
+            <TextBlock Text="Các loại hoạt tải" Style="{StaticResource SectionTitle}" />
+          </Border>
+          <Border Grid.Row="1" Style="{StaticResource SectionBody}">
+            <Grid>
+              <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+              <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
+                <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm hoạt tải từ danh mục" Tag="Add" Click="LiveLoadAction_Click" />
+                <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa hoạt tải" Tag="Delete" Click="LiveLoadAction_Click" />
+                <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa hoạt tải lên" Tag="Up" Click="LiveLoadAction_Click" />
+                <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa hoạt tải xuống" Tag="Down" Click="LiveLoadAction_Click" />
+              </StackPanel>
+              <DataGrid x:Name="TemporaryLoadsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" HeadersVisibility="Column" SelectionUnit="FullRow" Margin="0" Background="#EEEEEE" BorderBrush="#7194C5" BorderThickness="1" GridLinesVisibility="All" RowHeight="23" ColumnHeaderHeight="23">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Tên khu vực" Binding="{Binding TenKhuVuc}" Width="2*" />
+                  <DataGridTextColumn Header="Phân loại" Binding="{Binding PhanLoai}" Width="*" />
+                  <DataGridTextColumn Header="Ký hiệu" Binding="{Binding KyHieuKhuVuc}" Width="*" />
+                  <DataGridTextColumn Header="Tải tiêu chuẩn" Binding="{Binding TaiPhanBoTieuChuan}" Width="*" />
+                  <DataGridTextColumn Header="Hệ số độ tin cậy" Binding="{Binding HSDoTinCay}" Width="*" />
+                  <DataGridTextColumn Header="Phần dài hạn" Binding="{Binding PhanDaiHan}" Width="*" />
+                  <DataGridTextColumn Header="Tải tính toán" Binding="{Binding TaiPhanBoTinhToan}" Width="*" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </Grid>
+          </Border>
+        </Grid>
+      </hc:TabItem>
+      <hc:TabItem Header="Tải trọng quy đổi">
+        <Grid Margin="5,0,5,0">
+          <Grid.RowDefinitions><RowDefinition Height="25" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+          <Border Grid.Row="0" Style="{StaticResource SectionHeader}" Height="25">
+            <TextBlock Text="Danh sách quy đổi tải trọng" Style="{StaticResource SectionTitle}" />
+          </Border>
+          <Border Grid.Row="1" Style="{StaticResource SectionBody}">
+            <Grid>
+              <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+              <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
+                <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm tải trọng quy đổi" Tag="Add" Click="ConvertedLoadAction_Click" />
+                <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tải trọng quy đổi" Tag="Edit" Click="ConvertedLoadAction_Click" />
+                <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa tải trọng quy đổi" Tag="Delete" Click="ConvertedLoadAction_Click" />
+                <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa tải quy đổi lên" Tag="Up" Click="ConvertedLoadAction_Click" />
+                <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tải quy đổi xuống" Tag="Down" Click="ConvertedLoadAction_Click" />
+              </StackPanel>
+              <DataGrid x:Name="ConvertedLoadsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" HeadersVisibility="Column" SelectionUnit="FullRow" Margin="0" Background="#EEEEEE" BorderBrush="#7194C5" BorderThickness="1" GridLinesVisibility="All" RowHeight="23" ColumnHeaderHeight="23">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Loại tải trọng" Binding="{Binding TenTaiTrong}" Width="5*" />
+                  <DataGridTextColumn Header="Dạng quy đổi" Binding="{Binding DangQuyDoiName}" Width="2*" />
+                  <DataGridTextColumn Header="Giá trị quy đổi" Binding="{Binding GiaTriQuyDoi, StringFormat={}{0:0.##}}" Width="2*" />
+                  <DataGridTextColumn Header="qₖ,ₜ (kN/m²)" Binding="{Binding TaiTieuChuan, StringFormat={}{0:N2}}" Width="2*" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </Grid>
+          </Border>
+        </Grid>
+      </hc:TabItem>
+    </hc:TabControl>
+  </Grid>
+</Window>

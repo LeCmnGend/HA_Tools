@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b2db0e2871a0ae93c35770d895d59bbcac971c0bbe7cade31311f7e1403c8295",
+    "DECISIONS.md": "6d4a9ca8c048f3432f6c7a303d802a39831745bee28d91a445dd43c645013193",
+    "MEMORY_SNAPSHOT.md": "25d15690ae24e23d102fb2df369efe148c3bc7b4a9eb8563c0a376b9cf9df575",
+    "STATE.json": "d93214a2688d6102a79385fa2963c03ef0bdf065c1044d064c986de7a4907827",
+    "WORK_LOG.md": "7441282777c9fdf90f17c331e3416544e1c3ad8a89987f91ad3daea2264a2aa9"
+  },
+  "approval_reason": "User selected Rust migration and archive layout",
+  "before": {
+    "CHECKPOINT.json": "31e89290cd1bf1eefac7009c6fd61fb042c638469efeca92c1f88f523b04997c",
+    "DECISIONS.md": "e7a921de2edf939c53668911a96a94eea08befc9f85ebf867277f7d3aa033978",
+    "MEMORY_SNAPSHOT.md": "2b1ffade52bae48cb553c02f8a7273cc3f6199b12a2b09259a833eef8f2e6913",
+    "STATE.json": "ac8855a7b1697fa93d6d4993f93f1642121b43d2e309c214beb423e7c6e1b0e4",
+    "WORK_LOG.md": "406d5b749a9f6b09533c5b2a6ee96b384dcf0879c59514740d579e6ddb351e60"
+  },
+  "created_at": "2026-11-28T07:49:30+07:00",
+  "event_id": "ha-eql-rust-migration-20261128",
+  "finished_at": "2026-11-28T07:49:30+07:00",
+  "status": "COMMITTED",
+  "token": "e4eb8a04696344b0abcf58abec80d61f"
+}

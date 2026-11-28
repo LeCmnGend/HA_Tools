@@ -1,0 +1,76 @@
+0$A$A1: Căn hộ nhà ở$A1.1. Sàn$1.5$1.3$0.35$1.95
+0$A$A1: Phòng ngủ của trường mầm non và trại trẻ mồ côi$A1.1. Sàn$1.5$1.3$0.35$1.95
+0$A$A1: Phòng ngủ của nhà nghỉ, nhà dưỡng lão$A1.1. Sàn$1.5$1.3$0.35$1.95
+0$A$A1: Phòng ngủ của ký túc xá, khách sạn$A1.1. Sàn$1.5$1.3$0.35$1.95
+0$A$A1: Phòng ngủ và nghỉ của bệnh viện và nhà nghỉ dưỡng$A1.1. Sàn$1.5$1.3$0.35$1.95
+0$A$A1: Bếp và vệ sinh$A1.1. Sàn$1.5$1.3$0.35$1.95
+0$A$A1: Căn hộ nhà ở$A1.2. Ban công, lô gia$2$1.3$0.35$2.6
+0$A$A1: Phòng ngủ của trường mầm non và trại trẻ mồ côi$A1.2. Ban công, lô gia$2$1.3$0.35$2.6
+0$A$A1: Phòng ngủ của nhà nghỉ, nhà dưỡng lão$A1.2. Ban công, lô gia$2$1.3$0.35$2.6
+0$A$A1: Phòng ngủ của ký túc xá, khách sạn$A1.2. Ban công, lô gia$2$1.3$0.35$2.6
+0$A$A1: Phòng ngủ và nghỉ của bệnh viện và nhà nghỉ dưỡng$A1.2. Ban công, lô gia$2$1.3$0.35$2.6
+0$A$A1: Bếp và vệ sinh$A1.2. Ban công, lô gia$2$1.3$0.35$2.6
+0$A$A2: Sảnh, phòng chờ, hành lang, cầu thang bộ (với các đường đi lại liên quan) thông với khu vực A1  (khu vực ở)$Toàn bộ các phân khu chức năng$3$1.3$0.35$3.9
+1$B$B1: Phòng làm việc của trụ sở cơ quan$B1.1. Sàn$2$1.3$0.35$2.6
+1$B$B1: Phòng làm việc của người nghiên cứu khoa học$B1.1. Sàn$2$1.3$0.35$2.6
+1$B$B1: Phòng sinh hoạt (phòng vệ sinh, phòng tắm, phòng để quần áo) của cơ sở công nghiệp$B1.1. Sàn$2$1.3$0.35$2.6
+1$B$B1: Phòng sinh hoạt (phòng vệ sinh, phòng tắm, phòng để quần áo) của nhà và công trình công cộng$B1.1. Sàn$2$1.3$0.35$2.6
+1$B$B1: Phòng làm việc của trụ sở cơ quan$B1.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B1: Phòng làm việc của người nghiên cứu khoa học$B1.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B1: Phòng sinh hoạt (phòng vệ sinh, phòng tắm, phòng để quần áo) của cơ sở công nghiệp$B1.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B1: Phòng sinh hoạt (phòng vệ sinh, phòng tắm, phòng để quần áo) của nhà và công trình công cộng$B1.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B2: Phòng làm việc và phòng thí nghiệm của cơ sở y tế$B2.1. Sàn$2$1.3$0.35$2.6
+1$B$B2: Phòng thí nghiệm của cơ sở giáo dục, đào tạo, khoa học$B2.1. Sàn$2$1.3$0.35$2.6
+1$B$B2: Phòng máy tính$B2.1. Sàn$2$1.3$0.35$2.6
+1$B$B2: Khu bếp nhà công cộng$B2.1. Sàn$2$1.3$0.35$2.6
+1$B$B2: Phòng của cơ sở dịch vụ đời sống (cắt tóc, xưởng mỹ thuật và tương tự)$B2.1. Sàn$2$1.3$0.35$2.6
+1$B$B2: Phòng làm việc và phòng thí nghiệm của cơ sở y tế$B2.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B2: Phòng thí nghiệm của cơ sở giáo dục, đào tạo, khoa học$B2.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B2: Phòng máy tính$B2.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B2: Khu bếp nhà công cộng$B2.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B2: Phòng của cơ sở dịch vụ đời sống (cắt tóc, xưởng mỹ thuật và tương tự)$B2.2. Ban công, lô gia$2.5$1.3$0.35$3.25
+1$B$B3: Tầng kỹ thuật, tầng nửa hầm$B3.1. Tầng kỹ thuật của nhà ở và nhà công cộng cao đến 75 m; tầng nửa hầm;$2$1.3$0.35$2.6
+1$B$B4: Sảnh, phòng chờ, hành lang, cầu thang bộ (với các đường đi lại liên quan) thông với các khu vực B1, B2 và B3.1$Toàn bộ các phân khu chức năng$3$1.3$0.35$3.9
+1$B$B5: Các khu vực bảo dưỡng và sửa chữa thiết bị trong các phòng xưởng$Toàn bộ các phân khu chức năng$1.5$1.3$0.35$1.95
+2$C$C1: Các khu vực có bàn và tương tự$C1.1. Phòng học của cơ sở giáo dục, lễ tân$2$1.3$0.35$2.6
+2$C$C1: Các khu vực có bàn và tương tự$C1.2. Phòng đọc sách$2$1.3$0.35$2.6
+2$C$C1: Các khu vực có bàn và tương tự$C1.3. Phòng ăn, ví dụ trong café, nhà hàng, nhà ăn$3$1.3$0.35$3.9
+2$C$C1: Các khu vực có bàn và tương tự$C1.4. Sảnh, phòng chờ, hành lang, cầu thang bộ (với các đường đi lại liên quan) thông với các khu vực có bàn$3$1.3$0.35$3.9
+2$C$C2: Các khu vực có ghế gắn cố định$C2.1. Rạp chiếu phim, rạp hát, phòng hòa nhạc$4$1.3$0.35$5.2
+2$C$C2: Các khu vực có ghế gắn cố định$C2.1. Nhà thờ$4$1.3$0.35$5.2
+2$C$C2: Các khu vực có ghế gắn cố định$C2.1. Phòng hội trường, phòng họp, phòng chờ$4$1.3$0.35$5.2
+2$C$C2: Các khu vực có ghế gắn cố định$C2.1. Phòng chờ ở các nhà ga$4$1.3$0.35$5.2
+2$C$C2: Các khu vực có ghế gắn cố định$C2.2. Sảnh, phòng chờ, hành lang, cầu thang bộ (với các đường đi lại liên quan) thông với các khu vực có gắn ghế cố định$4$1.3$0.35$5.2
+2$C$C3: Khu vực công cộng trong nhà thờ, bảo tàng, triển lãm, trưng bày và tương tự$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C3: Khu vực công cộng trong nhà công cộng và trụ sở cơ quan$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C3: Khu vực công cộng trong khách sạn, bệnh viện$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C3: Khu vực sân ga đường sắt, cầu vượt bộ hành sân ga$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C3: Khu vực công cộng trong sảnh, phòng chờ, hành lang tầng 1 nhà cao trên 75 m$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C4: Phòng khiêu vũ, phòng tập thể hình, phòng bida, ...$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C4: Sảnh, phòng chờ, hành lang, cầu thang bộ, các lối đi lại liên thông giữa các khu vực tập trung đông người$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+2$C$C5: Khu vực tập trung rất đông người$C5.1. Phòng hòa nhạc; phòng tập thể thao; khán đài; ban công và các phòng thông liên thông $5$1.3$0.35$6.5
+2$C$C5: Khu vực tập trung rất đông người$C5.1. Sân khấu; sân thượng$5$1.3$0.35$6.5
+2$C$C5: Khu vực tập trung rất đông người$C5.1. Cầu vượt bộ hành tại sân ga đường sắt lớn$5$1.3$0.35$6.5
+2$C$C5: Khu vực tập trung rất đông người$C5.1. Sân ga đường sắt lớn, tàu điện ngầm, tàu điện trên cao và tương tự$5$1.3$0.35$6.5
+2$C$C5: Khu vực tập trung rất đông người$C5.1. Gian lánh nạn$5$1.3$0.35$6.5
+2$C$C5: Khu vực tập trung rất đông người$C5.1. Cầu thang bộ và lối ra vào của nhà ở và công trình công cộng cao trên 75 m;$5$1.3$0.35$6.5
+2$C$C5: Khu vực tập trung rất đông người$C5.2. Sảnh, phòng chờ, hành lang, cầu thang bộ (với các đường đi lại liên quan) thông với các khu vực C5.1$5$1.3$0.35$6.5
+3$D$D1: Khu vực cửa hàng kinh doanh bán lẻ$Toàn bộ các phân khu chức năng$4$1.3$0.35$5.2
+3$D$D2: Khu vực bán hàng ở trung tâm thương mại, siêu thị và tương tự$Toàn bộ các phân khu chức năng$5$1.3$0.35$6.5
+4$E$E1: Kho thương mại$Toàn bộ các phân khu chức năng$5$1.2$1$6
+4$E$E2: Phòng kho xưởng và công nghiệp$E2.1. Tính sàn và dầm phụ$3$1.2$1$3.6
+4$E$E2: Phòng kho xưởng và công nghiệp$E2.2. Tính dầm, cột, móng$2$1.2$1$2.4
+4$E$E3: Kho sách, kho lưu trữ$Toàn bộ các phân khu chức năng$5$1.2$1$6
+5$F$Khu vực F: Bãi đỗ xe trong nhà cho phương tiện giao thông có tổng trọng lượng không lớn hơn 30 kN$Khu vực đỗ xe$3.5$1.2$0.6$4.2
+5$F$Khu vực F: Bãi đỗ xe trong nhà cho phương tiện giao thông có tổng trọng lượng không lớn hơn 30 kN$Đường dốc và đoạn đường vào cửa tầng hầm$5$1.2$0.6$6
+6$G$Khu vực G: Bãi đỗ xe trong nhà cho phương tiện giao thông có tổng trọng lượng lớn hơn 30 kN nhưng không lớn hơn 160 kN$G0.1. Khu vực đỗ xe$5$1.2$0.35$6
+6$G$Khu vực G: Bãi đỗ xe trong nhà cho phương tiện giao thông có tổng trọng lượng lớn hơn 30 kN nhưng không lớn hơn 160 kN$G0.2. Đường dốc và đoạn đường vào cửa tầng hầm$7$1.2$0.35$8.4
+6$G$Khu vực G1: Bãi đỗ xe cho phương tiện giao thông có tổng trọng lượng lớn hơn 160 kN$Toàn bộ các phân khu chức năng$10$1.2$0.35$12
+6$G$Khu vực G1.2: Bãi đỗ xe cho phương tiện giao thông có tổng trọng lượng lớn hơn 160 kN$Xe chữa cháy$36$1.2$0.6$43.2
+7$H$H1: Mái không sử dụng, chỉ có người đi lại sửa chữa$H1.1. Mái ngói, mái fibrô xi măng, mái tôn và các mái tương tự$0.3$1.3$0.35$0.39
+7$H$H1: Mái không sử dụng, chỉ có người đi lại sửa chữa$H1.2. Mái đua của nhà ở và công trình công cộng cao trên 75 m$1.4$1.3$0.35$1.82
+8$I$I1: Mái có sử dụng$I1..1. Khu vực tập trung đông người (đi từ các phòng xưởng, phòng họp lớn, phòng hội trường và tương tự)$4$1.3$0.35$5.2
+8$I$I1: Mái có sử dụng$I1.2. Những chỗ nghỉ ngơi$1.5$1.3$0.35$1.95
+8$I$I1: Mái có sử dụng$I1.3. Các phân khu chức năng còn lại$0.7$1.3$0.35$0.91
+9$L$L1: Gia súc nhỏ$Toàn bộ các phân khu$2$1.3$0.35$2.6
+9$L$L2: Gia súc lớn$Toàn bộ các phân khu$5$1.3$0.35$6.5

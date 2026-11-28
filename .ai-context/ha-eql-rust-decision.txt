@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-rust-migration: Archive the current HA EQL source and rebuild HA EQL in Rust using the established CTK and STK workflow. | user (English translation): "Move the current EQL into archive like CTK and STK. Rebuild the Rust version using the previous workflow." | why: user requested migration while preserving the current source.

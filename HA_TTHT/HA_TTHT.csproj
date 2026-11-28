@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>HA_TTHT</RootNamespace>
+    <AssemblyName>HA_TTHT</AssemblyName>
+    <ApplicationIcon>..\Resources\HA_TTHT\Assets\icon.ico</ApplicationIcon>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="HandyControl">
+      <HintPath>References\HandyControl.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="App.xaml.cs" />
+    <Compile Include="AssetItem.cs" />
+    <Compile Include="Compat\IsExternalInit.cs" />
+    <Compile Include="MainWindow.xaml.cs" />
+    <ApplicationDefinition Include="..\Resources\HA_TTHT\Forms\App.xaml" Link="App.xaml" />
+    <Page Include="..\Resources\HA_TTHT\Forms\MainWindow.xaml" Link="MainWindow.xaml" />
+    <Content Include="..\Resources\HA_TTHT\Assets\**\*" Link="Assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

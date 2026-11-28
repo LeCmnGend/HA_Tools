@@ -1,0 +1,12 @@
+Khu vực A: Khu vực ở
+Khu vực B: Khu vực làm việc, văn phòng, kỹ thuật
+Khu vực C: Khu vực có thể tập trung đông người
+Khu vực D: Khu vực thương mại
+Khu vực E: Khu vực kho
+Khu vực F: Khu vực đỗ xe trọng lượng nhỏ
+Khu vực G: Khu vực đỗ xe trọng lượng trung bình và lớn
+Khu vực H: Mái
+Khu vực I: Mái có sử dụng
+Khu vực L: Khu vực chăn nuôi
+Khu vực K: Sân đỗ trực thăng
+Tất cả các khu vực

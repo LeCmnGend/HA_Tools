@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "63de0f9e7404afbeecfc974beed775077b840fb50cefd5a12c051f152410b0f0",
+    "MEMORY_SNAPSHOT.md": "a28fd2313dd88f5e1e4a3d7a2fb75a0dcac75d7363e283aacacb0de0726790c9",
+    "STATE.json": "0eea19b049dc3034c76723573c5ad41fe7453355e1fcf49e546e5d9906c83200",
+    "WORK_LOG.md": "bc2fccc963614cc5cf0d779ac115674ec6d0a5dbb17114836b1e06411b5ada9d"
+  },
+  "approval_reason": "Resource paths, tests, build and running screenshot reviewed",
+  "before": {
+    "CHECKPOINT.json": "2a3200321ef6c264abd9414c6018a35478a2a98ff3451ced3aab7c056d7bf826",
+    "MEMORY_SNAPSHOT.md": "8bf8be70841f87642a0212f58aca0f63a3c12dfd0f519c007550e17a6a8ff60e",
+    "STATE.json": "989e840960ad2cbe900e2f5260dfc74689ea16f12d891e11e398cd1bd45b90a2",
+    "WORK_LOG.md": "3b8be56331de79b4ac2c961da000e460c6def059ccdc52b8e792894111a9487f"
+  },
+  "created_at": "2026-11-28T09:13:10+07:00",
+  "event_id": "ha-eql-original-assets-wired-20261128",
+  "finished_at": "2026-11-28T09:13:10+07:00",
+  "status": "COMMITTED",
+  "token": "6f21775d688c4d649152ea5a2b8bfb14"
+}

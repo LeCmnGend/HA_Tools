@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "06d09500ea141e3c21b8b44c4860af04a96a4e264d4a615cd12e64d8a62834a5",
+    "MEMORY_SNAPSHOT.md": "0fe8ccf6c8612218412c918361b8d88fbc3d4aa999ed4fbdd00352fa683c776d",
+    "STATE.json": "5cddd68040806c427dfa1074194aec4447a60d427a04d689bef86432a4a9e583",
+    "WORK_LOG.md": "dc7358d49f007e5549aa30c9354760fd37127858f5577e1df073d364a04d9310"
+  },
+  "approval_reason": "Original output inspected, tests and deployed UI reviewed",
+  "before": {
+    "CHECKPOINT.json": "9c99cf906c3dfbc2e50e21c2edc137b51aa0559928eef51dc57d019ec43ecfc8",
+    "MEMORY_SNAPSHOT.md": "fbcfc87c5417a72c81480327c26b1adff2fbc8bcbc26a82b0022b148ba82a4f2",
+    "STATE.json": "582d4d49b1e1224f3cfe1d231b959ff441b1a13e65cb6cc5dc1ac798000d5228",
+    "WORK_LOG.md": "f0fb0cceaefef0e9a15ce470836cd8d8e43a8f68a31c9982797829479454ed37"
+  },
+  "created_at": "2026-11-28T09:05:29+07:00",
+  "event_id": "ha-eql-rust-spectrum-export-20261128",
+  "finished_at": "2026-11-28T09:05:29+07:00",
+  "status": "COMMITTED",
+  "token": "6c1d60ecaee84b5cad53e3559cd50058"
+}

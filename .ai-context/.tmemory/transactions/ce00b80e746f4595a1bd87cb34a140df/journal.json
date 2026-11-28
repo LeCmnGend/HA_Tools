@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bdc2aeabc71e66c927ae20d42ebfb361e7443a8d2460207b45c3232de72f7943",
+    "DECISIONS.md": "21914f8ae8b37cc3dba4be71e58a398258609cbf46e062d73a98e038b3c00b5b",
+    "MEMORY_SNAPSHOT.md": "561a4d4846ae0543ea9cf23cff507beed0633003dc135d4d2fa4c0ea37ef6f0a",
+    "STATE.json": "befea92259881dc6f0eb87d714cf5835ca52bb14382923366dc94f39cd622831",
+    "WORK_LOG.md": "db43553bef9b065a98dd5f61caa6880abfc6008ffac32cdf0e6114072857ac2c"
+  },
+  "approval_reason": "Copied source and resources to the prescribed project layout and parsed XML.",
+  "before": {
+    "CHECKPOINT.json": "e8e182cfe54e5ee1f9dbc5425d492cbdc856dc60cdc211a063b5546202722d35",
+    "DECISIONS.md": "53d7e9e668660bc22fe9af3172114aa1eb288ae85f1e4a7b91a972c81eb8b397",
+    "MEMORY_SNAPSHOT.md": "64a467db70a72592b0b5b8da60ab4c546fb1844c62a5404d3382f70e8acfc4f9",
+    "STATE.json": "2f212bce40f022013d5a0f27953ca8ad7bc39b20fad3525a9f3879e9b7d42e3a",
+    "WORK_LOG.md": "85acc6308fa579e5e208c37e6eda437b069b10a5e4d78fe985e71ed78fa7b858"
+  },
+  "created_at": "2026-11-28T11:18:14+07:00",
+  "event_id": "ha-ttht-source-transfer-20261128",
+  "finished_at": "2026-11-28T11:18:14+07:00",
+  "status": "COMMITTED",
+  "token": "ce00b80e746f4595a1bd87cb34a140df"
+}

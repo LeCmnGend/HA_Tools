@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2a3200321ef6c264abd9414c6018a35478a2a98ff3451ced3aab7c056d7bf826",
+    "DECISIONS.md": "53d7e9e668660bc22fe9af3172114aa1eb288ae85f1e4a7b91a972c81eb8b397",
+    "MEMORY_SNAPSHOT.md": "8bf8be70841f87642a0212f58aca0f63a3c12dfd0f519c007550e17a6a8ff60e",
+    "STATE.json": "989e840960ad2cbe900e2f5260dfc74689ea16f12d891e11e398cd1bd45b90a2",
+    "WORK_LOG.md": "3b8be56331de79b4ac2c961da000e460c6def059ccdc52b8e792894111a9487f"
+  },
+  "approval_reason": "User directed direct reuse of original resources",
+  "before": {
+    "CHECKPOINT.json": "728637918075cbc8cae7b4a5250937cc6fe6b4a6568d30dc59febcd686a15276",
+    "DECISIONS.md": "6d4a9ca8c048f3432f6c7a303d802a39831745bee28d91a445dd43c645013193",
+    "MEMORY_SNAPSHOT.md": "a168fdfa2858993d124b00e159e27fd35ccc8e0c02a620db912e7263d6921b4e",
+    "STATE.json": "3857c79419ab63dc8a84fba4935468cd3e12972972d51a324567542590003a51",
+    "WORK_LOG.md": "919903e865abf66a8863c8dd96a1dd2e73f9e30b45a706b75b4a0f2c5c2cc103"
+  },
+  "created_at": "2026-11-28T09:12:16+07:00",
+  "event_id": "ha-eql-original-assets-20261128",
+  "finished_at": "2026-11-28T09:12:16+07:00",
+  "status": "COMMITTED",
+  "token": "b62947009e364c0f95c31c237febc715"
+}

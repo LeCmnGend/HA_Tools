@@ -1,0 +1,3037 @@
+using System.Diagnostics;
+using System.IO;
+using System.Collections.ObjectModel;
+using System.Globalization;
+using System.Text;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using Microsoft.Win32;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Controls.Primitives;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Shapes;
+using System.Windows.Data;
+using System.Runtime.InteropServices;
+using Path = System.IO.Path;
+
+namespace HA_TTHT;
+
+public partial class MainWindow : Window
+{
+    private string AssetsRoot => Path.Combine(AppContext.BaseDirectory, "Assets");
+    private const string SharedConfigRoot = @"C:\HA_TOOL\HA_CONFIG";
+    private string ConfigPath => Path.Combine(SharedConfigRoot, "TMT2023_Config.txt");
+    private readonly List<ProvinceOption> _provinces = [];
+    private readonly List<DistrictOption> _districts = [];
+    private readonly List<MaterialOption> _materialCatalog = [];
+    private readonly List<MaterialOption> _defaultMaterialCatalog = [];
+    private readonly List<MaterialOption> _customMaterialCatalog = [];
+    private readonly List<LiveLoadRow> _liveLoadCatalog = [];
+    private readonly List<LiveLoadRow> _defaultLiveLoadCatalog = [];
+    private readonly List<LiveLoadRow> _customLiveLoadCatalog = [];
+    private readonly ObservableCollection<SlabRow> _slabRows = [];
+    private readonly ObservableCollection<WallRow> _wallRows = [];
+    private readonly ObservableCollection<StoryRow> _storyRows = [];
+    private readonly ObservableCollection<LiveLoadRow> _liveLoadRows = [];
+    private readonly ObservableCollection<ConvertedLoadRow> _convertedLoadRows = [];
+    private static readonly ExportDialogState _exportDialogState = new();
+    private JsonObject? _projectData;
+    private string? _projectPath;
+    private bool _isLoadingProject;
+    private bool _isDirty;
+
+    public MainWindow()
+    {
+        _isLoadingProject = true;
+        InitializeComponent();
+        LoadLocationData();
+        LoadMaterialCatalog();
+        LoadLiveLoadCatalog();
+        BindDataSources();
+        LoadStartupConfig();
+        _isLoadingProject = false;
+    }
+
+    private void LoadLocationData()
+    {
+        var path = Path.Combine(AssetsRoot, "QC022022 Default.txt");
+        if (!File.Exists(path))
+        {
+            // Keep the verified default visible if the copied source table is unavailable.
+            _provinces.Add(new ProvinceOption(1, "Thành phố Hà Nội"));
+            _districts.Add(new DistrictOption(1, 1, "Quận Ba Đình", "", "II", "0.1", "95", "44"));
+        }
+        else
+        {
+            var table = string.Empty;
+            foreach (var rawLine in File.ReadLines(path))
+            {
+                var line = rawLine.Trim();
+                if (line.Length == 0)
+                {
+                    continue;
+                }
+
+                if (line.StartsWith("TABLE*", StringComparison.OrdinalIgnoreCase))
+                {
+                    table = line;
+                    continue;
+                }
+
+                var fields = line.Split('$');
+                if (table.Equals("TABLE*Tinh thanh", StringComparison.OrdinalIgnoreCase) &&
+                    fields.Length >= 2 && int.TryParse(fields[0], out var provinceId))
+                {
+                    _provinces.Add(new ProvinceOption(provinceId, fields[1]));
+                }
+                 else if (table.Equals("TABLE*Quan huyen", StringComparison.OrdinalIgnoreCase) &&
+                         fields.Length >= 6 &&
+                         int.TryParse(fields[0], out var districtId) &&
+                         int.TryParse(fields[5], out var districtProvinceId))
+                {
+                    var wind = GetWindDefaults(fields[4]);
+                    var windPressure = fields.Length > 6 && TryParseCatalogNumber(fields[6], out _) ? fields[6] : wind.Pressure;
+                    var windVelocity = fields.Length > 7 && TryParseCatalogNumber(fields[7], out _) ? fields[7] : wind.Velocity;
+                    _districts.Add(new DistrictOption(districtId, districtProvinceId, fields[1], fields[2], fields[4], fields[3], windPressure, windVelocity));
+                }
+            }
+        }
+
+        ProvinceComboBox.ItemsSource = _provinces;
+        if (_provinces.Count > 0)
+        {
+            ProvinceComboBox.SelectedIndex = 0;
+        }
+    }
+
+    private void LoadMaterialCatalog()
+    {
+        _materialCatalog.Clear();
+        _defaultMaterialCatalog.Clear();
+        _customMaterialCatalog.Clear();
+        ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Default.mat"), _defaultMaterialCatalog);
+        ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Custom.mat"), _customMaterialCatalog);
+        _materialCatalog.AddRange(_defaultMaterialCatalog);
+        _materialCatalog.AddRange(_customMaterialCatalog.Where(custom => !_defaultMaterialCatalog.Any(original => original.Id == custom.Id && original.Name == custom.Name && original.UnitCode == custom.UnitCode && original.Weight.Equals(custom.Weight) && original.Reliability.Equals(custom.Reliability))));
+    }
+
+    private static void ReadMaterialCatalogFile(string path, List<MaterialOption> target)
+    {
+        if (!File.Exists(path)) return;
+        foreach (var rawLine in File.ReadLines(path))
+        {
+            var fields = rawLine.Split('$');
+            if (fields.Length < 5 || !TryParseCatalogNumber(fields[2], out var weight) ||
+                !TryParseCatalogNumber(fields[4], out var reliability))
+            {
+                continue;
+            }
+
+            var code = fields[3];
+            target.Add(new MaterialOption(int.TryParse(fields[0], out var id) ? id : target.Count + 1, fields[1], weight, code, code == "0" ? "kN/m³" : "kN/m²", reliability));
+        }
+    }
+
+    private void LoadLiveLoadCatalog()
+    {
+        _liveLoadCatalog.Clear();
+        _defaultLiveLoadCatalog.Clear();
+        _customLiveLoadCatalog.Clear();
+        ReadLiveLoadCatalogFile(Path.Combine(AssetsRoot, "Live Load Default.lld"), _defaultLiveLoadCatalog);
+        ReadLiveLoadCatalogFile(Path.Combine(AssetsRoot, "Live Load Custom.lld"), _customLiveLoadCatalog);
+        _liveLoadCatalog.AddRange(_defaultLiveLoadCatalog);
+        _liveLoadCatalog.AddRange(_customLiveLoadCatalog.Where(custom => !_defaultLiveLoadCatalog.Any(original => SameLiveLoad(original, custom))));
+    }
+
+    private static bool SameLiveLoad(LiveLoadRow a, LiveLoadRow b) =>
+        a.ID == b.ID && a.KyHieuKhuVuc == b.KyHieuKhuVuc && a.TenKhuVuc == b.TenKhuVuc && a.PhanLoai == b.PhanLoai &&
+        a.TaiPhanBoTieuChuan.Equals(b.TaiPhanBoTieuChuan) && a.HSDoTinCay.Equals(b.HSDoTinCay) &&
+        a.PhanDaiHan.Equals(b.PhanDaiHan) && a.TaiPhanBoTinhToan.Equals(b.TaiPhanBoTinhToan);
+
+    private static void ReadLiveLoadCatalogFile(string path, List<LiveLoadRow> target)
+    {
+        if (!File.Exists(path)) return;
+        foreach (var line in File.ReadLines(path))
+        {
+            var fields = line.Split('$');
+            if (fields.Length < 8 || !int.TryParse(fields[0], out var id) || !TryParseCatalogNumber(fields[4], out var standard) || !TryParseCatalogNumber(fields[5], out var reliability) || !TryParseCatalogNumber(fields[6], out var longTerm) || !TryParseCatalogNumber(fields[7], out var calculated)) continue;
+            target.Add(new LiveLoadRow(new JsonObject { ["ID"] = id, ["KyHieuKhuVuc"] = fields[1], ["TenKhuVuc"] = fields[2], ["PhanLoai"] = fields[3], ["TaiPhanBoTieuChuan"] = standard, ["HSDoTinCay"] = reliability, ["PhanDaiHan"] = longTerm, ["TaiPhanBoTinhToan"] = calculated }));
+        }
+    }
+
+    private void LoadStartupConfig()
+    {
+        if (!File.Exists(ConfigPath))
+        {
+            return;
+        }
+
+        try
+        {
+            var data = JsonNode.Parse(File.ReadAllText(ConfigPath)) as JsonObject;
+            if (data is null || !data.ContainsKey("TinhId"))
+            {
+                return;
+            }
+
+            _projectData = data;
+            LoadProjectIntoForm(data);
+            SetProjectModified(false);
+            SetStatus("Đã đọc cấu hình dự án gần nhất.");
+        }
+        catch (Exception ex) when (ex is IOException or JsonException or InvalidDataException)
+        {
+            SetStatus("Không đọc được cấu hình tạm; dùng dữ liệu mặc định.");
+        }
+    }
+
+    private static (string Pressure, string Velocity) GetWindDefaults(string zone) =>
+        zone switch
+        {
+            // Values follow the source application's QC 02:2022/TCVN 2737 lookup.
+            "I" => ("65", "36"),
+            "II" => ("95", "44"),
+            "III" => ("125", "50"),
+            "IV" => ("155", "55"),
+            "V" => ("185", "61"),
+            _ => ("—", "—")
+        };
+
+    private void BindDataSources()
+    {
+        SlabListBox.ItemsSource = _slabRows;
+        WallListBox.ItemsSource = _wallRows;
+        HeightGrid.ItemsSource = _storyRows;
+        TemporaryLoadsGrid.ItemsSource = _liveLoadRows;
+        ConvertedLoadsGrid.ItemsSource = _convertedLoadRows;
+    }
+
+    private void SetStatus(string message) => StatusText.Text = message;
+
+    private void SlabAction_Click(object sender, RoutedEventArgs e)
+    {
+        if (sender is not Button button || button.Tag is not string action)
+        {
+            return;
+        }
+
+        var selectedIndex = SlabListBox.SelectedIndex;
+        var selected = SlabListBox.SelectedItem as SlabRow;
+        switch (action)
+        {
+            case "Add":
+            {
+                var name = PromptForListName("Thêm sàn", "Tên sàn", "");
+                if (name is null)
+                {
+                    return;
+                }
+
+                var data = new JsonObject
+                {
+                    ["Name"] = name,
+                    ["ListVatLieuCauTao"] = new JsonArray()
+                };
+                _slabRows.Add(new SlabRow(data));
+                SlabListBox.SelectedIndex = _slabRows.Count - 1;
+                MarkProjectModified();
+                SetStatus($"Đã thêm sàn: {name}");
+                break;
+            }
+            case "Open":
+                if (selected is not null)
+                {
+                    ShowSlabDetails(selected);
+                }
+                break;
+            case "Edit":
+                if (selected is not null)
+                {
+                    var name = PromptForListName("Sửa tên sàn", "Tên sàn", selected.Name);
+                    if (name is null)
+                    {
+                        return;
+                    }
+
+                    selected.Data["Name"] = name;
+                    _slabRows[selectedIndex] = new SlabRow(selected.Data);
+                    SlabListBox.SelectedIndex = selectedIndex;
+                    MarkProjectModified();
+                    SetStatus($"Đã sửa tên sàn: {name}");
+                }
+                break;
+            case "Delete":
+                if (selected is not null)
+                {
+                    _slabRows.RemoveAt(selectedIndex);
+                    MarkProjectModified();
+                    SetStatus($"Đã xóa sàn: {selected.Name}");
+                }
+                break;
+            case "Up":
+                MoveSlab(selectedIndex, selectedIndex - 1);
+                break;
+            case "Down":
+                MoveSlab(selectedIndex, selectedIndex + 1);
+                break;
+        }
+    }
+
+    private void SlabListBox_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+    {
+        if (SlabListBox.SelectedItem is SlabRow selected)
+        {
+            ShowSlabDetails(selected);
+            e.Handled = true;
+        }
+    }
+
+    private void WallAction_Click(object sender, RoutedEventArgs e)
+    {
+        if (sender is not Button button || button.Tag is not string action)
+        {
+            return;
+        }
+
+        var selectedIndex = WallListBox.SelectedIndex;
+        var selected = WallListBox.SelectedItem as WallRow;
+        switch (action)
+        {
+            case "Add":
+            {
+                var name = PromptForListName("Thêm tường", "Tên tường", "");
+                if (name is null)
+                {
+                    return;
+                }
+
+                var data = new JsonObject
+                {
+                    ["Name"] = name,
+                    ["ListVatLieuCauTao"] = new JsonArray()
+                };
+                _wallRows.Add(new WallRow(data));
+                WallListBox.SelectedIndex = _wallRows.Count - 1;
+                MarkProjectModified();
+                SetStatus($"Đã thêm tường: {name}");
+                break;
+            }
+            case "Open":
+                if (selected is not null)
+                {
+                    ShowConstructionDetails(selected.Name, selected.Data);
+                }
+                break;
+            case "Edit":
+                if (selected is not null)
+                {
+                    var name = PromptForListName("Sửa tên tường", "Tên tường", selected.Name);
+                    if (name is null)
+                    {
+                        return;
+                    }
+
+                    selected.Data["Name"] = name;
+                    _wallRows[selectedIndex] = new WallRow(selected.Data);
+                    WallListBox.SelectedIndex = selectedIndex;
+                    MarkProjectModified();
+                    SetStatus($"Đã sửa tên tường: {name}");
+                }
+                break;
+            case "Delete":
+                if (selected is not null)
+                {
+                    _wallRows.RemoveAt(selectedIndex);
+                    MarkProjectModified();
+                    SetStatus($"Đã xóa tường: {selected.Name}");
+                }
+                break;
+            case "Up":
+                MoveWall(selectedIndex, selectedIndex - 1);
+                break;
+            case "Down":
+                MoveWall(selectedIndex, selectedIndex + 1);
+                break;
+        }
+    }
+
+    private string? PromptForListName(string title, string fieldLabel, string initialValue)
+    {
+        var input = new TextBox { Text = initialValue, Margin = new Thickness(0, 8, 0, 14), MinWidth = 300 };
+        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        var dialog = new Window
+        {
+            Title = title,
+            Owner = this,
+            Width = 380,
+            Height = 155,
+            ResizeMode = ResizeMode.NoResize,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false
+        };
+        save.Click += (_, _) => dialog.DialogResult = true;
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+        buttons.Children.Add(save);
+        buttons.Children.Add(cancel);
+        var content = new StackPanel { Margin = new Thickness(14) };
+        content.Children.Add(new TextBlock { Text = fieldLabel });
+        content.Children.Add(input);
+        content.Children.Add(buttons);
+        dialog.Content = content;
+        input.SelectAll();
+        input.Focus();
+
+        return dialog.ShowDialog() == true && !string.IsNullOrWhiteSpace(input.Text)
+            ? input.Text.Trim()
+            : null;
+    }
+
+    private void ShowSlabDetails(SlabRow slab)
+    {
+        ShowConstructionDetails(slab.Name, slab.Data);
+    }
+
+    private void ShowConstructionDetails(string itemName, JsonObject data)
+    {
+        ShowConstructionEditor(itemName, data);
+    }
+
+    private void ShowConstructionEditor(string itemName, JsonObject data)
+    {
+        var materials = data["ListVatLieuCauTao"] as JsonArray ?? new JsonArray();
+        var rows = new ObservableCollection<MaterialLayerRow>(
+            materials.OfType<JsonObject>().Select(node => new MaterialLayerRow(node)));
+        var grid = new DataGrid
+        {
+            AutoGenerateColumns = false,
+            CanUserAddRows = false,
+            IsReadOnly = true,
+            SelectionUnit = DataGridSelectionUnit.FullRow,
+            MinWidth = 760,
+            MinHeight = 330,
+            ItemsSource = rows
+        };
+        grid.Columns.Add(new DataGridTextColumn { Header = "Loại vật liệu", Binding = new Binding(nameof(MaterialLayerRow.Name)), Width = 190 });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Trọng lượng đơn vị", Binding = new Binding(nameof(MaterialLayerRow.Weight)) { StringFormat = "{}{0:0.##}" }, Width = 120 });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Chiều dày (mm)", Binding = new Binding(nameof(MaterialLayerRow.Thickness)), Width = 110 });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Hệ số độ tin cậy", Binding = new Binding(nameof(MaterialLayerRow.Reliability)) { StringFormat = "{}{0:0.##}" }, Width = 120 });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Tải tiêu chuẩn (kN/m²)", Binding = new Binding(nameof(MaterialLayerRow.StandardLoad)) { StringFormat = "{}{0:0.##}" }, Width = 150 });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Tải tính toán (kN/m²)", Binding = new Binding(nameof(MaterialLayerRow.CalculatedLoad)) { StringFormat = "{}{0:0.##}" }, Width = 150 });
+
+        var add = new Button { Content = "Thêm", MinWidth = 74, Margin = new Thickness(0, 0, 6, 0) };
+        var edit = new Button { Content = "Sửa", MinWidth = 74, Margin = new Thickness(0, 0, 6, 0) };
+        var remove = new Button { Content = "Xóa", MinWidth = 74, Margin = new Thickness(0, 0, 6, 0) };
+        var up = new Button { Content = "↑", MinWidth = 40, Margin = new Thickness(0, 0, 6, 0) };
+        var down = new Button { Content = "↓", MinWidth = 40, Margin = new Thickness(0, 0, 6, 0) };
+        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(18, 0, 6, 0) };
+        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        var dialog = new Window
+        {
+            Title = "Hiệu chỉnh các lớp cấu tạo sàn",
+            Owner = this,
+            Width = 840,
+            Height = 520,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false
+        };
+
+        add.Click += (_, _) =>
+        {
+            var option = SelectMaterialFromCatalog();
+            if (option is not null)
+            {
+                rows.Add(new MaterialLayerRow(CreateMaterialLayer(option)));
+                grid.SelectedIndex = rows.Count - 1;
+            }
+        };
+        edit.Click += (_, _) =>
+        {
+            if (grid.SelectedItem is MaterialLayerRow row && PromptMaterialEdit(row) is { } edited)
+            {
+                var index = grid.SelectedIndex;
+                rows[index] = edited;
+                grid.SelectedIndex = index;
+            }
+        };
+        remove.Click += (_, _) =>
+        {
+            if (grid.SelectedIndex >= 0 && grid.SelectedIndex < rows.Count)
+            {
+                rows.RemoveAt(grid.SelectedIndex);
+            }
+        };
+        up.Click += (_, _) => MoveMaterialRow(rows, grid, -1);
+        down.Click += (_, _) => MoveMaterialRow(rows, grid, 1);
+        save.Click += (_, _) =>
+        {
+            var saved = new JsonArray();
+            foreach (var row in rows)
+            {
+                saved.Add(row.Data.DeepClone());
+            }
+            data["ListVatLieuCauTao"] = saved;
+            dialog.DialogResult = true;
+        };
+
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 10, 0, 0) };
+        buttons.Children.Add(add);
+        buttons.Children.Add(edit);
+        buttons.Children.Add(remove);
+        buttons.Children.Add(up);
+        buttons.Children.Add(down);
+        buttons.Children.Add(save);
+        buttons.Children.Add(cancel);
+        var content = new DockPanel { Margin = new Thickness(12) };
+        DockPanel.SetDock(buttons, Dock.Bottom);
+        content.Children.Add(buttons);
+        content.Children.Add(grid);
+        dialog.Content = content;
+
+        if (dialog.ShowDialog() == true)
+        {
+            MarkProjectModified();
+            SetStatus($"Đã lưu cấu tạo {itemName}.");
+        }
+    }
+
+    private MaterialOption? SelectMaterialFromCatalog()
+    {
+        if (_materialCatalog.Count == 0)
+        {
+            MessageBox.Show(this, "Không tìm thấy danh mục vật liệu trong Assets.", "Thêm vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
+            return null;
+        }
+
+        var list = new ListBox { ItemsSource = _materialCatalog, DisplayMemberPath = nameof(MaterialOption.Name), MinWidth = 470, MinHeight = 280 };
+        var dialog = new Window
+        {
+            Title = "Chọn vật liệu",
+            Owner = this,
+            Width = 560,
+            Height = 400,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false
+        };
+        var add = new Button { Content = "Thêm", IsDefault = true, MinWidth = 80, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 80 };
+        add.Click += (_, _) => { if (list.SelectedItem is MaterialOption) dialog.DialogResult = true; };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 10, 0, 0) };
+        buttons.Children.Add(add);
+        buttons.Children.Add(cancel);
+        var content = new DockPanel { Margin = new Thickness(12) };
+        DockPanel.SetDock(buttons, Dock.Bottom);
+        content.Children.Add(buttons);
+        content.Children.Add(list);
+        dialog.Content = content;
+        return dialog.ShowDialog() == true ? list.SelectedItem as MaterialOption : null;
+    }
+
+    private static JsonObject CreateMaterialLayer(MaterialOption option) => new()
+    {
+        ["VatLieu"] = new JsonObject
+        {
+            ["Name"] = option.Name,
+            ["TrongLuong"] = option.Weight,
+            ["DonVi"] = option.Unit,
+            ["HSDoTinCay"] = option.Reliability
+        },
+        ["ChieuDay"] = "",
+        ["TaiTieuChuan"] = option.Weight,
+        ["TaiTinhToan"] = option.Weight * option.Reliability
+    };
+
+    private MaterialLayerRow? PromptMaterialEdit(MaterialLayerRow current)
+    {
+        var name = new TextBox { Text = current.Name, Margin = new Thickness(0, 4, 0, 8) };
+        var weight = new TextBox { Text = current.Weight.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(0, 4, 0, 8) };
+        var unit = new TextBox { Text = current.Unit, Margin = new Thickness(0, 4, 0, 8) };
+        var reliability = new TextBox { Text = current.Reliability.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(0, 4, 0, 14) };
+        var dialog = new Window { Title = "Sửa vật liệu", Owner = this, Width = 390, Height = 300, WindowStartupLocation = WindowStartupLocation.CenterOwner, ShowInTaskbar = false };
+        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        save.Click += (_, _) =>
+        {
+            if (string.IsNullOrWhiteSpace(name.Text) || !TryParseCatalogNumber(weight.Text, out _) || !TryParseCatalogNumber(reliability.Text, out _))
+            {
+                MessageBox.Show(dialog, "Tên, trọng lượng và hệ số tin cậy phải hợp lệ.", "Sửa vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+            dialog.DialogResult = true;
+        };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+        buttons.Children.Add(save);
+        buttons.Children.Add(cancel);
+        var panel = new StackPanel { Margin = new Thickness(14) };
+        panel.Children.Add(new TextBlock { Text = "Tên vật liệu" }); panel.Children.Add(name);
+        panel.Children.Add(new TextBlock { Text = "Trọng lượng" }); panel.Children.Add(weight);
+        panel.Children.Add(new TextBlock { Text = "Đơn vị" }); panel.Children.Add(unit);
+        panel.Children.Add(new TextBlock { Text = "Hệ số tin cậy" }); panel.Children.Add(reliability);
+        panel.Children.Add(buttons);
+        dialog.Content = panel;
+        if (dialog.ShowDialog() != true || !TryParseCatalogNumber(weight.Text, out var savedWeight) || !TryParseCatalogNumber(reliability.Text, out var savedReliability))
+        {
+            return null;
+        }
+
+        var edited = (JsonObject)current.Data.DeepClone();
+        var material = edited["VatLieu"] as JsonObject ?? new JsonObject();
+        material["Name"] = name.Text.Trim();
+        material["TrongLuong"] = savedWeight;
+        material["DonVi"] = unit.Text.Trim();
+        material["HSDoTinCay"] = savedReliability;
+        edited["VatLieu"] = material;
+        edited["TaiTieuChuan"] = savedWeight;
+        edited["TaiTinhToan"] = savedWeight * savedReliability;
+        return new MaterialLayerRow(edited);
+    }
+
+    private static void MoveMaterialRow(ObservableCollection<MaterialLayerRow> rows, DataGrid grid, int offset)
+    {
+        var from = grid.SelectedIndex;
+        var to = from + offset;
+        if (from < 0 || to < 0 || from >= rows.Count || to >= rows.Count)
+        {
+            return;
+        }
+        rows.Move(from, to);
+        grid.SelectedIndex = to;
+    }
+
+    private void MoveSlab(int from, int to)
+    {
+        if (from < 0 || to < 0 || from >= _slabRows.Count || to >= _slabRows.Count)
+        {
+            return;
+        }
+
+        _slabRows.Move(from, to);
+        SlabListBox.SelectedIndex = to;
+        MarkProjectModified();
+        SetStatus("Đã đổi thứ tự danh sách sàn.");
+    }
+
+    private void MoveWall(int from, int to)
+    {
+        if (from < 0 || to < 0 || from >= _wallRows.Count || to >= _wallRows.Count)
+        {
+            return;
+        }
+
+        _wallRows.Move(from, to);
+        WallListBox.SelectedIndex = to;
+        MarkProjectModified();
+        SetStatus("Đã đổi thứ tự danh sách tường.");
+    }
+
+    private void StoryAction_Click(object sender, RoutedEventArgs e)
+    {
+        if (sender is not Button button || button.Tag is not string action)
+        {
+            return;
+        }
+
+        var selectedIndex = HeightGrid.SelectedIndex;
+        var selected = HeightGrid.SelectedItem as StoryRow;
+        switch (action)
+        {
+            case "Add":
+            {
+                var story = PromptForStory("Thêm tầng", null);
+                if (story is null)
+                {
+                    return;
+                }
+
+                _storyRows.Add(story);
+                HeightGrid.SelectedIndex = _storyRows.Count - 1;
+                MarkProjectModified();
+                SetStatus("Đã thêm tầng.");
+                break;
+            }
+            case "Edit":
+                if (selected is not null)
+                {
+                    var story = PromptForStory("Sửa tầng", selected);
+                    if (story is null)
+                    {
+                        return;
+                    }
+
+                    selected.Data["Height"] = story.Height;
+                    selected.Data["HSLoMoCua"] = story.HSLoMoCua;
+                    _storyRows[selectedIndex] = new StoryRow(selected.Data);
+                    HeightGrid.SelectedIndex = selectedIndex;
+                    MarkProjectModified();
+                    SetStatus("Đã sửa thông tin tầng.");
+                }
+                break;
+            case "Delete":
+                if (selected is not null)
+                {
+                    _storyRows.RemoveAt(selectedIndex);
+                    MarkProjectModified();
+                    SetStatus("Đã xóa tầng.");
+                }
+                break;
+            case "Up":
+                MoveStory(selectedIndex, selectedIndex - 1);
+                break;
+            case "Down":
+                MoveStory(selectedIndex, selectedIndex + 1);
+                break;
+        }
+    }
+
+    private StoryRow? PromptForStory(string title, StoryRow? current)
+    {
+        var heightInput = new TextBox
+        {
+            Text = current?.Height.ToString(CultureInfo.CurrentCulture) ?? "",
+            Margin = new Thickness(0, 5, 0, 10)
+        };
+        var openingInput = new TextBox
+        {
+            Text = current?.HSLoMoCua.ToString(CultureInfo.CurrentCulture) ?? "",
+            Margin = new Thickness(0, 5, 0, 14)
+        };
+        var dialog = new Window
+        {
+            Title = title,
+            Owner = this,
+            Width = 360,
+            Height = 235,
+            ResizeMode = ResizeMode.NoResize,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false
+        };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        save.Click += (_, _) =>
+        {
+            if (!TryParseStoryNumber(heightInput.Text, out var height) ||
+                !TryParseStoryNumber(openingInput.Text, out var openingFactor))
+            {
+                MessageBox.Show(dialog, "Nhập chiều cao và hệ số lỗ mở bằng số hợp lệ.", title, MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            dialog.DialogResult = true;
+        };
+        buttons.Children.Add(save);
+        buttons.Children.Add(cancel);
+        var content = new StackPanel { Margin = new Thickness(14) };
+        content.Children.Add(new TextBlock { Text = "Chiều cao tầng (mm)" });
+        content.Children.Add(heightInput);
+        content.Children.Add(new TextBlock { Text = "Hệ số lỗ mở" });
+        content.Children.Add(openingInput);
+        content.Children.Add(buttons);
+        dialog.Content = content;
+        heightInput.Focus();
+
+        if (dialog.ShowDialog() != true ||
+            !TryParseStoryNumber(heightInput.Text, out var savedHeight) ||
+            !TryParseStoryNumber(openingInput.Text, out var savedOpeningFactor))
+        {
+            return null;
+        }
+
+        return new StoryRow(new JsonObject
+        {
+            ["Height"] = savedHeight,
+            ["HSLoMoCua"] = savedOpeningFactor
+        });
+    }
+
+    private static bool TryParseStoryNumber(string text, out double value)
+    {
+        var valid = double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) ||
+                    double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value);
+        return valid && IsFinite(value);
+    }
+
+    private void MoveStory(int from, int to)
+    {
+        if (from < 0 || to < 0 || from >= _storyRows.Count || to >= _storyRows.Count)
+        {
+            return;
+        }
+
+        _storyRows.Move(from, to);
+        HeightGrid.SelectedIndex = to;
+        MarkProjectModified();
+        SetStatus("Đã đổi thứ tự danh sách tầng.");
+    }
+
+    private void LiveLoadAction_Click(object sender, RoutedEventArgs e)
+    {
+        if (sender is not Button button || button.Tag is not string action)
+        {
+            return;
+        }
+
+        var selectedIndex = TemporaryLoadsGrid.SelectedIndex;
+        switch (action)
+        {
+            case "Add":
+            {
+                var load = SelectLiveLoadFromCatalog();
+                if (load is null)
+                {
+                    return;
+                }
+
+                _liveLoadRows.Add(load);
+                TemporaryLoadsGrid.SelectedIndex = _liveLoadRows.Count - 1;
+                MarkProjectModified();
+                SetStatus($"Đã thêm hoạt tải: {load.TenKhuVuc}");
+                break;
+            }
+            case "Delete":
+                if (selectedIndex >= 0 && selectedIndex < _liveLoadRows.Count)
+                {
+                    var removed = _liveLoadRows[selectedIndex];
+                    _liveLoadRows.RemoveAt(selectedIndex);
+                    MarkProjectModified();
+                    SetStatus($"Đã xóa hoạt tải: {removed.TenKhuVuc}");
+                }
+                break;
+            case "Up":
+                MoveLiveLoad(selectedIndex, selectedIndex - 1);
+                break;
+            case "Down":
+                MoveLiveLoad(selectedIndex, selectedIndex + 1);
+                break;
+        }
+    }
+
+    private LiveLoadRow? SelectLiveLoadFromCatalog()
+    {
+        LoadLiveLoadCatalog();
+        if (_liveLoadCatalog.Count == 0)
+        {
+            MessageBox.Show(this, "Không tìm thấy danh mục hoạt tải trong Assets.", "Thêm hoạt tải", MessageBoxButton.OK, MessageBoxImage.Warning);
+            return null;
+        }
+
+        var list = new ListBox { ItemsSource = _liveLoadCatalog, DisplayMemberPath = "DisplayText", MinWidth = 650, MinHeight = 350 };
+        var dialog = new Window
+        {
+            Title = "Chọn hoạt tải",
+            Owner = this,
+            Width = 760,
+            Height = 470,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false
+        };
+        var add = new Button { Content = "Thêm", IsDefault = true, MinWidth = 80, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 80 };
+        add.Click += (_, _) =>
+        {
+            if (list.SelectedItem is LiveLoadRow)
+            {
+                dialog.DialogResult = true;
+            }
+        };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 10, 0, 0) };
+        buttons.Children.Add(add);
+        buttons.Children.Add(cancel);
+        var content = new DockPanel { Margin = new Thickness(12) };
+        DockPanel.SetDock(buttons, Dock.Bottom);
+        content.Children.Add(buttons);
+        content.Children.Add(list);
+        dialog.Content = content;
+
+        return dialog.ShowDialog() == true && list.SelectedItem is LiveLoadRow selected
+            ? new LiveLoadRow((JsonObject)selected.Data.DeepClone())
+            : null;
+    }
+
+    private static bool TryParseCatalogNumber(string text, out double value) =>
+        double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && IsFinite(value);
+
+    private void MoveLiveLoad(int from, int to)
+    {
+        if (from < 0 || to < 0 || from >= _liveLoadRows.Count || to >= _liveLoadRows.Count)
+        {
+            return;
+        }
+
+        _liveLoadRows.Move(from, to);
+        TemporaryLoadsGrid.SelectedIndex = to;
+        MarkProjectModified();
+        SetStatus("Đã đổi thứ tự danh sách hoạt tải.");
+    }
+
+    private void ConvertedLoadAction_Click(object sender, RoutedEventArgs e)
+    {
+        if (sender is not Button button || button.Tag is not string action)
+        {
+            return;
+        }
+
+        var selectedIndex = ConvertedLoadsGrid.SelectedIndex;
+        switch (action)
+        {
+            case "Add":
+                if (ShowConvertedLoadEditor(null) is { } added)
+                {
+                    _convertedLoadRows.Add(new ConvertedLoadRow(added));
+                    ConvertedLoadsGrid.SelectedIndex = _convertedLoadRows.Count - 1;
+                    MarkProjectModified();
+                    SetStatus("Đã thêm tải trọng quy đổi.");
+                }
+                break;
+            case "Edit":
+                if (selectedIndex >= 0 && selectedIndex < _convertedLoadRows.Count &&
+                    ShowConvertedLoadEditor(_convertedLoadRows[selectedIndex].Data) is { } edited)
+                {
+                    _convertedLoadRows[selectedIndex] = new ConvertedLoadRow(edited);
+                    ConvertedLoadsGrid.SelectedIndex = selectedIndex;
+                    MarkProjectModified();
+                    SetStatus("Đã sửa tải trọng quy đổi.");
+                }
+                break;
+            case "Delete":
+                if (selectedIndex >= 0 && selectedIndex < _convertedLoadRows.Count)
+                {
+                    _convertedLoadRows.RemoveAt(selectedIndex);
+                    MarkProjectModified();
+                    SetStatus("Đã xóa tải trọng quy đổi.");
+                }
+                break;
+            case "Up":
+                MoveConvertedLoad(selectedIndex, selectedIndex - 1);
+                break;
+            case "Down":
+                MoveConvertedLoad(selectedIndex, selectedIndex + 1);
+                break;
+        }
+    }
+
+    private JsonObject? ShowConvertedLoadEditor(JsonObject? existing)
+    {
+        var regular = new RadioButton { Content = "Tải trọng thường xuyên", GroupName = "ConvertedLoadType", Margin = new Thickness(0, 0, 18, 0) };
+        var temporary = new RadioButton { Content = "Tải trọng tạm thời", GroupName = "ConvertedLoadType" };
+        var loadName = new ComboBox { MinWidth = 360, Height = 28, DisplayMemberPath = nameof(ConvertedLoadChoice.Name) };
+        var width = new RadioButton { Content = "Bề rộng (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(0, 0, 18, 0) };
+        var height = new RadioButton { Content = "Chiều cao (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(0, 0, 18, 0) };
+        var area = new RadioButton { Content = "Diện tích (m²)", GroupName = "ConvertedLoadKind" };
+        var factor = new TextBox { Text = existing is null ? "2" : ReadDouble(existing, "GiaTriQuyDoi").ToString("0.##", CultureInfo.CurrentCulture), MinWidth = 360, Height = 28 };
+        var result = (JsonObject?)null;
+
+        var existingGroup = existing is null ? "" : ReadString(existing, "NhomTaiTrong");
+        var existingKind = existing is null ? "" : ReadString(existing, "DangQuyDoiName");
+        regular.IsChecked = existing is not null
+            ? IsRegularConvertedGroup(existingGroup)
+            : _slabRows.Count > 0 && _liveLoadRows.Count == 0;
+        temporary.IsChecked = regular.IsChecked != true;
+        width.IsChecked = existing is null || IsConvertedKind(existingKind, "Bề rộng");
+        height.IsChecked = existing is not null && IsConvertedKind(existingKind, "Chiều cao");
+        area.IsChecked = existing is not null && IsConvertedKind(existingKind, "Diện tích");
+
+        void RefreshLoadChoices()
+        {
+            var choices = regular.IsChecked == true ? BuildSlabChoices() : BuildLiveLoadChoices();
+            loadName.ItemsSource = choices;
+            var selectedName = existing is null ? "" : ReadString(existing, "TenTaiTrong");
+            loadName.SelectedItem = choices.FirstOrDefault(choice => choice.Name == selectedName) ?? choices.FirstOrDefault();
+        }
+
+        regular.Checked += (_, _) => RefreshLoadChoices();
+        temporary.Checked += (_, _) => RefreshLoadChoices();
+        RefreshLoadChoices();
+
+        var save = new Button { Content = existing is null ? "Thêm" : "Lưu", IsDefault = true, MinWidth = 70, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, MinWidth = 70 };
+        var dialog = new Window
+        {
+            Title = existing is null ? "Thêm tải trọng quy đổi" : "Hiệu chỉnh tải trọng quy đổi",
+            Owner = this,
+            Width = 590,
+            Height = 355,
+            ResizeMode = ResizeMode.NoResize,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false
+        };
+
+        save.Click += (_, _) =>
+        {
+            if (loadName.SelectedItem is not ConvertedLoadChoice choice)
+            {
+                MessageBox.Show(dialog, "Chưa chọn loại tải trọng.", "Tải trọng quy đổi", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            if (!TryParseStoryNumber(factor.Text, out var conversion) || conversion <= 0)
+            {
+                MessageBox.Show(dialog, "Giá trị quy đổi phải lớn hơn 0.", "Tải trọng quy đổi", MessageBoxButton.OK, MessageBoxImage.Warning);
+                factor.Focus();
+                return;
+            }
+
+            var kind = width.IsChecked == true ? "Bề rộng (m)" : height.IsChecked == true ? "Chiều cao (m)" : "Diện tích (m²)";
+            result = new JsonObject
+            {
+                ["NhomTaiTrong"] = regular.IsChecked == true ? "Thường xuyên" : "Tạm thời",
+                ["TenTaiTrong"] = choice.Name,
+                ["DangQuyDoiName"] = kind,
+                ["GiaTriQuyDoi"] = conversion,
+                ["TaiTieuChuanTrenDienTich"] = choice.Standard,
+                ["TaiTinhToanTrenDienTich"] = choice.Calculated,
+                ["TaiTieuChuan"] = choice.Standard * conversion,
+                ["TaiTinhToan"] = choice.Calculated * conversion,
+                ["LoadCase"] = choice.LoadCase.DeepClone()
+            };
+            dialog.DialogResult = true;
+        };
+
+        var form = new Grid { Margin = new Thickness(16) };
+        form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(105) });
+        form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+        for (var i = 0; i < 5; i++)
+        {
+            form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(42) });
+        }
+        AddFormRow(form, 0, "Loại tải trọng", new StackPanel { Orientation = Orientation.Horizontal, Children = { regular, temporary } });
+        AddFormRow(form, 1, "Tên tải trọng", loadName);
+        AddFormRow(form, 2, "Dạng quy đổi", new StackPanel { Orientation = Orientation.Horizontal, Children = { width, height, area } });
+        AddFormRow(form, 3, "Giá trị quy đổi", factor);
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Children = { save, cancel } };
+        Grid.SetColumn(buttons, 1);
+        Grid.SetRow(buttons, 4);
+        form.Children.Add(buttons);
+        dialog.Content = form;
+        dialog.ShowDialog();
+        return result;
+    }
+
+    private static void AddFormRow(Grid form, int row, string label, UIElement control)
+    {
+        var text = new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 10, 0) };
+        Grid.SetRow(text, row);
+        Grid.SetColumn(text, 0);
+        form.Children.Add(text);
+        Grid.SetRow(control, row);
+        Grid.SetColumn(control, 1);
+        form.Children.Add(control);
+    }
+
+    private List<ConvertedLoadChoice> BuildSlabChoices() =>
+        _slabRows.Select(row =>
+        {
+            var (standard, calculated) = GetSlabTotals(row.Data);
+            return new ConvertedLoadChoice(row.Name, standard, calculated, (JsonObject)row.Data.DeepClone());
+        }).ToList();
+
+    private List<ConvertedLoadChoice> BuildLiveLoadChoices() =>
+        _liveLoadRows.Select(row => new ConvertedLoadChoice(row.TenKhuVuc, row.TaiPhanBoTieuChuan, row.TaiPhanBoTinhToan, (JsonObject)row.Data.DeepClone())).ToList();
+
+    private static (double Standard, double Calculated) GetSlabTotals(JsonObject data)
+    {
+        if (data["ListVatLieuCauTao"] is not JsonArray layers)
+        {
+            return (0, 0);
+        }
+
+        return (
+            layers.OfType<JsonObject>().Sum(layer => ReadDouble(layer, "TaiTieuChuan")),
+            layers.OfType<JsonObject>().Sum(layer => ReadDouble(layer, "TaiTinhToan")));
+    }
+
+    private static bool IsRegularConvertedGroup(string group) =>
+        group.Contains("Thường", StringComparison.OrdinalIgnoreCase) ||
+        group.Contains("Thuong", StringComparison.OrdinalIgnoreCase) || group == "0";
+
+    private static bool IsConvertedKind(string value, string expected) =>
+        value.Contains(expected, StringComparison.OrdinalIgnoreCase) ||
+        (expected.StartsWith("Bề", StringComparison.Ordinal) && value.Contains("BeRong", StringComparison.OrdinalIgnoreCase)) ||
+        (expected.StartsWith("Chiều", StringComparison.Ordinal) && value.Contains("ChieuCao", StringComparison.OrdinalIgnoreCase)) ||
+        (expected.StartsWith("Diện", StringComparison.Ordinal) && value.Contains("DienTich", StringComparison.OrdinalIgnoreCase));
+
+    private void MoveConvertedLoad(int from, int to)
+    {
+        if (from < 0 || to < 0 || from >= _convertedLoadRows.Count || to >= _convertedLoadRows.Count)
+        {
+            return;
+        }
+
+        _convertedLoadRows.Move(from, to);
+        ConvertedLoadsGrid.SelectedIndex = to;
+        MarkProjectModified();
+        SetStatus("Đã đổi thứ tự danh sách tải trọng quy đổi.");
+    }
+
+    private void ImportanceClassComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (ImportanceFactorComboBox is null)
+        {
+            return;
+        }
+
+        // The original ViewModel holds three importance-factor values; the
+        // original form shows C1 paired with 0.8. C3-a and C3-b share the
+        // third value because the original factor list has three entries.
+        ImportanceFactorComboBox.SelectedIndex = Clamp(ImportanceClassComboBox.SelectedIndex, 0, 2);
+        MarkProjectModified();
+    }
+
+    private void ProvinceComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (ProvinceComboBox.SelectedItem is not ProvinceOption province)
+        {
+            return;
+        }
+
+        DistrictComboBox.ItemsSource = GetDistrictsForProvince(province.Id);
+        if (!_isLoadingProject)
+        {
+            DistrictComboBox.SelectedIndex = DistrictComboBox.Items.Count > 0 ? 0 : -1;
+        }
+        MarkProjectModified();
+    }
+
+    private void DistrictComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        RefreshLocationValues(DistrictComboBox.SelectedItem as DistrictOption, updateArea: !_isLoadingProject);
+        MarkProjectModified();
+    }
+
+    private void RefreshLocationValues(DistrictOption? district, bool updateArea)
+    {
+        WindZoneValue.Text = district?.WindZone ?? "—";
+        GroundAccelerationValue.Text = district?.GroundAcceleration ?? "—";
+        WindPressureValue.Text = district?.WindPressure ?? "—";
+        WindVelocityValue.Text = district?.WindVelocity ?? "—";
+        if (updateArea && district is not null)
+        {
+            KhuVucValue.Text = string.IsNullOrWhiteSpace(district.Area) ? "Tất cả các khu vực" : district.Area;
+        }
+    }
+
+    private void SoilType_Changed(object sender, RoutedEventArgs e) => MarkProjectModified();
+
+    private void NewFile_Click(object sender, RoutedEventArgs e)
+    {
+        if (!ConfirmSavePendingChanges())
+        {
+            return;
+        }
+
+        _projectData = CreateNewProjectData();
+        _projectPath = null;
+        LoadProjectIntoForm(_projectData);
+        SetProjectModified(false);
+        SetStatus("Đã tạo dữ liệu dự án mới.");
+    }
+
+    private void OpenFile_Click(object sender, RoutedEventArgs e)
+    {
+        var dialog = new OpenFileDialog
+        {
+            Title = "Mở dữ liệu dự án TMT",
+            Filter = "Dự án TMT 2023 (*.tmt2023)|*.tmt2023|Tất cả tệp (*.*)|*.*",
+            CheckFileExists = true,
+            Multiselect = false
+        };
+
+        if (dialog.ShowDialog(this) != true || !ConfirmSavePendingChanges())
+        {
+            return;
+        }
+
+        try
+        {
+            var data = JsonNode.Parse(File.ReadAllText(dialog.FileName)) as JsonObject
+                ?? throw new InvalidDataException("Tệp không chứa một đối tượng SaveData dạng JSON.");
+            if (!data.ContainsKey("TinhId") || !data.ContainsKey("HuyenId"))
+            {
+                throw new InvalidDataException("Tệp thiếu mã tỉnh hoặc mã quận/huyện của SaveData TMT.");
+            }
+
+            _projectData = data;
+            _projectPath = dialog.FileName;
+            LoadProjectIntoForm(data);
+            SetProjectModified(false);
+            SetStatus($"Đã mở: {Path.GetFileName(_projectPath)}");
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or InvalidDataException)
+        {
+            MessageBox.Show(this, $"Không mở được tệp dự án.\n{ex.Message}", "HA TTHT — Mở tệp", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+    private void Save_Click(object sender, RoutedEventArgs e)
+    {
+        if (string.IsNullOrWhiteSpace(_projectPath))
+        {
+            SaveAs_Click(sender, e);
+            return;
+        }
+
+        SaveProjectToPath(_projectPath!);
+    }
+
+    private void SaveAs_Click(object sender, RoutedEventArgs e)
+    {
+        var dialog = new SaveFileDialog
+        {
+            Title = "Lưu dữ liệu dự án TMT",
+            Filter = "Dự án TMT 2023 (*.tmt2023)|*.tmt2023|Tất cả tệp (*.*)|*.*",
+            DefaultExt = "tmt2023",
+            AddExtension = true,
+            OverwritePrompt = true,
+            FileName = string.IsNullOrWhiteSpace(_projectPath) ? "HA_TTHT.tmt2023" : Path.GetFileName(_projectPath)
+        };
+
+        if (dialog.ShowDialog(this) == true)
+        {
+            SaveProjectToPath(dialog.FileName);
+        }
+    }
+
+    private bool ConfirmSavePendingChanges()
+    {
+        if (!_isDirty)
+        {
+            return true;
+        }
+
+        var answer = MessageBox.Show(
+            this,
+            "Dữ liệu dự án đã thay đổi. Lưu trước khi tiếp tục?",
+            "HA TTHT — Dữ liệu chưa lưu",
+            MessageBoxButton.YesNoCancel,
+            MessageBoxImage.Warning);
+
+        return answer switch
+        {
+            MessageBoxResult.Yes => SaveCurrentProject(),
+            MessageBoxResult.No => true,
+            _ => false
+        };
+    }
+
+    private bool SaveCurrentProject()
+    {
+        if (string.IsNullOrWhiteSpace(_projectPath))
+        {
+            SaveAs_Click(this, new RoutedEventArgs());
+            return !_isDirty;
+        }
+
+        return SaveProjectToPath(_projectPath!);
+    }
+
+    private bool SaveProjectToPath(string path)
+    {
+        try
+        {
+            _projectData ??= CreateNewProjectData();
+            UpdateProjectDataFromForm(_projectData);
+            var json = _projectData.ToJsonString(new JsonSerializerOptions { WriteIndented = true });
+            File.WriteAllText(path, json, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false));
+            SaveConfigSnapshot(json);
+            _projectPath = path;
+            SetProjectModified(false);
+            SetStatus($"Đã lưu: {Path.GetFileName(path)}");
+            return true;
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException)
+        {
+            MessageBox.Show(this, $"Không lưu được tệp dự án.\n{ex.Message}", "HA TTHT — Lưu tệp", MessageBoxButton.OK, MessageBoxImage.Error);
+            return false;
+        }
+    }
+
+    private void SaveConfigSnapshot(string json)
+    {
+        try
+        {
+            Directory.CreateDirectory(SharedConfigRoot);
+            File.WriteAllText(ConfigPath, json, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false));
+        }
+        catch (IOException)
+        {
+            // The shared HA_CONFIG folder can be read-only; the selected project remains saved.
+        }
+        catch (UnauthorizedAccessException)
+        {
+            // The shared HA_CONFIG folder can be read-only; the selected project remains saved.
+        }
+    }
+
+    private JsonObject CreateNewProjectData() => new()
+    {
+        ["SoftwareVersion"] = 0,
+        ["TinhId"] = ProvinceComboBox.SelectedItem is ProvinceOption province ? province.Id : _provinces.FirstOrDefault()?.Id ?? 1,
+        ["HuyenId"] = Math.Max(DistrictComboBox.SelectedIndex, 0),
+        ["KhuVuc"] = "",
+        ["IdHSTamQTDongDat"] = 1,
+        ["IsTinhHSTamQTDongDatTheoTang"] = false,
+        ["IdSoTang"] = 2,
+        ["IsKhongTinhDongDat"] = false,
+        ["IdLoaiDat"] = 3,
+        ["ListSlab"] = new JsonArray(),
+        ["ListWall"] = new JsonArray(),
+        ["ListStory"] = new JsonArray(),
+        ["ListLiveLoad"] = new JsonArray(),
+        ["ListTaiQuyDoi"] = new JsonArray(),
+        ["Is4Den8Tang"] = false,
+        ["Is9Den24"] = false,
+        ["IsTren24"] = false,
+        ["IsLoaiA"] = false,
+        ["IsLoaiB"] = false,
+        ["IsLoaiC"] = false,
+        ["IsLoaiD"] = true
+    };
+
+    private void LoadProjectIntoForm(JsonObject data)
+    {
+        _isLoadingProject = true;
+        _slabRows.Clear();
+        if (data["ListSlab"] is JsonArray slabs)
+        {
+            foreach (var slab in slabs.OfType<JsonObject>())
+            {
+                _slabRows.Add(new SlabRow(slab));
+            }
+        }
+        _wallRows.Clear();
+        if (data["ListWall"] is JsonArray walls)
+        {
+            foreach (var wall in walls.OfType<JsonObject>())
+            {
+                _wallRows.Add(new WallRow(wall));
+            }
+        }
+        _storyRows.Clear();
+        if (data["ListStory"] is JsonArray stories)
+        {
+            foreach (var story in stories.OfType<JsonObject>())
+            {
+                _storyRows.Add(new StoryRow(story));
+            }
+        }
+        _liveLoadRows.Clear();
+        if (data["ListLiveLoad"] is JsonArray liveLoads)
+        {
+            foreach (var liveLoad in liveLoads.OfType<JsonObject>())
+            {
+                _liveLoadRows.Add(new LiveLoadRow(liveLoad));
+            }
+        }
+        _convertedLoadRows.Clear();
+        if (data["ListTaiQuyDoi"] is JsonArray convertedLoads)
+        {
+            foreach (var convertedLoad in convertedLoads.OfType<JsonObject>())
+            {
+                _convertedLoadRows.Add(new ConvertedLoadRow(convertedLoad));
+            }
+        }
+
+        var provinceId = ReadInt(data, "TinhId", _provinces.FirstOrDefault()?.Id ?? 1);
+        var province = _provinces.FirstOrDefault(option => option.Id == provinceId);
+        ProvinceComboBox.SelectedItem = province;
+
+        var districtIndex = ReadInt(data, "HuyenId", 0);
+        var provinceDistricts = GetDistrictsForProvince(provinceId);
+        DistrictComboBox.ItemsSource = provinceDistricts;
+        DistrictComboBox.SelectedIndex = provinceDistricts.Count == 0
+            ? -1
+            : districtIndex >= 0 && districtIndex < provinceDistricts.Count ? districtIndex : -1;
+        RefreshLocationValues(DistrictComboBox.SelectedItem as DistrictOption, updateArea: false);
+        var khuVuc = ReadString(data, "KhuVuc");
+        KhuVucValue.Text = string.IsNullOrWhiteSpace(khuVuc) ? "Tất cả các khu vực" : khuVuc;
+
+        ImportanceClassComboBox.SelectedIndex = Clamp(ReadInt(data, "IdHSTamQTDongDat", 1) - 1, 0, 3);
+        var soilType = Clamp(ReadInt(data, "IdLoaiDat", 3), 0, 3);
+        SoilTypeA.IsChecked = soilType == 0;
+        SoilTypeB.IsChecked = soilType == 1;
+        SoilTypeC.IsChecked = soilType == 2;
+        SoilTypeD.IsChecked = soilType == 3;
+        _isLoadingProject = false;
+        UpdateWindowTitle();
+    }
+
+    private List<DistrictOption> GetDistrictsForProvince(int provinceId) => _districts
+        .Where(district => district.ProvinceId == provinceId)
+        .OrderBy(district => district.Name, StringComparer.CurrentCultureIgnoreCase)
+        .GroupBy(district => district.Name, StringComparer.Ordinal)
+        .Select(group => group.First())
+        .ToList();
+
+    private static int ReadInt(JsonObject data, string key, int fallback)
+    {
+        try
+        {
+            return data[key]?.GetValue<int>() ?? fallback;
+        }
+        catch (InvalidOperationException)
+        {
+            return fallback;
+        }
+    }
+
+    private static bool ReadBool(JsonObject data, string key, bool fallback)
+    {
+        try
+        {
+            return data[key]?.GetValue<bool>() ?? fallback;
+        }
+        catch (InvalidOperationException)
+        {
+            return fallback;
+        }
+    }
+
+    private void UpdateProjectDataFromForm(JsonObject data)
+    {
+        data["SoftwareVersion"] = ReadInt(data, "SoftwareVersion", 0);
+        var slabs = new JsonArray();
+        foreach (var slab in _slabRows)
+        {
+            slabs.Add(slab.Data.DeepClone());
+        }
+        data["ListSlab"] = slabs;
+        var walls = new JsonArray();
+        foreach (var wall in _wallRows)
+        {
+            walls.Add(wall.Data.DeepClone());
+        }
+        data["ListWall"] = walls;
+        var stories = new JsonArray();
+        foreach (var story in _storyRows)
+        {
+            stories.Add(story.Data.DeepClone());
+        }
+        data["ListStory"] = stories;
+        var liveLoads = new JsonArray();
+        foreach (var liveLoad in _liveLoadRows)
+        {
+            liveLoads.Add(liveLoad.Data.DeepClone());
+        }
+        data["ListLiveLoad"] = liveLoads;
+
+        var convertedLoads = new JsonArray();
+        foreach (var convertedLoad in _convertedLoadRows)
+        {
+            convertedLoads.Add(convertedLoad.Data.DeepClone());
+        }
+        data["ListTaiQuyDoi"] = convertedLoads;
+
+        if (ProvinceComboBox.SelectedItem is ProvinceOption province)
+        {
+            data["TinhId"] = province.Id;
+        }
+        // TMT SaveData.HuyenId is the selected index within the current province's district list.
+        data["HuyenId"] = Math.Max(DistrictComboBox.SelectedIndex, 0);
+        if (KhuVucValue.Text != "Tất cả các khu vực")
+        {
+            data["KhuVuc"] = KhuVucValue.Text;
+        }
+        else if (!data.ContainsKey("KhuVuc"))
+        {
+            data["KhuVuc"] = "";
+        }
+
+        // Keep original SaveData options that the reconstructed form does not expose yet.
+        data["IsTinhHSTamQTDongDatTheoTang"] = ReadBool(data, "IsTinhHSTamQTDongDatTheoTang", false);
+        data["IdSoTang"] = ReadInt(data, "IdSoTang", 2);
+        data["IsKhongTinhDongDat"] = ReadBool(data, "IsKhongTinhDongDat", false);
+        data["Is4Den8Tang"] = ReadBool(data, "Is4Den8Tang", false);
+        data["Is9Den24"] = ReadBool(data, "Is9Den24", false);
+        data["IsTren24"] = ReadBool(data, "IsTren24", false);
+
+        data["IdHSTamQTDongDat"] = Math.Max(ImportanceClassComboBox.SelectedIndex, 0) + 1;
+        var soilType = SoilTypeA.IsChecked == true ? 0 : SoilTypeB.IsChecked == true ? 1 : SoilTypeC.IsChecked == true ? 2 : 3;
+        data["IdLoaiDat"] = soilType;
+        data["IsLoaiA"] = soilType == 0;
+        data["IsLoaiB"] = soilType == 1;
+        data["IsLoaiC"] = soilType == 2;
+        data["IsLoaiD"] = soilType == 3;
+    }
+
+    private void MarkProjectModified()
+    {
+        if (_isLoadingProject)
+        {
+            return;
+        }
+
+        SetProjectModified(true);
+    }
+
+    private void SetProjectModified(bool modified)
+    {
+        _isDirty = modified;
+        UpdateWindowTitle();
+    }
+
+    private void UpdateWindowTitle()
+    {
+        var name = string.IsNullOrWhiteSpace(_projectPath) ? "Dự án mới" : Path.GetFileName(_projectPath);
+        Title = $"HA TTHT — {name}{(_isDirty ? " *" : "")}";
+    }
+
+    private void Excel_Click(object sender, RoutedEventArgs e) => ExportExcelWithOptions();
+
+    private void Pdf_Click(object sender, RoutedEventArgs e) => ExportPdfWithOptions();
+
+    private void ExportExcelWithOptions()
+    {
+        var options = ShowExportOptions();
+        if (options is null)
+        {
+            return;
+        }
+
+        var save = new SaveFileDialog
+        {
+            Title = "Xuất dữ liệu Excel",
+            Filter = "Tệp Excel (*.xlsx)|*.xlsx|Tất cả tệp (*.*)|*.*",
+            DefaultExt = "xlsx",
+            AddExtension = true,
+            OverwritePrompt = true,
+            FileName = "10 01 Tai trong.xlsx"
+        };
+        if (save.ShowDialog(this) != true)
+        {
+            return;
+        }
+
+        try
+        {
+            var template = FindExcelTemplate(options.TemplateFolder);
+            if (template is null)
+            {
+                throw new FileNotFoundException("Không tìm thấy file mẫu Excel trong Assets/Form.");
+            }
+
+            if (!ExportExcelWithTemplate(template, save.FileName))
+            {
+                MessageBox.Show(this, "Không tìm thấy Microsoft Excel để hoàn tất xuất file .xlsx.", "HA TTHT — Xuất Excel", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            if (options.OpenFile)
+            {
+                Process.Start(new ProcessStartInfo { FileName = save.FileName, UseShellExecute = true });
+            }
+            else if (options.OpenFolder)
+            {
+                Process.Start(new ProcessStartInfo { FileName = "explorer.exe", Arguments = $"/select,\"{save.FileName}\"", UseShellExecute = true });
+            }
+
+            SetStatus($"Đã xuất Excel: {Path.GetFileName(save.FileName)}");
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or COMException or InvalidOperationException or System.Reflection.TargetInvocationException)
+        {
+            MessageBox.Show(this, $"Không xuất được Excel.\n{(ex.InnerException ?? ex).Message}", "HA TTHT — Xuất Excel", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+    private bool ExportExcelWithTemplate(string templatePath, string outputPath)
+    {
+        var excelType = Type.GetTypeFromProgID("Excel.Application");
+        if (excelType is null)
+        {
+            return false;
+        }
+
+        object? excel = null;
+        object? workbooks = null;
+        object? workbook = null;
+        object? sheets = null;
+        object? sheet = null;
+        var workbookClosed = false;
+        var excelQuit = false;
+        try
+        {
+            excel = Activator.CreateInstance(excelType);
+            if (excel is null)
+            {
+                return false;
+            }
+
+            excelType.InvokeMember("Visible", System.Reflection.BindingFlags.SetProperty, null, excel, new object[] { false });
+            excelType.InvokeMember("DisplayAlerts", System.Reflection.BindingFlags.SetProperty, null, excel, new object[] { false });
+            workbooks = excelType.InvokeMember("Workbooks", System.Reflection.BindingFlags.GetProperty, null, excel, null);
+            workbook = workbooks!.GetType().InvokeMember("Open", System.Reflection.BindingFlags.InvokeMethod, null, workbooks, new object[] { templatePath });
+            sheets = workbook!.GetType().InvokeMember("Worksheets", System.Reflection.BindingFlags.GetProperty, null, workbook, null);
+            sheet = sheets!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, sheets, new object[] { 1 });
+            WriteExcelRows(sheet!);
+            workbook.GetType().InvokeMember("SaveAs", System.Reflection.BindingFlags.InvokeMethod, null, workbook, new object[] { outputPath, 51 });
+            workbook.GetType().InvokeMember("Close", System.Reflection.BindingFlags.InvokeMethod, null, workbook, new object[] { false });
+            workbookClosed = true;
+            excelType.InvokeMember("Quit", System.Reflection.BindingFlags.InvokeMethod, null, excel, null);
+            excelQuit = true;
+            return File.Exists(outputPath);
+        }
+        finally
+        {
+            if (!workbookClosed && workbook is not null)
+            {
+                TryCloseExcelObject(workbook);
+            }
+            if (!excelQuit && excel is not null)
+            {
+                TryQuitExcelObject(excelType, excel);
+            }
+
+            foreach (var value in new[] { sheet, sheets, workbook, workbooks, excel })
+            {
+                ReleaseExcelObject(value);
+            }
+        }
+    }
+
+    private static void TryCloseExcelObject(object workbook)
+    {
+        try
+        {
+            workbook.GetType().InvokeMember("Close", System.Reflection.BindingFlags.InvokeMethod, null, workbook, new object[] { false });
+        }
+        catch (Exception ex) when (ex is COMException or InvalidOperationException or System.Reflection.TargetInvocationException)
+        {
+            // Cleanup must not replace the export exception that caused this path.
+        }
+    }
+
+    private static void TryQuitExcelObject(Type excelType, object excel)
+    {
+        try
+        {
+            excelType.InvokeMember("Quit", System.Reflection.BindingFlags.InvokeMethod, null, excel, null);
+        }
+        catch (Exception ex) when (ex is COMException or InvalidOperationException or System.Reflection.TargetInvocationException)
+        {
+            // Cleanup must not replace the export exception that caused this path.
+        }
+    }
+
+    private static void ReleaseExcelObject(object? value)
+    {
+        try
+        {
+            if (value is not null && Marshal.IsComObject(value))
+            {
+                Marshal.FinalReleaseComObject(value);
+            }
+        }
+        catch (Exception ex) when (ex is COMException or InvalidOperationException)
+        {
+            // Continue releasing the other Excel COM objects.
+        }
+    }
+
+    private void WriteExcelRows(object sheet)
+    {
+        WriteExcelSlabSections(sheet);
+        WriteExcelWallSections(sheet);
+        var liveLoadEnd = WriteExcelLiveLoadRows(sheet);
+        WriteExcelConvertedLoadRows(sheet, liveLoadEnd);
+        WriteExcelLocationValues(sheet);
+    }
+
+    private void WriteExcelLocationValues(object sheet)
+    {
+        var province = ProvinceComboBox.SelectedItem as ProvinceOption;
+        var district = DistrictComboBox.SelectedItem as DistrictOption;
+        var location = $"- Địa điểm xây dựng : {district?.Name}, {province?.Name}";
+        SetExcelCell(sheet, 1287, 2, location);
+        SetExcelCell(sheet, 1288, 2, $"- Vùng gió : {WindZoneValue.Text}");
+        var pressure = $"- Áp lực gió cơ sở W0 : {WindPressureValue.Text} daN/m2";
+        SetExcelCell(sheet, 1289, 2, pressure);
+        SetExcelCharacterStyle(sheet, 1289, 2, 21, 1, "Subscript");
+        SetExcelCharacterStyle(sheet, 1289, 2, pressure.Length, 1, "Superscript");
+        SetExcelCell(sheet, 1290, 2, $"- Vận tốc gió cơ sở V3s,50 : {WindVelocityValue.Text} m/s");
+        SetExcelCharacterStyle(sheet, 1290, 2, 22, 5, "Subscript");
+        SetExcelCell(sheet, 1294, 2, location);
+        SetExcelCell(sheet, 1295, 2, $"- Đỉnh gia tốc nền tham chiếu (Agr) : {GroundAccelerationValue.Text}*g m/s2");
+        var factor = new[] { 0.8, 1.0, 1.2 }[Clamp(ImportanceFactorComboBox.SelectedIndex, 0, 2)];
+        if (_projectData is not null && ReadBool(_projectData, "IsTinhHSTamQTDongDatTheoTang", false))
+        {
+            factor = 0;
+            if (ReadBool(_projectData, "Is4Den8Tang", false)) factor = 0.8;
+            if (ReadBool(_projectData, "Is9Den24", false)) factor = 1.0;
+            if (ReadBool(_projectData, "IsTren24", false)) factor = 1.2;
+            if (ReadBool(_projectData, "IsKhongTinhDongDat", false))
+                for (var row = 1293; row <= 1300; row++) SetExcelRowHidden(sheet, row, true);
+        }
+        var soil = SoilTypeA.IsChecked == true ? "A" : SoilTypeB.IsChecked == true ? "B" : SoilTypeC.IsChecked == true ? "C" : "D";
+        SetExcelCell(sheet, 1296, 2, $"- Hệ số tầm quan trọng : {factor}");
+        SetExcelCell(sheet, 1297, 2, $"- Loại nền đất : {soil}");
+        if (!TryParseCatalogNumber(GroundAccelerationValue.Text, out var acceleration))
+            throw new InvalidOperationException("Không xác định được gia tốc nền để xuất báo cáo.");
+        var designAcceleration = acceleration * factor;
+        SetExcelCell(sheet, 1298, 2, $"- Gia tốc nền thiết kế (Ag) : {Math.Round(designAcceleration, 3)}*g m/s2");
+        var assessment = designAcceleration < 0.04 ? "Động đất rất yếu (Ag < 0.04*g)" :
+            designAcceleration < 0.08 ? "Động đất yếu (0.04*g < Ag < 0.08*g)" : "Động đất mạnh (Ag > 0.08*g)";
+        var instruction = designAcceleration < 0.04 ? "→ Không cần thiết kế kháng chấn" :
+            designAcceleration < 0.08 ? "→ Chỉ cần áp dụng các giải pháp kháng chấn đã được giảm nhẹ" :
+            "→ Cần tính toán cấu tạo kháng chấn (Chi tiết xem bảng tính toán kèm theo)";
+        SetExcelCell(sheet, 1299, 2, $"- Đánh giá mức độ động đất theo TCVN 9386:2025 : {assessment}");
+        SetExcelCell(sheet, 1300, 2, instruction);
+        var referenceText = $"- Đỉnh gia tốc nền tham chiếu (Agr) : {GroundAccelerationValue.Text}*g m/s2";
+        var designText = $"- Gia tốc nền thiết kế (Ag) : {Math.Round(designAcceleration, 3)}*g m/s2";
+        SetExcelCharacterStyle(sheet, 1295, 2, "- Đỉnh gia tốc nền tham chiếu (Agr) : ".Length - 5, 2, "Subscript");
+        SetExcelCharacterStyle(sheet, 1295, 2, referenceText.Length, 1, "Superscript");
+        SetExcelCharacterStyle(sheet, 1298, 2, "- Gia tốc nền thiết kế (Ag) : ".Length - 4, 1, "Subscript");
+        SetExcelCharacterStyle(sheet, 1298, 2, designText.Length, 1, "Superscript");
+    }
+
+    private void WriteExcelSlabSections(object sheet)
+    {
+        var rowOffset = 0;
+        foreach (var slab in _slabRows)
+        {
+            var layers = GetLayerRows(slab.Data, "ListVatLieuCauTao").ToList();
+            var titleRow = 45 + rowOffset;
+            CopyExcelTemplateRow(sheet, 40, titleRow);
+            CopyExcelTemplateRow(sheet, 41, titleRow + 1);
+            SetExcelCell(sheet, titleRow, 2, slab.Name);
+
+            var standardTotal = 0d;
+            var calculatedTotal = 0d;
+            for (var i = 0; i < layers.Count; i++)
+            {
+                var row = titleRow + 2 + i;
+                CopyExcelTemplateRow(sheet, 42, row);
+                var layer = layers[i];
+                var unit = layer["VatLieu"] is JsonObject material ? ReadString(material, "DonVi") : "";
+                var isVolumeWeight = unit is "kN/m³" or "1";
+                SetExcelCell(sheet, row, 2, i + 1);
+                SetExcelCell(sheet, row, 3, GetLayerMaterialName(layer));
+                SetExcelCell(sheet, row, 5, isVolumeWeight ? ReadString(layer, "ChieuDay") : "");
+                SetExcelCell(sheet, row, 6, isVolumeWeight ? (object)GetLayerMaterialNumber(layer, "TrongLuong") : "");
+                SetExcelCell(sheet, row, 7, GetLayerMaterialNumber(layer, "HSDoTinCay"));
+                var standard = ReadDouble(layer, "TaiTieuChuan");
+                var calculated = ReadDouble(layer, "TaiTinhToan");
+                SetExcelCell(sheet, row, 8, standard);
+                SetExcelCell(sheet, row, 9, calculated);
+                standardTotal += standard;
+                calculatedTotal += calculated;
+            }
+
+            var totalRow = titleRow + layers.Count + 2;
+            CopyExcelTemplateRow(sheet, 43, totalRow);
+            SetExcelCell(sheet, totalRow, 8, standardTotal);
+            SetExcelCell(sheet, totalRow, 9, calculatedTotal);
+            rowOffset += layers.Count + 4;
+            var conversionRow = totalRow + 1;
+            SetExcelRowVisible(sheet, conversionRow);
+            foreach (var load in _convertedLoadRows.Where(load =>
+                         (load.NhomTaiTrong is "0" or "Thường xuyên") && load.TenTaiTrong == slab.Name))
+            {
+                var area = load.DangQuyDoiName.Contains("Diện tích", StringComparison.OrdinalIgnoreCase);
+                var dimension = area ? "diện tích" : load.DangQuyDoiName.Contains("cao", StringComparison.OrdinalIgnoreCase) ? "chiều cao" : "chiều rộng";
+                var dimensionUnit = area ? "m2" : "m";
+                var loadUnit = area ? "kN" : "kN/m";
+                var symbol = area ? "Q" : "q";
+                var prefix = $"   Quy đổi theo {dimension} với giá trị là {Math.Round(load.GiaTriQuyDoi, 2)} {dimensionUnit}";
+                var standard = $"; {symbol}k,t = {Math.Round(load.TaiTieuChuan, 2)} {loadUnit}";
+                var calculated = $"{(area ? ";" : ",")} {symbol}d,t = {Math.Round(load.TaiTinhToan, 2)} {loadUnit}";
+                SetExcelCell(sheet, conversionRow, 2, prefix + standard + calculated);
+                SetExcelCharacterStyle(sheet, conversionRow, 2, prefix.Length + 4, 3, "Subscript");
+                SetExcelCharacterStyle(sheet, conversionRow, 2, prefix.Length + standard.Length + 4, 3, "Subscript");
+                if (area) SetExcelCharacterStyle(sheet, conversionRow, 2, prefix.Length, 1, "Superscript");
+                SetExcelRowVisible(sheet, ++conversionRow);
+                rowOffset++;
+            }
+        }
+    }
+
+    private void WriteExcelWallSections(object sheet)
+    {
+        if (_storyRows.Count == 0) return;
+        var rowOffset = 0;
+        foreach (var wall in _wallRows)
+        {
+            var layers = GetLayerRows(wall.Data, "ListVatLieuCauTao").ToList();
+            var openingFactors = _storyRows
+                .Select(story => story.HSLoMoCua)
+                .Distinct()
+                .ToList();
+            var titleRow = 529 + rowOffset;
+            CopyExcelTemplateRow(sheet, 515, titleRow);
+            CopyExcelTemplateRow(sheet, 516, titleRow + 1);
+            SetExcelCell(sheet, titleRow, 2, wall.Name);
+
+            var standardTotal = 0d;
+            var calculatedTotal = 0d;
+            for (var i = 0; i < layers.Count; i++)
+            {
+                var row = titleRow + 2 + i;
+                CopyExcelTemplateRow(sheet, 517, row);
+                var layer = layers[i];
+                var unit = layer["VatLieu"] is JsonObject material ? ReadString(material, "DonVi") : "";
+                var isVolumeWeight = unit is "kN/m³" or "1";
+                var weight = GetLayerMaterialNumber(layer, "TrongLuong");
+                var reliability = GetLayerMaterialNumber(layer, "HSDoTinCay");
+                SetExcelCell(sheet, row, 2, i + 1);
+                SetExcelCell(sheet, row, 3, GetLayerMaterialName(layer));
+                SetExcelCell(sheet, row, 5, isVolumeWeight ? ReadString(layer, "ChieuDay") : "");
+                SetExcelCell(sheet, row, 6, isVolumeWeight ? (object)weight : "");
+                SetExcelCell(sheet, row, 7, reliability);
+                var thicknessText = ReadString(layer, "ChieuDay");
+                if (isVolumeWeight && !TryParseCatalogNumber(thicknessText, out _))
+                    throw new InvalidOperationException($"Chiều dày vật liệu không hợp lệ: {thicknessText}");
+                var thickness = isVolumeWeight && TryParseCatalogNumber(thicknessText, out var parsedThickness) ? parsedThickness : 0d;
+                var standard = isVolumeWeight ? weight * thickness / 1000d : weight;
+                var calculated = standard * reliability;
+                SetExcelCell(sheet, row, 8, standard);
+                SetExcelCell(sheet, row, 9, calculated);
+                standardTotal += standard;
+                calculatedTotal += calculated;
+            }
+
+            var totalRow = titleRow + layers.Count + 2;
+            CopyExcelTemplateRow(sheet, 518, totalRow);
+            SetExcelCell(sheet, totalRow, 8, standardTotal);
+            SetExcelCell(sheet, totalRow, 9, calculatedTotal);
+            SetExcelRowVisible(sheet, totalRow + 1);
+
+            var openingTitleRow = titleRow + layers.Count + 4;
+            CopyExcelTemplateRow(sheet, 520, openingTitleRow);
+            var openingHeaderRow = openingTitleRow + 1;
+            CopyExcelTemplateRow(sheet, 521, openingHeaderRow);
+            for (var i = 0; i < openingFactors.Count; i++)
+            {
+                var row = openingTitleRow + 2 + i;
+                CopyExcelTemplateRow(sheet, 522, row);
+                var factor = openingFactors[i];
+                SetExcelCell(sheet, row, 2, i + 1);
+                SetExcelCell(sheet, row, 3, factor);
+                SetExcelCell(sheet, row, 4, standardTotal * factor);
+                SetExcelCell(sheet, row, 5, calculatedTotal * factor);
+            }
+
+            var lengthTitleRow = openingTitleRow + openingFactors.Count + 3;
+            SetExcelRowVisible(sheet, lengthTitleRow - 1);
+            CopyExcelTemplateRow(sheet, 524, lengthTitleRow);
+            CopyExcelTemplateRange(sheet, "B525:H526", lengthTitleRow + 1);
+            SetExcelRowVisible(sheet, lengthTitleRow + 1);
+            SetExcelRowVisible(sheet, lengthTitleRow + 2);
+            SetExcelRowHeight(sheet, lengthTitleRow + 2, 34);
+            for (var i = 0; i < _storyRows.Count; i++)
+            {
+                var row = lengthTitleRow + 3 + i;
+                CopyExcelTemplateRow(sheet, 527, row);
+                var story = _storyRows[i];
+                var standardPerLength = standardTotal * story.Height / 1000d;
+                var calculatedPerLength = calculatedTotal * story.Height / 1000d;
+                SetExcelCell(sheet, row, 2, i + 1);
+                SetExcelCell(sheet, row, 3, story.Height);
+                SetExcelCell(sheet, row, 4, story.HSLoMoCua);
+                SetExcelCell(sheet, row, 5, standardPerLength);
+                SetExcelCell(sheet, row, 6, calculatedPerLength);
+                SetExcelCell(sheet, row, 7, standardPerLength * story.HSLoMoCua);
+                SetExcelCell(sheet, row, 8, calculatedPerLength * story.HSLoMoCua);
+            }
+            SetExcelRowVisible(sheet, lengthTitleRow + 3 + _storyRows.Count);
+
+            rowOffset += layers.Count + openingFactors.Count + _storyRows.Count + 12;
+        }
+    }
+
+    private int WriteExcelLiveLoadRows(object sheet)
+    {
+        if (_liveLoadRows.Count == 0) return 0;
+        var row = 913;
+        var index = 0;
+        CopyExcelTemplateRow(sheet, 895, row);
+        foreach (var group in _liveLoadRows.OrderBy(load => load.ID).GroupBy(load => load.ID))
+        {
+            if (group.Key < 0 || group.Key > 9)
+                throw new InvalidOperationException($"Loại hoạt tải không hợp lệ: {group.Key}");
+            CopyExcelTemplateRow(sheet, 896 + group.Key, ++row);
+            foreach (var liveLoad in group)
+            {
+            CopyExcelTemplateRow(sheet, 906, ++row);
+            SetExcelCell(sheet, row, 2, ++index);
+            SetExcelCell(sheet, row, 3, liveLoad.TenKhuVuc);
+            SetExcelCell(sheet, row, 4, liveLoad.PhanLoai);
+            SetExcelCell(sheet, row, 6, liveLoad.TaiPhanBoTieuChuan);
+            SetExcelCell(sheet, row, 7, liveLoad.HSDoTinCay);
+            SetExcelCell(sheet, row, 8, liveLoad.PhanDaiHan);
+            SetExcelCell(sheet, row, 9, liveLoad.TaiPhanBoTinhToan);
+            var nameLines = (int)Math.Ceiling(liveLoad.TenKhuVuc.Length / 30d);
+            var typeLines = (int)Math.Ceiling(liveLoad.PhanLoai.Length / 15d);
+            var lines = Math.Max(nameLines, typeLines);
+            if (lines > 1) SetExcelRowHeight(sheet, row, 18 + 16 * (lines - 1));
+            if (nameLines > 1) SetExcelCellWrap(sheet, row, 3);
+            if (typeLines > 1) SetExcelCellWrap(sheet, row, 4);
+            }
+        }
+        return row;
+    }
+
+    private void WriteExcelConvertedLoadRows(object sheet, int liveLoadEnd)
+    {
+        var headerRow = liveLoadEnd + 1;
+        SetExcelRowVisible(sheet, headerRow);
+        if (!_convertedLoadRows.Any(load => load.NhomTaiTrong is "1" or "Tạm thời")) return;
+        CopyExcelTemplateRow(sheet, 908, headerRow + 1);
+        CopyExcelTemplateRow(sheet, 909, headerRow + 2);
+        for (var i = 0; i < _convertedLoadRows.Count; i++)
+        {
+            var converted = _convertedLoadRows[i];
+            if (converted.NhomTaiTrong is not ("1" or "Tạm thời")) continue;
+            var row = headerRow + 3 + i;
+            CopyExcelTemplateRow(sheet, 910, row);
+            var loadCase = converted.Data["LoadCase"] as JsonObject;
+            var kind = converted.DangQuyDoiName;
+            var unit = kind.Contains("Diện tích", StringComparison.OrdinalIgnoreCase) ? "m²" : "m";
+            SetExcelCell(sheet, row, 2, i + 1);
+            SetExcelCell(sheet, row, 3, ReadString(loadCase ?? new JsonObject(), "TenKhuVuc"));
+            SetExcelCell(sheet, row, 4, ReadString(loadCase ?? new JsonObject(), "PhanLoai"));
+            SetExcelCell(sheet, row, 6, kind);
+            var loadUnit = unit == "m²" ? "kN" : "kN/m";
+            SetExcelCell(sheet, row, 7, $"{Math.Round(converted.GiaTriQuyDoi, 2)} {unit}");
+            SetExcelCell(sheet, row, 8, $"{Math.Round(converted.TaiTieuChuan, 2)} {loadUnit}");
+            SetExcelCell(sheet, row, 9, $"{Math.Round(converted.TaiTinhToan, 2)} {loadUnit}");
+            var areaName = ReadString(loadCase ?? new JsonObject(), "TenKhuVuc");
+            var category = ReadString(loadCase ?? new JsonObject(), "PhanLoai");
+            var standardText = $"{Math.Round(converted.TaiTieuChuan, 2)} {loadUnit}";
+            var calculatedText = $"{Math.Round(converted.TaiTinhToan, 2)} {loadUnit}";
+            var lines = new[] { (int)Math.Ceiling(areaName.Length / 30d), (int)Math.Ceiling(category.Length / 15d),
+                (int)Math.Ceiling(standardText.Length / 8d), (int)Math.Ceiling(calculatedText.Length / 8d) }.Max();
+            if (lines > 1)
+            {
+                SetExcelRowHeight(sheet, row, 18 + 16 * (lines - 1));
+                for (var column = 3; column <= 9; column++) SetExcelCellWrap(sheet, row, column);
+            }
+        }
+    }
+
+    private static IEnumerable<JsonObject> GetLayerRows(JsonObject owner, string key) =>
+        owner[key] is JsonArray layers ? layers.OfType<JsonObject>() : [];
+
+    private static string GetLayerMaterialName(JsonObject layer) =>
+        layer["VatLieu"] is JsonObject material ? ReadString(material, "Name") : "";
+
+    private static double GetLayerMaterialNumber(JsonObject layer, string key) =>
+        layer["VatLieu"] is JsonObject material ? ReadDouble(material, key) : 0;
+
+    private static void SetExcelCell(object sheet, int row, int column, object? value)
+    {
+        var cells = sheet.GetType().InvokeMember("Cells", System.Reflection.BindingFlags.GetProperty, null, sheet, null);
+        object? cell = null;
+        try
+        {
+            cell = cells!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, cells, new object[] { row, column });
+            cell!.GetType().InvokeMember("Value", System.Reflection.BindingFlags.SetProperty, null, cell, new[] { value ?? string.Empty });
+        }
+        finally
+        {
+            if (cell is not null && Marshal.IsComObject(cell)) Marshal.FinalReleaseComObject(cell);
+            if (cells is not null && Marshal.IsComObject(cells)) Marshal.FinalReleaseComObject(cells);
+        }
+    }
+
+    private static void SetExcelCharacterStyle(object sheet, int row, int column, int start, int length, string property)
+    {
+        object? cells = null;
+        object? cell = null;
+        object? characters = null;
+        object? font = null;
+        try
+        {
+            cells = sheet.GetType().InvokeMember("Cells", System.Reflection.BindingFlags.GetProperty, null, sheet, null);
+            cell = cells!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, cells, new object[] { row, column });
+            characters = cell!.GetType().InvokeMember("Characters", System.Reflection.BindingFlags.GetProperty, null, cell, new object[] { start, length });
+            font = characters!.GetType().InvokeMember("Font", System.Reflection.BindingFlags.GetProperty, null, characters, null);
+            font!.GetType().InvokeMember(property, System.Reflection.BindingFlags.SetProperty, null, font, new object[] { true });
+        }
+        finally
+        {
+            ReleaseExcelObject(font);
+            ReleaseExcelObject(characters);
+            ReleaseExcelObject(cell);
+            ReleaseExcelObject(cells);
+        }
+    }
+
+    private static void SetExcelCellWrap(object sheet, int row, int column)
+    {
+        object? cells = null;
+        object? cell = null;
+        try
+        {
+            cells = sheet.GetType().InvokeMember("Cells", System.Reflection.BindingFlags.GetProperty, null, sheet, null);
+            cell = cells!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, cells, new object[] { row, column });
+            cell!.GetType().InvokeMember("WrapText", System.Reflection.BindingFlags.SetProperty, null, cell, new object[] { true });
+        }
+        finally
+        {
+            ReleaseExcelObject(cell);
+            ReleaseExcelObject(cells);
+        }
+    }
+
+    private static void CopyExcelTemplateRow(object sheet, int sourceRow, int targetRow)
+    {
+        CopyExcelTemplateRange(sheet, $"B{sourceRow}:I{sourceRow}", targetRow);
+        SetExcelRowVisible(sheet, targetRow);
+        if (sourceRow is 40 or 515) SetExcelRowHeight(sheet, targetRow, 22);
+        if (sourceRow is 41 or 516 or 521 or 895 or 909) SetExcelRowHeight(sheet, targetRow, 34);
+    }
+
+    private static void CopyExcelTemplateRange(object sheet, string address, int targetRow)
+    {
+        var range = sheet.GetType().InvokeMember("Range", System.Reflection.BindingFlags.GetProperty, null, sheet, new object[] { address });
+        var cells = sheet.GetType().InvokeMember("Cells", System.Reflection.BindingFlags.GetProperty, null, sheet, null);
+        object? source = null;
+        object? target = null;
+        try
+        {
+            source = range;
+            target = cells!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, cells, new object[] { targetRow, 2 });
+            source!.GetType().InvokeMember("Copy", System.Reflection.BindingFlags.InvokeMethod, null, source, new[] { target });
+        }
+        finally
+        {
+            ReleaseExcelObject(target);
+            ReleaseExcelObject(source);
+            ReleaseExcelObject(cells);
+        }
+    }
+
+    private static void SetExcelRowVisible(object sheet, int row) => SetExcelRowHidden(sheet, row, false);
+
+    private static void SetExcelRowHeight(object sheet, int row, double height)
+    {
+        object? rows = null;
+        object? target = null;
+        try
+        {
+            rows = sheet.GetType().InvokeMember("Rows", System.Reflection.BindingFlags.GetProperty, null, sheet, null);
+            target = rows!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, rows, new object[] { row });
+            target!.GetType().InvokeMember("RowHeight", System.Reflection.BindingFlags.SetProperty, null, target, new object[] { (object)height });
+        }
+        finally
+        {
+            ReleaseExcelObject(target);
+            ReleaseExcelObject(rows);
+        }
+    }
+
+    private static void SetExcelRowHidden(object sheet, int row, bool hidden)
+    {
+        object? rows = null;
+        object? target = null;
+        try
+        {
+            rows = sheet.GetType().InvokeMember("Rows", System.Reflection.BindingFlags.GetProperty, null, sheet, null);
+            target = rows!.GetType().InvokeMember("Item", System.Reflection.BindingFlags.GetProperty, null, rows, new object[] { row });
+            target!.GetType().InvokeMember("Hidden", System.Reflection.BindingFlags.SetProperty, null, target, new object[] { hidden });
+        }
+        finally
+        {
+            ReleaseExcelObject(target);
+            ReleaseExcelObject(rows);
+        }
+    }
+
+    private void ExportPdfWithOptions()
+    {
+        var options = ShowExportOptions();
+        if (options is null)
+        {
+            return;
+        }
+
+        var save = new SaveFileDialog
+        {
+            Title = "Xuất báo cáo PDF",
+            Filter = "Tệp PDF (*.pdf)|*.pdf|Tất cả tệp (*.*)|*.*",
+            DefaultExt = "pdf",
+            AddExtension = true,
+            OverwritePrompt = true,
+            FileName = "10 01 Tai trong.pdf"
+        };
+        if (save.ShowDialog(this) != true)
+        {
+            return;
+        }
+
+        try
+        {
+            var template = FindExcelTemplate(options.TemplateFolder);
+            if (template is null)
+            {
+                throw new FileNotFoundException("Không tìm thấy file mẫu Excel trong Assets/Form.");
+            }
+
+            if (!ExportPdfWithExcel(template, save.FileName))
+            {
+                MessageBox.Show(this, "Không tìm thấy Microsoft Excel để xuất PDF theo mẫu.", "HA TTHT — Xuất PDF", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            if (options.OpenFile)
+            {
+                Process.Start(new ProcessStartInfo { FileName = save.FileName, UseShellExecute = true });
+            }
+            else if (options.OpenFolder)
+            {
+                Process.Start(new ProcessStartInfo { FileName = "explorer.exe", Arguments = $"/select,\"{save.FileName}\"", UseShellExecute = true });
+            }
+
+            SetStatus($"Đã xuất PDF: {Path.GetFileName(save.FileName)}");
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or COMException or InvalidOperationException or System.Reflection.TargetInvocationException)
+        {
+            MessageBox.Show(this, $"Không xuất được PDF.\n{(ex.InnerException ?? ex).Message}", "HA TTHT — Xuất PDF", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+    private ExportOptions? ShowExportOptions()
+    {
+        var templateRoot = Path.Combine(AssetsRoot, "Form");
+        var folders = Directory.Exists(templateRoot)
+            ? Directory.GetDirectories(templateRoot)
+                .Select(Path.GetFileName)
+                .Where(name => !string.IsNullOrWhiteSpace(name))
+                .Cast<string>()
+                .ToList()
+            : new List<string>();
+        if (folders.Count == 0)
+        {
+            MessageBox.Show(this, "Không tìm thấy thư mục mẫu Excel trong Assets/Form.", "HA TTHT — Tuỳ chọn xuất", MessageBoxButton.OK, MessageBoxImage.Warning);
+            return null;
+        }
+
+        var folder = new ComboBox
+        {
+            Height = 30,
+            ItemsSource = folders,
+            SelectedIndex = Math.Max(0, Math.Min(_exportDialogState.SelectedIndex, folders.Count - 1)),
+            Margin = new Thickness(7, 0, 6, 0)
+        };
+        var openFile = CreateExportOptionRadioButton("Mở file sau khi Export", _exportDialogState.OpenFile);
+        var openFolder = CreateExportOptionRadioButton("Mở thư mục chứa file sau khi Export", _exportDialogState.OpenFolder);
+        var result = (ExportOptions?)null;
+        var dialog = CreateCompactDialog("Tuỳ chọn", 280, 260);
+
+        var ok = new Button { Content = "OK", Width = 65, Height = 30, Padding = new Thickness(0), FontSize = 12, IsDefault = true, Background = new SolidColorBrush(Color.FromRgb(50, 108, 243)), Foreground = Brushes.White, BorderThickness = new Thickness(0), Margin = new Thickness(0, 0, 20, 0) };
+        var cancel = new Button { Content = "Thoát", Width = 65, Height = 30, Padding = new Thickness(0), FontSize = 12, IsCancel = true, Background = Brushes.White, BorderBrush = new SolidColorBrush(Color.FromRgb(50, 108, 243)), Foreground = new SolidColorBrush(Color.FromRgb(50, 108, 243)), BorderThickness = new Thickness(1) };
+        ok.Click += (_, _) =>
+        {
+            _exportDialogState.SelectedIndex = Math.Max(folder.SelectedIndex, 0);
+            _exportDialogState.OpenFile = openFile.IsChecked == true;
+            _exportDialogState.OpenFolder = openFolder.IsChecked == true;
+            result = new ExportOptions(folder.SelectedItem?.ToString() ?? folders[0], _exportDialogState.OpenFile, _exportDialogState.OpenFolder);
+            dialog.DialogResult = true;
+        };
+
+        folder.SelectionChanged += (_, _) => _exportDialogState.SelectedIndex = Math.Max(folder.SelectedIndex, 0);
+        openFile.Checked += (_, _) =>
+        {
+            _exportDialogState.OpenFile = true;
+            _exportDialogState.OpenFolder = false;
+        };
+        openFolder.Checked += (_, _) =>
+        {
+            _exportDialogState.OpenFile = false;
+            _exportDialogState.OpenFolder = true;
+        };
+
+        var templateGrid = new Grid();
+        templateGrid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
+        templateGrid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(58) });
+        templateGrid.Children.Add(folder);
+        folder.Width = 180;
+        folder.HorizontalAlignment = HorizontalAlignment.Left;
+        folder.Margin = new Thickness(5, 0, 0, 0);
+        folder.FontSize = 12;
+        folder.Foreground = new SolidColorBrush(Color.FromRgb(30, 30, 30));
+        folder.Background = new SolidColorBrush(Color.FromRgb(250, 250, 250));
+        folder.BorderBrush = new SolidColorBrush(Color.FromRgb(200, 200, 200));
+        folder.BorderThickness = new Thickness(1);
+        folder.Padding = new Thickness(4, 0, 4, 0);
+        var browse = new Button { Width = 32, Height = 32, Padding = new Thickness(0), BorderThickness = new Thickness(0), Background = Brushes.Transparent, HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(0, 0, 0, 0), ToolTip = "Mở thư mục chứa file mẫu", Content = new Image { Source = new System.Windows.Media.Imaging.BitmapImage(new Uri(Path.Combine(AppContext.BaseDirectory, "Assets/icons/folder-48.png"))), Stretch = Stretch.Uniform } };
+        browse.Click += (_, _) => Process.Start(new ProcessStartInfo { FileName = Path.Combine(AssetsRoot, "Form"), UseShellExecute = true });
+        Grid.SetColumn(browse, 1);
+        templateGrid.Children.Add(browse);
+
+        var group = new Border
+        {
+            Margin = new Thickness(6, 5, 6, 0),
+            BorderThickness = new Thickness(1),
+            BorderBrush = new SolidColorBrush(Color.FromRgb(22, 160, 93)),
+            Background = Brushes.White,
+            CornerRadius = new CornerRadius(4),
+            ClipToBounds = true
+        };
+        var groupBody = new Grid();
+        groupBody.RowDefinitions.Add(new RowDefinition { Height = new GridLength(21) });
+        groupBody.RowDefinitions.Add(new RowDefinition { Height = new GridLength(1, GridUnitType.Star) });
+        var groupHeader = new Border
+        {
+            Background = new SolidColorBrush(Color.FromRgb(24, 160, 95)),
+            Child = new TextBlock
+            {
+                Text = "Tuỳ chọn mẫu Excel",
+                Foreground = Brushes.White,
+                FontSize = 12,
+                FontWeight = FontWeights.SemiBold,
+                HorizontalAlignment = HorizontalAlignment.Center,
+                VerticalAlignment = VerticalAlignment.Center
+            }
+        };
+        Grid.SetRow(groupHeader, 0);
+        groupBody.Children.Add(groupHeader);
+        var fields = new Grid { Margin = new Thickness(0, 2, 0, 4) };
+        fields.RowDefinitions.Add(new RowDefinition { Height = new GridLength(42) });
+        fields.RowDefinitions.Add(new RowDefinition { Height = new GridLength(35) });
+        fields.RowDefinitions.Add(new RowDefinition { Height = new GridLength(35) });
+        Grid.SetRow(templateGrid, 0);
+        fields.Children.Add(templateGrid);
+        Grid.SetRow(openFile, 1);
+        Grid.SetRow(openFolder, 2);
+        fields.Children.Add(openFile);
+        fields.Children.Add(openFolder);
+        Grid.SetRow(fields, 1);
+        groupBody.Children.Add(fields);
+        group.Child = groupBody;
+
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center };
+        buttons.Children.Add(ok);
+        buttons.Children.Add(cancel);
+        var body = new Grid();
+        body.RowDefinitions.Add(new RowDefinition { Height = new GridLength(150) });
+        body.RowDefinitions.Add(new RowDefinition { Height = new GridLength(52) });
+        Grid.SetRow(group, 0);
+        Grid.SetRow(buttons, 1);
+        body.Children.Add(group);
+        body.Children.Add(buttons);
+        dialog.ContentHost.Child = body;
+        dialog.ShowDialog();
+        return result;
+    }
+
+    private static RadioButton CreateExportOptionRadioButton(string content, bool isChecked)
+    {
+        var button = new RadioButton
+        {
+            Content = content,
+            IsChecked = isChecked,
+            Margin = new Thickness(5, 0, 0, 0),
+            Foreground = new SolidColorBrush(Color.FromRgb(30, 30, 30)),
+            FontSize = 12,
+            VerticalContentAlignment = VerticalAlignment.Center
+        };
+
+        var root = new FrameworkElementFactory(typeof(StackPanel));
+        root.SetValue(StackPanel.OrientationProperty, Orientation.Horizontal);
+        root.SetValue(FrameworkElement.VerticalAlignmentProperty, VerticalAlignment.Center);
+
+        var mark = new FrameworkElementFactory(typeof(Grid));
+        mark.SetValue(FrameworkElement.WidthProperty, 16d);
+        mark.SetValue(FrameworkElement.HeightProperty, 16d);
+        mark.SetValue(FrameworkElement.VerticalAlignmentProperty, VerticalAlignment.Center);
+
+        var ring = new FrameworkElementFactory(typeof(Ellipse));
+        ring.Name = "RadioRing";
+        ring.SetValue(Shape.FillProperty, Brushes.White);
+        ring.SetValue(Shape.StrokeProperty, new SolidColorBrush(Color.FromRgb(175, 175, 175)));
+        ring.SetValue(Shape.StrokeThicknessProperty, 1d);
+        mark.AppendChild(ring);
+
+        var dot = new FrameworkElementFactory(typeof(Ellipse));
+        dot.Name = "RadioDot";
+        dot.SetValue(FrameworkElement.WidthProperty, 8d);
+        dot.SetValue(FrameworkElement.HeightProperty, 8d);
+        dot.SetValue(Shape.FillProperty, new SolidColorBrush(Color.FromRgb(50, 108, 243)));
+        dot.SetValue(FrameworkElement.VisibilityProperty, Visibility.Collapsed);
+        mark.AppendChild(dot);
+        root.AppendChild(mark);
+
+        var label = new FrameworkElementFactory(typeof(ContentPresenter));
+        label.SetValue(ContentPresenter.ContentSourceProperty, "Content");
+        label.SetValue(FrameworkElement.MarginProperty, new Thickness(7, 0, 0, 0));
+        label.SetValue(FrameworkElement.VerticalAlignmentProperty, VerticalAlignment.Center);
+        root.AppendChild(label);
+
+        var template = new ControlTemplate(typeof(RadioButton)) { VisualTree = root };
+        var checkedTrigger = new Trigger { Property = ToggleButton.IsCheckedProperty, Value = true };
+        checkedTrigger.Setters.Add(new Setter(Shape.StrokeProperty, new SolidColorBrush(Color.FromRgb(50, 108, 243)), "RadioRing"));
+        checkedTrigger.Setters.Add(new Setter(FrameworkElement.VisibilityProperty, Visibility.Visible, "RadioDot"));
+        template.Triggers.Add(checkedTrigger);
+        button.Template = template;
+        return button;
+    }
+
+    private string? FindExcelTemplate(string folderName)
+    {
+        var folder = Path.Combine(AssetsRoot, "Form", folderName);
+        return Directory.Exists(folder)
+            ? Directory.EnumerateFiles(folder, "*.xlsx", SearchOption.TopDirectoryOnly).FirstOrDefault()
+            : null;
+    }
+
+    private bool ExportPdfWithExcel(string templatePath, string pdfPath)
+    {
+        var excelType = Type.GetTypeFromProgID("Excel.Application");
+        if (excelType is null)
+        {
+            return false;
+        }
+
+        object? excel = null;
+        object? workbooks = null;
+        object? workbook = null;
+        var workbookClosed = false;
+        var excelQuit = false;
+        var workbookPath = Path.Combine(Path.GetTempPath(), $"HA_TTHT_{Guid.NewGuid():N}.xlsx");
+        try
+        {
+            if (!ExportExcelWithTemplate(templatePath, workbookPath)) return false;
+            excel = Activator.CreateInstance(excelType);
+            if (excel is null)
+            {
+                return false;
+            }
+
+            excelType.InvokeMember("Visible", System.Reflection.BindingFlags.SetProperty, null, excel, new object[] { false });
+            excelType.InvokeMember("ScreenUpdating", System.Reflection.BindingFlags.SetProperty, null, excel, new object[] { false });
+            excelType.InvokeMember("DisplayAlerts", System.Reflection.BindingFlags.SetProperty, null, excel, new object[] { false });
+            workbooks = excelType.InvokeMember("Workbooks", System.Reflection.BindingFlags.GetProperty, null, excel, null);
+            var workbooksType = workbooks!.GetType();
+            workbook = workbooksType.InvokeMember("Open", System.Reflection.BindingFlags.InvokeMethod, null, workbooks, new object[] { workbookPath });
+            workbook.GetType().InvokeMember("ExportAsFixedFormat", System.Reflection.BindingFlags.InvokeMethod, null, workbook, new object[] { 0, pdfPath });
+            workbook.GetType().InvokeMember("Close", System.Reflection.BindingFlags.InvokeMethod, null, workbook, new object[] { false });
+            workbookClosed = true;
+            excelType.InvokeMember("Quit", System.Reflection.BindingFlags.InvokeMethod, null, excel, null);
+            excelQuit = true;
+            return File.Exists(pdfPath);
+        }
+        finally
+        {
+            if (!workbookClosed && workbook is not null)
+            {
+                TryCloseExcelObject(workbook);
+            }
+            if (!excelQuit && excel is not null)
+            {
+                TryQuitExcelObject(excelType, excel);
+            }
+
+            foreach (var value in new[] { workbook, workbooks, excel })
+            {
+                ReleaseExcelObject(value);
+            }
+            try
+            {
+                if (File.Exists(workbookPath)) File.Delete(workbookPath);
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+            {
+                // Keep any export error intact if the temporary workbook is locked.
+            }
+        }
+    }
+
+    private CompactDialog CreateCompactDialog(string title, double width, double height)
+    {
+        var dialog = new CompactDialog(this, title, width, height);
+        return dialog;
+    }
+
+    private void WallLoadSummary_Click(object sender, RoutedEventArgs e)
+    {
+        var summaryGrid = BuildWallLoadSummaryGrid();
+        var dialog = new Window
+        {
+            Title = "vSummay_WallLoad",
+            Owner = this,
+            Width = 300,
+            Height = 360,
+            MinWidth = 280,
+            ResizeMode = ResizeMode.NoResize,
+            WindowStartupLocation = WindowStartupLocation.CenterOwner,
+            ShowInTaskbar = false,
+            WindowStyle = WindowStyle.None,
+            AllowsTransparency = true,
+            Background = Brushes.Transparent
+        };
+
+        var frame = new Border
+        {
+            Background = Brushes.White,
+            BorderBrush = new SolidColorBrush(Color.FromRgb(132, 112, 50)),
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(8)
+        };
+        var content = new Grid();
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(30) });
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(1, GridUnitType.Star) });
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(58) });
+
+        var titleBar = new Border
+        {
+            Background = new SolidColorBrush(Color.FromRgb(132, 112, 50)),
+            CornerRadius = new CornerRadius(7, 7, 0, 0),
+            Padding = new Thickness(9, 0, 4, 0)
+        };
+        var titleLayout = new DockPanel();
+        var closeTitle = new Button
+        {
+            Content = "×",
+            Width = 26,
+            Height = 24,
+            Padding = new Thickness(0),
+            Foreground = Brushes.White,
+            Background = Brushes.Transparent,
+            BorderThickness = new Thickness(0),
+            FontSize = 18,
+            VerticalContentAlignment = VerticalAlignment.Center
+        };
+        closeTitle.Click += (_, _) => dialog.Close();
+        DockPanel.SetDock(closeTitle, Dock.Right);
+        titleLayout.Children.Add(closeTitle);
+        titleLayout.Children.Add(new TextBlock
+        {
+            Text = "☷  Tổng hợp giá trị tải trọng tường",
+            Foreground = Brushes.White,
+            VerticalAlignment = VerticalAlignment.Center,
+            FontSize = 12
+        });
+        titleBar.Child = titleLayout;
+        titleBar.MouseLeftButtonDown += (_, _) => dialog.DragMove();
+        Grid.SetRow(titleBar, 0);
+        content.Children.Add(titleBar);
+
+        var summaryFrame = new Border
+        {
+            Margin = new Thickness(11, 10, 11, 5),
+            BorderBrush = new SolidColorBrush(Color.FromRgb(215, 224, 234)),
+            BorderThickness = new Thickness(1),
+            Background = Brushes.White,
+            Child = new ScrollViewer
+            {
+                HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled,
+                VerticalScrollBarVisibility = ScrollBarVisibility.Auto,
+                Content = summaryGrid
+            }
+        };
+        Grid.SetRow(summaryFrame, 1);
+        content.Children.Add(summaryFrame);
+
+        var topMost = new CheckBox
+        {
+            Content = "Nổi lên trên tất cả các ứng dụng",
+            Margin = new Thickness(11, 0, 0, 3),
+            VerticalAlignment = VerticalAlignment.Top,
+            FontSize = 12
+        };
+        topMost.Checked += (_, _) => dialog.Topmost = true;
+        topMost.Unchecked += (_, _) => dialog.Topmost = false;
+        var close = new Button
+        {
+            Content = "Đóng cửa sổ",
+            Width = 78,
+            Height = 32,
+            Background = new SolidColorBrush(Color.FromRgb(240, 45, 55)),
+            Foreground = Brushes.White,
+            BorderThickness = new Thickness(0),
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Bottom,
+            IsCancel = true
+        };
+        close.Click += (_, _) => dialog.Close();
+        var footer = new Grid();
+        footer.Children.Add(topMost);
+        footer.Children.Add(close);
+        Grid.SetRow(footer, 2);
+        content.Children.Add(footer);
+
+        frame.Child = content;
+        dialog.Content = frame;
+        dialog.ShowDialog();
+    }
+
+    private Grid BuildWallLoadSummaryGrid()
+    {
+        var grid = new Grid { Margin = new Thickness(5) };
+        var stories = _storyRows.ToList();
+        var walls = _wallRows.ToList();
+        if (stories.Count == 0 || walls.Count == 0)
+        {
+            return grid;
+        }
+
+        grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(105) });
+        foreach (var _ in stories)
+        {
+            grid.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(78) });
+        }
+
+        grid.RowDefinitions.Add(new RowDefinition { Height = new GridLength(30) });
+        foreach (var _ in walls)
+        {
+            grid.RowDefinitions.Add(new RowDefinition { Height = new GridLength(50) });
+        }
+
+        AddSummaryCell(grid, "Tường", 0, 0, true);
+        for (var storyIndex = 0; storyIndex < stories.Count; storyIndex++)
+        {
+            AddSummaryCell(grid, $"Tầng {storyIndex + 1}\n{stories[storyIndex].Height:0.##} mm", storyIndex + 1, 0, true);
+        }
+
+        for (var wallIndex = 0; wallIndex < walls.Count; wallIndex++)
+        {
+            var wall = walls[wallIndex];
+            AddSummaryCell(grid, wall.Name, 0, wallIndex + 1, false);
+            var wallLoad = GetWallSurfaceLoad(wall.Data);
+            for (var storyIndex = 0; storyIndex < stories.Count; storyIndex++)
+            {
+                var story = stories[storyIndex];
+                var standard = Math.Round(wallLoad * story.Height / 1000d, 2);
+                var calculated = standard * story.HSLoMoCua;
+                AddSummaryCell(grid, $"{standard:0.##}\n{calculated:0.##}", storyIndex + 1, wallIndex + 1, false, calculated > 0 ? Color.FromRgb(30, 30, 30) : Color.FromRgb(150, 150, 150));
+            }
+        }
+
+        return grid;
+    }
+
+    private static void AddSummaryCell(Grid grid, string text, int column, int row, bool header, Color? foreground = null)
+    {
+        var border = new Border
+        {
+            BorderBrush = new SolidColorBrush(Color.FromRgb(225, 225, 225)),
+            BorderThickness = new Thickness(0, 0, 1, 1),
+            Background = header ? new SolidColorBrush(Color.FromRgb(245, 245, 245)) : Brushes.White,
+            Padding = new Thickness(4, 2, 4, 2)
+        };
+        border.Child = new TextBlock
+        {
+            Text = text,
+            TextWrapping = TextWrapping.Wrap,
+            TextAlignment = header ? TextAlignment.Center : TextAlignment.Left,
+            VerticalAlignment = VerticalAlignment.Center,
+            Foreground = new SolidColorBrush(foreground ?? (header ? Color.FromRgb(30, 30, 30) : Color.FromRgb(30, 30, 30))),
+            FontWeight = header ? FontWeights.SemiBold : FontWeights.Normal,
+            FontSize = 11
+        };
+        Grid.SetColumn(border, column);
+        Grid.SetRow(border, row);
+        grid.Children.Add(border);
+    }
+
+    private static double GetWallSurfaceLoad(JsonObject wall)
+    {
+        if (wall["ListVatLieuCauTao"] is not JsonArray layers)
+        {
+            return 0;
+        }
+
+        var result = 0d;
+        foreach (var layer in layers.OfType<JsonObject>())
+        {
+            if (layer["VatLieu"] is not JsonObject material)
+            {
+                continue;
+            }
+
+            var weight = ReadDouble(material, "TrongLuong");
+            var unit = ReadString(material, "DonVi");
+            if (!unit.Equals("kN/m³", StringComparison.OrdinalIgnoreCase) &&
+                !unit.Equals("kN/m3", StringComparison.OrdinalIgnoreCase))
+            {
+                result += weight;
+                continue;
+            }
+
+            var thicknessText = ReadString(layer, "ChieuDay");
+            if (TryParseStoryNumber(thicknessText, out var thickness))
+                result += weight * thickness / 1000d;
+        }
+
+        return result;
+    }
+
+    private void MaterialSettings_Click(object sender, RoutedEventArgs e) => EditMaterialCatalog();
+    private void LiveLoadSettings_Click(object sender, RoutedEventArgs e) => EditLiveLoadCatalog();
+
+    private void ImportMaterials_Click(object sender, RoutedEventArgs e) => ImportCatalog("Danh mục vật liệu (*.mat)|*.mat", "Material Custom.mat", LoadMaterialCatalog, EditMaterialCatalog);
+    private void ExportMaterials_Click(object sender, RoutedEventArgs e) => SaveCatalogFile("Danh mục vật liệu (*.mat)|*.mat", "Material.mat", _customMaterialCatalog.Select(m => string.Join("$", m.Id.ToString(CultureInfo.InvariantCulture), m.Name, m.Weight.ToString("G", CultureInfo.InvariantCulture), m.UnitCode, m.Reliability.ToString("G", CultureInfo.InvariantCulture))));
+    private void ImportLiveLoads_Click(object sender, RoutedEventArgs e) => ImportCatalog("Danh mục hoạt tải (*.lld)|*.lld", "Live Load Custom.lld", LoadLiveLoadCatalog, EditLiveLoadCatalog);
+    private void ExportLiveLoads_Click(object sender, RoutedEventArgs e)
+    {
+        LoadLiveLoadCatalog();
+        SaveCatalogFile("Danh mục hoạt tải (*.lld)|*.lld", "Live Load.lld", _customLiveLoadCatalog.Select((x, i) => new LiveLoadEditorRow(x).ToLine(i + 1)));
+    }
+
+    private void ImportCatalog(string filter, string assetName, Action reload, Action edit)
+    {
+        var open = new OpenFileDialog { Filter = filter, Multiselect = false, CheckFileExists = true };
+        if (open.ShowDialog(this) != true) return;
+        if (!ValidateCatalogFile(open.FileName, assetName))
+        {
+            MessageBox.Show(this, "Tệp không có dòng dữ liệu đúng định dạng danh mục TMT.", "HA TTHT — Nhập danh mục", MessageBoxButton.OK, MessageBoxImage.Warning);
+            return;
+        }
+        try
+        {
+            Directory.CreateDirectory(AssetsRoot);
+            File.Copy(open.FileName, Path.Combine(AssetsRoot, assetName), true);
+            reload();
+            edit();
+            SetStatus($"Đã nhập danh mục vào Assets: {assetName}");
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            MessageBox.Show(this, $"Không nhập được danh mục.\n{ex.Message}", "HA TTHT — Nhập danh mục", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+    private static bool ValidateCatalogFile(string path, string assetName)
+    {
+        foreach (var line in File.ReadLines(path))
+        {
+            var fields = line.Split('$');
+            if (assetName.StartsWith("Material", StringComparison.Ordinal))
+            {
+                if (fields.Length >= 5 && int.TryParse(fields[0], out _) && !string.IsNullOrWhiteSpace(fields[1]) && fields[3] is "0" or "1" && TryParseCatalogNumber(fields[2], out _) && TryParseCatalogNumber(fields[4], out _)) return true;
+            }
+            else if (fields.Length >= 8 && TryParseCatalogNumber(fields[4], out _) && TryParseCatalogNumber(fields[5], out _) && TryParseCatalogNumber(fields[6], out _) && TryParseCatalogNumber(fields[7], out _)) return true;
+        }
+        return false;
+    }
+
+    private void SaveCatalogFile(string filter, string suggestedName, IEnumerable<string> rows)
+    {
+        var save = new SaveFileDialog { Filter = filter, AddExtension = true, OverwritePrompt = true, FileName = suggestedName };
+        if (save.ShowDialog(this) != true) return;
+        try { File.WriteAllLines(save.FileName, rows, new UTF8Encoding(false)); SetStatus($"Đã xuất danh mục: {Path.GetFileName(save.FileName)}"); }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { MessageBox.Show(this, $"Không xuất được danh mục.\n{ex.Message}", "HA TTHT — Xuất danh mục", MessageBoxButton.OK, MessageBoxImage.Error); }
+    }
+
+    private void EditMaterialCatalog()
+    {
+        var rows = new ObservableCollection<MaterialEditorRow>(_customMaterialCatalog.Select(x => new MaterialEditorRow(x)));
+        var dialog = CreateCatalogEditor("Thiết lập vật liệu", rows,
+            [("Tên vật liệu", nameof(MaterialEditorRow.Name)), ("Trọng lượng", nameof(MaterialEditorRow.Weight)), ("Đơn vị", nameof(MaterialEditorRow.Unit)), ("Hệ số tin cậy", nameof(MaterialEditorRow.Reliability))],
+            () => rows.Add(new MaterialEditorRow()),
+            () => { foreach (var item in SelectMaterialLibrary()) if (!rows.Any(x => x.Id == item.Id && x.Name == item.Name)) rows.Add(new MaterialEditorRow(item)); });
+        if (dialog.ShowDialog() != true) return;
+        if (rows.Any(x => string.IsNullOrWhiteSpace(x.Name) || !TryParseCatalogNumber(x.Weight, out _) || !TryParseCatalogNumber(x.Reliability, out _) || (x.Unit != "kN/m²" && x.Unit != "kN/m³")))
+        {
+            MessageBox.Show(this, "Kiểm tra tên, trọng lượng, đơn vị và hệ số tin cậy trong danh mục.", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
+            return;
+        }
+        _customMaterialCatalog.Clear();
+        for (var i = 0; i < rows.Count; i++) _customMaterialCatalog.Add(rows[i].ToOption(i + 1));
+        try { SaveCustomMaterials(_customMaterialCatalog); LoadMaterialCatalog(); SetStatus("Đã lưu danh mục vật liệu trong Assets."); }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { MessageBox.Show(this, $"Không lưu được danh mục vật liệu.\n{ex.Message}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Error); }
+    }
+
+    private void SaveCustomMaterials(IEnumerable<MaterialOption> items)
+    {
+        var path = Path.Combine(AssetsRoot, "Material Custom.mat");
+        var rows = items.Select(m => string.Join("$", m.Id.ToString(CultureInfo.InvariantCulture), m.Name, m.Weight.ToString("G", CultureInfo.InvariantCulture), m.UnitCode, m.Reliability.ToString("G", CultureInfo.InvariantCulture)));
+        File.WriteAllLines(path, rows, new UTF8Encoding(false));
+    }
+
+    private void EditLiveLoadCatalog()
+    {
+        LoadLiveLoadCatalog();
+        var rows = new ObservableCollection<LiveLoadEditorRow>(_customLiveLoadCatalog.Select(x => new LiveLoadEditorRow(x)));
+        var dialog = CreateCatalogEditor("Thiết lập hoạt tải", rows,
+            [("Ký hiệu", nameof(LiveLoadEditorRow.Code)), ("Tên khu vực", nameof(LiveLoadEditorRow.Area)), ("Phân loại", nameof(LiveLoadEditorRow.Category)), ("Tải tiêu chuẩn", nameof(LiveLoadEditorRow.Standard)), ("Hệ số tin cậy", nameof(LiveLoadEditorRow.Reliability)), ("Phần dài hạn", nameof(LiveLoadEditorRow.LongTerm)), ("Tải tính toán", nameof(LiveLoadEditorRow.Calculated))],
+            () => rows.Add(new LiveLoadEditorRow()),
+            () => { foreach (var item in SelectLiveLoadLibrary()) if (!rows.Any(x => x.Id == item.ID && x.Code == item.KyHieuKhuVuc && x.Area == item.TenKhuVuc && x.Category == item.PhanLoai)) rows.Add(new LiveLoadEditorRow(item)); });
+        if (dialog.ShowDialog() != true) return;
+        if (rows.Any(x => string.IsNullOrWhiteSpace(x.Code) || string.IsNullOrWhiteSpace(x.Area) || string.IsNullOrWhiteSpace(x.Category) || !TryParseCatalogNumber(x.Standard, out _) || !TryParseCatalogNumber(x.Reliability, out _) || !TryParseCatalogNumber(x.LongTerm, out _) || !TryParseCatalogNumber(x.Calculated, out _)))
+        {
+            MessageBox.Show(this, "Kiểm tra thông tin và các giá trị số trong danh mục hoạt tải.", "Thiết lập hoạt tải", MessageBoxButton.OK, MessageBoxImage.Warning);
+            return;
+        }
+        try
+        {
+            File.WriteAllLines(Path.Combine(AssetsRoot, "Live Load Custom.lld"), rows.Select((x, i) => x.ToLine(i + 1)), new UTF8Encoding(false));
+            LoadLiveLoadCatalog();
+            SetStatus("Đã lưu danh mục hoạt tải trong Assets.");
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { MessageBox.Show(this, $"Không lưu được danh mục hoạt tải.\n{ex.Message}", "Thiết lập hoạt tải", MessageBoxButton.OK, MessageBoxImage.Error); }
+    }
+
+    private Window CreateCatalogEditor<T>(string title, ObservableCollection<T> rows, (string Header, string Property)[] columns, Action addRow, Action? addFromLibrary = null)
+    {
+        var grid = new DataGrid { AutoGenerateColumns = false, CanUserAddRows = false, ItemsSource = rows, Margin = new Thickness(12), MinHeight = 300 };
+        foreach (var column in columns) grid.Columns.Add(new DataGridTextColumn { Header = column.Header, Binding = new Binding(column.Property) { Mode = BindingMode.TwoWay, UpdateSourceTrigger = UpdateSourceTrigger.LostFocus }, Width = new DataGridLength(1, DataGridLengthUnitType.Star) });
+        var add = new Button { Content = "Thêm", MinWidth = 74, Margin = new Thickness(0, 0, 6, 0) };
+        var remove = new Button { Content = "Xóa", MinWidth = 74, Margin = new Thickness(0, 0, 6, 0) };
+        var save = new Button { Content = "OK", IsDefault = true, MinWidth = 74, Margin = new Thickness(10, 0, 6, 0) };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, MinWidth = 74 };
+        var library = new Button { Content = "Thư viện", MinWidth = 74, Margin = new Thickness(0, 0, 6, 0) };
+        var dialog = new Window { Title = title, Owner = this, Width = Math.Max(640, 140 + columns.Length * 70), Height = 440, WindowStartupLocation = WindowStartupLocation.CenterOwner, ShowInTaskbar = false };
+        add.Click += (_, _) => addRow();
+        remove.Click += (_, _) => { if (grid.SelectedItem is T selected) rows.Remove(selected); };
+        library.Click += (_, _) => addFromLibrary?.Invoke();
+        save.Click += (_, _) => { grid.CommitEdit(DataGridEditingUnit.Cell, true); grid.CommitEdit(DataGridEditingUnit.Row, true); dialog.DialogResult = true; };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(12, 0, 12, 12) };
+        buttons.Children.Add(add); buttons.Children.Add(remove); if (addFromLibrary is not null) buttons.Children.Add(library); buttons.Children.Add(save); buttons.Children.Add(cancel);
+        var panel = new DockPanel(); DockPanel.SetDock(buttons, Dock.Bottom); panel.Children.Add(buttons); panel.Children.Add(grid); dialog.Content = panel;
+        return dialog;
+    }
+
+    private List<MaterialOption> SelectMaterialLibrary() => SelectCatalogRows("Thư viện vật liệu", _defaultMaterialCatalog, nameof(MaterialOption.Name));
+    private List<LiveLoadRow> SelectLiveLoadLibrary() => SelectCatalogRows("Thư viện hoạt tải", _defaultLiveLoadCatalog, nameof(LiveLoadRow.DisplayText));
+
+    private List<T> SelectCatalogRows<T>(string title, IReadOnlyList<T> options, string displayMemberPath)
+    {
+        if (options.Count == 0) return [];
+        var list = new ListBox { ItemsSource = options, DisplayMemberPath = displayMemberPath, SelectionMode = SelectionMode.Extended, MinWidth = 520, MinHeight = 300 };
+        var add = new Button { Content = "Thêm", IsDefault = true, MinWidth = 76, Margin = new Thickness(0, 0, 8, 0) };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, MinWidth = 76 };
+        var dialog = new Window { Title = title, Owner = this, Width = 680, Height = 430, WindowStartupLocation = WindowStartupLocation.CenterOwner, ShowInTaskbar = false };
+        add.Click += (_, _) => { if (list.SelectedItems.Count > 0) dialog.DialogResult = true; };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(12, 0, 12, 12) };
+        buttons.Children.Add(add); buttons.Children.Add(cancel);
+        var panel = new DockPanel(); DockPanel.SetDock(buttons, Dock.Bottom); panel.Children.Add(buttons); panel.Children.Add(list); dialog.Content = panel;
+        return dialog.ShowDialog() == true ? list.SelectedItems.Cast<T>().ToList() : [];
+    }
+
+    private void ExportExcelCsv()
+    {
+        var dialog = new SaveFileDialog
+        {
+            Title = "Xuất dữ liệu mở bằng Excel",
+            Filter = "Excel CSV (*.csv)|*.csv|Tất cả tệp (*.*)|*.*",
+            DefaultExt = "csv",
+            AddExtension = true,
+            FileName = "HA_TTHT.csv",
+            OverwritePrompt = true
+        };
+        if (dialog.ShowDialog(this) != true)
+        {
+            return;
+        }
+
+        var lines = new List<string>
+        {
+            "Nhóm;Tên;Chi tiết 1;Chi tiết 2;Giá trị 1;Giá trị 2;Giá trị 3"
+        };
+        lines.AddRange(_slabRows.Select(s => JoinCsv(s.Name, "Sàn", "", "", "", "")));
+        lines.AddRange(_wallRows.Select(w => JoinCsv(w.Name, "Tường", "", "", "", "")));
+        lines.AddRange(_storyRows.Select(s => JoinCsv("Tầng", "", "", "", s.Height, s.HSLoMoCua, "")));
+        lines.AddRange(_liveLoadRows.Select(l => JoinCsv(l.KyHieuKhuVuc, l.TenKhuVuc, l.PhanLoai, "Hoạt tải", l.TaiPhanBoTieuChuan, l.HSDoTinCay, l.TaiPhanBoTinhToan)));
+        lines.AddRange(_convertedLoadRows.Select(l => JoinCsv(l.NhomTaiTrong, l.TenTaiTrong, l.LoadCaseName, l.DangQuyDoiName, l.GiaTriQuyDoi, l.TaiTieuChuan, l.TaiTinhToan)));
+        File.WriteAllLines(dialog.FileName, lines, new UTF8Encoding(encoderShouldEmitUTF8Identifier: true));
+        SetStatus($"Đã xuất dữ liệu Excel: {Path.GetFileName(dialog.FileName)}");
+    }
+
+    private static string Csv(object? value)
+    {
+        var text = Convert.ToString(value, CultureInfo.CurrentCulture) ?? "";
+        return text.IndexOf(';') >= 0 || text.IndexOf('"') >= 0 || text.IndexOf('\r') >= 0 || text.IndexOf('\n') >= 0
+            ? $"\"{text.Replace("\"", "\"\"")}\""
+            : text;
+    }
+
+    private static string JoinCsv(params object?[] values) => string.Join(";", values.Select(Csv));
+
+    private static int Clamp(int value, int min, int max) => Math.Max(min, Math.Min(max, value));
+
+    private static bool IsFinite(double value) => !double.IsNaN(value) && !double.IsInfinity(value);
+
+    private void OpenAssets_Click(object sender, RoutedEventArgs e)
+    {
+        Directory.CreateDirectory(AssetsRoot);
+        Process.Start(new ProcessStartInfo { FileName = AssetsRoot, UseShellExecute = true });
+        SetStatus("Đã mở thư mục Assets bản copy làm việc.");
+    }
+
+    private void About_Click(object sender, RoutedEventArgs e)
+    {
+        MessageBox.Show(
+            "HA TTHT\nForm chính khử nhiễu từ TMT 2023\n\nCác luồng đọc, ghi và danh mục đang dùng dữ liệu trong Assets.",
+            "HA TTHT",
+            MessageBoxButton.OK,
+            MessageBoxImage.Information);
+    }
+
+    private void Exit_Click(object sender, RoutedEventArgs e)
+    {
+        if (!_isDirty)
+        {
+            ShutdownApplication();
+            return;
+        }
+
+        var answer = ShowExitConfirmation("Bạn có muốn lưu dự án trước khi thoát không?");
+
+        if (answer == MessageBoxResult.Cancel)
+        {
+            return;
+        }
+
+        if (answer == MessageBoxResult.Yes)
+        {
+            SaveCurrentProject();
+        }
+
+        ShutdownApplication();
+    }
+
+    private static MessageBoxResult ShowExitConfirmation(string message)
+    {
+        var info = new HandyControl.Data.MessageBoxInfo
+        {
+            Message = message,
+            Caption = "Xác nhận",
+            Button = MessageBoxButton.YesNoCancel,
+            IconBrushKey = "AccentBrush",
+            IconKey = "AskGeometry",
+            ConfirmContent = "OK",
+            StyleKey = "MessageBoxCustom"
+        };
+
+        return HandyControl.Controls.MessageBox.Show(info);
+    }
+
+    private void ShutdownApplication()
+    {
+        Application.Current.Shutdown();
+    }
+
+    private void MainTabs_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (e.Source == MainTabs && MainTabs.SelectedItem is TabItem tab)
+        {
+            SetStatus($"Đã chọn: {tab.Header}");
+        }
+    }
+
+    private sealed record ProvinceOption(int Id, string Name);
+
+    private sealed record ExportOptions(string TemplateFolder, bool OpenFile, bool OpenFolder);
+
+    private sealed class ExportDialogState
+    {
+        public int SelectedIndex { get; set; }
+        public bool OpenFile { get; set; } = true;
+        public bool OpenFolder { get; set; }
+    }
+
+    private sealed record DistrictOption(
+        int Id,
+        int ProvinceId,
+        string Name,
+        string Area,
+        string WindZone,
+        string GroundAcceleration,
+        string WindPressure,
+        string WindVelocity);
+
+    private sealed record MaterialOption(int Id, string Name, double Weight, string UnitCode, string Unit, double Reliability);
+
+    private sealed class MaterialEditorRow
+    {
+        public int Id { get; private set; }
+        public string Name { get; set; } = "";
+        public string Weight { get; set; } = "0";
+        public string Unit { get; set; } = "kN/m³";
+        public string Reliability { get; set; } = "1.1";
+        public MaterialEditorRow() { }
+        public MaterialEditorRow(MaterialOption item) { Id = item.Id; Name = item.Name; Weight = item.Weight.ToString("G", CultureInfo.InvariantCulture); Unit = item.Unit; Reliability = item.Reliability.ToString("G", CultureInfo.InvariantCulture); }
+        public MaterialOption ToOption(int fallbackId)
+        {
+            TryParseCatalogNumber(Weight, out var weight);
+            TryParseCatalogNumber(Reliability, out var reliability);
+            return new MaterialOption(Id > 0 ? Id : fallbackId, Name.Trim(), weight, Unit == "kN/m³" ? "0" : "1", Unit, reliability);
+        }
+    }
+
+    private sealed class LiveLoadEditorRow
+    {
+        public int Id { get; private set; }
+        public string Code { get; set; } = "";
+        public string Area { get; set; } = "";
+        public string Category { get; set; } = "";
+        public string Standard { get; set; } = "0";
+        public string Reliability { get; set; } = "1.3";
+        public string LongTerm { get; set; } = "0.35";
+        public string Calculated { get; set; } = "0";
+        public bool HasId { get; private set; }
+        public LiveLoadEditorRow() { }
+        public LiveLoadEditorRow(LiveLoadRow item)
+        {
+            Id = item.ID;
+            HasId = true;
+            Code = item.KyHieuKhuVuc; Area = item.TenKhuVuc; Category = item.PhanLoai;
+            Standard = item.TaiPhanBoTieuChuan.ToString("G", CultureInfo.InvariantCulture);
+            Reliability = item.HSDoTinCay.ToString("G", CultureInfo.InvariantCulture);
+            LongTerm = item.PhanDaiHan.ToString("G", CultureInfo.InvariantCulture);
+            Calculated = item.TaiPhanBoTinhToan.ToString("G", CultureInfo.InvariantCulture);
+        }
+        public string ToLine(int id)
+        {
+            TryParseCatalogNumber(Standard, out var standard); TryParseCatalogNumber(Reliability, out var reliability);
+            TryParseCatalogNumber(LongTerm, out var longTerm); TryParseCatalogNumber(Calculated, out var calculated);
+            return string.Join("$", (HasId ? Id : id).ToString(CultureInfo.InvariantCulture), Code, Area, Category, standard.ToString("G", CultureInfo.InvariantCulture), reliability.ToString("G", CultureInfo.InvariantCulture), longTerm.ToString("G", CultureInfo.InvariantCulture), calculated.ToString("G", CultureInfo.InvariantCulture));
+        }
+    }
+
+    private sealed record ConvertedLoadChoice(string Name, double Standard, double Calculated, JsonObject LoadCase);
+
+    private sealed record MaterialLayerRow(JsonObject Data)
+    {
+        public string Name => Data["VatLieu"] is JsonObject material ? ReadString(material, "Name") : "";
+        public string Unit => Data["VatLieu"] is JsonObject material ? ReadString(material, "DonVi") : "";
+        public string Thickness => ReadString(Data, "ChieuDay");
+        public double Weight => Data["VatLieu"] is JsonObject material ? ReadDouble(material, "TrongLuong") : 0;
+        public double Reliability => Data["VatLieu"] is JsonObject material ? ReadDouble(material, "HSDoTinCay") : 0;
+        public double StandardLoad => ReadDouble(Data, "TaiTieuChuan");
+        public double CalculatedLoad => ReadDouble(Data, "TaiTinhToan");
+    }
+
+    private sealed record SlabRow(JsonObject Data)
+    {
+        public string Name => Data["Name"]?.GetValue<string>() ?? "Sàn chưa đặt tên";
+    }
+
+    private sealed record WallRow(JsonObject Data)
+    {
+        public string Name => Data["Name"]?.GetValue<string>() ?? "Tường chưa đặt tên";
+    }
+
+    private sealed record StoryRow(JsonObject Data)
+    {
+        public double Height => ReadDouble(Data, "Height");
+        public double HSLoMoCua => ReadDouble(Data, "HSLoMoCua");
+    }
+
+    private sealed record LiveLoadRow(JsonObject Data)
+    {
+        public int ID => ReadInt(Data, "ID", 0);
+        public string KyHieuKhuVuc => ReadString(Data, "KyHieuKhuVuc");
+        public string TenKhuVuc => ReadString(Data, "TenKhuVuc");
+        public string PhanLoai => ReadString(Data, "PhanLoai");
+        public double TaiPhanBoTieuChuan => ReadDouble(Data, "TaiPhanBoTieuChuan");
+        public double HSDoTinCay => ReadDouble(Data, "HSDoTinCay");
+        public double PhanDaiHan => ReadDouble(Data, "PhanDaiHan");
+        public double TaiPhanBoTinhToan => ReadDouble(Data, "TaiPhanBoTinhToan");
+        public string DisplayText => $"{KyHieuKhuVuc} | {TenKhuVuc} | {PhanLoai} | {TaiPhanBoTieuChuan.ToString(CultureInfo.CurrentCulture)}";
+    }
+
+    private sealed record ConvertedLoadRow(JsonObject Data)
+    {
+        public string NhomTaiTrong => Data["NhomTaiTrong"]?.ToString() ?? "";
+        public string TenTaiTrong => ReadString(Data, "TenTaiTrong");
+        public string LoadCaseName => Data["LoadCase"] is JsonObject loadCase ? ReadString(loadCase, "Name") : Data["LoadCase"]?.ToString() ?? "";
+        public string DangQuyDoiName => ReadString(Data, "DangQuyDoiName");
+        public double GiaTriQuyDoi => ReadDouble(Data, "GiaTriQuyDoi");
+        public double TaiTieuChuan => ReadDouble(Data, "TaiTieuChuan");
+        public double TaiTinhToan => ReadDouble(Data, "TaiTinhToan");
+        public double TaiTieuChuanTrenDienTich => ReadDouble(Data, "TaiTieuChuanTrenDienTich");
+        public double TaiTinhToanTrenDienTich => ReadDouble(Data, "TaiTinhToanTrenDienTich");
+    }
+
+    private sealed class CompactDialog : Window
+    {
+        public Border ContentHost { get; } = new Border
+        {
+            Background = Brushes.White,
+            Padding = new Thickness(0)
+        };
+
+        public CompactDialog(Window owner, string title, double width, double height)
+        {
+            Owner = owner;
+            Title = title;
+            Width = width;
+            Height = height;
+            ResizeMode = ResizeMode.NoResize;
+            WindowStartupLocation = WindowStartupLocation.CenterScreen;
+            ShowInTaskbar = false;
+            WindowStyle = WindowStyle.None;
+            AllowsTransparency = true;
+            Background = Brushes.Transparent;
+
+            var frame = new Border
+            {
+                Background = Brushes.White,
+                BorderBrush = new SolidColorBrush(Color.FromRgb(132, 112, 50)),
+                BorderThickness = new Thickness(1),
+                CornerRadius = new CornerRadius(8)
+            };
+            var layout = new Grid();
+            layout.RowDefinitions.Add(new RowDefinition { Height = new GridLength(30) });
+            layout.RowDefinitions.Add(new RowDefinition { Height = new GridLength(1, GridUnitType.Star) });
+
+            var titleBar = new Border
+            {
+                Background = new SolidColorBrush(Color.FromRgb(132, 112, 50)),
+                CornerRadius = new CornerRadius(7, 7, 0, 0),
+                Padding = new Thickness(9, 0, 4, 0)
+            };
+            var titleLayout = new DockPanel();
+            var close = new Button
+            {
+                Content = "×",
+                Width = 26,
+                Height = 24,
+                Padding = new Thickness(0),
+                Foreground = Brushes.White,
+                Background = Brushes.Transparent,
+                BorderThickness = new Thickness(0),
+                FontSize = 18
+            };
+            close.Click += (_, _) => Close();
+            DockPanel.SetDock(close, Dock.Right);
+            titleLayout.Children.Add(close);
+            var titleContent = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+            var titleMark = new StackPanel { Width = 13, Height = 13, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 7, 0) };
+            titleMark.Children.Add(new Border { Width = 10, Height = 2, Background = new SolidColorBrush(Color.FromRgb(247, 189, 53)), HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(0, 1, 0, 1) });
+            titleMark.Children.Add(new Border { Width = 7, Height = 2, Background = new SolidColorBrush(Color.FromRgb(22, 160, 93)), HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(0, 1, 0, 1) });
+            titleMark.Children.Add(new Border { Width = 10, Height = 2, Background = new SolidColorBrush(Color.FromRgb(247, 189, 53)), HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(0, 1, 0, 1) });
+            titleContent.Children.Add(titleMark);
+            titleContent.Children.Add(new TextBlock { Text = title, Foreground = Brushes.White, VerticalAlignment = VerticalAlignment.Center, FontSize = 12 });
+            titleLayout.Children.Add(titleContent);
+            titleBar.Child = titleLayout;
+            titleBar.MouseLeftButtonDown += (_, _) => DragMove();
+            Grid.SetRow(titleBar, 0);
+            layout.Children.Add(titleBar);
+
+            Grid.SetRow(ContentHost, 1);
+            layout.Children.Add(ContentHost);
+            frame.Child = layout;
+            Content = frame;
+        }
+    }
+
+    private static string ReadString(JsonObject data, string key)
+    {
+        try
+        {
+            return data[key]?.GetValue<string>() ?? "";
+        }
+        catch (InvalidOperationException)
+        {
+            return data[key]?.ToString() ?? "";
+        }
+    }
+
+    private static double ReadDouble(JsonObject data, string key)
+    {
+        try
+        {
+            return data[key]?.GetValue<double>() ?? 0;
+        }
+        catch (InvalidOperationException)
+        {
+            return 0;
+        }
+    }
+}
+

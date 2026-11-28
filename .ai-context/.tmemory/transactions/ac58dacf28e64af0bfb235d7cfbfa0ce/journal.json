@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e3c4056c6fcdc5f8300095d1002403bb9becc2d2ccdfe6c6e0e9281b35b85fd7",
+    "MEMORY_SNAPSHOT.md": "b50e28829e4c0315a1eb7bfc4bc1033d1ad201fde002b725110cd526914df120",
+    "STATE.json": "e680a15bf5cf04080650c41d17acebe8d8f579dbdf38dbc19b2799d1a781f94b",
+    "WORK_LOG.md": "8a8c961144c6491685f424476ea22e3702522d7fbb0b7bad8e76287acb1d0926"
+  },
+  "approval_reason": "Excel recovery report and reopened output reviewed",
+  "before": {
+    "CHECKPOINT.json": "06d09500ea141e3c21b8b44c4860af04a96a4e264d4a615cd12e64d8a62834a5",
+    "MEMORY_SNAPSHOT.md": "0fe8ccf6c8612218412c918361b8d88fbc3d4aa999ed4fbdd00352fa683c776d",
+    "STATE.json": "5cddd68040806c427dfa1074194aec4447a60d427a04d689bef86432a4a9e583",
+    "WORK_LOG.md": "dc7358d49f007e5549aa30c9354760fd37127858f5577e1df073d364a04d9310"
+  },
+  "created_at": "2026-11-28T09:09:02+07:00",
+  "event_id": "ha-eql-rust-excel-repair-20261128",
+  "finished_at": "2026-11-28T09:09:02+07:00",
+  "status": "COMMITTED",
+  "token": "ac58dacf28e64af0bfb235d7cfbfa0ce"
+}

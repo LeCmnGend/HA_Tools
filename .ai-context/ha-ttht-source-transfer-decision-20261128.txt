@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-ttht-source-transfer: Place the clean HA TTHT source in HA_TTHT and its static resources in Resources/HA_TTHT under the HA_TOOLS project rules. | user (English translation): "Put the clean source in D:\\HA_TOOLS; read that folder's rules and organize it correctly." | why: The user requested the source transfer into this project.

@@ -1,0 +1,1 @@
+! DECISION 2026-11-28 ha-eql-original-assets: Reuse the original EQL logos, icons and other resources directly in the Rust application. | user (English translation): "Take the logo and everything directly and use them. Why recreate them?" | why: user corrected the asset reuse requirement.
