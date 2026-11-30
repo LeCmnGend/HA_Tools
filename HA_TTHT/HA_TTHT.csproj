@@ -7,7 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <RootNamespace>HA_TTHT</RootNamespace>
-    <AssemblyName>HA_TTHT</AssemblyName>
+    <AssemblyName>HA TTHT</AssemblyName>
     <ApplicationIcon>..\Resources\HA_TTHT\Assets\icon.ico</ApplicationIcon>
     <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
     <EnableDefaultPageItems>false</EnableDefaultPageItems>

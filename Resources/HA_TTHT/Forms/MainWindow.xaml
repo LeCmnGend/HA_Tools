@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:hc="clr-namespace:HandyControl.Controls;assembly=HandyControl"
         Title="HA TTHT"
-        Icon="Assets/icon.ico"
+        Icon="pack://siteoforigin:,,,/Assets/icon.ico"
         Width="1000"
         Height="680"
         MinWidth="900"
@@ -27,9 +27,9 @@
       <Setter Property="BorderThickness" Value="0" />
     </Style>
     <Style x:Key="ListActionButton" TargetType="Button">
-      <Setter Property="Width" Value="24" />
-      <Setter Property="Height" Value="24" />
-      <Setter Property="Margin" Value="0,0,7,0" />
+      <Setter Property="Width" Value="25" />
+      <Setter Property="Height" Value="25" />
+      <Setter Property="Margin" Value="0,0,6,0" />
       <Setter Property="Padding" Value="0" />
       <Setter Property="Foreground" Value="White" />
       <Setter Property="FontSize" Value="16" />
@@ -38,9 +38,16 @@
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="Button">
-            <Border Background="{TemplateBinding Background}" CornerRadius="12">
-              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
-            </Border>
+            <Border x:Name="Icon" />
+            <ControlTemplate.Triggers>
+              <Trigger Property="Tag" Value="Add"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/add-48.png" /></Setter.Value></Setter></Trigger>
+              <Trigger Property="Tag" Value="Copy"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/copy-96.png" /></Setter.Value></Setter></Trigger>
+              <Trigger Property="Tag" Value="Open"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/copy-96.png" /></Setter.Value></Setter></Trigger>
+              <Trigger Property="Tag" Value="Edit"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/edit-96.png" /></Setter.Value></Setter></Trigger>
+              <Trigger Property="Tag" Value="Delete"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/cancel-48.png" /></Setter.Value></Setter></Trigger>
+              <Trigger Property="Tag" Value="Up"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/scroll-up-48.png" /></Setter.Value></Setter></Trigger>
+              <Trigger Property="Tag" Value="Down"><Setter TargetName="Icon" Property="Background"><Setter.Value><ImageBrush ImageSource="pack://siteoforigin:,,,/Assets/icons/scroll-down-48.png" /></Setter.Value></Setter></Trigger>
+            </ControlTemplate.Triggers>
           </ControlTemplate>
         </Setter.Value>
       </Setter>
@@ -139,12 +146,12 @@
 
     <Border Grid.Row="1" Height="30" Background="White" BorderThickness="0" Padding="0">
       <StackPanel Orientation="Horizontal">
-        <Button Style="{StaticResource ToolbarButton}" ToolTip="New file" Click="NewFile_Click"><Image Source="Assets/icons/newfile.png" Stretch="Uniform" /></Button>
-        <Button Style="{StaticResource ToolbarButton}" ToolTip="Open file" Click="OpenFile_Click"><Image Source="Assets/icons/openfile.png" Stretch="Uniform" /></Button>
-        <Button Style="{StaticResource ToolbarButton}" ToolTip="Save" Click="Save_Click"><Image Source="Assets/icons/save.png" Stretch="Uniform" /></Button>
-        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export Excel" Click="Excel_Click"><Image Source="Assets/icons/excel-48.png" Stretch="Uniform" /></Button>
-        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export PDF" Click="Pdf_Click"><Image Source="Assets/icons/pdf-48.png" Stretch="Uniform" /></Button>
-    <Button Style="{StaticResource ToolbarButton}" ToolTip="Tổng hợp tải trọng tường" Click="WallLoadSummary_Click"><Image Source="Assets/icons/list.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="New file" Click="NewFile_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/newfile.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Open file" Click="OpenFile_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/openfile.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Save" Click="Save_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/save.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export Excel" Click="Excel_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/excel-48.png" Stretch="Uniform" /></Button>
+        <Button Style="{StaticResource ToolbarButton}" ToolTip="Export PDF" Click="Pdf_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/pdf-48.png" Stretch="Uniform" /></Button>
+    <Button Style="{StaticResource ToolbarButton}" ToolTip="Tổng hợp tải trọng tường" Click="WallLoadSummary_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/list.png" Stretch="Uniform" /></Button>
       </StackPanel>
     </Border>
 
@@ -228,7 +235,7 @@
               <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
               <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
                 <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm sàn" Tag="Add" Click="SlabAction_Click" />
-                <Button Style="{StaticResource OpenActionButton}" Content="▯" ToolTip="Mở cấu tạo sàn" Tag="Open" Click="SlabAction_Click" />
+                <Button Style="{StaticResource OpenActionButton}" ToolTip="Copy sàn" Tag="Copy" Click="SlabAction_Click" />
                 <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tên sàn" Tag="Edit" Click="SlabAction_Click" />
                 <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa sàn" Tag="Delete" Click="SlabAction_Click" />
                 <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa sàn lên" Tag="Up" Click="SlabAction_Click" />
@@ -246,13 +253,13 @@
                 <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
                 <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
                   <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm tường" Tag="Add" Click="WallAction_Click" />
-                  <Button Style="{StaticResource OpenActionButton}" Content="▯" ToolTip="Mở cấu tạo tường" Tag="Open" Click="WallAction_Click" />
+                  <Button Style="{StaticResource OpenActionButton}" ToolTip="Copy tường" Tag="Copy" Click="WallAction_Click" />
                   <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tên tường" Tag="Edit" Click="WallAction_Click" />
                   <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa tường" Tag="Delete" Click="WallAction_Click" />
                   <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa tường lên" Tag="Up" Click="WallAction_Click" />
                   <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tường xuống" Tag="Down" Click="WallAction_Click" />
                 </StackPanel>
-                <ListBox x:Name="WallListBox" Grid.Row="1" BorderBrush="#DADADA" Background="White" Padding="3" DisplayMemberPath="Name" />
+                <ListBox x:Name="WallListBox" Grid.Row="1" BorderBrush="#DADADA" Background="White" Padding="3" DisplayMemberPath="Name" MouseDoubleClick="WallListBox_MouseDoubleClick" />
               </Grid>
             </Border>
             <Border Grid.Row="2" Style="{StaticResource SectionHeader}" Height="25" Margin="0,10,0,0"><TextBlock Text="Chiều cao tường" Style="{StaticResource SectionTitle}" /></Border>
@@ -261,13 +268,38 @@
                 <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
                 <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
                   <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm tầng" Tag="Add" Click="StoryAction_Click" />
+                  <Button Style="{StaticResource OpenActionButton}" ToolTip="Copy tầng" Tag="Copy" Click="StoryAction_Click" />
                   <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa tầng" Tag="Edit" Click="StoryAction_Click" />
                   <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa tầng" Tag="Delete" Click="StoryAction_Click" />
                   <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa tầng lên" Tag="Up" Click="StoryAction_Click" />
                   <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tầng xuống" Tag="Down" Click="StoryAction_Click" />
                 </StackPanel>
-                <DataGrid x:Name="HeightGrid" Grid.Row="1" AutoGenerateColumns="False" HeadersVisibility="Column" IsReadOnly="True" CanUserAddRows="False" Margin="2,0,2,0">
-                  <DataGrid.Columns><DataGridTextColumn Header="Chiều cao (mm)" Binding="{Binding Height}" Width="*" /><DataGridTextColumn Header="Hệ số lỗ mở cửa" Binding="{Binding HSLoMoCua}" Width="*" /></DataGrid.Columns>
+                <DataGrid x:Name="HeightGrid" Grid.Row="1" AutoGenerateColumns="False" HeadersVisibility="Column" IsReadOnly="True" CanUserAddRows="False" CanUserResizeColumns="False" CanUserReorderColumns="False" CanUserSortColumns="False" Margin="5" Background="#EEEEEE" BorderBrush="#DDDDDD" BorderThickness="1" GridLinesVisibility="None" RowHeaderWidth="0" FontSize="12">
+                  <DataGrid.ColumnHeaderStyle>
+                    <Style TargetType="DataGridColumnHeader">
+                      <Setter Property="Height" Value="30" />
+                      <Setter Property="Background" Value="Transparent" />
+                      <Setter Property="VerticalContentAlignment" Value="Center" />
+                      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridColumnHeader"><Border Background="{TemplateBinding Background}"><ContentPresenter Margin="7,0,0,0" VerticalAlignment="Center" /></Border></ControlTemplate></Setter.Value></Setter>
+                    </Style>
+                  </DataGrid.ColumnHeaderStyle>
+                  <DataGrid.RowStyle>
+                    <Style TargetType="DataGridRow">
+                      <Setter Property="Height" Value="26" />
+                      <Setter Property="Background" Value="White" />
+                      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridRow"><Border Margin="5,1,5,1" Background="{TemplateBinding Background}" CornerRadius="4"><DataGridCellsPresenter /></Border></ControlTemplate></Setter.Value></Setter>
+                      <Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="#B9E6CE" /></Trigger></Style.Triggers>
+                    </Style>
+                  </DataGrid.RowStyle>
+                  <DataGrid.CellStyle>
+                    <Style TargetType="DataGridCell">
+                      <Setter Property="Background" Value="Transparent" />
+                      <Setter Property="BorderThickness" Value="0" />
+                      <Setter Property="VerticalContentAlignment" Value="Center" />
+                      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridCell"><Border Background="{TemplateBinding Background}"><ContentPresenter Margin="7,0,0,0" VerticalAlignment="Center" /></Border></ControlTemplate></Setter.Value></Setter>
+                    </Style>
+                  </DataGrid.CellStyle>
+                  <DataGrid.Columns><DataGridTextColumn Header="Chiều cao (mm)" Binding="{Binding Height}" Width="120" /><DataGridTextColumn Header="Hệ số lỗ mở cửa" Binding="{Binding HSLoMoCua}" Width="120" /></DataGrid.Columns>
                 </DataGrid>
               </Grid>
             </Border>

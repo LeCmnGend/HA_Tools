@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-11-28T11:26:14+07:00",
-  "last_event_id": "ha-eql-rust-name-20261128",
+  "created_at": "2026-11-30T10:33:11+07:00",
+  "last_event_id": "ha-eql-build-open-20261130",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -15,12 +15,12 @@
       "size": 594
     },
     "DECISIONS.md": {
-      "sha256": "c81cafccfd848f920081f51a6b1e76d53fd13a02b909c67b5b7c1082247ad61c",
-      "size": 15135
+      "sha256": "36f08be4bfa4cb393e8523136cb523760cba80c78546c08583ce116060683b81",
+      "size": 15449
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "07e8aacb0aefe6d74fda6821eb8bec7148569a2f354ab40ad94b822a38d1f5f7",
-      "size": 7285
+      "sha256": "adcd1b7823a8d5988be33a8ba6c232efff963326268544eee063fd7830d2a57e",
+      "size": 7364
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
@@ -31,12 +31,12 @@
       "size": 9985
     },
     "STATE.json": {
-      "sha256": "4c41d184dff51fa96315525d330673f7a1c93f5a387650e76bc6705977e927eb",
+      "sha256": "4993ffadacdc56233cbc2f50fccb2462577c5365f16b65d057eba089e94659bf",
       "size": 466
     },
     "WORK_LOG.md": {
-      "sha256": "755cf0527083e705abd62c46131e81e84905c0ce30528650174912aab5bb6c23",
-      "size": 74751
+      "sha256": "1a754ac39c0c7fab91cceb8f28e1b239c58180ed03b4e564586e884a152bae78",
+      "size": 78917
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-11-28T11:26:14+07:00"
+  "state_updated_at": "2026-11-30T10:33:11+07:00"
 }

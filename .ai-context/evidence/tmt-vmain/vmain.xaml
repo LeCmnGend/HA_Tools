@@ -1,0 +1,612 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="TMT_2023.frmMain" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:hc="https://handyorg.github.io/handycontrol" xmlns:local="clr-namespace:TMT_2023" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" x:Name="frmMain" Width="1000" Height="680" Icon="/Assets/Photo/Icon.ico" ResizeMode="CanResize" WindowStartupLocation="CenterScreen" WindowStyle="SingleBorderWindow" Title="{Binding Title}" DataContext="{Binding Source={x:Static local:vmMain.DcMain}}">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <BooleanToVisibilityConverter x:Key="BoolToVisibilityConverter" />
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="8" />
+      <RowDefinition />
+    </Grid.RowDefinitions>
+    <ToolBar Margin="0,0,4,4" Background="#18A05F" Band="0">
+      <Menu VerticalAlignment="Top" Background="#00FFFFFF">
+        <MenuItem Foreground="#FFFFFFFF" Header="File">
+          <MenuItem Name="mnuNewFile" HorizontalAlignment="Left" Header="Tạo file mới (Ctrl+N)">
+            <MenuItem.Icon>
+              <Image Source="/TMT_2023;component/Assets/Photo/newfile.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 2-->
+          </MenuItem>
+          <MenuItem Name="mnuOpenFile" HorizontalAlignment="Left" Header="Mở file (Ctrl+O)">
+            <MenuItem.Icon>
+              <Image Source="/TMT_2023;component/Assets/Photo/openfile.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 3-->
+          </MenuItem>
+          <MenuItem Name="mnuSave" HorizontalAlignment="Left" Header="Lưu file (Ctrl+S)">
+            <MenuItem.Icon>
+              <Image Source="/TMT_2023;component/Assets/Photo/save.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 4-->
+          </MenuItem>
+          <MenuItem Name="mnuSaveAs" HorizontalAlignment="Left" Header="Lưu sang file khác (Ctrl+Shift+S)">
+            <MenuItem.Icon>
+              <Image Source="/TMT_2023;component/Assets/Photo/saveas.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 5-->
+          </MenuItem>
+          <MenuItem Name="mnuExit" HorizontalAlignment="Left" Header="Thoát">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/exit.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 6-->
+          </MenuItem>
+        </MenuItem>
+        <MenuItem Foreground="#FFFFFFFF" Header="Công cụ">
+          <MenuItem Name="mnuBtnThietLapVatLieu" Header="Thiết lập vật liệu">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/layers-96.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 7-->
+          </MenuItem>
+          <MenuItem Name="mnuBtnThietLapHoatTai" Header="Thiết lập tải trọng tạm thời">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/load-cargo-96.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 8-->
+          </MenuItem>
+          <MenuItem Header="Mở thư mục chứa mẫu file Excel">
+            <MenuItem.Icon>
+              <Image Source="/TMT_2023;component/Assets/Photo/open-folder-in-new-tab-48.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 9-->
+          </MenuItem>
+          <MenuItem Name="mnuBtnImportVatLieu" Header="Import thư viện vật liệu">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/import-96.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 10-->
+          </MenuItem>
+          <MenuItem Name="mnuBtnExportVatLieu" Header="Export thư viện vật liệu">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/export-96.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 11-->
+          </MenuItem>
+          <MenuItem Name="mnuBtnImportTaiTrong" Header="Import thư viện tải trọng tạm thời">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/import-96.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 12-->
+          </MenuItem>
+          <MenuItem Name="mnuBtnExportTaiTrong" Header="Export thư viện tải trọng tạm thời">
+            <MenuItem.Icon>
+              <Image Source="/Assets/Photo/export-96.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 13-->
+          </MenuItem>
+        </MenuItem>
+        <MenuItem Foreground="#FFFFFFFF" Header="Trợ giúp">
+          <MenuItem Header="Giới thiệu">
+            <MenuItem.Icon>
+              <Image Source="/TMT_2023;component/Assets/Photo/about-48.png" />
+            </MenuItem.Icon>
+            <!--Unknown connection ID: 14-->
+          </MenuItem>
+        </MenuItem>
+      </Menu>
+    </ToolBar>
+    <StackPanel Grid.Row="1" Height="30" Orientation="Horizontal">
+      <Button Name="tlNewFile" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Tạo file mới">
+        <Control.Background>
+          <ImageBrush ImageSource="/Assets/Photo/newfile.png" />
+        </Control.Background>
+        <!--Unknown connection ID: 15-->
+      </Button>
+      <Button Name="tlOpenFile" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Mở file">
+        <Control.Background>
+          <ImageBrush ImageSource="/Assets/Photo/folder-48.png" />
+        </Control.Background>
+        <!--Unknown connection ID: 16-->
+      </Button>
+      <Button Name="tlSave" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Lưu file">
+        <Control.Background>
+          <ImageBrush ImageSource="/Assets/Photo/save.png" />
+        </Control.Background>
+        <!--Unknown connection ID: 17-->
+      </Button>
+      <hc:Divider MaxHeight="20" Orientation="Vertical" />
+      <Button Name="tlExcel" Width="25" Height="26" BorderThickness="0" ToolTip="Xuất Excel">
+        <Control.Background>
+          <ImageBrush ImageSource="/Assets/Photo/excel-48.png" />
+        </Control.Background>
+        <!--Unknown connection ID: 18-->
+      </Button>
+      <Button Name="tlPDF" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Xuất PDF">
+        <Control.Background>
+          <ImageBrush ImageSource="/Assets/Photo/pdf-48.png" />
+        </Control.Background>
+        <!--Unknown connection ID: 19-->
+      </Button>
+      <Separator />
+      <Button Name="tlSummary_WallLoad" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Thống kê tải trọng tường">
+        <Control.Background>
+          <ImageBrush ImageSource="/Assets/Photo/list.png" />
+        </Control.Background>
+        <!--Unknown connection ID: 20-->
+      </Button>
+      <Button Name="butSend_To_KSM" Width="50" Height="25" Margin="6,0,0,0" Background="#FFFAEBD7" BorderThickness="0" Content="KSM">
+        <!--Unknown connection ID: 21-->
+      </Button>
+    </StackPanel>
+    <hc:TabControl Grid.Row="3" IsScrollable="True" Style="{StaticResource TabControlSliding}">
+      <hc:TabItem Header="Thông tin chung" IsSelected="True">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="200" />
+            <RowDefinition />
+          </Grid.RowDefinitions>
+          <FrameworkElement.Resources>
+            <ResourceDictionary>
+              <local:clsConvertTinhID x:Key="CVTinhID" />
+            </ResourceDictionary>
+          </FrameworkElement.Resources>
+          <GroupBox Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Địa điểm xây dựng công trình" Style="{StaticResource GroupBoxTab.Small}">
+            <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+              <Grid Margin="8">
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="100" />
+                  <ColumnDefinition Width="300" />
+                  <ColumnDefinition Width="50" />
+                  <ColumnDefinition Width="250" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="32" />
+                  <RowDefinition Height="32" />
+                  <RowDefinition Height="32" />
+                  <RowDefinition Height="32" />
+                </Grid.RowDefinitions>
+                <TextBlock Margin="2" VerticalAlignment="Center" Foreground="#FF000000" Text="Tỉnh/Thành phố" />
+                <hc:ComboBox Grid.Column="1" Margin="2,2,40,2" Style="{StaticResource ComboBoxExtend}" ItemsSource="{Binding ListTinhThanh}" SelectedIndex="{Binding TinhID, Converter={StaticResource CVTinhID}}" />
+                <TextBlock Grid.Row="1" Margin="2" VerticalAlignment="Center" Foreground="#FF000000" Text="Quận/Huyện" />
+                <hc:ComboBox Grid.Row="1" Grid.Column="1" Margin="2,2,40,2" Style="{StaticResource ComboBoxExtend}" ItemsSource="{Binding ListQuanHuyen}" SelectedIndex="{Binding SelectedIdHuyen}" />
+                <TextBlock Grid.Row="2" Margin="2" VerticalAlignment="Center" Foreground="#FF000000" Text="Khu vực" />
+                <hc:ComboBox Grid.Row="2" Grid.Column="1" Margin="2,2,40,2" Style="{StaticResource ComboBoxExtend}" ItemsSource="{Binding ListKhuVuc}" SelectedValue="{Binding KhuVuc}" Visibility="{Binding EnableKhuVuc, Converter={StaticResource BoolToVisibilityConverter}}" />
+                <TextBlock Grid.Row="2" Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" Foreground="#FF000000" Text="Tất cả các khu vực" Visibility="{Binding EnableTextKhuVuc, Converter={StaticResource BoolToVisibilityConverter}}" />
+                <Grid Column="3">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock VerticalAlignment="Center" Foreground="#FF000000" Text="Vùng gió" />
+                  <TextBlock Grid.Column="1" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FF000000" Text="{Binding VungGio}" />
+                </Grid>
+                <Grid Row="1" Column="3">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Grid.Row="5" VerticalAlignment="Center" Foreground="#FF000000">Áp lực gió W<Run BaselineAlignment="Subscript" FontSize="9">0</Run> (daN/m²)</TextBlock>
+                  <TextBlock Grid.Column="1" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FF000000" Text="{Binding W0}" />
+                </Grid>
+                <Grid Row="2" Column="3">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock VerticalAlignment="Center" Foreground="#FF000000">Vận tốc gió V<Run BaselineAlignment="Subscript" FontSize="9">3s,50</Run> (m/s)</TextBlock>
+                  <TextBlock Grid.Column="1" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FF000000" Text="{Binding V}" />
+                </Grid>
+                <Grid Row="4" Column="3">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Grid.Row="5" VerticalAlignment="Center" Foreground="#FF000000">Gia tốc nền quy đổi (m/s²)</TextBlock>
+                  <TextBlock Grid.Column="1" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#FF000000" Text="{Binding Agr}" />
+                </Grid>
+              </Grid>
+            </Border>
+          </GroupBox>
+          <Grid Row="1">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition />
+              <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <GroupBox Grid.Row="1" Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Đặc trưng công trình" Style="{StaticResource GroupBoxTab.Small}">
+              <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+                <Grid Margin="8">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="260" />
+                    <ColumnDefinition Width="100" />
+                    <ColumnDefinition Width="100" />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                  </Grid.RowDefinitions>
+                  <TextBlock Margin="2" VerticalAlignment="Center" Foreground="#FF000000" Text="Hệ số tầm quan trọng (Động đất)" />
+                  <ComboBox Name="cboGamma" Grid.Column="1" Visibility="{Binding IsVisibleHSTamQTDongDat, Converter={StaticResource BoolToVisibilityConverter}}">
+                    <!--Unknown connection ID: 22-->
+                  </ComboBox>
+                  <hc:ComboBox Name="cbxHSTamQTDongDat" Grid.Column="3" Margin="2" IsEnabled="False" Style="{StaticResource ComboBoxExtend}" ItemsSource="{Binding HSTamQTDongDat}" SelectedIndex="{Binding IndHSTamQTDongDat}" Visibility="{Binding IsVisibleHSTamQTDongDat, Converter={StaticResource BoolToVisibilityConverter}}">
+                    <!--Unknown connection ID: 23-->
+                  </hc:ComboBox>
+                  <CheckBox Name="chbxTinhHSTamQTTheoTang" Grid.Row="1" Margin="2" VerticalAlignment="Center" Content="Xác định hế số tầm quan trọng theo số tầng" IsChecked="False" Visibility="Collapsed">
+                    <!--Unknown connection ID: 24-->
+                  </CheckBox>
+                  <Grid Name="grdHSTamQT" Row="2" RowSpan="4" Visibility="Collapsed">
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="32" />
+                      <RowDefinition Height="32" />
+                      <RowDefinition Height="32" />
+                      <RowDefinition Height="32" />
+                      <RowDefinition Height="32" />
+                    </Grid.RowDefinitions>
+                    <RadioButton Name="rdKhongTinhDongDat" Margin="30,0,0,0" HorizontalAlignment="Left" Content="Không tính tải trọng động đất" IsChecked="{Binding IsKhongTinhDongDat}">
+                      <!--Unknown connection ID: 26-->
+                    </RadioButton>
+                    <RadioButton Name="rdTu4Den8" Grid.Row="1" Margin="30,0,0,0" HorizontalAlignment="Left" Content="Từ 4 đến 8 tầng" IsChecked="{Binding Is4Den8Tang}">
+                      <!--Unknown connection ID: 27-->
+                    </RadioButton>
+                    <RadioButton Name="rdTu9Den24" Grid.Row="2" Margin="30,0,0,0" HorizontalAlignment="Left" Content="Từ 9 đến 24 tầng" IsChecked="{Binding Is9Den24}">
+                      <!--Unknown connection ID: 28-->
+                    </RadioButton>
+                    <RadioButton Name="rdTren24" Grid.Row="3" Margin="30,0,0,0" HorizontalAlignment="Left" Content="Trên 24 tầng" IsChecked="{Binding IsTren24}">
+                      <!--Unknown connection ID: 29-->
+                    </RadioButton>
+                    <!--Unknown connection ID: 25-->
+                  </Grid>
+                </Grid>
+              </Border>
+            </GroupBox>
+            <GroupBox Grid.Row="1" Grid.Column="1" Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Loại nền đất" Style="{StaticResource GroupBoxTab.Small}">
+              <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+                <Grid Margin="8">
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="32" />
+                  </Grid.RowDefinitions>
+                  <RadioButton Name="rdLoaiA" HorizontalAlignment="Left" Content="Loại A (Đá)" IsChecked="{Binding IsLoaiA}">
+                    <!--Unknown connection ID: 30-->
+                  </RadioButton>
+                  <RadioButton Name="rdLoaiB" Grid.Row="1" HorizontalAlignment="Left" Content="Loại B (SPT &gt; 50)" IsChecked="{Binding IsLoaiB}">
+                    <!--Unknown connection ID: 31-->
+                  </RadioButton>
+                  <RadioButton Name="rdLoaiC" Grid.Row="2" HorizontalAlignment="Left" Content="Loại C (SPT từ 15 đến 50)" IsChecked="{Binding IsLoaiC}">
+                    <!--Unknown connection ID: 32-->
+                  </RadioButton>
+                  <RadioButton Name="rdLoaiD" Grid.Row="3" HorizontalAlignment="Left" Content="Loại D (SPT &lt; 15)" IsChecked="{Binding IsLoaiD}">
+                    <!--Unknown connection ID: 33-->
+                  </RadioButton>
+                  <TextBlock Grid.Row="4" Margin="0,8,0,0" Foreground="#FFC70808" Text="SPT được lấy trung bình của 30m đất trên bề mặt" />
+                </Grid>
+              </Border>
+            </GroupBox>
+          </Grid>
+        </Grid>
+      </hc:TabItem>
+      <hc:TabItem Name="tab_TTTT" Header="Tải trọng thường xuyên">
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />
+          </Grid.ColumnDefinitions>
+          <GroupBox Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Các loại sàn" Style="{StaticResource GroupBoxTab.Small}">
+            <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+              <Grid Margin="8">
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="40" />
+                  <RowDefinition />
+                </Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal">
+                  <Button Name="btnAdd" Width="25" Height="25" BorderThickness="0" ToolTip="Thêm">
+                    <Control.Background>
+                      <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/add-48.png" />
+                    </Control.Background>
+                    <!--Unknown connection ID: 35-->
+                  </Button>
+                  <Button Name="btnCopy" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Copy">
+                    <Control.Background>
+                      <ImageBrush ImageSource="/Assets/Photo/copy-96.png" />
+                    </Control.Background>
+                    <!--Unknown connection ID: 36-->
+                  </Button>
+                  <Button Name="btnEdit" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Chỉnh sửa">
+                    <Control.Background>
+                      <ImageBrush ImageSource="/Assets/Photo/edit-96.png" />
+                    </Control.Background>
+                    <!--Unknown connection ID: 37-->
+                  </Button>
+                  <Button Name="btnDelete" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Xoá">
+                    <Control.Background>
+                      <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/cancel-48.png" />
+                    </Control.Background>
+                    <!--Unknown connection ID: 38-->
+                  </Button>
+                  <Button Name="btnMoveUp" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển lên">
+                    <Control.Background>
+                      <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/scroll-up-48.png" />
+                    </Control.Background>
+                    <!--Unknown connection ID: 39-->
+                  </Button>
+                  <Button Name="btnMoveDown" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển xuống">
+                    <Control.Background>
+                      <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/scroll-down-48.png" />
+                    </Control.Background>
+                    <!--Unknown connection ID: 40-->
+                  </Button>
+                </StackPanel>
+                <ListView Name="lstSlab" Grid.Row="1" DisplayMemberPath="Name" Style="{StaticResource ListBox.Small}" ItemsSource="{Binding ListSlab}" SelectedIndex="{Binding IndSlabSelected}">
+                  <!--Unknown connection ID: 41-->
+                </ListView>
+              </Grid>
+            </Border>
+          </GroupBox>
+          <Grid Column="1">
+            <Grid.RowDefinitions>
+              <RowDefinition />
+              <RowDefinition />
+            </Grid.RowDefinitions>
+            <GroupBox Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Các loại tường" Style="{StaticResource GroupBoxTab.Small}">
+              <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+                <Grid Margin="8">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="31*" />
+                    <ColumnDefinition Width="313*" />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="40" />
+                    <RowDefinition />
+                  </Grid.RowDefinitions>
+                  <StackPanel Grid.ColumnSpan="2" Orientation="Horizontal">
+                    <Button Name="btnAddWall" Width="25" Height="25" BorderThickness="0" ToolTip="Thêm">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/add-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 42-->
+                    </Button>
+                    <Button Name="btnCopyWall" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Copy">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/Assets/Photo/copy-96.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 43-->
+                    </Button>
+                    <Button Name="btnEditWall" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Chỉnh sửa">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/Assets/Photo/edit-96.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 44-->
+                    </Button>
+                    <Button Name="btnDeleteWall" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Xoá">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/cancel-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 45-->
+                    </Button>
+                    <Button Name="btnMoveUpWall" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển lên">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/scroll-up-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 46-->
+                    </Button>
+                    <Button Name="btnMoveDownWall" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển xuống">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/scroll-down-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 47-->
+                    </Button>
+                  </StackPanel>
+                  <ListView Name="lstWall" Grid.Row="1" Grid.ColumnSpan="2" DisplayMemberPath="Name" Style="{StaticResource ListBox.Small}" ItemsSource="{Binding ListWall}" SelectedIndex="{Binding IndWallSelected}">
+                    <!--Unknown connection ID: 48-->
+                  </ListView>
+                </Grid>
+              </Border>
+            </GroupBox>
+            <GroupBox Grid.Row="1" Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Chiều cao tường" Style="{StaticResource GroupBoxTab.Small}">
+              <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+                <Grid Margin="8">
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="40" />
+                    <RowDefinition />
+                  </Grid.RowDefinitions>
+                  <StackPanel Grid.ColumnSpan="2" Orientation="Horizontal">
+                    <Button Name="btnAddHeight" Width="25" Height="25" BorderThickness="0" ToolTip="Thêm">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/add-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 49-->
+                    </Button>
+                    <Button Name="btnCopyHeight" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Copy">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/Assets/Photo/copy-96.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 50-->
+                    </Button>
+                    <Button Name="btnEditHeight" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Chỉnh sửa">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/Assets/Photo/edit-96.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 51-->
+                    </Button>
+                    <Button Name="btnDeleteHeight" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Xoá">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/cancel-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 52-->
+                    </Button>
+                    <Button Name="btnMoveUpHeight" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển lên">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/scroll-up-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 53-->
+                    </Button>
+                    <Button Name="btnMoveDownHeight" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển xuống">
+                      <Control.Background>
+                        <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/scroll-down-48.png" />
+                      </Control.Background>
+                      <!--Unknown connection ID: 54-->
+                    </Button>
+                  </StackPanel>
+                  <DataGrid Name="lstHeight" Grid.Row="3" Margin="5" AutoGenerateColumns="False" IsReadOnly="True" Style="{StaticResource DataGrid.Small}" ItemsSource="{Binding ListStory}" SelectedIndex="{Binding IndStorySelected}">
+                    <DataGrid.Columns>
+                      <DataGridTextColumn Width="120" Header="Chiều cao (mm)" Binding="{Binding Height}" />
+                      <DataGridTextColumn Width="120" Header="Hệ số lỗ mở cửa" Binding="{Binding HSLoMoCua}" />
+                    </DataGrid.Columns>
+                    <!--Unknown connection ID: 55-->
+                  </DataGrid>
+                </Grid>
+              </Border>
+            </GroupBox>
+          </Grid>
+        </Grid>
+        <!--Unknown connection ID: 34-->
+      </hc:TabItem>
+      <hc:TabItem Header="Tải trọng tạm thời">
+        <GroupBox Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Danh sách tải trọng tạm thời" Style="{StaticResource GroupBoxTab.Small}">
+          <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+            <Grid>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="40" />
+                <RowDefinition />
+              </Grid.RowDefinitions>
+              <StackPanel Orientation="Horizontal">
+                <Button Name="btnAddLiveLoad" Width="25" Height="25" Margin="10,0,0,0" BorderThickness="0" ToolTip="Thêm">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/add-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 56-->
+                </Button>
+                <Button Name="btnDeleteLiveLoad" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Xoá">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/cancel-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 57-->
+                </Button>
+                <Button Name="btnMoveUpLiveLoad" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển lên">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/Assets/Photo/scroll-up-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 58-->
+                </Button>
+                <Button Name="btnMoveDownLiveLoad" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển xuống">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/Assets/Photo/scroll-down-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 59-->
+                </Button>
+              </StackPanel>
+              <DataGrid Name="lstLiveLoad" Grid.Row="2" Margin="5" AutoGenerateColumns="False" IsReadOnly="True" Style="{StaticResource DataGrid.Small}" ItemsSource="{Binding ListLiveLoad}" SelectedIndex="{Binding IndSelectedLiveLoad}">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Width="6*" Header="Khu vực" Binding="{Binding TenKhuVuc}" />
+                  <DataGridTextColumn Width="4*" Header="Phân loại" Binding="{Binding PhanLoai}" />
+                  <DataGridTextColumn Width="2*" Binding="{Binding TaiPhanBoTieuChuan}">
+                    <DataGridColumn.Header>
+                      <TextBlock>q<Run BaselineAlignment="Subscript" FontSize="9">k,t</Run> (kN/m²)</TextBlock>
+                    </DataGridColumn.Header>
+                  </DataGridTextColumn>
+                  <DataGridTextColumn Width="2*" Binding="{Binding HSDoTinCay}">
+                    <DataGridColumn.Header>
+                      <TextBlock>
+                        <Run FontFamily="Symbol" FontSize="16">g</Run>
+                        <Run BaselineAlignment="Subscript" FontSize="9">f</Run>
+                      </TextBlock>
+                    </DataGridColumn.Header>
+                  </DataGridTextColumn>
+                  <DataGridTextColumn Width="2*" Binding="{Binding PhanDaiHan}">
+                    <DataGridColumn.Header>
+                      <TextBlock>
+                        <Run FontFamily="Symbol" FontSize="14">h</Run>
+                      </TextBlock>
+                    </DataGridColumn.Header>
+                  </DataGridTextColumn>
+                  <DataGridTextColumn Width="2*" Binding="{Binding TaiPhanBoTinhToan}">
+                    <DataGridColumn.Header>
+                      <TextBlock>q<Run BaselineAlignment="Subscript" FontSize="9">d,t</Run> (kN/m²)</TextBlock>
+                    </DataGridColumn.Header>
+                  </DataGridTextColumn>
+                </DataGrid.Columns>
+                <!--Unknown connection ID: 60-->
+              </DataGrid>
+            </Grid>
+          </Border>
+        </GroupBox>
+      </hc:TabItem>
+      <hc:TabItem Header="Tải trọng quy đổi">
+        <GroupBox Height="Auto" Margin="5" Padding="1" TitleElement.Background="#18A05F" Background="#FFFFFFFF" BorderBrush="#18A05F" Foreground="#FFFFFFFF" Header="Danh sách quy đổi tải trọng" Style="{StaticResource GroupBoxTab.Small}">
+          <Border Background="{DynamicResource RegionBrush}" CornerRadius="4">
+            <Grid>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="40" />
+                <RowDefinition />
+              </Grid.RowDefinitions>
+              <StackPanel Orientation="Horizontal">
+                <Button Name="btnAddTaiQuyDoi" Width="25" Height="25" Margin="10,0,0,0" BorderThickness="0" ToolTip="Thêm">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/add-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 61-->
+                </Button>
+                <Button Name="btnEditTaiQuyDoi" Width="25" Height="25" Margin="10,0,0,0" BorderThickness="0" ToolTip="Hiệu chỉnh">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/Assets/Photo/edit-96.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 62-->
+                </Button>
+                <Button Name="btnDeleteTaiQuyDoi" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Xoá">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/TMT_2023;component/Assets/Photo/cancel-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 63-->
+                </Button>
+                <Button Name="btnMoveUpTaiQuyDoi" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển lên">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/Assets/Photo/scroll-up-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 64-->
+                </Button>
+                <Button Name="btnMoveDownTaiQuyDoi" Width="25" Height="25" Margin="6,0,0,0" BorderThickness="0" ToolTip="Di chuyển xuống">
+                  <Control.Background>
+                    <ImageBrush ImageSource="/Assets/Photo/scroll-down-48.png" />
+                  </Control.Background>
+                  <!--Unknown connection ID: 65-->
+                </Button>
+              </StackPanel>
+              <DataGrid Name="lstTaiQuyDoi" Grid.Row="2" Margin="5" AutoGenerateColumns="False" IsReadOnly="True" Style="{StaticResource DataGrid.Small}" ItemsSource="{Binding ListTaiQuyDoi}" SelectedIndex="{Binding IndSelectedTaiQuyDoi}">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Width="5*" Header="Loại tải trọng" Binding="{Binding TenTaiTrong}" />
+                  <DataGridTextColumn Width="2*" Header="Dạng quy đổi" Binding="{Binding DangQuyDoiName}" />
+                  <DataGridTextColumn Width="2*" Header="Giá trị quy đổi" Binding="{Binding GiaTriQuyDoi}" />
+                  <DataGridTextColumn Width="2*" Binding="{Binding TaiTieuChuan, StringFormat='{}{0:N2}'}">
+                    <DataGridColumn.Header>
+                      <TextBlock>q<Run BaselineAlignment="Subscript" FontSize="9">k,t</Run></TextBlock>
+                    </DataGridColumn.Header>
+                  </DataGridTextColumn>
+                  <DataGridTextColumn Width="2*" Binding="{Binding TaiTinhToan, StringFormat='{}{0:N2}'}">
+                    <DataGridColumn.Header>
+                      <TextBlock>q<Run BaselineAlignment="Subscript" FontSize="9">d,t</Run></TextBlock>
+                    </DataGridColumn.Header>
+                  </DataGridTextColumn>
+                </DataGrid.Columns>
+                <!--Unknown connection ID: 66-->
+              </DataGrid>
+            </Grid>
+          </Border>
+        </GroupBox>
+      </hc:TabItem>
+    </hc:TabControl>
+  </Grid>
+  <!--Unknown connection ID: 1-->
+</Window>

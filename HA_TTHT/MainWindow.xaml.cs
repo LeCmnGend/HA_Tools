@@ -114,8 +114,10 @@ public partial class MainWindow : Window
         _customMaterialCatalog.Clear();
         ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Default.mat"), _defaultMaterialCatalog);
         ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Custom.mat"), _customMaterialCatalog);
-        _materialCatalog.AddRange(_defaultMaterialCatalog);
-        _materialCatalog.AddRange(_customMaterialCatalog.Where(custom => !_defaultMaterialCatalog.Any(original => original.Id == custom.Id && original.Name == custom.Name && original.UnitCode == custom.UnitCode && original.Weight.Equals(custom.Weight) && original.Reliability.Equals(custom.Reliability))));
+        // The custom file is the complete working catalogue, not a list of additions.
+        var customPath = Path.Combine(AssetsRoot, "Material Custom.mat");
+        _materialCatalog.AddRange(File.Exists(customPath) ? _customMaterialCatalog : _defaultMaterialCatalog);
+        _materialCatalog.Sort((a, b) => StringComparer.CurrentCulture.Compare(a.Name, b.Name));
     }
 
     private static void ReadMaterialCatalogFile(string path, List<MaterialOption> target)
@@ -241,10 +243,14 @@ public partial class MainWindow : Window
                 SetStatus($"Đã thêm sàn: {name}");
                 break;
             }
-            case "Open":
+            case "Copy":
                 if (selected is not null)
                 {
-                    ShowSlabDetails(selected);
+                    var copy = new SlabRow((JsonObject)selected.Data.DeepClone());
+                    _slabRows.Insert(selectedIndex + 1, copy);
+                    SlabListBox.SelectedIndex = selectedIndex + 1;
+                    MarkProjectModified();
+                    SetStatus($"Đã copy sàn: {selected.Name}");
                 }
                 break;
             case "Edit":
@@ -319,10 +325,14 @@ public partial class MainWindow : Window
                 SetStatus($"Đã thêm tường: {name}");
                 break;
             }
-            case "Open":
+            case "Copy":
                 if (selected is not null)
                 {
-                    ShowConstructionDetails(selected.Name, selected.Data);
+                    var copy = new WallRow((JsonObject)selected.Data.DeepClone());
+                    _wallRows.Insert(selectedIndex + 1, copy);
+                    WallListBox.SelectedIndex = selectedIndex + 1;
+                    MarkProjectModified();
+                    SetStatus($"Đã copy tường: {selected.Name}");
                 }
                 break;
             case "Edit":
@@ -355,6 +365,15 @@ public partial class MainWindow : Window
             case "Down":
                 MoveWall(selectedIndex, selectedIndex + 1);
                 break;
+        }
+    }
+
+    private void WallListBox_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+    {
+        if (WallListBox.SelectedItem is WallRow selected)
+        {
+            ShowConstructionDetails(selected.Name, selected.Data);
+            e.Handled = true;
         }
     }
 
@@ -652,6 +671,15 @@ public partial class MainWindow : Window
                 SetStatus("Đã thêm tầng.");
                 break;
             }
+            case "Copy":
+                if (selected is not null)
+                {
+                    _storyRows.Insert(selectedIndex + 1, new StoryRow((JsonObject)selected.Data.DeepClone()));
+                    HeightGrid.SelectedIndex = selectedIndex + 1;
+                    MarkProjectModified();
+                    SetStatus("Đã copy tầng.");
+                }
+                break;
             case "Edit":
                 if (selected is not null)
                 {
@@ -2617,20 +2645,47 @@ public partial class MainWindow : Window
 
     private void EditMaterialCatalog()
     {
-        var rows = new ObservableCollection<MaterialEditorRow>(_customMaterialCatalog.Select(x => new MaterialEditorRow(x)));
-        var dialog = CreateCatalogEditor("Thiết lập vật liệu", rows,
-            [("Tên vật liệu", nameof(MaterialEditorRow.Name)), ("Trọng lượng", nameof(MaterialEditorRow.Weight)), ("Đơn vị", nameof(MaterialEditorRow.Unit)), ("Hệ số tin cậy", nameof(MaterialEditorRow.Reliability))],
-            () => rows.Add(new MaterialEditorRow()),
-            () => { foreach (var item in SelectMaterialLibrary()) if (!rows.Any(x => x.Id == item.Id && x.Name == item.Name)) rows.Add(new MaterialEditorRow(item)); });
-        if (dialog.ShowDialog() != true) return;
-        if (rows.Any(x => string.IsNullOrWhiteSpace(x.Name) || !TryParseCatalogNumber(x.Weight, out _) || !TryParseCatalogNumber(x.Reliability, out _) || (x.Unit != "kN/m²" && x.Unit != "kN/m³")))
+        var rows = new ObservableCollection<MaterialOption>(_materialCatalog);
+        var grid = new DataGrid { AutoGenerateColumns = false, IsReadOnly = true, CanUserAddRows = false, ItemsSource = rows, Margin = new Thickness(5), Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#EEEEEE")), GridLinesVisibility = DataGridGridLinesVisibility.None, RowHeaderWidth = 48, SelectionMode = DataGridSelectionMode.Extended };
+        grid.Columns.Add(new DataGridTextColumn { Header = "Tên vật liệu", Binding = new Binding(nameof(MaterialOption.Name)), Width = new DataGridLength(300) });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Trọng lượng đơn vị", Binding = new Binding(nameof(MaterialOption.Weight)), Width = new DataGridLength(120) });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Đơn vị", Binding = new Binding(nameof(MaterialOption.Unit)), Width = new DataGridLength(80) });
+        grid.Columns.Add(new DataGridTextColumn { Header = "Hệ số độ tin cậy", Binding = new Binding(nameof(MaterialOption.Reliability)) { StringFormat = "N2" }, Width = new DataGridLength(110) });
+        grid.LoadingRow += (_, e) => e.Row.Header = (e.Row.GetIndex() + 1).ToString(CultureInfo.CurrentCulture);
+        var dialog = new Window { Title = "Thiết lập vật liệu", Owner = this, Width = 700, Height = 500, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterOwner, ShowInTaskbar = false };
+        Button IconButton(string file, string tooltip) => new() { Width = 25, Height = 25, Margin = new Thickness(6, 0, 0, 0), ToolTip = tooltip, BorderThickness = new Thickness(0), Background = new ImageBrush(new System.Windows.Media.Imaging.BitmapImage(new Uri(Path.Combine(AssetsRoot, "icons", file), UriKind.Absolute))) };
+        var add = IconButton("add-48.png", "Thêm");
+        var remove = IconButton("cancel-48.png", "Xóa");
+        var edit = IconButton("edit-96.png", "Chỉnh sửa");
+        var library = IconButton("library-96.png", "Thư viện");
+        var ok = new Button { Content = "OK", Width = 65, Height = 28, IsDefault = true, HorizontalAlignment = HorizontalAlignment.Center };
+        MaterialOption? Prompt(MaterialOption item)
         {
-            MessageBox.Show(this, "Kiểm tra tên, trọng lượng, đơn vị và hệ số tin cậy trong danh mục.", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
-            return;
+            var edited = PromptMaterialEdit(new MaterialLayerRow(CreateMaterialLayer(item)));
+            if (edited is null || (edited.Unit != "kN/m³" && edited.Unit != "kN/m²")) return null;
+            return new MaterialOption(item.Id, edited.Name, edited.Weight, edited.Unit == "kN/m³" ? "0" : "1", edited.Unit, edited.Reliability);
         }
-        _customMaterialCatalog.Clear();
-        for (var i = 0; i < rows.Count; i++) _customMaterialCatalog.Add(rows[i].ToOption(i + 1));
-        try { SaveCustomMaterials(_customMaterialCatalog); LoadMaterialCatalog(); SetStatus("Đã lưu danh mục vật liệu trong Assets."); }
+        bool IsUsed(MaterialOption item) => _slabRows.Select(x => x.Data).Concat(_wallRows.Select(x => x.Data))
+            .SelectMany(x => GetLayerRows(x, "ListVatLieuCauTao"))
+            .Any(x => x["VatLieu"] is JsonObject m && ReadString(m, "Name") == item.Name && ReadDouble(m, "TrongLuong") == item.Weight && ReadDouble(m, "HSDoTinCay") == item.Reliability && ReadString(m, "DonVi") == item.Unit);
+        void EditSelected()
+        {
+            if (grid.SelectedItem is not MaterialOption item) return;
+            if (IsUsed(item)) { MessageBox.Show(dialog, "Vật liệu đang được sử dụng trong cấu tạo sàn hoặc tường.", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); return; }
+            var replacement = Prompt(item);
+            if (replacement is not null) rows[rows.IndexOf(item)] = replacement;
+        }
+        add.Click += (_, _) => { var item = Prompt(new MaterialOption(0, "", 0, "0", "kN/m³", 1.1)); if (item is not null) rows.Add(item); };
+        edit.Click += (_, _) => EditSelected();
+        grid.MouseDoubleClick += (_, _) => EditSelected();
+        remove.Click += (_, _) => { foreach (var item in grid.SelectedItems.Cast<MaterialOption>().ToList()) { if (IsUsed(item)) { MessageBox.Show(dialog, $"Vật liệu đang được sử dụng: {item.Name}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); continue; } rows.Remove(item); } };
+        library.Click += (_, _) => { foreach (var item in SelectMaterialLibrary()) if (!rows.Any(x => x.Name == item.Name && x.Weight == item.Weight && x.Unit == item.Unit && x.Reliability == item.Reliability)) rows.Add(item); };
+        ok.Click += (_, _) => dialog.DialogResult = true;
+        var toolbar = new StackPanel { Orientation = Orientation.Horizontal, Height = 40, VerticalAlignment = VerticalAlignment.Top };
+        toolbar.Children.Add(add); toolbar.Children.Add(remove); toolbar.Children.Add(edit); toolbar.Children.Add(library);
+        var panel = new DockPanel(); DockPanel.SetDock(toolbar, Dock.Top); panel.Children.Add(toolbar); DockPanel.SetDock(ok, Dock.Bottom); panel.Children.Add(ok); panel.Children.Add(grid); dialog.Content = panel;
+        if (dialog.ShowDialog() != true) return;
+        try { SaveCustomMaterials(rows.Select((item, index) => item with { Id = index + 1 })); LoadMaterialCatalog(); SetStatus("Đã lưu danh mục vật liệu trong Assets."); }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { MessageBox.Show(this, $"Không lưu được danh mục vật liệu.\n{ex.Message}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Error); }
     }
 

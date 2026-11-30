@@ -1,0 +1,1 @@
+! DECISION 2026-11-30 ha-ttht-explicit-build: Do not build HA TTHT without an explicit build request. | user (English translation): "Continue REA to identify the original material saving and protection logic, then fix it to match. Do not build without an instruction." | why: user prohibited an unrequested build.
