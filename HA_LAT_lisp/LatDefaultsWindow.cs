@@ -32,9 +32,15 @@ namespace HA_LAT
             }
             InitializeComponent();
             DataContext = this;
-            // Editing and saving remain disabled until the original behavior is verified.
-            dgvH.IsReadOnly = true;
-            dgvB.IsReadOnly = true;
+            // DSG vConfig.DGV_BeginningEdit protects the first threshold in each table.
+            dgvH.BeginningEdit += (sender, e) =>
+            {
+                if (e.Row.GetIndex() == 0 && e.Column.DisplayIndex == 1) e.Cancel = true;
+            };
+            dgvB.BeginningEdit += (sender, e) =>
+            {
+                if (e.Row.GetIndex() == 0) e.Cancel = true;
+            };
             btnAddH.Click += (sender, e) =>
             {
                 var last = ListH.Last();
@@ -45,8 +51,28 @@ namespace HA_LAT
                 var last = ListB.Last();
                 ListB.Add(new WidthRow { ID = checked(last.ID + 1), B = last.B, SL = last.SL });
             };
-            btnRemoveH.IsEnabled = false;
-            btnRemoveB.IsEnabled = false;
+            btnRemoveH.Click += (sender, e) =>
+            {
+                // DSG RemoveDgvHRow filters ID > 1 and renumbers following rows.
+                if (dgvH.SelectedItems.Count != 1 || !(dgvH.SelectedItem is HeightRow row) || row.ID <= 1) return;
+                int previousIndex = ListH.IndexOf(row) - 1;
+                int removedId = row.ID;
+                ListH.Remove(row);
+                foreach (var item in ListH.Where(item => item.ID > removedId)) item.ID--;
+                dgvH.Items.Refresh();
+                dgvH.SelectedIndex = previousIndex;
+            };
+            btnRemoveB.Click += (sender, e) =>
+            {
+                // The corresponding B-table flow uses the same ID filter.
+                if (dgvB.SelectedItems.Count != 1 || !(dgvB.SelectedItem is WidthRow row) || row.ID <= 1) return;
+                int previousIndex = ListB.IndexOf(row) - 1;
+                int removedId = row.ID;
+                ListB.Remove(row);
+                foreach (var item in ListB.Where(item => item.ID > removedId)) item.ID--;
+                dgvB.Items.Refresh();
+                dgvB.SelectedIndex = previousIndex;
+            };
             btnDone.IsEnabled = false;
             btnCancel.Click += (sender, e) => Close();
             borMain.MouseLeftButtonDown += (sender, e) =>

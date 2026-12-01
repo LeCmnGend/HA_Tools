@@ -55,7 +55,13 @@ namespace HA_LAT
 
         internal static void ShowWindow()
         {
-            if (current != null) { current.Activate(); return; }
+            if (current != null)
+            {
+                if (!current.IsVisible) current.Show();
+                current.WindowState = WindowState.Normal;
+                current.Activate();
+                return;
+            }
             var window = new LatMainWindow();
             current = window;
             window.Closed += (s, e) => current = null;

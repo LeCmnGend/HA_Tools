@@ -5,6 +5,7 @@ namespace HA_CTK
     public sealed class CtkCommands
     {
         [CommandMethod("HA_CTK_IMPORT")]
+        [CommandMethod("Import_CTK1")]
         public void ImportCtk() => CtkCommandHandlers.ImportCtk();
 
         [CommandMethod("HA_CTK_MAIN")]

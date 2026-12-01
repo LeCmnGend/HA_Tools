@@ -16,7 +16,7 @@ namespace HA_CTK
     {
         internal static void ImportCtk()
         {
-            string path = Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "CTK Export.txt");
+            const string path = @"C:\HA_TOOL\HA_CTK\CTK Export.txt";
             if (!File.Exists(path))
             {
                 Forms.MessageBox.Show("Không tìm thấy file xuất ra!", "");

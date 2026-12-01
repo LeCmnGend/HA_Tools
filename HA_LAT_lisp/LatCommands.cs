@@ -36,13 +36,23 @@ namespace HA_LAT
         }
 
         [CommandMethod("HA_LAT_AT1")]
-        public void Draw() => LatMainWindow.ShowWindow();
+        public void Draw()
+        {
+            try
+            {
+                LatMainWindow.ShowWindow();
+            }
+            catch (System.Exception ex)
+            {
+                Application.ShowAlertDialog("HA_LAT: Không mở được cửa sổ.\n" + ex);
+            }
+        }
         [CommandMethod("HA_LAT_ATK1")]
-        public void Schedule() => Pending("ATK1 - thong ke lanh to");
+        public void Schedule() => SelectPendingTool("thongkelanhto1");
         [CommandMethod("KCS_VeLanhTo1")]
-        public void DrawOriginalName() => LatMainWindow.ShowWindow();
+        public void DrawOriginalName() => Draw();
         [CommandMethod("KCS_ThongKeLanhTo1")]
-        public void ScheduleOriginalName() => Pending("KCS_ThongKeLanhTo1");
+        public void ScheduleOriginalName() => SelectPendingTool("thongkelanhto1");
         [CommandMethod("KCS_VeLanhToEx1")]
         public void DrawEx()
         {
@@ -261,7 +271,7 @@ namespace HA_LAT
             if (selection == null) return;
             string layer;
             try { layer = ReadLintelLayer(); }
-            catch (Exception ex)
+            catch (System.Exception ex)
             {
                 document.Editor.WriteMessage("\nHA_LAT: Không đọc được layer lanh tô: " + ex.Message);
                 return;
@@ -288,6 +298,12 @@ namespace HA_LAT
             PendingToolXData = parsed;
             if (parsed.Count != objects.Count)
                 document.Editor.WriteMessage("\nHA_LAT: Một số XData không thuộc phạm vi đã xác minh; chưa sửa.");
+            if (name == "thongkelanhto1")
+            {
+                if (parsed.Count != objects.Count) return;
+                document.Editor.WriteMessage("\nHA_LAT: Đã chọn và đọc XData lanh tô; chưa xuất thống kê vì nhánh gom cấu kiện và tạo dòng thép chưa xác minh đầy đủ.");
+                return;
+            }
             if (name == "latdoiberongb1")
             {
                 if (parsed.Count != objects.Count) return;
