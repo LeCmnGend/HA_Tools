@@ -3,8 +3,8 @@
 (defun HA_CTK_NETLOAD (/ ver dll)
   (setq ver (getvar "ACADVER"))
   (cond
-    ((wcmatch ver "24*") (setq dll "C:/HA_TOOL/HA_CTK/HA_CTK.dll"))
-    ((wcmatch ver "25*,26*") (setq dll "C:/HA_TOOL/HA_CTK/HA_CTK_net10.dll"))
+    ((wcmatch ver "24*") (setq dll "C:/HA_TOOL/HA_CTK_lisp/HA_CTK.dll"))
+    ((wcmatch ver "25*,26*") (setq dll "C:/HA_TOOL/HA_CTK_lisp/HA_CTK_net10.dll"))
     (T (setq dll nil))
   )
   (cond

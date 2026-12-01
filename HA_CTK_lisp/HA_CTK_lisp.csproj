@@ -58,16 +58,18 @@
       <Private>False</Private>
     </Reference>
   </ItemGroup>
-  <!-- DLL output for the loader HA_CTK.lsp in C:\HA_TOOL\HA_CTK.
+  <!-- DLL output for the loader HA_CTK.lsp in C:\HA_TOOL\HA_CTK_lisp.
        net48 -> HA_CTK.dll (AutoCAD 2024); net10 -> HA_CTK_net10.dll (AutoCAD 2025-2027). -->
   <Target Name="CopyLispPluginToWorkspace" AfterTargets="Build">
     <PropertyGroup>
-      <LispExportDir>C:\HA_TOOL\HA_CTK</LispExportDir>
+      <LispExportDir>C:\HA_TOOL\HA_CTK_lisp</LispExportDir>
       <ConfigExportDir>C:\HA_TOOL\HA_CONFIG</ConfigExportDir>
       <LispDllName Condition="'$(TargetFramework)' == 'net48'">HA_CTK.dll</LispDllName>
       <LispDllName Condition="'$(TargetFramework)' != 'net48'">HA_CTK_net10.dll</LispDllName>
     </PropertyGroup>
-    <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(LispExportDir)\$(LispDllName)" ContinueOnError="true" />
+    <MakeDir Directories="$(LispExportDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(LispExportDir)\$(LispDllName)" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\HA_CTK.lsp" DestinationFolder="$(LispExportDir)" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\HA_STYLE.dwg" DestinationFiles="$(ConfigExportDir)\HA_STYLE.dwg" ContinueOnError="true" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)\..\Resources\HA_CONFIG\HA_CONFIG.txt" DestinationFiles="$(ConfigExportDir)\HA_Config.txt" Condition="!Exists('$(ConfigExportDir)\HA_Config.txt')" ContinueOnError="true" />
     <Message Importance="high" Text="HA_CTK copied: $(LispExportDir)\$(LispDllName)" />

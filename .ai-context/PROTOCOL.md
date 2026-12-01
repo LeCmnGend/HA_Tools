@@ -14,7 +14,7 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 
 ## Sub-app build output (all clients)
 ! After a sub-app builds successfully, overwrite-copy its deliverables to `C:\HA_TOOL\{app name}`; the copy replaces existing files. Failed builds are never copied.
-- confirmed targets: `HA_CTK_desktop` => `C:\HA_TOOL\HA_CTK` (user-confirmed 2026-11-24); `HA_CTK_lisp` => `C:\HA_TOOL\HA_CTK` (per HA_CTK_lisp/README.md); `HA_STK_lisp` => `C:\HA_TOOL\HA_STK_LISP` (user-confirmed 2026-11-26)
+- confirmed targets: `HA_CTK_desktop` => `C:\HA_TOOL\HA_CTK` (user-confirmed 2026-11-24); `HA_CTK_lisp` => `C:\HA_TOOL\HA_CTK_lisp` (user-selected 2026-12-01); `HA_STK_lisp` => `C:\HA_TOOL\HA_STK_LISP` (user-confirmed 2026-11-26)
 - unconfirmed targets: `HA_CONFIG` => no copy until the user confirms a target and it is recorded in DECISIONS.md
 - `HA_CONFIG.csproj` currently deploys to the legacy `F:\Resources`; it conflicts with `@resources` above and needs a user decision before this rule applies to it
 

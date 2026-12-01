@@ -1,0 +1,15 @@
+REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
+RET conds: bgt@875=T[ldc.i4 33 br T20 ldloc.s 2 ldloc.s 1]
+     calls: 
+dispatcher 20 states 44 explored nodes 422
+states reached [0, 1, 2, 4, 6, 7, 8, 9, 11, 15, 16, 17, 18, 19, 20, 21, 22, 23, 26, 27, 29, 30, 32, 34, 35, 36, 37, 38, 39, 41, 42, 43]
+states NOT reached [3, 5, 10, 12, 13, 14, 24, 25, 28, 31, 33, 40]
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 1
+unresolved call sites (static listing; visited is approximate, not proof of execution):
+  IL_0002 call 6D4CB18B visited=False
+  IL_0536 newobj 0A00016B visited=True
+  IL_0670 newobj 0A00016B visited=True
+  IL_067F newobj 0A00016B visited=True
+  IL_0689 newobj 0A00016B visited=True
+

@@ -1,5 +1,5 @@
 (setq ha-ctk-lsp-name "HA_CTK.lsp")
-(setq ha-ctk-build-dir "C:/HA_TOOL/HA_CTK")
+(setq ha-ctk-build-dir "C:/HA_TOOL/HA_CTK_lisp")
 
 (defun c:HA_CTK_LOAD (/ ver dll-path)
   (setq ver (getvar "ACADVER"))

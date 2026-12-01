@@ -1,0 +1,26 @@
+pc=c state={} stloc   local=0  value={"expr":5,"kind":"number"}              
+pc=10 state={"0":5} ldloc   local=0  value=5              
+pc=5c state={"0":5} ldfld 04000734 [A]     expr=arg0.A            
+pc=63 state={"0":5} ldsfld 040082DE [Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int]                 
+pc=68 state={"0":5} call 06013585     {Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int}  args=["obj","obj","Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int"] exprArgs=["(arg1 sub arg2)","arg0.A","Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int"] callArgs=["arg0.A"] byrefArgs=[] watchedLocals={"0":{"expr":5,"kind":"number"}}       
+pc=77 state={"0":5} ldsfld 040081BA [System.Math (asm mscorlib).Round]                 
+pc=7c state={"0":5} call 060130F5     {System.Math (asm mscorlib).Round}  args=["obj","System.Math (asm mscorlib).Round"] exprArgs=["((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A))","System.Math (asm mscorlib).Round"] callArgs=["((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A))"] byrefArgs=[] watchedLocals={"0":{"expr":5,"kind":"number"}}       
+pc=82 state={"0":5} stloc   local=1  value={"expr":"System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A)))","kind":"object"}              
+pc=89 state={"0":5} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=112 state={"0":5} stloc   local=2  value={"expr":"U","kind":"string"}              
+pc=c state={"0":5} stloc   local=0  value={"expr":6,"kind":"number"}              
+pc=10 state={"0":6} ldloc   local=0  value=6              
+pc=e8 state={"0":6} ldloc   local=2  value=U              
+pc=f4 state={"0":6} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=b6 state={"0":6} ldloc   local=1  value=System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A)))              
+pc=b8 state={"0":6} stloc   local=3  value={"expr":"System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A)))","kind":"object"}              
+pc=b3 state={"0":6} ldloc   local=3  value=System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A)))              
+pc=a3 state={"0":6} ldloc   local=1  value=System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A)))              
+pc=a7 state={"0":6} stloc   local=1  value={"expr":"(System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A))) add 1)","kind":"object"}              
+pc=c state={"0":6} stloc   local=0  value={"expr":13,"kind":"number"}              
+pc=10 state={"0":13} ldloc   local=0  value=13              
+pc=35 state={"0":13} ldloc   local=0  value=13              
+pc=b6 state={"0":13} ldloc   local=1  value=(System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A))) add 1)              
+pc=b8 state={"0":13} stloc   local=3  value={"expr":"(System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A))) add 1)","kind":"object"}              
+pc=b3 state={"0":13} ldloc   local=3  value=(System.Math (asm mscorlib).Round(((arg1 sub arg2) add Microsoft.VisualBasic.Conversion (asm Microsoft.VisualBasic).Int(arg0.A))) add 1)              
+# steps=77 events=25 visited=77

@@ -1,0 +1,9 @@
+RET conds: 
+     calls: oMu6jVbdhHEH79DDhU.iX38Xvt6D > clsCTK.CTK_Save_File_Ex
+dispatcher 20 states 3 explored nodes 31
+states reached [0, 1, 2]
+states NOT reached []
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 1
+unresolved call sites (static listing; visited is approximate, not proof of execution):
+  IL_0002 call 432A9B86 visited=False
