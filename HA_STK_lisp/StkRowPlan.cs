@@ -79,6 +79,7 @@ internal static class StkRowPlan
     internal static bool Build(
         StkFileReadResult read,
         Point3d origin,
+        int roundingDigits,
         out List<BlockPlan> blocks,
         out List<TextPlan> texts,
         out string error)
@@ -121,7 +122,7 @@ internal static class StkRowPlan
                 decimal tcd = (decimal)detail.LengthValue * totalQty / 1000m;
                 decimal tlPerAssembly = Math.Round(
                     detail.MoValue * ((decimal)detail.LengthValue * detail.Quantity / 1000m),
-                    1,
+                    roundingDigits,
                     MidpointRounding.AwayFromZero);
                 decimal tl = tlPerAssembly * groupQty;
                 sumTl += tl;
@@ -138,7 +139,7 @@ internal static class StkRowPlan
                         { "DAI", detail.LengthValue.ToString(CultureInfo.InvariantCulture) },
                         { "SL1", detail.Quantity.ToString(CultureInfo.InvariantCulture) },
                         { "SLA", totalQty.ToString(CultureInfo.InvariantCulture) },
-                        { "TL", tl.ToString("0.0", CultureInfo.InvariantCulture) },
+                        { "TL", StkRoundingSettings.Format(tl, roundingDigits) },
                         { "TYPE", detail.ElementTypeCode.ToString(CultureInfo.InvariantCulture) },
                         { "TCD", tcd.ToString("0.###", CultureInfo.InvariantCulture) },
                         { "TDT", "-" }
@@ -159,7 +160,7 @@ internal static class StkRowPlan
                 Values = new Dictionary<string, string>
                 {
                     { "TYPE", "" },
-                    { "TL", "TỔNG KHỐI LƯỢNG (kG): " + sumTl.ToString("0.0", CultureInfo.InvariantCulture) }
+                    { "TL", "TỔNG KHỐI LƯỢNG (kG): " + StkRoundingSettings.Format(sumTl, roundingDigits) }
                 }
             });
 

@@ -68,7 +68,7 @@ internal static class StkAdjustFlow
             if (form.ShowDialog() != Forms.DialogResult.OK) return;
             try
             {
-                WriteRows(document, rows, form.Values, single);
+                WriteRows(document, rows, form.Values, single, StkRoundingSettings.Load().Statistics);
             }
             catch (System.Exception ex)
             {
@@ -112,7 +112,7 @@ internal static class StkAdjustFlow
         return rows;
     }
 
-    private static void WriteRows(Document document, IReadOnlyList<StkAdjustRow> rows, IReadOnlyDictionary<string, string> values, bool single)
+    private static void WriteRows(Document document, IReadOnlyList<StkAdjustRow> rows, IReadOnlyDictionary<string, string> values, bool single, int roundingDigits)
     {
         decimal baseLabel = 0m;
         bool hasNumericBaseLabel = !single &&
@@ -165,7 +165,7 @@ internal static class StkAdjustFlow
                     effective["SH"] = (baseLabel + Math.Max(0, rank)).ToString("0.###", CultureInfo.CurrentCulture);
                 }
 
-                if (recalculate && TryCalculateMass(effective, out string calculatedMass))
+                if (recalculate && TryCalculateMass(effective, roundingDigits, out string calculatedMass))
                     effective["TL"] = calculatedMass;
 
                 foreach (ObjectId attributeId in block.AttributeCollection)
@@ -181,7 +181,7 @@ internal static class StkAdjustFlow
         }
     }
 
-    private static bool TryCalculateMass(IReadOnlyDictionary<string, string> values, out string mass)
+    private static bool TryCalculateMass(IReadOnlyDictionary<string, string> values, int roundingDigits, out string mass)
     {
         mass = string.Empty;
         if (!values.TryGetValue("SHOW", out string show) ||
@@ -191,8 +191,7 @@ internal static class StkAdjustFlow
             !StkAdjustFlow.StkAdjustForm.TryParseDecimal(lengthText, out decimal length) ||
             !StkAdjustFlow.StkAdjustForm.TryParseDecimal(StkAdjustFlow.StkAdjustForm.ResolveMo(show), out decimal mo)) return false;
 
-        mass = Math.Round(mo * length * quantity / 1000m, 1, MidpointRounding.AwayFromZero)
-            .ToString("0.0", CultureInfo.InvariantCulture);
+        mass = StkRoundingSettings.Format(Math.Round(mo * length * quantity / 1000m, roundingDigits, MidpointRounding.AwayFromZero), roundingDigits);
         return true;
     }
 

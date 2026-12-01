@@ -24,6 +24,7 @@ internal static class StkShapeSummary
         if (selected.Status != PromptStatus.OK || selected.Value == null) return;
         try
         {
+            int roundingDigits = StkRoundingSettings.Load().Summary;
             var groups = new Dictionary<string, Totals>(StringComparer.OrdinalIgnoreCase);
             var order = new List<string>();
             using (var tr = document.Database.TransactionManager.StartTransaction())
@@ -57,7 +58,7 @@ internal static class StkShapeSummary
             if (point.Status != PromptStatus.OK) return;
             if (byLine)
             {
-                DrawLines(document, point.Value, groups, order);
+                DrawLines(document, point.Value, groups, order, roundingDigits);
                 editor.WriteMessage($"\nHA_STK: đã tạo tổng hợp {groups.Count} loại thép.");
                 return;
             }
@@ -99,11 +100,11 @@ internal static class StkShapeSummary
                 foreach (string name in order.OrderBy(name => groups[name].Type).ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
                 {
                     Totals t = groups[name]; massSum += t.Mass;
-                    string[] cells = { name, t.HasArea ? t.Area.ToString("0.###", CultureInfo.InvariantCulture) : "-", t.Mass.ToString("0.0", CultureInfo.InvariantCulture), t.Length.ToString("0.###", CultureInfo.InvariantCulture), "-", Math.Ceiling(t.Length / 6m).ToString(CultureInfo.InvariantCulture) };
+                    string[] cells = { name, t.HasArea ? t.Area.ToString("0.###", CultureInfo.InvariantCulture) : "-", StkRoundingSettings.Format(t.Mass, roundingDigits), t.Length.ToString("0.###", CultureInfo.InvariantCulture), "-", Math.Ceiling(t.Length / 6m).ToString(CultureInfo.InvariantCulture) };
                     for (int c = 0; c < cells.Length; c++) TextAt((boundaries[c] + boundaries[c + 1]) / 2, 25.5 + 7 * row, cells[c], 2.5, false, 256);
                     row++;
                 }
-                TextAt(2, 25.5 + 7 * row, "TỔNG HỢP KHỐI LƯỢNG : " + massSum.ToString("0.0", CultureInfo.InvariantCulture) + " (KG)", 2.5, true, 256);
+                TextAt(2, 25.5 + 7 * row, "TỔNG HỢP KHỐI LƯỢNG : " + StkRoundingSettings.Format(massSum, roundingDigits) + " (KG)", 2.5, true, 256);
                 tr.Commit();
             }
             editor.WriteMessage($"\nHA_STK: đã tạo bảng tổng hợp {groups.Count} loại thép.");
@@ -111,7 +112,7 @@ internal static class StkShapeSummary
         catch (Exception ex) { editor.WriteMessage("\nHA_STK: không tạo được bảng tổng hợp: " + ex.Message); }
     }
 
-    private static void DrawLines(Document document, Point3d point, Dictionary<string, Totals> groups, List<string> order)
+    private static void DrawLines(Document document, Point3d point, Dictionary<string, Totals> groups, List<string> order, int roundingDigits)
     {
         using (document.LockDocument())
         using (var tr = document.Database.TransactionManager.StartTransaction())
@@ -139,13 +140,13 @@ internal static class StkShapeSummary
             Edge(0, 0, 198.5, 0); Edge(0, bottom, 198.5, bottom);
             Edge(0, 0, 0, bottom); Edge(198.5, 0, 198.5, bottom);
             decimal sum = groups.Values.Sum(t => t.Mass);
-            Write(0, "TỔNG HỢP KHỐI LƯỢNG (KG): " + sum.ToString("0.0", CultureInfo.InvariantCulture));
+            Write(0, "TỔNG HỢP KHỐI LƯỢNG (KG): " + StkRoundingSettings.Format(sum, roundingDigits));
             int row = 1;
             foreach (string name in order.OrderBy(name => groups[name].Type).ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
             {
                 Totals t = groups[name];
                 Write(row++, "TỔNG CHIỀU DÀI " + name + " (m): " + t.Length.ToString("0.###", CultureInfo.InvariantCulture) +
-                    ";   TỔNG KHỐI LƯỢNG " + name + " (KG): " + t.Mass.ToString("0.0", CultureInfo.InvariantCulture));
+                    ";   TỔNG KHỐI LƯỢNG " + name + " (KG): " + StkRoundingSettings.Format(t.Mass, roundingDigits));
             }
             tr.Commit();
         }

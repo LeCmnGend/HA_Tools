@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-01T11:54:10+07:00",
-  "last_event_id": "lat-xdata-sandbox-ownership-20261201",
+  "created_at": "2026-12-01T14:25:02+07:00",
+  "last_event_id": "merge-main-memory-20261201",
   "manifest": {
     "AGENTS.md": {
       "sha256": "a76d3693dcda72e51ed3e4802f7e400266c4c3cb814ba62fa21c1e41143d49a9",
@@ -11,16 +11,16 @@
       "size": 747
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
-      "size": 594
+      "sha256": "11c95d5ce89fd6649d091f9b249a6ac9e39cc5083cf35c1f3c9fe1cf7cb30eb9",
+      "size": 1037
     },
     "DECISIONS.md": {
-      "sha256": "bb05a3d4a2f5c1e7209e9efc46963ff9edfb9ae1baf5563cc700e5452dbc8bfb",
-      "size": 17135
+      "sha256": "69f96723efed15412391c70562a2544de6406517dccaa8ce004d21b1c809274b",
+      "size": 28247
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "a8dd7c066c0fd8d045e8bf55adaa03cc36af2064a17b86ac13eb2edaf17d8aeb",
-      "size": 7462
+      "sha256": "0eca82f86e9188d4072b8abb83856a145455694a25ccce8e93def2a5e2ff001a",
+      "size": 7502
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
@@ -31,12 +31,12 @@
       "size": 9985
     },
     "STATE.json": {
-      "sha256": "2dea6e8f78a09c12f9c7cce5ba292aaf7a5675570146b5347a4731faaaacdb80",
+      "sha256": "2b5815d8f2c005b1b0e74c20256ee44a4bfb3f72684df3296576e2217265c01a",
       "size": 466
     },
     "WORK_LOG.md": {
-      "sha256": "2d68840f3990e9c347ae87a1eb416017f27a9c0ff36920e0c391b3970af1bdba",
-      "size": 94020
+      "sha256": "de7a62a19ae16b2f9239dc5b40f9c4e608120fbbee5d7b03e36e84c06ed2cda3",
+      "size": 147443
     }
   },
   "protocol_version": "1.5.1",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "45f9b08e11a5fe81c99af03f407e54d1726d39ef8fffc67628fabe2e2013120b"
     }
   },
-  "state_updated_at": "2026-12-01T11:54:10+07:00"
+  "state_updated_at": "2026-12-01T14:25:02+07:00"
 }

@@ -10,7 +10,28 @@ namespace HA_CTK
         [CommandMethod("HA_CTK_MAIN")]
         public void CtkMain() => CtkCommandHandlers.CtkMain();
 
+        [CommandMethod("CTKCONFIG")]
+        public void OpenCtkConfig()
+        {
+            const string path = @"C:\HA_TOOL\HA_CONFIG\HA CONFIG.exe";
+            try
+            {
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
+                {
+                    FileName = path,
+                    WorkingDirectory = System.IO.Path.GetDirectoryName(path),
+                    UseShellExecute = true
+                });
+            }
+            catch (System.Exception ex)
+            {
+                Autodesk.AutoCAD.ApplicationServices.Application.DocumentManager.MdiActiveDocument?.Editor.WriteMessage("\nHA_CTK: không mở được HA CONFIG: " + ex.Message);
+            }
+        }
+
         [CommandMethod("HA_CTK_ADJUST_STATISTICS", CommandFlags.UsePickSet)]
+        [CommandMethod("TKMM1", CommandFlags.UsePickSet)]
+        [CommandMethod("TKM1", CommandFlags.UsePickSet)]
         public void AdjustStatistics() => CtkCommandHandlers.AdjustStatistics();
 
         [CommandMethod("HA_CTK_TONGHOPTHEP")]

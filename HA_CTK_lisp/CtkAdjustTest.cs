@@ -314,10 +314,10 @@ namespace HA_CTK
             decimal tl = new decimal(Math.Pow(row.D_Fi, 2) * 0.006165376 * (double)dt);
             fields["SLA"] = total.ToString(CultureInfo.CurrentCulture);
             fields["DAI"] = length.ToString(CultureInfo.CurrentCulture);
-            // The original single-block V73 writeback uses one digit; the multi-block path remains provisional.
-            int digits = single ? 1 : settings.RoundingDigits;
+            // Apply the configured statistics precision to both selection paths.
+            int digits = settings.RoundingDigits;
             fields["DT"] = Math.Round(dt, digits).ToString(CultureInfo.CurrentCulture);
-            fields["TL"] = Math.Round(tl, digits).ToString(CultureInfo.CurrentCulture);
+            fields["TL"] = Math.Round(tl, digits).ToString("F" + digits, CultureInfo.CurrentCulture);
         }
     }
 }

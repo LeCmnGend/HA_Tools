@@ -222,8 +222,8 @@ namespace HA_CTK
                 if (index >= 0)
                     reference.TextString = unknownMass[index]
                         ? "?"
-                        : Microsoft.VisualBasic.CompilerServices.Conversions.ToString(
-                            Math.Round(Convert.ToDecimal(masses[index]), settings.SummaryRoundingDigits));
+                        : Math.Round(Convert.ToDecimal(masses[index]), settings.SummaryRoundingDigits)
+                            .ToString("F" + settings.SummaryRoundingDigits, CultureInfo.CurrentCulture);
                 block.AttributeCollection.AppendAttribute(reference);
                 tr.AddNewlyCreatedDBObject(reference, true);
             }
@@ -268,8 +268,8 @@ namespace HA_CTK
             foreach (var entry in diameterMasses)
             {
                 string mass = entry.Value.HasValue
-                    ? Microsoft.VisualBasic.CompilerServices.Conversions.ToString(
-                        Math.Round(Convert.ToDecimal(entry.Value.Value), settings.SummaryRoundingDigits))
+                    ? Math.Round(Convert.ToDecimal(entry.Value.Value), settings.SummaryRoundingDigits)
+                        .ToString("F" + settings.SummaryRoundingDigits, CultureInfo.CurrentCulture)
                     : "?";
                 massTexts.Add(settings.DiameterSymbol + entry.Key.ToString(CultureInfo.CurrentCulture) + ": " + mass);
             }
@@ -395,7 +395,9 @@ namespace HA_CTK
                         decimal value = tag.Equals("DT", StringComparison.OrdinalIgnoreCase)
                             ? totalLength
                             : new decimal(Math.Pow(r.D_Fi, 2) * 0.006165376 * (double)totalLength);
-                        text = Math.Round(value, settings.RoundingDigits).ToString(CultureInfo.CurrentCulture);
+                        text = Math.Round(value, settings.RoundingDigits).ToString(
+                            tag.Equals("TL", StringComparison.OrdinalIgnoreCase) ? "F" + settings.RoundingDigits : null,
+                            CultureInfo.CurrentCulture);
                         return true;
                     }
                     return false;
