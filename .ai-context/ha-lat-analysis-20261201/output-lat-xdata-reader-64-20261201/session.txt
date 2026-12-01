@@ -1,0 +1,5 @@
+DLL SHA256: 712912670DA35926048D2F4246398F44DD9C94B0D802B309147B27D6419086B6
+Rows: 2
+Call culture: en-US
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) instance-fields-json: {"Modify_BarNum":3,"Kichthuoc_T":100,"ObjID":null,"Modify_SecType":1,"Label":null,"Kichthuoc_L1":400,"Modify_H":140,"Kichthuoc_L":"1200","Modify_L":1200,"Quantity":0,"Kichthuoc_Ladd":150,"Kichthuoc_B":110,"Kichthuoc_LDam":"0","Modify_BarFi":8,"Type_ID":1}
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) returned: 

@@ -1,0 +1,11 @@
+RET conds: brfalse@348=F[initobj ldc.i4 17 ldsfld 0400816B ldfld 040081A5] ; brtrue@413=T[stloc.s 0 ldc.i4 0 ldsfld 0400816B ldfld 0400812A] ; brtrue@132=F[stloc.s 2 ldc.i4 0 ldsfld 0400816B ldfld 0400813E] ; beq@86=F[ldloc 1 switch T110,429,165,275,184,187,148,364,503,223,488,308,325 ldloc 1 ldc.i4 19] ; beq@100=F[ldc.i4 19 beq T291 ldloc 1 ldc.i4 1000] ; brtrue@150=F[pop ldc.i4 19 br T12 ldloc.s 3]
+     calls: myCommand.StartSetup > oMu6jVbdhHEH79DDhU.iX38Xvt6D > clsFunc.Get_Point > molDraw.Draw_Lanh_To
+RET conds: brfalse@348=F[initobj ldc.i4 17 ldsfld 0400816B ldfld 040081A5] ; brtrue@413=T[stloc.s 0 ldc.i4 0 ldsfld 0400816B ldfld 0400812A] ; brtrue@132=F[stloc.s 2 ldc.i4 0 ldsfld 0400816B ldfld 0400813E] ; beq@86=F[ldloc 1 switch T110,429,165,275,184,187,148,364,503,223,488,308,325 ldloc 1 ldc.i4 19] ; beq@100=F[ldc.i4 19 beq T291 ldloc 1 ldc.i4 1000] ; brtrue@150=T[pop ldc.i4 19 br T12 ldloc.s 3]
+     calls: myCommand.StartSetup > oMu6jVbdhHEH79DDhU.iX38Xvt6D > clsFunc.Get_Point
+RET conds: brfalse@348=F[initobj ldc.i4 17 ldsfld 0400816B ldfld 040081A5] ; brtrue@413=T[stloc.s 0 ldc.i4 0 ldsfld 0400816B ldfld 0400812A] ; brtrue@132=F[stloc.s 2 ldc.i4 0 ldsfld 0400816B ldfld 0400813E] ; beq@86=T[ldloc 1 switch T110,429,165,275,184,187,148,364,503,223,488,308,325 ldloc 1 ldc.i4 19] ; brfalse@293=F[call 060015C8 ldc.i4 2 br T20 ldloc.s 2]
+     calls: myCommand.StartSetup > oMu6jVbdhHEH79DDhU.iX38Xvt6D > clsFunc.Get_Point
+dispatcher 20 states 13 explored nodes 275
+states reached [0, 2, 3, 4, 5, 6, 7, 10, 11, 12]
+states NOT reached [1, 8, 9]
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 10

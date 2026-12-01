@@ -1,0 +1,4 @@
+0 br.s   T7
+2 call 4F3EBA79  
+7 nop   
+8 ret   

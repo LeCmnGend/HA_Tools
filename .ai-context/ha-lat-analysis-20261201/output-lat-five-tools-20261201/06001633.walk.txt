@@ -1,0 +1,8 @@
+REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
+RET conds: brfalse@98=F[stloc.s 3 ldc.i4 6 ldsfld 0400816B ldfld 04008181] ; brfalse@166=F[call 060136DD ldc.i4 0 ldsfld 0400816B ldfld 04008177] ; beq@222=F[ldloc 2 switch T232,307 ldloc 2 ldc.i4 989] ; brtrue@291=T[call 06013B71 ldc.i4 1 ldsfld 0400816B ldfld 0400817E] ; brfalse@316=F[nop leave nop ldloc.s 1] ; brtrue@336=F[brfalse T446 ldc.i4 5 ldsfld 0400816B ldfld 0400812D] ; brfalse@429=F[call 060130E1 ldc.i4 0 ldsfld 0400816B ldfld 0400817A] ; beq@392=F[ldloc 0 switch T445,402 ldloc 0 ldc.i4 989] ; brfalse@462=T[endfinally ldc.i4 0 ldsfld 0400816B ldfld 04008145]
+     calls: DvIS383jk4YXVO3b3U1.TbI3vXBX4T > Qjt1KfuWSZ00rIbLYaO.TbI3vXBX4T > Pcq3vsuuXeublX5u3Uk.TbI3vXBX4T > DeRgKBgD68ew90a9UER.TbI3vXBX4T > oMu6jVbdhHEH79DDhU.iX38Xvt6D > ovl1XkRBoTly5tQa3fc.TbI3vXBX4T > iIEUZe3kik9PGlLus90.TbI3vXBX4T
+dispatcher 20 states 4 explored nodes 131
+states reached [0, 1, 2, 3]
+states NOT reached []
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 1

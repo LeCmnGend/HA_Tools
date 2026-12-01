@@ -1,0 +1,35 @@
+pc=1a7 state={"1":1,"4":12} ldsflda 04000743 [SYS_Work_Log]                 
+pc=1ac state={"1":1,"4":12} ldfld 04000719 [Config_Limit_B_for_SecType_BarNum]     expr=SYS_Work_Log.Config_Limit_B_for_SecType_BarNum            
+pc=1bc state={"1":1,"4":12} ldsfld 040081DC [System.String (asm mscorlib).Split]                 
+pc=1c1 state={"1":1,"4":12} call 0601317D     {System.String (asm mscorlib).Split}  args=["obj",1,1,0,94,"System.String (asm mscorlib).Split"] exprArgs=["SYS_Work_Log.Config_Limit_B_for_SecType_BarNum",1,1,0,94,"System.String (asm mscorlib).Split"] callArgs=[0,94] byrefArgs=[] watchedLocals={}       
+pc=12c state={"1":1,"4":14} ldsfld 040081DC [System.String (asm mscorlib).Split]                 
+pc=131 state={"1":1,"4":14} call 0601317D     {System.String (asm mscorlib).Split}  args=[1,1,"obj",1,1,0,35,"System.String (asm mscorlib).Split"] exprArgs=[1,1,"System.String (asm mscorlib).Split(0,94)[1]",1,1,0,35,"System.String (asm mscorlib).Split"] callArgs=[0,35] byrefArgs=[] watchedLocals={}       
+pc=304 state={"1":1,"4":14} ldsfld 040081D2 [Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble]                 
+pc=309 state={"1":1,"4":14} call 06013155     {Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble}  args=["obj",1,1,"obj",1,1,"obj","Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble"] exprArgs=["SYS_Work_Log.Config_Limit_B_for_SecType_BarNum",1,1,"System.String (asm mscorlib).Split(0,94)[1]",1,1,"System.String (asm mscorlib).Split(0,35)[0]","Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble"] callArgs=["System.String (asm mscorlib).Split(0,35)[0]"] byrefArgs=[] watchedLocals={}       
+pc=30e state={"1":1,"4":14} ldsfld 040081BA [System.Math (asm mscorlib).Round]                 
+pc=313 state={"1":1,"4":14} call 060130F5     {System.Math (asm mscorlib).Round}  args=["obj",1,1,"obj",1,1,"obj","System.Math (asm mscorlib).Round"] exprArgs=["SYS_Work_Log.Config_Limit_B_for_SecType_BarNum",1,1,"System.String (asm mscorlib).Split(0,94)[1]",1,1,"Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble(System.String (asm mscorlib).Split(0,35)[0])","System.Math (asm mscorlib).Round"] callArgs=["Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble(System.String (asm mscorlib).Split(0,35)[0])"] byrefArgs=[] watchedLocals={}       
+pc=156 state={"1":1,"4":22} ldsflda 04000743 [SYS_Work_Log]                 
+pc=15b state={"1":1,"4":22} ldfld 0400071A [Config_Limit_L_for_H_BarFi]     expr=SYS_Work_Log.Config_Limit_L_for_H_BarFi            
+pc=16b state={"1":1,"4":22} ldsfld 040081DC [System.String (asm mscorlib).Split]                 
+pc=170 state={"1":1,"4":22} call 0601317D     {System.String (asm mscorlib).Split}  args=[1,1,"obj",1,1,0,94,"System.String (asm mscorlib).Split"] exprArgs=[1,1,"SYS_Work_Log.Config_Limit_L_for_H_BarFi",1,1,0,94,"System.String (asm mscorlib).Split"] callArgs=[0,94] byrefArgs=[] watchedLocals={}       
+pc=17c state={"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=29e state={"1":1,"4":22} ldsfld 040081DC [System.String (asm mscorlib).Split]                 
+pc=2a3 state={"1":1,"4":22} call 0601317D     {System.String (asm mscorlib).Split}  args=[1,1,"obj",1,1,0,35,"System.String (asm mscorlib).Split"] exprArgs=[1,1,"System.String (asm mscorlib).Split(0,94)[1]",1,1,0,35,"System.String (asm mscorlib).Split"] callArgs=[0,35] byrefArgs=[] watchedLocals={}       
+pc=2af state={"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=a6 state={"1":1,"4":22} ldsfld 040081D2 [Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble]                 
+pc=ab state={"1":1,"4":22} call 06013155     {Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble}  args=["obj",1,1,"obj",1,1,"obj","Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble"] exprArgs=["SYS_Work_Log.Config_Limit_L_for_H_BarFi",1,1,"System.String (asm mscorlib).Split(0,94)[1]",1,1,"System.String (asm mscorlib).Split(0,35)[0]","Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble"] callArgs=["System.String (asm mscorlib).Split(0,35)[0]"] byrefArgs=[] watchedLocals={}       
+pc=b0 state={"1":1,"4":22} ldsfld 040081BA [System.Math (asm mscorlib).Round]                 
+pc=b5 state={"1":1,"4":22} call 060130F5     {System.Math (asm mscorlib).Round}  args=["obj",1,1,"obj",1,1,"obj","System.Math (asm mscorlib).Round"] exprArgs=["SYS_Work_Log.Config_Limit_L_for_H_BarFi",1,1,"System.String (asm mscorlib).Split(0,94)[1]",1,1,"Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble(System.String (asm mscorlib).Split(0,35)[0])","System.Math (asm mscorlib).Round"] callArgs=["Microsoft.VisualBasic.CompilerServices.Conversions (asm Microsoft.VisualBasic).ToDouble(System.String (asm mscorlib).Split(0,35)[0])"] byrefArgs=[] watchedLocals={}       
+pc=c2 state={"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2d4 state={"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=275 state={"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=1f8 state={"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=3aa state={"0":1,"1":1,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=22c state={"1":2,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=3aa state={"0":2,"1":2,"4":22} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=3aa state={"0":1,"1":1,"4":32} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=f4 state={"1":2,"4":32} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=3aa state={"0":2,"1":2,"4":32} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=24f state={"1":3,"4":32} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=3aa state={"0":3,"1":3,"4":32} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+# steps=293 events=34 visited=293

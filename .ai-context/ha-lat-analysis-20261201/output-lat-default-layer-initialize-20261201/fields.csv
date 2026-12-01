@@ -1,0 +1,3 @@
+﻿"stage","token","name","declaring_type","field_type","is_static","read_status","value","err"
+"after_init","04001A89","SYS_L_LANH_TO","kcs_common.clsSYS_VAR","System.String","True","NULL_VALUE","null",""
+"after_0x06003035()","04001A89","SYS_L_LANH_TO","kcs_common.clsSYS_VAR","System.String","True","VALUE","str:KCS_LANH_TO",""

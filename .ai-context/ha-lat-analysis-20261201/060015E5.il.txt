@@ -1,0 +1,21 @@
+0 br.s   T7
+2 call 3E103DD9  
+7 ldc.i4  1 
+12 stloc  0 
+16 ldloc  0 
+20 switch   T52,54
+33 ldloc  0 
+37 ldc.i4  989 
+42 beq   T16
+47 br   T52
+52 nop   
+53 ret   
+54 nop   
+55 call 060015B9  
+60 ldc.i4  3 
+65 ldsfld 0400816B  
+70 ldfld 04008150  
+75 brtrue   T20
+80 pop   
+81 ldc.i4  0 
+86 br   T20

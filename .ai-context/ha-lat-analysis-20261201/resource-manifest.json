@@ -1,0 +1,162 @@
+{
+  "assembly_sha256": "712912670da35926048d2f4246398f44dd9c94b0d802b309147b27d6419086b6",
+  "items": [
+    {
+      "source": "kcs dsg.g.resources/assets/images/type_ov_1.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Images/type_ov_1.png",
+      "sha256": "02aa9977e66813af8540b123c0254880ecb5cc388e985ab8484ca2cf9a32cbee",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/images/type_ov_2.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Images/type_ov_2.png",
+      "sha256": "7b1e6890dd2ad9be9c8708e43408448f58c77217e490624136099695477970b2",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/images/global/favicon.ico",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Images/favicon.ico",
+      "sha256": "4091057e8d4803dbfe09cacc08855c36e410cee775101487d1f3db3ffc558b75",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/images/tools/lat.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Icons/Tools/lat.png",
+      "sha256": "9b874ed7a62269282860f70dbece16a88bbfee529705c090d81c80da3051690e",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/button/lat.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Icons/Button/lat.png",
+      "sha256": "9b874ed7a62269282860f70dbece16a88bbfee529705c090d81c80da3051690e",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_formtemplete.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_formtemplete.xaml",
+      "sha256": "7630485c91632a23921d5193cfe8ec5fb6c76ac1f8a75f545c6441c3d34765b2",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_effect.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_effect.xaml",
+      "sha256": "21cfb0e8c4453da942c17d4150ef98b83dc819ccb173502121da56fa3acc54e2",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_buttonstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_buttonstyle.xaml",
+      "sha256": "f78dd7010dfee1e37e913efabf4503fea4f3f1a340ee74bdd6535648471f66b0",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_menuitemstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_menuitemstyle.xaml",
+      "sha256": "89dd3c61502734b37272c37ce1a51e41b1a0d36246292a31f63133e0a279402f",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_colors.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_colors.xaml",
+      "sha256": "41d6d046724d142858b805eddc3813b243963d85f288e06fda9d5be8f44727ab",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_borderstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_borderstyle.xaml",
+      "sha256": "fb64b6aecdc816978ec89fee4e81d9e6373cfe29e114179f35380d47df897444",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_textboxstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_textboxstyle.xaml",
+      "sha256": "ec25fc876dd5b3a8af15b365c73557dd7afbb471cd4757998b27dd1bbaaa85b7",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_labelstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_labelstyle.xaml",
+      "sha256": "09118239fcaa1ecd8d9446905835776d92bba0b4e20c2aaab0a6b04e33230988",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/kcs_scrollbarstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/kcs_scrollbarstyle.xaml",
+      "sha256": "85165a2d99eabc2388f73e2c8539df6bd56df8cb2302f44a5aff3f6caaef256f",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/themes/datagridstyle.baml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Themes/datagridstyle.xaml",
+      "sha256": "806d832e69874c8900b189510d1510cc91b81def75972e5024db3425cf1149b9",
+      "match": true
+    },
+    {
+      "source": "C:/Ketcausoft/AutoCAD_Menu/image/AT.bmp",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Icons/Menu/AT.bmp",
+      "sha256": "60d7e2243a7e111b4b6d8df422d289b9b9269f6805bbb4090f763769a7cc3b98",
+      "match": true
+    },
+    {
+      "source": "C:/Ketcausoft/AutoCAD_Menu/image/ATK.bmp",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Icons/Menu/ATK.bmp",
+      "sha256": "cfad163ea5a7c92b7895eb2e4c4d0645b741a3a4f5537e4af7c671095d1efd5e",
+      "match": true
+    },
+    {
+      "source": "C:/Ketcausoft/DSG/Form/CTK/excel1.xlsx",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Form/CTK/excel1.xlsx",
+      "sha256": "118482f2a56e37cad75ad43aad9274e97a76f78c4ae8cca1c3514e72ee36821c",
+      "match": true,
+      "note": "CTK shared export template candidate; LAT use unverified"
+    },
+    {
+      "source": "ILSpy decompiled LAT BAML: ctrmenu_lat.xaml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Forms/ctrmenu_lat.xaml",
+      "sha256": "c6c0d22d20214fae56ec744f449b512c69ee34331ca42bcef199fe09d2cba414",
+      "match": true
+    },
+    {
+      "source": "ILSpy decompiled LAT BAML: mainwindow_a36cea6bebc44a.xaml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Forms/mainwindow_a36cea6bebc44a.xaml",
+      "sha256": "3a5a6dbececd66c378dc1ca6de4ad3544f6a3f6137611472b190be987ee6d53f",
+      "match": true
+    },
+    {
+      "source": "ILSpy decompiled LAT BAML: vconfig.xaml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Forms/vconfig.xaml",
+      "sha256": "e70476173267af6147eee61ee902935de25b0b45ff4ce2c615ffeff8ea1bc233",
+      "match": true
+    },
+    {
+      "source": "ILSpy decompiled LAT BAML: veditor.xaml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Forms/veditor.xaml",
+      "sha256": "b791a399ca10a344f79fabad422de5a9d5f7ebcca0b07fdd26050f22c156dc0b",
+      "match": true
+    },
+    {
+      "source": "ILSpy decompiled LAT BAML: veditorex_lanhto.xaml",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Forms/veditorex_lanhto.xaml",
+      "sha256": "e4de4b2e4d322389371ddf6a2ac256ac6abde99da7234962afce5033ab4ff3d9",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/images/button/info-128.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Images/Button/info-128.png",
+      "sha256": "c5e0cf4defbd6319ba11b3f5ed443df382149206425cc90e19c058d626026be5",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/images/button/up-arrow.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Images/Button/up-arrow.png",
+      "sha256": "a430d50d0c9ffe56b4430ab3bf770bf2852f0d73eaf66f84f5344ca81f7e0920",
+      "match": true
+    },
+    {
+      "source": "kcs dsg.g.resources/assets/images/giang_tuong.png",
+      "target": "D:/HA_TOOLS/Resources/HA_LAT/Original/Images/giang_tuong.png",
+      "sha256": "f08f92c89e645a0e232ca8dad8bb82743e6f23dce7a6c1d10b311594b3c1a2c7",
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+IL_0000: br.s 7
+IL_0002: call 0x5e5b687f
+IL_0007: ldc.i4 31
+IL_000C: stloc 7
+IL_0010: ldloc 7
+IL_0014: switch 32
+IL_0099: ldloc 7
+IL_009D: ldc.i4 38
+IL_00A2: beq 365
+IL_00A7: ldloc 7
+IL_00AB: ldc.i4 1019
+IL_00B0: beq 16
+IL_00B5: br 621
+IL_00BA: ldloca.s 13
+IL_00BC: ldloc.s 5
+IL_00BE: ldloc.s 12
+IL_00C0: ldc.i4.1
+IL_00C1: sub.ovf
+IL_00C2: ldsfld 0x0400823b
+IL_00C7: call 0x060132f9
+IL_00CC: ldsfld 0x040081e6
+IL_00D1: call 0x060131a5
+IL_00D6: call 0x060015a7
+IL_00DB: ldc.i4 3
+IL_00E0: br 20
+IL_00E5: br 399
+IL_00EA: ldc.i4 13
+IL_00EF: br 20
+IL_00F4: nop
+IL_00F5: br 879
+IL_00FA: ldc.i4 7
+IL_00FF: br 20
+IL_0104: ldloc.s 15
+IL_0106: brfalse 857
+IL_010B: ldc.i4 21
+IL_0110: br 20
+IL_0115: ldloc.s 3
+IL_0117: ldfld 0x0400073c
+IL_011C: stloc.s 4
+IL_011E: ldc.i4 0
+IL_0123: ldsfld 0x0400816b
+IL_0128: ldfld 0x0400815c
+IL_012D: brtrue 20
+IL_0132: pop
+IL_0133: ldc.i4 25
+IL_0138: br 20
+IL_013D: nop
+IL_013E: ldloc.s 5
+IL_0140: ldsfld 0x040081bb
+IL_0145: call 0x060130f9
+IL_014A: ldc.i4.1
+IL_014B: sub.ovf
+IL_014C: stloc.s 11
+IL_014E: ldc.i4 19
+IL_0153: ldsfld 0x0400816b
+IL_0158: ldfld 0x04008131
+IL_015D: brfalse 12
+IL_0162: pop
+IL_0163: ldc.i4 38
+IL_0168: br 12
+IL_016D: ldc.i4.1
+IL_016E: stloc.s 12
+IL_0170: ldc.i4 6
+IL_0175: ldsfld 0x0400816b
+IL_017A: ldfld 0x0400815c
+IL_017F: brtrue 20
+IL_0184: pop
+IL_0185: ldc.i4 29
+IL_018A: br 20
+IL_018F: ldloc.s 12
+IL_0191: ldloc.s 11
+IL_0193: bgt 877
+IL_0198: ldc.i4 18
+IL_019D: br 20
+IL_01A2: ldloca.s 6
+IL_01A4: ldloc.s 5
+IL_01A6: ldc.i4.1
+IL_01A7: ldsfld 0x0400823b
+IL_01AC: call 0x060132f9
+IL_01B1: ldsfld 0x040081e6
+IL_01B6: call 0x060131a5
+IL_01BB: call 0x060015a7
+IL_01C0: ldc.i4 26
+IL_01C5: br 20
+IL_01CA: br 877
+IL_01CF: ldc.i4 22
+IL_01D4: br 20
+IL_01D9: ldloc.s 13
+IL_01DB: ldfld 0x04000739
+IL_01E0: stloc.s 1
+IL_01E2: ldc.i4 9
+IL_01E7: br 20
+IL_01EC: ldarg.2
+IL_01ED: ldloc.s 14
+IL_01EF: clt
+IL_01F1: stloc.s 15
+IL_01F3: ldc.i4 11
+IL_01F8: ldsfld 0x0400816b
+IL_01FD: ldfld 0x0400816a
+IL_0202: brfalse 20
+IL_0207: pop
+IL_0208: ldc.i4 36
+IL_020D: br 20
+IL_0212: ldloc.s 16
+IL_0214: ldfld 0x04000739
+IL_0219: stloc.s 1
+IL_021B: ldc.i4 8
+IL_0220: br 20
+IL_0225: br 722
+IL_022A: ldc.i4 23
+IL_022F: br 20
+IL_0234: ldarg.1
+IL_0235: ldloc.s 4
+IL_0237: clt
+IL_0239: stloc.s 9
+IL_023B: ldc.i4 20
+IL_0240: br 20
+IL_0245: ldloc.s 13
+IL_0247: ldfld 0x04000738
+IL_024C: stloc.s 14
+IL_024E: ldc.i4 28
+IL_0253: ldsfld 0x0400816b
+IL_0258: ldfld 0x04008158
+IL_025D: brtrue 20
+IL_0262: pop
+IL_0263: ldc.i4 1
+IL_0268: br 20
+IL_026D: ldsflda 0x04000743
+IL_0272: ldfld 0x0400071a
+IL_0277: ldc.i4 -772089983
+IL_027C: ldc.i4 -565482813
+IL_0281: sub
+IL_0282: ldc.i4 -1756409979
+IL_0287: xor
+IL_0288: ldsfld 0x0400816b
+IL_028D: ldfld 0x04008148
+IL_0292: xor
+IL_0293: call 0x06012c92
+IL_0298: call 0x06001576
+IL_029D: stloc.s 5
+IL_029F: ldc.i4 12
+IL_02A4: br 12
+IL_02A9: ldloca.s 13
+IL_02AB: ldloc.s 5
+IL_02AD: ldloc.s 12
+IL_02AF: ldsfld 0x0400823b
+IL_02B4: call 0x060132f9
+IL_02B9: ldsfld 0x040081e6
+IL_02BE: call 0x060131a5
+IL_02C3: call 0x060015a7
+IL_02C8: ldc.i4 17
+IL_02CD: br 20
+IL_02D2: ldloc.s 0
+IL_02D4: ret
+IL_02D5: br 317
+IL_02DA: ldc.i4 25
+IL_02DF: br 20
+IL_02E4: nop
+IL_02E5: ldloc.s 12
+IL_02E7: ldc.i4.1
+IL_02E8: add.ovf
+IL_02E9: stloc.s 12
+IL_02EB: ldc.i4 10
+IL_02F0: br 20
+IL_02F5: ldloc.s 8
+IL_02F7: stloc.s 1
+IL_02F9: ldc.i4 27
+IL_02FE: br 20
+IL_0303: nop
+IL_0304: br 878
+IL_0309: ldc.i4 14
+IL_030E: br 20
+IL_0313: br 681
+IL_0318: ldc.i4 24
+IL_031D: br 20
+IL_0322: nop
+IL_0323: ldsflda 0x04000743
+IL_0328: ldfld 0x04000719
+IL_032D: ldc.i4 1492944403
+IL_0332: ldc.i4 1105505938
+IL_0337: xor
+IL_0338: ldsfld 0x0400816b
+IL_033D: ldfld 0x04008181
+IL_0342: xor
+IL_0343: call 0x06012c92
+IL_0348: call 0x06001576
+IL_034D: stloc.s 2
+IL_034F: ldc.i4 30
+IL_0354: br 20
+IL_0359: nop
+IL_035A: ldloc.s 13
+IL_035C: ldfld 0x04000739
+IL_0361: stloc.s 1
+IL_0363: ldc.i4 29
+IL_0368: br 20
+IL_036D: nop
+IL_036E: nop
+IL_036F: ldloc.s 1
+IL_0371: stloc.s 0
+IL_0373: ldc.i4 5
+IL_0378: br 20
+IL_037D: ldloc.s 10
+IL_037F: brtrue 530
+IL_0384: ldc.i4 16
+IL_0389: br 20
+IL_038E: ldloc.s 6
+IL_0390: ldfld 0x04000739
+IL_0395: stloc.s 8
+IL_0397: ldc.i4 2
+IL_039C: ldsfld 0x0400816b
+IL_03A1: ldfld 0x0400816e
+IL_03A6: brtrue 20
+IL_03AB: pop
+IL_03AC: ldc.i4 12
+IL_03B1: br 20
+IL_03B6: nop
+IL_03B7: ldarg.0
+IL_03B8: ldc.i4.4
+IL_03B9: ceq
+IL_03BB: stloc.s 10
+IL_03BD: ldc.i4 15
+IL_03C2: br 20
+IL_03C7: ldloca.s 3
+IL_03C9: ldloc.s 2
+IL_03CB: ldc.i4.1
+IL_03CC: ldsfld 0x0400823b
+IL_03D1: call 0x060132f9
+IL_03D6: ldsfld 0x040081e6
+IL_03DB: call 0x060131a5
+IL_03E0: call 0x060015ae
+IL_03E5: ldc.i4 4
+IL_03EA: br 12
+IL_03EF: ldloc.s 9
+IL_03F1: brfalse 950
+IL_03F6: ldc.i4 19
+IL_03FB: br 20
+IL_0400: ldloca.s 16
+IL_0402: ldloc.s 5
+IL_0404: ldc.i4.0
+IL_0405: ldsfld 0x0400823b
+IL_040A: call 0x060132f9
+IL_040F: ldsfld 0x040081e6
+IL_0414: call 0x060131a5
+IL_0419: call 0x060015a7
+IL_041E: ldc.i4 28
+IL_0423: ldsfld 0x0400816b
+IL_0428: ldfld 0x0400816f
+IL_042D: brfalse 20
+IL_0432: pop
+IL_0433: ldc.i4 14
+IL_0438: br 20
+# count=251 truncated=0 issue=null

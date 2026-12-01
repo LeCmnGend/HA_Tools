@@ -1,0 +1,42 @@
+0 br.s   T7
+2 call 5502F68F  
+7 br   T114
+12 ldc.i4  0 
+17 stloc  0 
+21 ldloc  0 
+25 switch   T150,75,182
+42 ldloc  0 
+46 ldc.i4  10 
+51 beq   T165
+56 ldloc  0 
+60 ldc.i4  990 
+65 beq   T21
+70 br   T150
+75 nop   
+76 ldarg.0   
+77 initobj   
+83 ldc.i4  3 
+88 ldsfld 0400816B  
+93 ldfld 04008193  
+98 brfalse   T17
+103 pop   
+104 ldc.i4  10 
+109 br   T17
+114 call 06012C90  
+119 ldc.i4  0 
+124 ldsfld 0400816B  
+129 ldfld 0400819D  
+134 brtrue   T25
+139 pop   
+140 ldc.i4  0 
+145 br   T25
+150 call 06012D7E  
+155 ldc.i4  1 
+160 br   T25
+165 ldarg.0   
+166 ldarg.1   
+167 call 06001595  
+172 ldc.i4  2 
+177 br   T25
+182 nop   
+183 ret   

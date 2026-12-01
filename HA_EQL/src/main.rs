@@ -8,7 +8,7 @@ use std::{
     path::{Path, PathBuf},
 };
 
-const QC02: &str = include_str!("../../Resources/HA_EQL/Assets/original/data/QC022022 Default.txt");
+const QC02_PATH: &str = r"C:\HA_TOOL\HA_CONFIG\QC022022 Default.txt";
 const EMPTY_PROJECT: &str =
     include_str!("../../Resources/HA_EQL/Assets/original/data/forms/default-project.eql26");
 const SPECTRUM_TEMPLATE: &[u8] =
@@ -45,9 +45,11 @@ struct StructuralModel {
     stories: Vec<StructuralStory>,
     modes: Vec<StructuralMode>,
 }
-fn locations() -> (Vec<Province>, Vec<District>) {
+fn locations() -> Result<(Vec<Province>, Vec<District>), String> {
+    let qc02 = fs::read_to_string(QC02_PATH)
+        .map_err(|e| format!("Không đọc được dữ liệu địa danh {QC02_PATH}: {e}"))?;
     let (mut ps, mut ds, mut section) = (Vec::new(), Vec::new(), "");
-    for line in QC02.lines() {
+    for line in qc02.lines() {
         let line = line.trim_start_matches('\u{feff}');
         if let Some(name) = line.strip_prefix("TABLE*") {
             section = name.trim();
@@ -78,7 +80,7 @@ fn locations() -> (Vec<Province>, Vec<District>) {
             }
         }
     }
-    (ps, ds)
+    Ok((ps, ds))
 }
 
 struct App {
@@ -108,7 +110,10 @@ struct App {
 }
 impl Default for App {
     fn default() -> Self {
-        let (provinces, districts) = locations();
+        let (provinces, districts, status) = match locations() {
+            Ok((provinces, districts)) => (provinces, districts, String::new()),
+            Err(error) => (Vec::new(), Vec::new(), error),
+        };
         Self {
             provinces,
             districts,
@@ -131,7 +136,7 @@ impl Default for App {
             path: None,
             tables: None,
             model: None,
-            status: String::new(),
+            status,
             icons: Vec::new(),
         }
     }
@@ -487,15 +492,15 @@ impl App {
             .find(|x| x.id == self.district && x.province == self.province)
             .ok_or("Chưa chọn huyện")?;
         let (s, tb, tc, td) = match (p.spectrum, self.soil) {
-            (1, 0) => (1., 0.05, 0.25, 1.2),
-            (1, 1) => (1.35, 0.05, 0.25, 1.2),
+            (1, 0) => (1., 0.15, 0.4, 2.),
+            (1, 1) => (1.2, 0.15, 0.5, 2.),
             (1, 2) => (1.15, 0.2, 0.6, 2.),
-            (1, 3) => (1.8, 0.1, 0.3, 2.),
+            (1, 3) => (1.35, 0.2, 0.8, 2.),
             (1, 4) => (1.4, 0.15, 0.5, 2.),
             (2, 0) => (1., 0.05, 0.25, 1.2),
-            (2, 1) => (1.2, 0.15, 0.5, 2.),
-            (2, 2) => (1.15, 0.2, 0.8, 2.),
-            (2, 3) => (1.35, 0.2, 0.8, 2.),
+            (2, 1) => (1.35, 0.05, 0.25, 1.2),
+            (2, 2) => (1.5, 0.1, 0.25, 1.2),
+            (2, 3) => (1.8, 0.1, 0.3, 1.2),
             (2, 4) => (1.6, 0.05, 0.25, 1.2),
             _ => return Err("Thiếu thông số phổ".into()),
         };
@@ -763,7 +768,7 @@ fn combo(ui: &mut egui::Ui, id: &str, idx: &mut usize, labels: &[&str]) -> bool 
     let mut changed = false;
     egui::ComboBox::from_id_salt(id)
         .selected_text(labels[*idx])
-        .width(135.)
+        .width(170.)
         .truncate()
         .show_ui(ui, |ui| {
             for (i, label) in labels.iter().enumerate() {
@@ -779,9 +784,11 @@ fn icon_button(
     label: &str,
 ) -> egui::Response {
     if let Some(icon) = icons.get(index) {
-        ui.add(egui::Button::image(
-            egui::Image::new(icon).fit_to_exact_size(egui::vec2(22., 22.)),
-        ))
+        ui.add_sized(
+            [36.0, 32.0],
+            egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(24., 24.)))
+                .frame(false),
+        )
         .on_hover_text(label)
     } else {
         ui.button(label)
@@ -800,6 +807,41 @@ fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip:
             ui.ctx().open_url(egui::OpenUrl::new_tab(url));
         }
     }
+}
+fn group_box(ui: &mut egui::Ui, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
+    let frame = egui::Frame::new()
+        .stroke(egui::Stroke::new(1.0, Color32::from_rgb(203, 213, 225)))
+        .corner_radius(3)
+        .inner_margin(egui::Margin {
+            left: 10,
+            right: 10,
+            top: 13,
+            bottom: 10,
+        });
+    let width = ui.available_width();
+    let response = frame
+        .show(ui, |ui| {
+            ui.set_min_width((width - 20.0).max(0.0));
+            contents(ui);
+        })
+        .response;
+    let pos = response.rect.left_top() + egui::vec2(8.0, 0.0);
+    let galley = ui.painter().layout_no_wrap(
+        title.to_owned(),
+        egui::FontId::proportional(12.0),
+        Color32::from_gray(34),
+    );
+    let rect = egui::Rect::from_min_size(
+        pos - egui::vec2(3.0, galley.size().y / 2.0),
+        galley.size() + egui::vec2(6.0, 0.0),
+    );
+    ui.painter().rect_filled(rect, 0, Color32::WHITE);
+    ui.painter().galley(
+        rect.min + egui::vec2(3.0, 0.0),
+        galley,
+        Color32::from_gray(34),
+    );
+    ui.add_space(10.0);
 }
 // Exact path data from MaterialDesignThemes.Wpf.PackIconDataFactory used by the archived WPF view.
 fn wpf_icon(ctx: &egui::Context, name: &str, path: &str, color: &str) -> egui::TextureHandle {
@@ -887,14 +929,17 @@ impl eframe::App for App {
                             .and_then(|p| p.file_name())
                             .map(|n| n.to_string_lossy().into_owned())
                             .unwrap_or_else(|| "Unsaved File".into());
-                        let response = ui.add(
+                        let response = ui.add_sized(
+                            [(ui.available_width() - 55.0).max(0.0), 20.0],
                             egui::Label::new(
                                 egui::RichText::new(format!("HA EQL - File = [{title}]"))
                                     .color(Color32::WHITE),
                             )
                             .sense(egui::Sense::click_and_drag()),
                         );
-                        if response.drag_started() {
+                        if response.is_pointer_button_down_on()
+                            && ui.input(|i| i.pointer.primary_pressed())
+                        {
                             ui.ctx().send_viewport_cmd(egui::ViewportCommand::StartDrag);
                         }
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -973,81 +1018,113 @@ impl eframe::App for App {
                         ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
                     }
                 });
-            });
-            ui.horizontal(|ui| {
-                if icon_button(ui, &self.icons, 0, "Tạo file mới").clicked() {
-                    *self = Self::default();
-                }
-                if icon_button(ui, &self.icons, 1, "Mở file cũ").clicked() {
-                    if let Some(p) = rfd::FileDialog::new()
-                        .add_filter("EQL 2026", &["eql26"])
-                        .pick_file()
-                    {
-                        if let Err(e) = self.load(p) {
-                            self.status = e;
+                ui.menu_button("Trợ giúp", |ui| {
+                    if ui.button("Hướng dẫn sử dụng").clicked() {
+                        let guide = std::env::current_exe().ok().and_then(|p| {
+                            p.parent().map(|p| {
+                                p.join("Assets/original/data/docs/EQL- Huong dan su dung.pdf")
+                            })
+                        });
+                        match guide {
+                            Some(path) if path.is_file() => {
+                                if let Err(e) =
+                                    std::process::Command::new("explorer.exe").arg(path).spawn()
+                                {
+                                    self.status = format!("Không thể mở hướng dẫn sử dụng: {e}");
+                                }
+                            }
+                            _ => self.status = "Không tìm thấy tài liệu hướng dẫn sử dụng.".into(),
                         }
+                        ui.close();
                     }
-                }
-                if icon_button(ui, &self.icons, 2, "Lưu file").clicked() {
-                    let path = self.path.clone().or_else(|| {
-                        rfd::FileDialog::new()
-                            .add_filter("EQL 2026", &["eql26"])
-                            .set_file_name("Untitled.eql26")
-                            .save_file()
-                    });
-                    if let Some(path) = path {
-                        self.status = match self.save(path) {
-                            Ok(()) => "Đã lưu tệp".into(),
-                            Err(e) => e,
-                        };
+                    if ui.button("Giới thiệu").clicked() {
+                        rfd::MessageDialog::new()
+                            .set_title("Giới thiệu")
+                            .set_description("HA EQL\n\nCông cụ tính toán phổ phản ứng công trình.")
+                            .show();
+                        ui.close();
                     }
-                }
-                ui.separator();
-                ui.add_enabled_ui(false, |ui| {
-                    icon_button(ui, &self.icons, 7, "Đọc dữ liệu từ ETABS - SAP2000");
-                    icon_button(ui, &self.icons, 8, "Đọc dữ liệu từ MDB / ACCDB");
                 });
-                ui.separator();
-                if icon_button(ui, &self.icons, 3, "Tính toán").clicked() {
-                    self.status = match self.calculate() {
-                        Ok(()) => "Đã tính phổ".into(),
-                        Err(e) => e,
-                    };
-                }
-                if icon_button(ui, &self.icons, 4, "Xuất thuyết minh").clicked() {
-                    if let Some(path) = rfd::FileDialog::new()
-                        .add_filter("Excel", &["xlsx"])
-                        .set_file_name("10 04 Dong Dat.xlsx")
-                        .save_file()
-                    {
-                        self.status = match self.export_spectrum(&path) {
-                            Ok(()) => "Đã xuất thuyết minh phổ".into(),
-                            Err(e) => e,
-                        };
-                    }
-                }
-                if icon_button(ui, &self.icons, 5, "Copy số liệu").clicked() {
-                    if self.results.len() >= 41 {
-                        ui.ctx().copy_text(
-                            self.results
-                                .iter()
-                                .take(41)
-                                .map(|(t, v)| format!("{t:.4}\t{}", spectrum_display(*v)))
-                                .collect::<Vec<_>>()
-                                .join("\n"),
-                        );
-                        self.status = "Đã sao chép".into();
-                    } else {
-                        self.status = "Hãy tính giá trị phổ trước khi sao chép".into();
-                    }
-                }
             });
+            egui::Frame::new()
+                .fill(Color32::from_rgb(238, 244, 251))
+                .show(ui, |ui| {
+                    ui.set_min_width(ui.available_width());
+                    ui.horizontal(|ui| {
+                        if icon_button(ui, &self.icons, 0, "Tạo file mới").clicked() {
+                            *self = Self::default();
+                        }
+                        if icon_button(ui, &self.icons, 1, "Mở file cũ").clicked() {
+                            if let Some(p) = rfd::FileDialog::new()
+                                .add_filter("EQL 2026", &["eql26"])
+                                .pick_file()
+                            {
+                                if let Err(e) = self.load(p) {
+                                    self.status = e;
+                                }
+                            }
+                        }
+                        if icon_button(ui, &self.icons, 2, "Lưu file").clicked() {
+                            let path = self.path.clone().or_else(|| {
+                                rfd::FileDialog::new()
+                                    .add_filter("EQL 2026", &["eql26"])
+                                    .set_file_name("Untitled.eql26")
+                                    .save_file()
+                            });
+                            if let Some(path) = path {
+                                self.status = match self.save(path) {
+                                    Ok(()) => "Đã lưu tệp".into(),
+                                    Err(e) => e,
+                                };
+                            }
+                        }
+                        ui.separator();
+                        // TODO: implement independent ETABS/SAP2000 and MDB/ACCDB imports.
+                        ui.add_enabled_ui(false, |ui| {
+                            icon_button(ui, &self.icons, 7, "Đọc dữ liệu từ ETABS - SAP2000");
+                            icon_button(ui, &self.icons, 8, "Đọc dữ liệu từ MDB / ACCDB");
+                        });
+                        ui.separator();
+                        if icon_button(ui, &self.icons, 3, "Tính toán").clicked() {
+                            self.status = match self.calculate() {
+                                Ok(()) => "Đã tính phổ".into(),
+                                Err(e) => e,
+                            };
+                        }
+                        if icon_button(ui, &self.icons, 4, "Xuất thuyết minh").clicked() {
+                            if let Some(path) = rfd::FileDialog::new()
+                                .add_filter("Excel", &["xlsx"])
+                                .set_file_name("10 04 Dong Dat.xlsx")
+                                .save_file()
+                            {
+                                self.status = match self.export_spectrum(&path) {
+                                    Ok(()) => "Đã xuất thuyết minh phổ".into(),
+                                    Err(e) => e,
+                                };
+                            }
+                        }
+                        if icon_button(ui, &self.icons, 5, "Copy số liệu").clicked() {
+                            if self.results.len() >= 41 {
+                                ui.ctx().copy_text(
+                                    self.results
+                                        .iter()
+                                        .take(41)
+                                        .map(|(t, v)| format!("{t:.4}\t{}", spectrum_display(*v)))
+                                        .collect::<Vec<_>>()
+                                        .join("\n"),
+                                );
+                                self.status = "Đã sao chép".into();
+                            } else {
+                                self.status = "Hãy tính giá trị phổ trước khi sao chép".into();
+                            }
+                        }
+                    });
+                });
         });
         egui::CentralPanel::default().show(ui, |ui| {
             ui.columns(2, |cols| {
                 let left = &mut cols[0];
-                left.group(|ui| {
-                    ui.label("Địa điểm xây dựng công trình");
+                group_box(left, "Địa điểm xây dựng công trình", |ui| {
                     egui::Grid::new("location")
                         .num_columns(3)
                         .spacing([5., 5.])
@@ -1061,7 +1138,7 @@ impl eframe::App for App {
                                 .unwrap_or("Chọn tỉnh");
                             egui::ComboBox::from_id_salt("province")
                                 .selected_text(title)
-                                .width(145.)
+                                .width(170.)
                                 .show_ui(ui, |ui| {
                                     for p in &self.provinces {
                                         if ui
@@ -1088,7 +1165,7 @@ impl eframe::App for App {
                                 .unwrap_or("Chọn huyện");
                             egui::ComboBox::from_id_salt("district")
                                 .selected_text(title)
-                                .width(145.)
+                                .width(170.)
                                 .show_ui(ui, |ui| {
                                     for d in self
                                         .districts
@@ -1105,13 +1182,12 @@ impl eframe::App for App {
                                 });
                             ui.label(""); ui.end_row();
                             ui.label("Loại phổ áp dụng");
-                            ui.label(
-                                self.provinces
+                            let mut spectrum = self.provinces
                                     .iter()
                                     .find(|p| p.id == self.province)
                                     .map(|p| p.spectrum.to_string())
-                                    .unwrap_or_default(),
-                            );
+                                    .unwrap_or_default();
+                            ui.add_enabled(false, egui::TextEdit::singleline(&mut spectrum).desired_width(170.));
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/danh-sach-tinh-thanh-moi","Danh sách tỉnh, thành phố");
                             ui.end_row();
                             ui.label("Loại nền đất");
@@ -1139,14 +1215,13 @@ impl eframe::App for App {
                             ui.end_row();
                         });
                 });
-                left.group(|ui| {
-                    ui.label("Đặc điểm công trình");
+                group_box(left, "Đặc điểm công trình", |ui| {
                     egui::Grid::new("building")
                         .num_columns(3)
                         .spacing([5., 5.])
                         .show(ui, |ui| {
                             ui.add_sized([165., 22.], egui::Label::new("Cấp hậu quả công trình"));
-                            ui.allocate_ui_with_layout(egui::vec2(135.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                            ui.allocate_ui_with_layout(egui::vec2(170.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
                                 egui::ComboBox::from_id_salt("consequence").selected_text(CONSEQUENCES[self.consequence]).width(66.).show_ui(ui,|ui|{for (i,label) in CONSEQUENCES.iter().enumerate(){if ui.selectable_value(&mut self.consequence,i,*label).changed(){self.results.clear();}}});
                                 ui.add_enabled(false,egui::TextEdit::singleline(&mut [0.8,1.,1.2,1.4][self.consequence].to_string()).desired_width(55.));
                             });
@@ -1159,7 +1234,7 @@ impl eframe::App for App {
                             ui.label("");
                             ui.end_row();
                             ui.label("Đặc điểm hệ kết cấu");
-                            ui.allocate_ui_with_layout(egui::vec2(135.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                            ui.allocate_ui_with_layout(egui::vec2(170.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
                                 ui.add_enabled_ui(self.ductility > 0, |ui| {
                                     if combo(ui, "structural", &mut self.structural, &STRUCTURES) {self.results.clear();}
                                 });
@@ -1170,7 +1245,7 @@ impl eframe::App for App {
                             if ui
                                 .add_enabled(
                                     self.ductility > 0,
-                                    egui::TextEdit::singleline(&mut self.kw).desired_width(80.),
+                                    egui::TextEdit::singleline(&mut self.kw).desired_width(170.),
                                 )
                                 .changed()
                             {
@@ -1204,8 +1279,7 @@ impl eframe::App for App {
                         self.results.clear();
                     }
                 });
-                left.group(|ui| {
-                    ui.label("Tổng hợp các thông số");
+                group_box(left, "Tổng hợp các thông số", |ui| {
                     if let Ok((ag, g, s, tb, tc, td, q)) = self.parameters() {
                         let rows = [
                             ("Gia tốc nền quy đổi", ag / 9.81, "g"),
@@ -1218,24 +1292,30 @@ impl eframe::App for App {
                             ("Thông số xác định phổ, TD", td, "s"),
                             ("Hệ số ứng xử, q", q, "-"),
                         ];
-                        ui.visuals_mut().faint_bg_color = Color32::from_rgb(199,230,200);
-                        egui::Grid::new("summary").striped(true).min_row_height(28.).min_col_width(70.).show(ui, |ui| {
-                            ui.label("Thông số");
-                            ui.label("Giá trị");
-                            ui.label("Đơn vị");
-                            ui.end_row();
-                            for (name, value, unit) in rows {
-                                ui.label(name);
-                                ui.label(format!("{value:.4}"));
-                                ui.label(unit);
-                                ui.end_row();
-                            }
+                        let width = ui.available_width();
+                        let column = (width - 190.0).max(100.0);
+                        egui::Frame::new().fill(Color32::from_rgb(232, 232, 232)).show(ui, |ui| {
+                            ui.horizontal(|ui| {
+                                ui.add_sized([column, 26.0], egui::Label::new("Thông số"));
+                                ui.add_sized([120.0, 26.0], egui::Label::new("Giá trị"));
+                                ui.label("Đơn vị");
+                            });
                         });
+                        for (name, value, unit) in rows {
+                            ui.add_space(2.0);
+                            egui::Frame::new().fill(Color32::from_rgb(199, 230, 200)).corner_radius(5).show(ui, |ui| {
+                                ui.horizontal(|ui| {
+                                    ui.add_sized([column, 27.0], egui::Label::new(name));
+                                    let text = format!("{value:.4}").trim_end_matches('0').trim_end_matches('.').to_owned();
+                                    ui.add_sized([120.0, 27.0], egui::Label::new(text));
+                                    ui.label(unit);
+                                });
+                            });
+                        }
                     }
                 });
                 let right = &mut cols[1];
-                right.group(|ui| {
-                    ui.label("Phương pháp tính toán");
+                group_box(right, "Phương pháp tính toán", |ui| {
                     for (i, label) in [
                         "Tính giá trị phổ phản ứng",
                         "Tĩnh lực ngang tương đương",
@@ -1249,83 +1329,120 @@ impl eframe::App for App {
                         }
                     }
                 });
-                right.group(|ui| {
-                    ui.label("Kết quả tính toán");
+                group_box(right, "Kết quả tính toán", |ui| {
                     ui.set_min_height(550.);
-                    if self.method != 0 {
-                        if let Some(model) = &self.model {
-                            ui.label(format!(
-                                "{} tầng; {} mode",
-                                model.stories.len(),
-                                model.modes.len()
-                            ));
-                            egui::ScrollArea::vertical()
-                                .max_height(180.)
-                                .show(ui, |ui| {
-                                    for story in &model.stories {
-                                        ui.label(format!(
-                                            "{} — khối lượng {:.4}",
-                                            story.name, story.mass
-                                        ));
-                                    }
-                                    for mode in &model.modes {
-                                        ui.label(format!(
-                                            "Mode {} — {} — T={:.4} s — {} tầng",
-                                            mode.id,
-                                            mode.direction,
-                                            mode.period,
-                                            mode.shapes.len()
-                                        ));
-                                    }
-                                });
-                        } else {
-                            ui.label("Chưa có dữ liệu tầng và dao động.");
-                        }
-                    }
-                    egui::ScrollArea::vertical()
+                    if self.method == 0 { egui::ScrollArea::vertical()
                         .max_height(510.)
                         .show(ui, |ui| {
-                            egui::Grid::new("results")
-                                .striped(true)
-                                .min_col_width(125.)
+                            let col = (ui.available_width() - 12.0).max(120.0) / 2.0;
+                            egui::Frame::new().fill(Color32::from_rgb(232, 232, 234))
+                                .stroke(egui::Stroke::new(1.0, Color32::from_gray(51)))
                                 .show(ui, |ui| {
-                                    ui.label("Chu kỳ (s)");
-                                    ui.label("Sd (m/s²)");
-                                    ui.end_row();
-                                    for (t, v) in &self.results {
-                                        ui.label(format!("{t:.1}"));
-                                        ui.label(spectrum_display(*v));
-                                        ui.end_row();
+                                    ui.horizontal(|ui| {
+                                        ui.add_sized([col, 29.0], egui::Label::new("Chu kỳ (s)"));
+                                        ui.add_sized([col, 29.0], egui::Label::new("Sd (m/s²)"));
+                                    });
+                                });
+                            for (t, v) in &self.results {
+                                ui.add_space(2.0);
+                                egui::Frame::new().fill(Color32::from_rgb(199, 230, 200))
+                                    .corner_radius(5).show(ui, |ui| {
+                                        ui.horizontal(|ui| {
+                                            ui.add_sized([col, 27.0], egui::Label::new(format!("{t:.1}")));
+                                            ui.add_sized([col, 27.0], egui::Label::new(spectrum_display(*v)));
+                                        });
+                                    });
+                            }
+                        }); } else {
+                        egui::Frame::new().fill(Color32::from_rgb(232, 232, 234))
+                            .stroke(egui::Stroke::new(1.0, Color32::from_gray(51)))
+                            .show(ui, |ui| {
+                                ui.horizontal(|ui| {
+                                    for name in ["Tầng", "Phương", "Mode", "Khối lượng", "Lực tầng"] {
+                                        ui.label(name);
                                     }
                                 });
-                        });
+                            });
+                    }
                 });
             });
             ui.label(&self.status);
         });
         if self.acceleration_dialog {
-            let mut open = true;
             egui::Window::new("Tùy chọn gia tốc nền tham chiếu")
-                .open(&mut open)
+                .title_bar(false)
                 .collapsible(false)
                 .resizable(false)
+                .default_width(385.0)
+                .default_height(303.0)
+                .anchor(egui::Align2::CENTER_CENTER, egui::Vec2::ZERO)
                 .show(ui.ctx(), |ui| {
+                    egui::Frame::new()
+                        .fill(Color32::from_rgb(60, 150, 62))
+                        .inner_margin(egui::Margin::symmetric(8, 5))
+                        .show(ui, |ui| {
+                            ui.set_min_width(369.0);
+                            ui.horizontal(|ui| {
+                                ui.label(
+                                    egui::RichText::new("Tùy chọn gia tốc nền tham chiếu")
+                                        .color(Color32::WHITE),
+                                );
+                                ui.with_layout(
+                                    egui::Layout::right_to_left(egui::Align::Center),
+                                    |ui| {
+                                        if ui
+                                            .add(
+                                                egui::Button::new(
+                                                    egui::RichText::new("✕").color(Color32::WHITE),
+                                                )
+                                                .frame(false),
+                                            )
+                                            .clicked()
+                                        {
+                                            self.acceleration_dialog = false;
+                                        }
+                                    },
+                                );
+                            });
+                        });
+                    ui.add_space(8.0);
                     ui.radio_value(
                         &mut self.acceleration_custom,
                         false,
                         "Mặc định theo địa danh hành chính",
                     );
                     ui.radio_value(&mut self.acceleration_custom, true, "Giá trị tùy chỉnh");
-                    ui.add_enabled_ui(self.acceleration_custom, |ui| {
-                        ui.radio_value(&mut self.acceleration_real, true, "Giá trị thực (m/s²)");
-                        ui.radio_value(&mut self.acceleration_real, false, "Giá trị quy đổi (g)");
-                        ui.horizontal(|ui| {
-                            ui.label("Giá trị");
-                            ui.text_edit_singleline(&mut self.acceleration_input);
+                    group_box(ui, "Giá trị tùy chỉnh", |ui| {
+                        ui.set_min_width(345.0);
+                        ui.add_enabled_ui(self.acceleration_custom, |ui| {
+                            ui.radio_value(&mut self.acceleration_real, true, "Giá trị thực");
+                            ui.radio_value(
+                                &mut self.acceleration_real,
+                                false,
+                                "Giá trị quy đổi (đã chia cho g)",
+                            );
+                            ui.horizontal(|ui| {
+                                ui.label("Giá trị");
+                                ui.add(
+                                    egui::TextEdit::singleline(&mut self.acceleration_input)
+                                        .desired_width(100.0),
+                                );
+                            });
                         });
                     });
+                    ui.add_space(12.0);
                     ui.horizontal(|ui| {
-                        if ui.button("Hoàn thành").clicked() {
+                        ui.add_space(105.0);
+                        if ui
+                            .add_sized(
+                                [72.0, 36.0],
+                                egui::Button::new(
+                                    egui::RichText::new("Hoàn thành").color(Color32::WHITE),
+                                )
+                                .fill(Color32::from_rgb(22, 119, 242)),
+                            )
+                            .clicked()
+                        {
                             if !self.acceleration_custom {
                                 self.acceleration_g = None;
                                 self.acceleration_dialog = false;
@@ -1346,14 +1463,20 @@ impl eframe::App for App {
                                 self.status = "Gia tốc không hợp lệ".into();
                             }
                         }
-                        if ui.button("Hủy bỏ").clicked() {
+                        if ui
+                            .add_sized(
+                                [60.0, 36.0],
+                                egui::Button::new(
+                                    egui::RichText::new("Hủy bỏ").color(Color32::WHITE),
+                                )
+                                .fill(Color32::from_rgb(237, 28, 36)),
+                            )
+                            .clicked()
+                        {
                             self.acceleration_dialog = false;
                         }
                     });
                 });
-            if !open {
-                self.acceleration_dialog = false;
-            }
         }
     }
 }
@@ -1372,6 +1495,7 @@ fn main() -> eframe::Result {
     });
     let mut viewport = egui::ViewportBuilder::default()
         .with_inner_size([830., 866.])
+        .with_min_inner_size([820., 850.])
         .with_decorations(false);
     if let Some(icon) = icon {
         viewport = viewport.with_icon(icon);
@@ -1387,6 +1511,11 @@ fn main() -> eframe::Result {
             let mut style = (*cc.egui_ctx.style_of(egui::Theme::Light)).clone();
             style.visuals.panel_fill = Color32::WHITE;
             style.visuals.extreme_bg_color = Color32::WHITE;
+            style.visuals.widgets.inactive.bg_fill = Color32::WHITE;
+            style.visuals.widgets.inactive.weak_bg_fill = Color32::WHITE;
+            style.visuals.widgets.inactive.bg_stroke =
+                egui::Stroke::new(1.0, Color32::from_gray(85));
+            style.visuals.selection.bg_fill = Color32::from_rgb(22, 143, 255);
             style
                 .text_styles
                 .insert(egui::TextStyle::Body, egui::FontId::proportional(12.));

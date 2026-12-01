@@ -1,0 +1,1 @@
+! DECISION 2026-12-01 ha-lat-skip-unnamed-drawing1: For this restart, skip saving the unnamed Drawing1 and reopen AutoCAD with its new drawing. | user (English translation): "Skip Drawing1." | why: The user declined choosing a save path for the unnamed drawing.

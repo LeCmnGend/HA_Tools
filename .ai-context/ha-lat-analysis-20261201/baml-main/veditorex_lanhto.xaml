@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="KCS_LAT.vEditorEx_LanhTo" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:KCS_LAT" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="Hiệu chỉnh cấu kiện" Width="440" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_BorderStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_MenuItemStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_TextBoxStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_LabelStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ScrollBarStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/DataGridStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+      <Style x:Key="{x:Type TextBox}" TargetType="{x:Type TextBox}">
+        <Setter Property="Margin" Value="5,2.5,5,2.5" />
+        <Setter Property="Width" Value="80" />
+        <Setter Property="TextBox.TextAlignment" Value="Right" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+        <Setter Property="HorizontalAlignment" Value="Left" />
+        <Setter Property="VerticalAlignment" Value="Top" />
+      </Style>
+      <Style x:Key="{x:Type CheckBox}" TargetType="{x:Type CheckBox}">
+        <Setter Property="Margin" Value="5,2.5,5,2.5" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Style.Resources>
+          <ResourceDictionary>
+            <Style x:Key="{x:Type Border}" TargetType="{x:Type Border}">
+              <Setter Property="Border.CornerRadius" Value="3" />
+            </Style>
+          </ResourceDictionary>
+        </Style.Resources>
+      </Style>
+      <Style x:Key="{x:Type ComboBox}" TargetType="{x:Type ComboBox}">
+        <Setter Property="Margin" Value="5,2.5,5,2.5" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="HorizontalContentAlignment" Value="Center" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="Width" Value="80" />
+      </Style>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/kcs dsg;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Hiệu chỉnh cấu kiện" />
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_FlatButtonHover}">
+                <materialDesign:PackIcon Kind="Close" />
+              </Button>
+            </StackPanel>
+          </Grid>
+          <!--Unknown connection ID: 2-->
+        </Border>
+        <Border Grid.Row="1" Padding="10">
+          <GroupBox>
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition Width="1.1*" />
+                <ColumnDefinition Width="2.4*" />
+              </Grid.ColumnDefinitions>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="26" />
+                <RowDefinition Height="26" />
+                <RowDefinition Height="26" />
+                <RowDefinition Height="26" />
+                <RowDefinition Height="26" />
+                <RowDefinition Height="26" />
+                <RowDefinition Height="26" />
+              </Grid.RowDefinitions>
+              <TextBlock Text="Tên" />
+              <TextBox Name="txtLabel" Grid.Column="1" Text="Lanh To">
+                <!--Unknown connection ID: 3-->
+              </TextBox>
+              <TextBlock Grid.Row="1" Text="Chiều dài" />
+              <TextBox Name="txtL" Grid.Row="1" Grid.Column="1" Text="1200">
+                <!--Unknown connection ID: 4-->
+              </TextBox>
+              <CheckBox Name="chkGopCKCungChieuDai" Grid.Row="1" Grid.Column="2" Content="Gộp vào cấu kiện cùng chiều dài">
+                <!--Unknown connection ID: 5-->
+              </CheckBox>
+              <TextBlock Grid.Row="2" Text="Đoạn kê" />
+              <TextBox Name="txtLadd" Grid.Row="2" Grid.Column="1" Text="150">
+                <!--Unknown connection ID: 6-->
+              </TextBox>
+              <TextBlock Grid.Row="3" Text="Loại tiết diện" />
+              <ComboBox Name="cboSecType" Grid.Row="3" Grid.Column="1">
+                <!--Unknown connection ID: 7-->
+              </ComboBox>
+              <TextBlock Grid.Row="4" Text="Chiều cao H" />
+              <TextBox Name="txtH" Grid.Row="4" Grid.Column="1" Text="220">
+                <!--Unknown connection ID: 8-->
+              </TextBox>
+              <TextBlock Grid.Row="5" Text="Đường kính" />
+              <ComboBox Name="cboFi" Grid.Row="5" Grid.Column="1">
+                <!--Unknown connection ID: 9-->
+              </ComboBox>
+              <TextBlock Grid.Row="6" Text="Số lượng thép" />
+              <TextBox Name="txtBarNum" Grid.Row="6" Grid.Column="1" Text="3">
+                <!--Unknown connection ID: 10-->
+              </TextBox>
+            </Grid>
+          </GroupBox>
+        </Border>
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+          <Button Width="80" Height="36" Padding="5" Content="Hoàn thành" IsDefault="True" Style="{StaticResource KCS_SuccessButton}">
+            <!--Unknown connection ID: 11-->
+          </Button>
+          <Button Width="60" Height="36" Margin="2,0,0,0" Padding="5" Content="Hủy bỏ" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
+        </StackPanel>
+      </Grid>
+      <!--Unknown connection ID: 1-->
+    </Border>
+  </Grid>
+</Window>

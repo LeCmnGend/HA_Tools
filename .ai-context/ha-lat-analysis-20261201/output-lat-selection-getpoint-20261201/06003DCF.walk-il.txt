@@ -1,0 +1,133 @@
+0 ldc.i4  3 
+5 stloc  5 
+9 ldloc  5 
+13 switch   T449,431,548,268,124,342,494,400,545,198,378,107,508,160
+74 ldloc  5 
+78 ldc.i4  20 
+83 beq   T305
+88 ldloc  5 
+92 ldc.i4  1001 
+97 beq   T9
+102 br   T548
+107 ldloc.s  6 
+109 brfalse   T160
+114 ldc.i4  20 
+119 br   T5
+124 br   T545
+129 ldc.i4  14 
+134 ldsfld 0400816B  
+139 ldfld 0400818B  
+144 brtrue   T13
+149 pop   
+150 ldc.i4  13 
+155 br   T13
+160 nop   
+161 ldc.i4.0  0 
+162 stsfld 040019B5  
+167 ldc.i4  19 
+172 ldsfld 0400816B  
+177 ldfld 04008127  
+182 brtrue   T13
+187 pop   
+188 ldc.i4  0 
+193 br   T13
+198 ldloc.s  3 
+200 ldc.i4  1390078414 
+205 ldc.i4  1338886959 
+210 xor   
+211 ldsfld 0400816B  
+216 ldfld 0400819C  
+221 xor   
+222 call 06012C92  
+227 ldarg.0   
+228 ldsfld 040082CC  
+233 call 0601353D  
+238 ldsfld 040081E6  
+243 call 060131A5  
+248 ldsfld 040084E0  
+253 call 06013D8D  
+258 ldc.i4  12 
+263 br   T5
+268 nop   
+269 call 06003DBD  
+274 ldc.i4  18 
+279 ldsfld 0400816B  
+284 ldfld 0400813D  
+289 brtrue   T13
+294 pop   
+295 ldc.i4  2 
+300 br   T13
+305 ldc.i4.1  1 
+306 stsfld 040019B5  
+311 ldc.i4  1 
+316 ldsfld 0400816B  
+321 ldfld 0400817B  
+326 brtrue   T13
+331 pop   
+332 ldc.i4  14 
+337 br   T13
+342 br   T545
+347 ldc.i4  8 
+352 ldsfld 0400816B  
+357 ldfld 04008135  
+362 brtrue   T13
+367 pop   
+368 ldc.i4  20 
+373 br   T13
+378 ldstr   
+383 newobj 0A000598  
+388 stloc.s  3 
+390 ldc.i4  9 
+395 br   T13
+400 ldloc.s  2 
+402 ldsfld 040083EC  
+407 call 060139BD  
+412 ldc.i4  -5002 
+417 ceq   
+419 stloc.s  6 
+421 ldc.i4  11 
+426 br   T13
+431 ldloca.s  0 
+433 initobj   
+439 ldc.i4  4 
+444 br   T13
+449 ldloc.s  2 
+451 ldsfld 040083ED  
+456 call 060139C1  
+461 stloc.s  4 
+463 ldc.i4  2 
+468 ldsfld 0400816B  
+473 ldfld 04008156  
+478 brfalse   T13
+483 pop   
+484 ldc.i4  6 
+489 br   T13
+494 ldloc.s  4 
+496 stloc.s  0 
+498 ldc.i4  5 
+503 br   T13
+508 nop   
+509 ldloc.s  1 
+511 ldsfld 040083E9  
+516 call 060139B1  
+521 ldloc.s  3 
+523 ldsfld 040084E1  
+528 call 06013D91  
+533 stloc.s  2 
+535 ldc.i4  7 
+540 br   T13
+545 ldloc.s  0 
+547 ret   
+548 nop   
+549 ldsfld 040083E7  
+554 call 060139A9  
+559 ldsfld 040083E8  
+564 call 060139AD  
+569 stloc.s  1 
+571 ldc.i4  10 
+576 ldsfld 0400816B  
+581 ldfld 0400814A  
+586 brfalse   T13
+591 pop   
+592 ldc.i4  17 
+597 br   T13

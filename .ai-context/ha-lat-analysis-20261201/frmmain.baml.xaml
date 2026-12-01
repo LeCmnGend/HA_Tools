@@ -1,0 +1,374 @@
+<Window x:Class="KCS_Spread_Foundation_Detailing.frmMain" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:KCS_Spread_Foundation_Detailing" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Width="790" Height="Auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_MenuItemStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ScrollBarStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Grid.ColumnSpan="2" Margin="5,5,5,5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/kcs dsg;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Ph?n m?m tri?n khai chi ti?t M�ng Bang">
+                <!--Unknown connection ID: 4-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" Style="{StaticResource KCS_CloseButton}">
+                <!--Unknown connection ID: 5-->
+              </Button>
+            </StackPanel>
+          </Grid>
+          <!--Unknown connection ID: 3-->
+        </Border>
+        <Border Grid.Row="1" Margin="10">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="auto" />
+              <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Grid.Column="0">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="220" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="140" />
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0">
+                  <Grid>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="auto " />
+                      <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <GroupBox Grid.Row="0" Header="T�n c?u ki?n">
+                      <Grid>
+                        <Grid.RowDefinitions>
+                          <RowDefinition Height="Auto" />
+                          <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="Auto" />
+                          <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Label Grid.Row="0" Grid.Column="0" Content="T�n c?u ki?n" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_Name" Grid.Row="0" Grid.Column="1" Width="100" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="MB-1">
+                          <!--Unknown connection ID: 6-->
+                        </TextBox>
+                        <Label Grid.Row="1" Grid.Column="0" Content="S? lu?ng" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_SL" Grid.Row="1" Grid.Column="1" Width="100" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="1">
+                          <!--Unknown connection ID: 7-->
+                        </TextBox>
+                      </Grid>
+                    </GroupBox>
+                    <GroupBox Grid.Row="1" Header="K�ch thu?c">
+                      <Grid>
+                        <Grid.RowDefinitions>
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                          <RowDefinition Height="auto" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="Auto" />
+                          <ColumnDefinition Width="70" />
+                        </Grid.ColumnDefinitions>
+                        <Button Grid.Row="0" Grid.Column="0" VerticalContentAlignment="Center" Content="Chi?u d�i, L (mm)" Style="{StaticResource KCS_LinkButton}">
+                          <!--Unknown connection ID: 8-->
+                        </Button>
+                        <TextBox Name="txtMDX_L" Grid.Row="0" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Foreground="#FF000000" Text="12000">
+                          <!--Unknown connection ID: 9-->
+                        </TextBox>
+                        <CheckBox Name="chkMDX_have_Lbanmong" Grid.Row="1" Grid.Column="0" Margin="-1,0,0,0" VerticalContentAlignment="Center" Content="Ch. d�i b?n m�ng" Foreground="#FF000000">
+                          <!--Unknown connection ID: 10-->
+                        </CheckBox>
+                        <TextBox Name="txtMDX_Lbanmong" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" IsEnabled="False" Text="12000">
+                          <!--Unknown connection ID: 11-->
+                        </TextBox>
+                        <Label Grid.Row="2" Grid.Column="0" Content="Chi?u r?ng, B (mm)" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_B" Grid.Row="2" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="1200">
+                          <!--Unknown connection ID: 12-->
+                        </TextBox>
+                        <Label Grid.Row="3" Grid.Column="0" Content="Chi?u cao, H (mm)" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_H" Grid.Row="3" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="800">
+                          <!--Unknown connection ID: 13-->
+                        </TextBox>
+                        <Label Grid.Row="4" Grid.Column="0" Content="B1 (mm)" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_B1" Grid.Row="4" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="300">
+                          <!--Unknown connection ID: 14-->
+                        </TextBox>
+                        <Label Grid.Row="5" Grid.Column="0" Content="H1 (mm)" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_H1" Grid.Row="5" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="150">
+                          <!--Unknown connection ID: 15-->
+                        </TextBox>
+                        <Label Grid.Row="6" Grid.Column="0" Content="H2 (mm)" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_H2" Grid.Row="6" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="200">
+                          <!--Unknown connection ID: 16-->
+                        </TextBox>
+                        <Label Grid.Row="7" Grid.Column="0" Content="Cao d? d�y m�ng (m)" Foreground="#FF000000" />
+                        <TextBox Name="txtMDX_EL" Grid.Row="7" Grid.Column="1" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Text="-1.2">
+                          <!--Unknown connection ID: 17-->
+                        </TextBox>
+                      </Grid>
+                    </GroupBox>
+                  </Grid>
+                </Border>
+                <Border Name="picMDX_Type_doixung" Grid.Column="1" Margin="5" BorderBrush="#FF000000" BorderThickness="2">
+                  <Image Width="350" RenderOptions.BitmapScalingMode="HighQuality" Source="/kcs dsg;component/Resources/mong_01_doi_xung.jpg" Stretch="Uniform" />
+                  <!--Unknown connection ID: 18-->
+                </Border>
+                <Border Name="picMDX_Type_doixung_loai1" Grid.Column="1" Margin="5" BorderBrush="#FF000000" BorderThickness="2">
+                  <Image Width="350" RenderOptions.BitmapScalingMode="HighQuality" Source="/kcs dsg;component/Resources/mong_01_doi_xung_loai_2.jpg" Stretch="Uniform" />
+                  <!--Unknown connection ID: 19-->
+                </Border>
+                <Border Name="picMDX_Type_lech" Grid.Column="1" Margin="5" BorderBrush="#FF000000" BorderThickness="2">
+                  <Image Width="350" RenderOptions.BitmapScalingMode="HighQuality" Source="/kcs dsg;component/Resources/mong_02_lech.jpg" Stretch="Uniform" />
+                  <!--Unknown connection ID: 20-->
+                </Border>
+                <Border Name="picMDX_Type_lech_loai1" Grid.Column="1" Margin="5" BorderBrush="#FF000000" BorderThickness="2">
+                  <Image Width="350" RenderOptions.BitmapScalingMode="HighQuality" Source="/kcs dsg;component/Resources/mong_02_lech_loai_2.jpg" Stretch="Uniform" />
+                  <!--Unknown connection ID: 21-->
+                </Border>
+                <Border Name="picMDX_Type_lech_loai2" Grid.Column="1" Margin="5" BorderBrush="#FF000000" BorderThickness="2">
+                  <Image Width="350" RenderOptions.BitmapScalingMode="HighQuality" Source="/kcs dsg;component/Resources/mong_02_lech_loai_3.jpg" Stretch="Uniform" />
+                  <!--Unknown connection ID: 22-->
+                </Border>
+                <StackPanel Grid.Column="2" Orientation="Vertical">
+                  <GroupBox Header="Lo?i m�ng">
+                    <StackPanel>
+                      <ComboBox Name="cboMDX_Type" Width="100">
+                        <!--Unknown connection ID: 23-->
+                      </ComboBox>
+                    </StackPanel>
+                  </GroupBox>
+                  <GroupBox Header="Th�p s? 1">
+                    <Grid>
+                      <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                      </Grid.RowDefinitions>
+                      <RadioButton Name="radBar1_UBar" Grid.Row="0" Content="B? m�c 2 b�n" IsChecked="True">
+                        <!--Unknown connection ID: 24-->
+                      </RadioButton>
+                      <RadioButton Name="radBar1_UBar2" Grid.Row="1" Content="B? m�c 1 b�n">
+                        <!--Unknown connection ID: 25-->
+                      </RadioButton>
+                      <RadioButton Name="radBar1_IBar" Grid.Row="2" Content="D? th?ng">
+                        <!--Unknown connection ID: 26-->
+                      </RadioButton>
+                    </Grid>
+                  </GroupBox>
+                </StackPanel>
+              </Grid>
+            </Border>
+            <Border Grid.Row="1">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="0.9*" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="0.8*" />
+                </Grid.ColumnDefinitions>
+                <GroupBox Grid.Column="0" Margin="2" Header="Th�p b?n">
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="Auto" />
+                      <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                    </Grid.RowDefinitions>
+                    <Label Grid.Row="0" Grid.Column="0" Content="Th�p b?n, nh�m 1" Foreground="#FF000000" />
+                    <Button Name="lblBar1" Grid.Column="1" Margin="5,0,0,0" Content="D6a200" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 27-->
+                    </Button>
+                    <Label Grid.Row="1" Grid.Column="0" Content="Th�p b?n, nh�m 2" Foreground="#FF000000" />
+                    <Button Name="lblBar2" Grid.Row="1" Grid.Column="1" Margin="5,0,0,0" HorizontalAlignment="Left" Content="D6a200" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 28-->
+                    </Button>
+                    <StackPanel Grid.Row="3" Margin="-5,0,0,0" Orientation="Horizontal">
+                      <CheckBox Name="chkMDX_ThepCho" IsChecked="True">
+                        <!--Unknown connection ID: 29-->
+                      </CheckBox>
+                      <Button Name="lblSetting" Content="Th�p c? c?t" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                        <!--Unknown connection ID: 30-->
+                      </Button>
+                    </StackPanel>
+                  </Grid>
+                </GroupBox>
+                <GroupBox Grid.Column="1" Margin="2" Header="Th�p d?m">
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="Auto" />
+                      <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                      <RowDefinition Height="auto" />
+                    </Grid.RowDefinitions>
+                    <Label Grid.Row="0" Grid.Column="0" Content="Th�p d?m, nh�m 3" Foreground="#FF000000" />
+                    <Button Name="lblBar3" Grid.Column="1" Margin="10,0,0,0" Content="3D22" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 31-->
+                    </Button>
+                    <CheckBox Name="chkBar3N2" Grid.Row="1" Grid.Column="0" Margin="-5,0,0,0" HorizontalAlignment="Right" VerticalAlignment="Bottom" Content="l?p #2, nh�m 3" IsChecked="False">
+                      <!--Unknown connection ID: 32-->
+                    </CheckBox>
+                    <Button Name="lblBar3N2" Grid.Row="1" Grid.Column="3" Margin="10,0,0,0" HorizontalAlignment="Left" Content="2D22" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 33-->
+                    </Button>
+                    <Label Grid.Row="3" Grid.Column="0" Content="Th�p d?m, nh�m 4" Foreground="#FF000000" />
+                    <Button Name="lblBar4" Grid.Row="3" Grid.Column="1" Margin="10,0,0,0" HorizontalAlignment="Left" Content="3D22" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 34-->
+                    </Button>
+                    <CheckBox Name="chkBar4N2" Grid.Row="4" Grid.Column="0" Margin="-5,0,0,0" HorizontalAlignment="Right" Content="l?p #2, nh�m 4" IsChecked="False">
+                      <!--Unknown connection ID: 35-->
+                    </CheckBox>
+                    <Button Name="lblBar4N2" Grid.Row="4" Grid.Column="3" Width="auto" Margin="10,0,0,0" HorizontalAlignment="Left" Content="2D22" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 36-->
+                    </Button>
+                    <Label Grid.Row="5" Grid.Column="0" Content="Th�p d?m, nh�m 5" Foreground="#FF000000" />
+                    <Button Name="lblBar5" Grid.Row="5" Grid.Column="1" Width="auto" Margin="10,0,0,0" HorizontalAlignment="Left" Content="D6a200" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 37-->
+                    </Button>
+                  </Grid>
+                </GroupBox>
+                <GroupBox Grid.Column="2" Margin="2" Header="Th�p b? sung">
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="Auto" />
+                      <ColumnDefinition Width="100" />
+                      <ColumnDefinition Width="Auto" />
+                      <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="Auto" />
+                      <RowDefinition Height="Auto" />
+                      <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <CheckBox Name="chkMDX_ThepBoSung" Grid.Row="0" Content="Th�p d?c, nh�m 6" IsChecked="False">
+                      <!--Unknown connection ID: 38-->
+                    </CheckBox>
+                    <Button Name="lblBar6" Grid.Row="0" Grid.Column="1" Width="auto" HorizontalAlignment="Left" Content="1D22" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 39-->
+                    </Button>
+                    <Label Name="lblMDX_Note7" Grid.Row="1" Grid.Column="0" Margin="0,0,5,0" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" Content="Th�p dai, nh�m 7" Foreground="#FF000000">
+                      <!--Unknown connection ID: 40-->
+                    </Label>
+                    <Button Name="lblBar7" Grid.Row="1" Grid.Column="1" Width="auto" HorizontalAlignment="Left" Content="D6a200" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 41-->
+                    </Button>
+                    <CheckBox Name="chkMDX_Note8" Grid.Row="2" Grid.Column="0" Content="Th�p d?c, nh�m 8" Foreground="#FF000000">
+                      <!--Unknown connection ID: 42-->
+                    </CheckBox>
+                    <Button Name="lblBar8" Grid.Row="2" Grid.Column="1" Width="auto" HorizontalAlignment="Left" Content="D6a200" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 43-->
+                    </Button>
+                  </Grid>
+                </GroupBox>
+                <GroupBox Name="Group_GiangTuong" Grid.Column="3">
+                  <HeaderedContentControl.Header>
+                    <CheckBox Name="chkMDX_GT" Content="Gi?ng tu?ng" IsChecked="False">
+                      <!--Unknown connection ID: 45-->
+                    </CheckBox>
+                  </HeaderedContentControl.Header>
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="Auto" />
+                      <ColumnDefinition Width="70" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="Auto" />
+                      <RowDefinition Height="Auto" />
+                      <RowDefinition Height="Auto" />
+                      <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Label Name="lblMDX_NoteGT_B" Grid.Row="0" Grid.Column="0" Content="B? r?ng gi?ng" Foreground="#FF000000">
+                      <!--Unknown connection ID: 46-->
+                    </Label>
+                    <TextBox Name="txtMDX_GT_B" Grid.Row="0" Grid.Column="1" Width="45" HorizontalAlignment="Left" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" IsEnabled="False" Text="220">
+                      <!--Unknown connection ID: 47-->
+                    </TextBox>
+                    <Label Name="lBlMDX_NoteGT_H" Grid.Row="1" Grid.Column="0" Content="Chi?u cao gi?ng" Foreground="#FF000000">
+                      <!--Unknown connection ID: 48-->
+                    </Label>
+                    <TextBox Name="txtMDX_GT_H" Grid.Row="1" Grid.Column="1" Width="45" HorizontalAlignment="Left" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" IsEnabled="False" Text="100">
+                      <!--Unknown connection ID: 49-->
+                    </TextBox>
+                    <Label Name="lBlMDX_NoteGT_S1" Grid.Row="2" Grid.Column="0" Content="Th�p d?c" Foreground="#FF000000">
+                      <!--Unknown connection ID: 50-->
+                    </Label>
+                    <Button Name="lblBarGT1" Grid.Row="2" Grid.Column="1" Width="auto" Margin="1,0,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Content="1D8" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 51-->
+                    </Button>
+                    <Label Name="lBlMDX_NoteGT_S2" Grid.Row="3" Grid.Column="0" Content="Th�p dai" Foreground="#FF000000">
+                      <!--Unknown connection ID: 52-->
+                    </Label>
+                    <Button Name="lblBarGT2" Grid.Row="3" Grid.Column="3" Width="auto" Margin="1,0,0,0" HorizontalAlignment="Left" Content="D6a200" IsEnabled="False" Style="{StaticResource KCS_LinkButton}">
+                      <!--Unknown connection ID: 53-->
+                    </Button>
+                  </Grid>
+                  <!--Unknown connection ID: 44-->
+                </GroupBox>
+              </Grid>
+            </Border>
+          </Grid>
+        </Border>
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+          <Button Name="butOK" Width="80" Height="36" Padding="5" Content="V?" IsDefault="True" Style="{StaticResource KCS_SuccessButton}">
+            <!--Unknown connection ID: 54-->
+          </Button>
+          <Button Width="60" Height="36" Margin="2,0,0,0" Padding="5" Content="H?y b?" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
+        </StackPanel>
+        <StackPanel Grid.Row="3" Width="200" HorizontalAlignment="Left" Orientation="Horizontal">
+          <Button Name="butData_Add" Width="42" Height="42" Background="#00FFFFFF" BorderThickness="0" ToolTip="Th�m d? li?u m�ng" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+            <materialDesign:PackIcon Width="30" Height="30" Kind="Plus" />
+            <!--Unknown connection ID: 55-->
+          </Button>
+          <Button Name="butData_Manage" Width="42" Height="42" Background="#00FFFFFF" BorderThickness="0" ToolTip="Danh s�ch m�ng" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+            <materialDesign:PackIcon Width="30" Height="30" Kind="FormatListNumbers" />
+            <!--Unknown connection ID: 56-->
+          </Button>
+          <Button Name="butData_Update" Width="42" Height="42" Background="#00FFFFFF" BorderThickness="0" ToolTip="C?p nh?t d? li?u" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+            <materialDesign:PackIcon Width="30" Height="30" Kind="Update" />
+            <!--Unknown connection ID: 57-->
+          </Button>
+        </StackPanel>
+        <StackPanel Grid.Row="3" HorizontalAlignment="Right" Orientation="Horizontal">
+          <Button Width="42" Height="42" HorizontalAlignment="Right" Background="#00FFFFFF" BorderThickness="0" ToolTip="Hu?ng d?n s? d?ng" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+            <materialDesign:PackIcon Width="30" Height="30" Kind="BookOpenPageVariant" />
+            <!--Unknown connection ID: 58-->
+          </Button>
+        </StackPanel>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+  <!--Unknown connection ID: 1-->
+</Window>

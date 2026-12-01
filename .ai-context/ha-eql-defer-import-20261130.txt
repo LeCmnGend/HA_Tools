@@ -1,0 +1,1 @@
+! DECISION 2026-11-30 ha-eql-defer-import: Defer ETABS and MDB imports to TODO while completing HA EQL interface parity. | user (English translation): "Continue and complete the entire HA EQL interface according to the archived XAML and original KCS; do not stop midway. Temporarily leave ETABS/MDB import in TODO." | why: user set the current scope and deferred imports.

@@ -1,0 +1,7 @@
+RET conds: beq@50=T[ldloc 1 switch T74,126,305,218 ldloc 1 ldc.i4 10]
+     calls: oMu6jVbdhHEH79DDhU.iX38Xvt6D > KBMksQ49KWDHy7SNliy.TbI3vXBX4T > E3gbe4fkhFs5wdDSLq6.TbI3vXBX4T > KCS_DATA_Tag_Object.Add > oMu6jVbdhHEH79DDhU.iX38Xvt6D > nwuTO142ytjSKrcMuvM.TbI3vXBX4T > E3gbe4fkhFs5wdDSLq6.TbI3vXBX4T > KCS_DATA_Tag_Object.Add > KCS_DATA_Tag_Object.Get_to_String > clsFunc_File.Save_File_Ex
+dispatcher 20 states 4 explored nodes 86
+states reached [0, 1, 2, 3]
+states NOT reached []
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 1

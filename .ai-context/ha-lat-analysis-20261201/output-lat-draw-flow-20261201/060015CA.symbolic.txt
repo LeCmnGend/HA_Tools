@@ -1,0 +1,22 @@
+pc=114 state={"1":3} call 060015C8       args=[] exprArgs=[] callArgs=[] byrefArgs=[] watchedLocals={}       
+pc=152 state={"1":3} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=177 state={"1":3} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=182 state={"1":3} call 06012C92       args=["U","obj","obj",34074] exprArgs=["U","&locnull","&locnull",34074] callArgs=[34074] byrefArgs=[] watchedLocals={}       
+pc=187 state={"1":3} call 06003DCF       args=["U","obj","obj","obj"] exprArgs=["U","&locnull","&locnull","iX38Xvt6D(34074)"] callArgs=["iX38Xvt6D(34074)"] byrefArgs=[] watchedLocals={}       
+pc=193 state={"1":3} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=6e state={"1":3} ldsfld 040019B5 [SYS_GET_OUT]                 
+pc=7a state={"1":3} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=f0 state={"1":19} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=fb state={"1":19} call 06012C92       args=["U","obj","obj",34106] exprArgs=["U","&locnull","&locnull",34106] callArgs=[34106] byrefArgs=[] watchedLocals={}       
+pc=102 state={"1":19} call 06003DD2       args=["U","obj","obj","obj","obj"] exprArgs=["U","&locnull","&locnull","iX38Xvt6D(34106)","Get_Point(iX38Xvt6D(34074))"] callArgs=["iX38Xvt6D(34106)","Get_Point(iX38Xvt6D(34074))"] byrefArgs=[] watchedLocals={}       
+pc=134 state={"1":19} ldsfld 040019B5 [SYS_GET_OUT]                 
+pc=1b1 state={"1":19} ldsflda 04000743 [SYS_Work_Log]                 
+pc=1b6 state={"1":19} ldfld 0400070E [Type_ID]     expr=SYS_Work_Log.Type_ID            
+pc=1bb state={"1":19} ldsflda 04000743 [SYS_Work_Log]                 
+pc=1c0 state={"1":19} ldfld 0400070F [Kichthuoc_B]     expr=SYS_Work_Log.Kichthuoc_B            
+pc=1c5 state={"1":19} ldsflda 04000743 [SYS_Work_Log]                 
+pc=1ca state={"1":19} ldfld 04000710 [Kichthuoc_L1]     expr=SYS_Work_Log.Kichthuoc_L1            
+pc=1cf state={"1":19} ldsflda 04000743 [SYS_Work_Log]                 
+pc=1d4 state={"1":19} ldfld 04000711 [Kichthuoc_T]     expr=SYS_Work_Log.Kichthuoc_T            
+pc=1d9 state={"1":19} call 0600153F       args=["obj","obj","obj","obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","Get_Point(iX38Xvt6D(34074))","Get_Point_with_BasePoint(iX38Xvt6D(34106),Get_Point(iX38Xvt6D(34074)))","SYS_Work_Log.Type_ID","SYS_Work_Log.Kichthuoc_B","SYS_Work_Log.Kichthuoc_L1","SYS_Work_Log.Kichthuoc_T"] callArgs=["Get_Point(iX38Xvt6D(34074))","Get_Point_with_BasePoint(iX38Xvt6D(34106),Get_Point(iX38Xvt6D(34074)))","SYS_Work_Log.Type_ID","SYS_Work_Log.Kichthuoc_B","SYS_Work_Log.Kichthuoc_L1","SYS_Work_Log.Kichthuoc_T"] byrefArgs=[] watchedLocals={}       
+# steps=114 events=21 visited=114

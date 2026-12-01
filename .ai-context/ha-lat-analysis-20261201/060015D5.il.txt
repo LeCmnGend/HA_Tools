@@ -1,0 +1,49 @@
+0 br.s   T7
+2 call 4F228B2B  
+7 call 06012C90  
+12 br   T17
+17 call 06012D7E  
+22 br   T27
+27 ldarg.0   
+28 call 060014FC  
+33 ldc.i4  2 
+38 br   T61
+43 br   T7
+48 ldc.i4  0 
+53 stloc  0 
+57 ldloc  0 
+61 switch   T154,155,111
+78 ldloc  0 
+82 ldc.i4  10 
+87 beq   T176
+92 ldloc  0 
+96 ldc.i4  990 
+101 beq   T57
+106 br   T111
+111 nop   
+112 ldarg.0   
+113 newobj 0A000526  
+118 stfld 04000767  
+123 ldc.i4  3 
+128 ldsfld 0400816B  
+133 ldfld 0400813D  
+138 brtrue   T61
+143 pop   
+144 ldc.i4  1 
+149 br   T61
+154 ret   
+155 ldarg.0   
+156 newobj 0A000527  
+161 stfld 04000768  
+166 ldc.i4  10 
+171 br   T53
+176 ldarg.0   
+177 newobj 0A000528  
+182 stfld 04000769  
+187 ldc.i4  0 
+192 ldsfld 0400816B  
+197 ldfld 04008181  
+202 brtrue   T61
+207 pop   
+208 ldc.i4  1 
+213 br   T61

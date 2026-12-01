@@ -1,0 +1,42 @@
+DLL SHA256: 712912670DA35926048D2F4246398F44DD9C94B0D802B309147B27D6419086B6
+Rows: 13
+Call culture: en-US
+after_0x06001595(instance-string64=XjEyMDBeMTUwXjExMF40MDBeMTAwXjBeMTIwMF4xNDBeMV44XjM=) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Conversion from string "" to type 'Integer' is not valid."
+after_0x06001595(instance-string64=XjEyMDBeMTUwXjExMF40MDBeMTAwXjBeMTIwMF4xNDBeMV44XjM=) threw: System.InvalidCastException Conversion from string "" to type 'Integer' is not valid.
+after_0x06001595(instance-string64=XjEyMDBeMTUwXjExMF40MDBeMTAwXjBeMTIwMF4xNDBeMV44XjM=) threw: System.FormatException Input string was not in a correct format.
+after_0x06001595(instance-string64=MV5eMTUwXjExMF40MDBeMTAwXjBeMTIwMF4xNDBeMV44XjM=) instance-fields-json: {"Modify_BarNum":3,"Kichthuoc_T":100,"ObjID":null,"Modify_SecType":1,"Label":null,"Kichthuoc_L1":400,"Modify_H":140,"Kichthuoc_L":"","Modify_L":1200,"Quantity":0,"Kichthuoc_Ladd":150,"Kichthuoc_B":110,"Kichthuoc_LDam":"0","Modify_BarFi":8,"Type_ID":1}
+after_0x06001595(instance-string64=MV5eMTUwXjExMF40MDBeMTAwXjBeMTIwMF4xNDBeMV44XjM=) returned: 
+after_0x06001595(instance-string64=MV4xMjAwXl4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Conversion from string "" to type 'Integer' is not valid."
+after_0x06001595(instance-string64=MV4xMjAwXl4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.InvalidCastException Conversion from string "" to type 'Integer' is not valid.
+after_0x06001595(instance-string64=MV4xMjAwXl4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.FormatException Input string was not in a correct format.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF5eNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Conversion from string "" to type 'Integer' is not valid."
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF5eNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.InvalidCastException Conversion from string "" to type 'Integer' is not valid.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF5eNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.FormatException Input string was not in a correct format.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Conversion from string "" to type 'Integer' is not valid."
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.InvalidCastException Conversion from string "" to type 'Integer' is not valid.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeXjEwMF4wXjEyMDBeMTQwXjFeOF4z) threw: System.FormatException Input string was not in a correct format.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXl4wXjEyMDBeMTQwXjFeOF4z) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Conversion from string "" to type 'Integer' is not valid."
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXl4wXjEyMDBeMTQwXjFeOF4z) threw: System.InvalidCastException Conversion from string "" to type 'Integer' is not valid.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXl4wXjEyMDBeMTQwXjFeOF4z) threw: System.FormatException Input string was not in a correct format.
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF5eMTIwMF4xNDBeMV44XjM=) instance-fields-json: {"Modify_BarNum":3,"Kichthuoc_T":100,"ObjID":null,"Modify_SecType":1,"Label":null,"Kichthuoc_L1":400,"Modify_H":140,"Kichthuoc_L":"1200","Modify_L":1200,"Quantity":0,"Kichthuoc_Ladd":150,"Kichthuoc_B":110,"Kichthuoc_LDam":"","Modify_BarFi":8,"Type_ID":1}
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF5eMTIwMF4xNDBeMV44XjM=) returned: 
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXl4xNDBeMV44XjM=) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index"
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXl4xNDBeMV44XjM=) threw: System.ArgumentOutOfRangeException Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeXjFeOF4z) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index"
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeXjFeOF4z) threw: System.ArgumentOutOfRangeException Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXl44XjM=) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index"
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXl44XjM=) threw: System.ArgumentOutOfRangeException Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeXjM=) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index"
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeXjM=) threw: System.ArgumentOutOfRangeException Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4=) threw: System.Management.Automation.MethodInvocationException Exception calling "Invoke" with "2" argument(s): "Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index"
+after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4=) threw: System.ArgumentOutOfRangeException Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index

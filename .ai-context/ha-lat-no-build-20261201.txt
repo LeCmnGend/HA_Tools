@@ -1,0 +1,1 @@
+! DECISION 2026-12-01 ha-lat-no-build: Continue HA LAT source work without building until the user explicitly requests a build. | user (English translation): "Continue deobfuscating kcs dsg.dll to obtain all lintel drawing and scheduling functions, then update the source; I prohibited building." | why: The user prohibited builds while requesting source work.

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>HA_LAT</AssemblyName>
+    <RootNamespace>HA_LAT</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <AutoCADManagedDir Condition="'$(AutoCADManagedDir)' == ''">$(ProgramW6432)\Autodesk\AutoCAD 2024</AutoCADManagedDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MaterialDesignThemes.Wpf" HintPath="../Resources/HA_LAT/Original/Dependencies/MaterialDesignThemes.Wpf.dll" Private="false" />
+    <EmbeddedResource Include="../Resources/HA_LAT/Original/Dependencies/MaterialDesignThemes.Wpf.dll" LogicalName="HA_LAT.MaterialDesignThemes.Wpf.dll" />
+    <Reference Include="AcMgd" HintPath="$(AutoCADManagedDir)\acmgd.dll" Private="false" />
+    <Reference Include="AcDbMgd" HintPath="$(AutoCADManagedDir)\acdbmgd.dll" Private="false" />
+    <Reference Include="AcCoreMgd" HintPath="$(AutoCADManagedDir)\accoremgd.dll" Private="false" />
+    <None Update="HA_LAT.lsp" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="../Resources/HA_LAT/Port/Forms/*.xaml" Link="Port/Forms/%(Filename)%(Extension)" />
+    <Page Include="../Resources/HA_LAT/Port/Themes/*.xaml" Link="Port/Themes/%(Filename)%(Extension)" />
+    <Resource Include="../Resources/HA_LAT/Original/Images/**/*" Link="Original/Images/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../Resources/HA_LAT/Original/Images/**/*" Link="Original/Images/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Resources/HA_LAT/Original/Icons/**/*" Link="Original/Icons/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../Resources/HA_LAT/Original/Form/**/*" Link="Original/Form/%(RecursiveDir)%(Filename)%(Extension)" />
+    <None Include="../Resources/HA_LAT/Original/Forms/**/*.xaml" Link="Original/Forms/%(RecursiveDir)%(Filename)%(Extension)" />
+    <None Include="../Resources/HA_LAT/Original/Themes/**/*.xaml" Link="Original/Themes/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1 @@
+! DECISION 2026-12-01 ha-lat-omit-help: Omit the Help menu and both User Guide and About flows from HA LAT, even though they exist in the original. | user (English translation): "Remove the help flow (user choice differs from the original)." | why: The user chose a deliberate difference from the original.

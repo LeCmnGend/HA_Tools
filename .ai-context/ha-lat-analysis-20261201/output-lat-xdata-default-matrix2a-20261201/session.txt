@@ -1,0 +1,220 @@
+DLL SHA256: 712912670DA35926048D2F4246398F44DD9C94B0D802B309147B27D6419086B6
+Rows: 110
+Call culture: en-US
+after_SYS_Work_Log(static-fields64=eyJDb25maWdfTGltaXRfTF9mb3JfSF9CYXJGaSI6IjAjNzcjNV4xMjAwIzE1NSMxM14yMDAwIzIzMyMyMSIsIkNvbmZpZ19MaW1pdF9CX2Zvcl9TZWNUeXBlX0Jhck51bSI6IjAjN14xNTAjOV4yNTAjMTEifQ==) static seed applied
+after_0x06001561(json64=WzEsMTQ5LDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTQ5LDExOTld) returned: 1
+after_0x06001562(json64=WzEsMTQ5LDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTQ5LDExOTld) returned: 155
+after_0x06001563(json64=WzEsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzEsMTQ5LDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTQ5LDEyMDBd) returned: 1
+after_0x06001562(json64=WzEsMTQ5LDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTQ5LDEyMDBd) returned: 155
+after_0x06001563(json64=WzEsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzEsMTQ5LDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTQ5LDIwMDBd) returned: 1
+after_0x06001562(json64=WzEsMTQ5LDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTQ5LDIwMDBd) returned: 155
+after_0x06001563(json64=WzEsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzEsMTUwLDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTUwLDExOTld) returned: 2
+after_0x06001562(json64=WzEsMTUwLDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTUwLDExOTld) returned: 77
+after_0x06001563(json64=WzEsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzEsMTUwLDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTUwLDEyMDBd) returned: 3
+after_0x06001562(json64=WzEsMTUwLDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTUwLDEyMDBd) returned: 155
+after_0x06001563(json64=WzEsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzEsMTUwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTUwLDIwMDBd) returned: 3
+after_0x06001562(json64=WzEsMTUwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTUwLDIwMDBd) returned: 233
+after_0x06001563(json64=WzEsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzEsMjQ5LDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMjQ5LDExOTld) returned: 2
+after_0x06001562(json64=WzEsMjQ5LDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMjQ5LDExOTld) returned: 77
+after_0x06001563(json64=WzEsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzEsMjQ5LDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMjQ5LDEyMDBd) returned: 3
+after_0x06001562(json64=WzEsMjQ5LDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMjQ5LDEyMDBd) returned: 155
+after_0x06001563(json64=WzEsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzEsMjQ5LDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMjQ5LDIwMDBd) returned: 3
+after_0x06001562(json64=WzEsMjQ5LDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMjQ5LDIwMDBd) returned: 233
+after_0x06001563(json64=WzEsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzEsMjUwLDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMjUwLDExOTld) returned: 2
+after_0x06001562(json64=WzEsMjUwLDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMjUwLDExOTld) returned: 77
+after_0x06001563(json64=WzEsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzEsMjUwLDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMjUwLDEyMDBd) returned: 3
+after_0x06001562(json64=WzEsMjUwLDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMjUwLDEyMDBd) returned: 155
+after_0x06001563(json64=WzEsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzEsMjUwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMjUwLDIwMDBd) returned: 3
+after_0x06001562(json64=WzEsMjUwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMjUwLDIwMDBd) returned: 233
+after_0x06001563(json64=WzEsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzQsMTQ5LDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMTQ5LDExOTld) returned: 1
+after_0x06001562(json64=WzQsMTQ5LDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMTQ5LDExOTld) returned: 155
+after_0x06001563(json64=WzQsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzQsMTQ5LDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMTQ5LDEyMDBd) returned: 1
+after_0x06001562(json64=WzQsMTQ5LDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMTQ5LDEyMDBd) returned: 155
+after_0x06001563(json64=WzQsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTIwMF0=) returned: 5
+after_0x06001561(json64=WzQsMTQ5LDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMTQ5LDIwMDBd) returned: 1
+after_0x06001562(json64=WzQsMTQ5LDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMTQ5LDIwMDBd) returned: 155
+after_0x06001563(json64=WzQsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMjAwMF0=) returned: 5
+after_0x06001561(json64=WzQsMTUwLDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMTUwLDExOTld) returned: 2
+after_0x06001562(json64=WzQsMTUwLDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMTUwLDExOTld) returned: 77
+after_0x06001563(json64=WzQsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzQsMTUwLDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMTUwLDEyMDBd) returned: 2
+after_0x06001562(json64=WzQsMTUwLDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMTUwLDEyMDBd) returned: 77
+after_0x06001563(json64=WzQsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTIwMF0=) returned: 5
+after_0x06001561(json64=WzQsMTUwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMTUwLDIwMDBd) returned: 2
+after_0x06001562(json64=WzQsMTUwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMTUwLDIwMDBd) returned: 77
+after_0x06001563(json64=WzQsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMjAwMF0=) returned: 5
+after_0x06001561(json64=WzQsMjQ5LDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMjQ5LDExOTld) returned: 2
+after_0x06001562(json64=WzQsMjQ5LDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMjQ5LDExOTld) returned: 77
+after_0x06001563(json64=WzQsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzQsMjQ5LDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMjQ5LDEyMDBd) returned: 2
+after_0x06001562(json64=WzQsMjQ5LDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMjQ5LDEyMDBd) returned: 77
+after_0x06001563(json64=WzQsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTIwMF0=) returned: 5
+after_0x06001561(json64=WzQsMjQ5LDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMjQ5LDIwMDBd) returned: 2
+after_0x06001562(json64=WzQsMjQ5LDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMjQ5LDIwMDBd) returned: 77
+after_0x06001563(json64=WzQsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMjAwMF0=) returned: 5
+after_0x06001561(json64=WzQsMjUwLDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMjUwLDExOTld) returned: 2
+after_0x06001562(json64=WzQsMjUwLDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMjUwLDExOTld) returned: 77
+after_0x06001563(json64=WzQsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzQsMjUwLDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMjUwLDEyMDBd) returned: 2
+after_0x06001562(json64=WzQsMjUwLDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMjUwLDEyMDBd) returned: 77
+after_0x06001563(json64=WzQsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMTIwMF0=) returned: 5
+after_0x06001561(json64=WzQsMjUwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzQsMjUwLDIwMDBd) returned: 2
+after_0x06001562(json64=WzQsMjUwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzQsMjUwLDIwMDBd) returned: 77
+after_0x06001563(json64=WzQsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzQsMjAwMF0=) returned: 5
+after_0x06001561(json64=WzUsMTQ5LDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMTQ5LDExOTld) returned: 1
+after_0x06001562(json64=WzUsMTQ5LDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMTQ5LDExOTld) returned: 155
+after_0x06001563(json64=WzUsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzUsMTQ5LDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMTQ5LDEyMDBd) returned: 1
+after_0x06001562(json64=WzUsMTQ5LDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMTQ5LDEyMDBd) returned: 155
+after_0x06001563(json64=WzUsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzUsMTQ5LDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMTQ5LDIwMDBd) returned: 1
+after_0x06001562(json64=WzUsMTQ5LDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMTQ5LDIwMDBd) returned: 155
+after_0x06001563(json64=WzUsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzUsMTUwLDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMTUwLDExOTld) returned: 2
+after_0x06001562(json64=WzUsMTUwLDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMTUwLDExOTld) returned: 77
+after_0x06001563(json64=WzUsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzUsMTUwLDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMTUwLDEyMDBd) returned: 3
+after_0x06001562(json64=WzUsMTUwLDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMTUwLDEyMDBd) returned: 155
+after_0x06001563(json64=WzUsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzUsMTUwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMTUwLDIwMDBd) returned: 3
+after_0x06001562(json64=WzUsMTUwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMTUwLDIwMDBd) returned: 233
+after_0x06001563(json64=WzUsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzUsMjQ5LDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMjQ5LDExOTld) returned: 2
+after_0x06001562(json64=WzUsMjQ5LDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMjQ5LDExOTld) returned: 77
+after_0x06001563(json64=WzUsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzUsMjQ5LDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMjQ5LDEyMDBd) returned: 3
+after_0x06001562(json64=WzUsMjQ5LDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMjQ5LDEyMDBd) returned: 155
+after_0x06001563(json64=WzUsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzUsMjQ5LDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMjQ5LDIwMDBd) returned: 3
+after_0x06001562(json64=WzUsMjQ5LDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMjQ5LDIwMDBd) returned: 233
+after_0x06001563(json64=WzUsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMjAwMF0=) returned: 21
+after_0x06001561(json64=WzUsMjUwLDExOTld) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMjUwLDExOTld) returned: 2
+after_0x06001562(json64=WzUsMjUwLDExOTld) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMjUwLDExOTld) returned: 77
+after_0x06001563(json64=WzUsMTE5OV0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTE5OV0=) returned: 5
+after_0x06001561(json64=WzUsMjUwLDEyMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMjUwLDEyMDBd) returned: 3
+after_0x06001562(json64=WzUsMjUwLDEyMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMjUwLDEyMDBd) returned: 155
+after_0x06001563(json64=WzUsMTIwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMTIwMF0=) returned: 13
+after_0x06001561(json64=WzUsMjUwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzUsMjUwLDIwMDBd) returned: 3
+after_0x06001562(json64=WzUsMjUwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzUsMjUwLDIwMDBd) returned: 233
+after_0x06001563(json64=WzUsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzUsMjAwMF0=) returned: 21

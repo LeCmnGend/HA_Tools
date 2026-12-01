@@ -1,0 +1,5 @@
+﻿2026-12-01T05:30:24.4280353Z output-created
+2026-12-01T05:30:25.7317582Z assembly-loaded
+2026-12-01T05:30:25.7413096Z before-type-init
+2026-12-01T05:30:26.5309967Z after-type-init
+2026-12-01T05:30:26.7842583Z after-initial-snapshot

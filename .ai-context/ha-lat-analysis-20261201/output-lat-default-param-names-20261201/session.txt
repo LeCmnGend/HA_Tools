@@ -1,0 +1,12 @@
+DLL SHA256: 712912670DA35926048D2F4246398F44DD9C94B0D802B309147B27D6419086B6
+Rows: 6
+Call culture: en-US
+after_SYS_Work_Log(static-fields64=eyJDb25maWdfTGltaXRfTF9mb3JfSF9CYXJGaSI6IjAjNzAjOF4xMjAwIzE0MCMxMF4yMDAwIzIxMCMxMiIsIkNvbmZpZ19MaW1pdF9CX2Zvcl9TZWNUeXBlX0Jhck51bSI6IjAjMV4xNTAjMl4yNTAjM140MDAjNCJ9) static seed applied
+after_0x06001561(json64=WzEsMTEwLDIwMDBd) signature: Int32 Return_Section_Type_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001561(json64=WzEsMTEwLDIwMDBd) returned: 1
+after_0x06001562(json64=WzEsMTEwLDIwMDBd) signature: Int32 Return_Section_H_by_B_L(Int32, Int32, Int32) parameters: Type_ID:System.Int32,B:System.Int32,L:System.Int32
+after_0x06001562(json64=WzEsMTEwLDIwMDBd) returned: 140
+after_0x06001563(json64=WzEsMjAwMF0=) signature: Int32 Return_BarFi_by_L(Int32, Int32) parameters: Type_ID:System.Int32,L:System.Int32
+after_0x06001563(json64=WzEsMjAwMF0=) returned: 12
+after_0x06001564(json64=WzExMF0=) signature: Int32 Return_BarNum_by_B(Int32) parameters: B:System.Int32
+after_0x06001564(json64=WzExMF0=) returned: 1

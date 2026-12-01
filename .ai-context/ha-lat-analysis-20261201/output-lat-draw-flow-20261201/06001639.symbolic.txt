@@ -1,0 +1,811 @@
+pc=524 state={"12":26} callvirt 06001647       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=529 state={"12":26} call 0600155F       args=["obj"] exprArgs=["get_txtB(arg0)"] callArgs=["get_txtB(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1c7 state={"12":26} callvirt 06001643       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=1cc state={"12":26} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=1d1 state={"12":26} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["get_radOV_Type1(arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radOV_Type1(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1dd state={"12":26} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=3e9 state={"12":26} call 0A00025D       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=3f8 state={"12":26} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=72c state={"12":26} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=731 state={"12":26} newobj 0A000156       args=["U"] exprArgs=["U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=6d6 state={"12":26} callvirt 06001645       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=6db state={"12":26} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=6e0 state={"12":26} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["get_radOV_Type2(arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radOV_Type2(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=6ec state={"12":26} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=617 state={"12":65} call 0A00025D       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=626 state={"12":65} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=322 state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=331 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5f2 state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=192 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=2ca state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":29} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=139 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":29} callvirt 06001641       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=43f state={"12":29} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":29} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","&locnull","get_radGiangTuong(&locnull,&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":29} call 0A00025D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=6ac state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtT(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=783 state={"12":29} newobj 0A000156       args=["obj","obj","U"] exprArgs=["&locnull","&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=38b state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=39a state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=6ac state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=783 state={"12":54} newobj 0A000156       args=["obj","U"] exprArgs=["&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=75b state={"12":54} newobj 0A000156       args=["obj",1] exprArgs=["&locnull",1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=359 state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=5f2 state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=76b state={"12":54} newobj 0A000156       args=["obj",1] exprArgs=["&locnull",1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=744 state={"12":65} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=749 state={"12":65} newobj 0A000156       args=["U"] exprArgs=["U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=322 state={"12":54} call 0A00025D       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=331 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5f2 state={"12":54} call 0A00025D       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=192 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":29} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":29} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":29} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":29} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":29} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":29} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=6ac state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":29} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=783 state={"12":29} newobj 0A000156       args=["obj","U"] exprArgs=["&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=38b state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=39a state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtT(arg0)"] callArgs=["get_txtT(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtL1(arg0)"] callArgs=["get_txtL1(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtPLWidth(arg0)"] callArgs=["get_txtPLWidth(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj"] exprArgs=["get_txtLk(arg0)"] callArgs=["get_txtLk(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj"] exprArgs=["get_txtPlan_DScale(arg0)"] callArgs=["get_txtPlan_DScale(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["get_radGiangTuong(arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":54} call 0A00025D       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=6ac state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=783 state={"12":54} newobj 0A000156       args=["U"] exprArgs=["U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtL1(arg0)"] callArgs=["get_txtL1(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtPLWidth(arg0)"] callArgs=["get_txtPLWidth(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj"] exprArgs=["get_txtLk(arg0)"] callArgs=["get_txtLk(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj"] exprArgs=["get_txtPlan_DScale(arg0)"] callArgs=["get_txtPlan_DScale(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj"] exprArgs=["get_txtT(arg0)"] callArgs=["get_txtT(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtL1(arg0)"] callArgs=["get_txtL1(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtPLWidth(arg0)"] callArgs=["get_txtPLWidth(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj"] exprArgs=["get_txtLk(arg0)"] callArgs=["get_txtLk(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj"] exprArgs=["get_txtPlan_DScale(arg0)"] callArgs=["get_txtPlan_DScale(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=75b state={"12":54} newobj 0A000156       args=[1] exprArgs=[1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtT(arg0)"] callArgs=["get_txtT(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtL1(arg0)"] callArgs=["get_txtL1(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtPLWidth(arg0)"] callArgs=["get_txtPLWidth(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj"] exprArgs=["get_txtLk(arg0)"] callArgs=["get_txtLk(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj"] exprArgs=["get_txtPlan_DScale(arg0)"] callArgs=["get_txtPlan_DScale(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["get_radGiangTuong(arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=359 state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=5f2 state={"12":54} call 0A00025D       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=76b state={"12":54} newobj 0A000156       args=[1] exprArgs=[1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj"] exprArgs=["&locnull"] callArgs=["&locnull"] byrefArgs=[null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtT(arg0)"] callArgs=["get_txtT(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtL1(arg0)"] callArgs=["get_txtL1(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj"] exprArgs=["get_txtPLWidth(arg0)"] callArgs=["get_txtPLWidth(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj"] exprArgs=["get_txtLk(arg0)"] callArgs=["get_txtLk(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj"] exprArgs=["get_txtPlan_DScale(arg0)"] callArgs=["get_txtPlan_DScale(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj"] exprArgs=["arg0"] callArgs=["arg0"] byrefArgs=[] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["get_radGiangTuong(arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(arg0)"] byrefArgs=[] watchedLocals={}       
+pc=6d6 state={"12":26} callvirt 06001645       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=6db state={"12":26} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=6e0 state={"12":26} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radOV_Type2(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radOV_Type2(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=6ec state={"12":26} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=617 state={"12":65} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=626 state={"12":65} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=322 state={"12":54} call 0A00025D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=331 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5f2 state={"12":54} call 0A00025D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=192 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":29} call 0A00025E       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=2ca state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":29} callvirt 0600164B       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=139 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtT(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":29} callvirt 06001641       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=43f state={"12":29} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":29} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","&locnull","&locnull","get_radGiangTuong(&locnull,&locnull,&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":29} call 0A00025D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=6ac state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtT(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":29} call 0A00025E       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=783 state={"12":29} newobj 0A000156       args=["obj","obj","obj","U"] exprArgs=["&locnull","&locnull","&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtT(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=38b state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=39a state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","&locnull","get_radGiangTuong(&locnull,&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":54} call 0A00025D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=6ac state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtT(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtLk(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=783 state={"12":54} newobj 0A000156       args=["obj","obj","U"] exprArgs=["&locnull","&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=75b state={"12":54} newobj 0A000156       args=["obj","obj",1] exprArgs=["&locnull","&locnull",1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","&locnull","get_radGiangTuong(&locnull,&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=359 state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5f2 state={"12":54} call 0A00025D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=76b state={"12":54} newobj 0A000156       args=["obj","obj",1] exprArgs=["&locnull","&locnull",1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","&locnull","get_radGiangTuong(&locnull,&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=744 state={"12":65} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=749 state={"12":65} newobj 0A000156       args=["obj","U"] exprArgs=["&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=322 state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=331 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5f2 state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=192 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=2ca state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":29} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=139 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":29} callvirt 06001641       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=43f state={"12":29} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":29} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","&locnull","get_radGiangTuong(&locnull,&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":29} call 0A00025D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=6ac state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull","&locnull"] byrefArgs=[null,null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtT(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtL1(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","&locnull","arg0"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=783 state={"12":29} newobj 0A000156       args=["obj","obj","U"] exprArgs=["&locnull","&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":29} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5b0 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":29} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=425 state={"12":29} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":29} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":29} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":29} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":29} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=38b state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=39a state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=69d state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=6ac state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","&locnull"] callArgs=["&locnull","&locnull","&locnull"] byrefArgs=[null,null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtT(&locnull,&locnull,arg0)"] callArgs=["get_txtT(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtL1(&locnull,&locnull,arg0)"] callArgs=["get_txtL1(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPLWidth(&locnull,&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtLk(&locnull,&locnull,arg0)"] callArgs=["get_txtLk(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","arg0"] callArgs=["&locnull","&locnull","arg0"] byrefArgs=[null,null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj","obj"] exprArgs=["&locnull","&locnull","get_txtPlan_DScale(&locnull,&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=77e state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=783 state={"12":54} newobj 0A000156       args=["obj","U"] exprArgs=["&locnull","U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=78f state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5a4 state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=5b0 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=4d8 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=420 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=425 state={"12":54} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=75b state={"12":54} newobj 0A000156       args=["obj",1] exprArgs=["&locnull",1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=359 state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=5f2 state={"12":54} call 0A00025D       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=76b state={"12":54} newobj 0A000156       args=["obj",1] exprArgs=["&locnull",1] callArgs=[1] byrefArgs=[] watchedLocals={}       
+pc=2be state={"12":54} call 0A00025E       args=["obj","obj"] exprArgs=["&locnull","&locnull"] callArgs=["&locnull","&locnull"] byrefArgs=[null,null] watchedLocals={}       
+pc=2ca state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=5d6 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=134 state={"12":54} callvirt 0600164B       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=139 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtT(&locnull,arg0)"] callArgs=["get_txtT(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=148 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=658 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=574 state={"12":54} callvirt 0600164D       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=579 state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtL1(&locnull,arg0)"] callArgs=["get_txtL1(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=588 state={"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=307 state={"12":54} callvirt 06001655       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=30c state={"12":54} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPLWidth(&locnull,arg0)"] callArgs=["get_txtPLWidth(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=461 state={"12":34} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=559 state={"12":34} callvirt 06001657       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=55e state={"12":34} call 06001560       args=["obj","obj"] exprArgs=["&locnull","get_txtLk(&locnull,arg0)"] callArgs=["get_txtLk(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=1ad state={"12":34} callvirt 06001653       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=1b2 state={"12":34} call 0600155F       args=["obj","obj"] exprArgs=["&locnull","get_txtPlan_DScale(&locnull,arg0)"] callArgs=["get_txtPlan_DScale(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+pc=2ec state={"0":0,"12":54} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=43a state={"12":54} callvirt 06001641       args=["obj","obj"] exprArgs=["&locnull","arg0"] callArgs=["&locnull","arg0"] byrefArgs=[null] watchedLocals={}       
+pc=43f state={"12":54} ldsfld 04008288 [System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked]                 
+pc=444 state={"12":54} call 0601342D     {System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked}  args=["obj","obj","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] exprArgs=["&locnull","get_radGiangTuong(&locnull,arg0)","System.Windows.Controls.Primitives.ToggleButton (asm PresentationFramework).get_IsChecked"] callArgs=["get_radGiangTuong(&locnull,arg0)"] byrefArgs=[] watchedLocals={}       
+# steps=7213 events=810 visited=7193

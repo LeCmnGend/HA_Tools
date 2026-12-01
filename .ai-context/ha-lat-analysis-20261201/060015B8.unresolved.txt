@@ -1,0 +1,31 @@
+REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
+dispatcher 20 states 23 explored nodes 572
+states reached [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22]
+states NOT reached [0, 9, 17]
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 1
+unresolved call sites (static listing; visited is approximate, not proof of execution):
+  IL_0002 call 5B04D245 visited=False
+  IL_00B2 callvirt 0A000514 visited=True
+  IL_00B7 callvirt 0A000515 visited=True
+  IL_0106 newobj 0A000516 visited=True
+  IL_012E callvirt 0A000517 visited=True
+  IL_01DD callvirt 0A000518 visited=True
+  IL_034F call 2B0000F0 visited=True
+  IL_0367 callvirt 0A000517 visited=True
+  IL_03ED callvirt 0A000517 visited=True
+  IL_0447 callvirt 0A000519 visited=True
+  IL_04C5 callvirt 0A00051A visited=True
+  IL_0671 callvirt 0A00051B visited=True
+  IL_06E9 callvirt 0A00051C visited=True
+  IL_0710 call 0A00051D visited=True
+  IL_0739 call 0A00051E visited=True
+  IL_077D callvirt 0A000119 visited=True
+  IL_0801 callvirt 0A000514 visited=True
+  IL_080F callvirt 0A000514 visited=True
+  IL_0842 call 2B0000F1 visited=True
+  IL_087E newobj 0A00051F visited=True
+  IL_0889 call 2B0000F2 visited=True
+  IL_08AD newobj 0A000520 visited=True
+  IL_08B8 call 2B0000F3 visited=True
+  IL_08BD call 2B0000F4 visited=True

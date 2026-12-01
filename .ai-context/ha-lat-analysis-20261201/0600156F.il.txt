@@ -1,0 +1,115 @@
+0 br.s   T7
+2 call 3D097C3D  
+7 ldc.i4  3 
+12 stloc  3 
+16 ldloc  3 
+20 switch   T389,98,364,163,240,146,217,239,404,330
+65 ldloc  3 
+69 ldc.i4  16 
+74 beq   T198
+79 ldloc  3 
+83 ldc.i4  997 
+88 beq   T16
+93 br   T240
+98 ldsfld 040006F2  
+103 callvirt 060015D8  
+108 ldloc.s  4 
+110 callvirt 0A000503  
+115 ldc.i4  3 
+120 ldsfld 0400816B  
+125 ldfld 0400814A  
+130 brtrue   T20
+135 pop   
+136 ldc.i4  5 
+141 br   T20
+146 nop   
+147 ldloc.s  2 
+149 ldc.i4.1  1 
+150 add.ovf   
+151 stloc.s  2 
+153 ldc.i4  16 
+158 br   T12
+163 nop   
+164 ldarg.0   
+165 ldc.i4.1  1 
+166 newarr   
+171 dup   
+172 ldc.i4.0  0 
+173 ldc.i4.s  94 
+175 stelem.i2   
+176 ldsfld 040081DC  
+181 call 0601317D  
+186 stloc.s  0 
+188 ldc.i4  2 
+193 br   T20
+198 ldloc.s  2 
+200 ldloc.s  1 
+202 ble   T404
+207 ldc.i4  7 
+212 br   T12
+217 nop   
+218 ldloc.s  0 
+220 call 2B0000EA  
+225 ldc.i4.1  1 
+226 sub.ovf   
+227 stloc.s  1 
+229 ldc.i4  9 
+234 br   T20
+239 ret   
+240 ldloc.s  2 
+242 ldc.i4.1  1 
+243 add.ovf   
+244 ldloc.s  5 
+246 ldc.i4.0  0 
+247 ldelem.ref   
+248 ldsfld 04008398  
+253 call 0601386D  
+258 ldsfld 04008294  
+263 call 0601345D  
+268 ldloc.s  5 
+270 ldc.i4.1  1 
+271 ldelem.ref   
+272 ldsfld 04008398  
+277 call 0601386D  
+282 ldsfld 04008294  
+287 call 0601345D  
+292 newobj 06001523  
+297 stloc.s  4 
+299 ldc.i4  5 
+304 ldsfld 0400816B  
+309 ldfld 04008158  
+314 brtrue   T20
+319 pop   
+320 ldc.i4  1 
+325 br   T20
+330 ldc.i4.0  0 
+331 stloc.s  2 
+333 ldc.i4  0 
+338 ldsfld 0400816B  
+343 ldfld 0400816D  
+348 brtrue   T20
+353 pop   
+354 ldc.i4  6 
+359 br   T20
+364 ldsfld 040006F2  
+369 callvirt 060015D8  
+374 callvirt 0A000504  
+379 ldc.i4  6 
+384 br   T20
+389 br   T198
+394 ldc.i4  8 
+399 br   T12
+404 ldloc.s  0 
+406 ldloc.s  2 
+408 ldelem.ref   
+409 ldc.i4.1  1 
+410 newarr   
+415 dup   
+416 ldc.i4.0  0 
+417 ldc.i4.s  35 
+419 stelem.i2   
+420 ldsfld 040081DC  
+425 call 0601317D  
+430 stloc.s  5 
+432 ldc.i4  4 
+437 br   T20

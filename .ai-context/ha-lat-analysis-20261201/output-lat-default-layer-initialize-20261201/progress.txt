@@ -1,0 +1,7 @@
+﻿2026-12-01T05:32:32.8077003Z output-created
+2026-12-01T05:32:34.1037768Z assembly-loaded
+2026-12-01T05:32:34.1159049Z before-type-init
+2026-12-01T05:32:34.9001923Z after-type-init
+2026-12-01T05:32:35.1300235Z after-initial-snapshot
+2026-12-01T05:32:35.1457246Z before-call kcs_common.clsKCS_Config::0x06003035
+2026-12-01T05:32:35.1616325Z after-call kcs_common.clsKCS_Config::0x06003035

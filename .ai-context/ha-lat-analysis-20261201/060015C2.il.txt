@@ -1,0 +1,33 @@
+0 br.s   T7
+2 call 682D84BB  
+7 ldc.i4  1 
+12 stloc  0 
+16 ldloc  0 
+20 switch   T59,95,56
+37 ldloc  0 
+41 ldc.i4  990 
+46 beq   T16
+51 br   T56
+56 ldloc.s  1 
+58 ret   
+59 br   T56
+64 ldc.i4  2 
+69 ldsfld 0400816B  
+74 ldfld 04008183  
+79 brfalse   T20
+84 pop   
+85 ldc.i4  5 
+90 br   T20
+95 nop   
+96 ldarg.1   
+97 callvirt 0600151D  
+102 ldc.i4.1  1 
+103 cgt   
+105 stloc.s  1 
+107 ldc.i4  0 
+112 ldsfld 0400816B  
+117 ldfld 04008173  
+122 brfalse   T20
+127 pop   
+128 ldc.i4  5 
+133 br   T20

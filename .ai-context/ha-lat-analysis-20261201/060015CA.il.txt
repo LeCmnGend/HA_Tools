@@ -1,0 +1,117 @@
+0 br.s   T7
+2 call 4533B9DB  
+7 ldc.i4  3 
+12 stloc  1 
+16 ldloc  1 
+20 switch   T110,429,165,275,184,187,148,364,503,223,488,308,325
+77 ldloc  1 
+81 ldc.i4  19 
+86 beq   T291
+91 ldloc  1 
+95 ldc.i4  1000 
+100 beq   T16
+105 br   T148
+110 ldsfld 040019B5  
+115 stloc.s  2 
+117 ldc.i4  0 
+122 ldsfld 0400816B  
+127 ldfld 0400813E  
+132 brtrue   T12
+137 pop   
+138 ldc.i4  19 
+143 br   T12
+148 ldloc.s  3 
+150 brtrue   T503
+155 ldc.i4  10 
+160 br   T20
+165 nop   
+166 ldloca.s  0 
+168 initobj   
+174 ldc.i4  12 
+179 br   T20
+184 nop   
+185 nop   
+186 ret   
+187 br   T185
+192 ldc.i4  8 
+197 ldsfld 0400816B  
+202 ldfld 04008183  
+207 brtrue   T20
+212 pop   
+213 ldc.i4  9 
+218 br   T20
+223 ldc.i4  734483999 
+228 ldc.i4  -1707984195 
+233 xor   
+234 ldc.i4  -118146864 
+239 xor   
+240 ldsfld 0400816B  
+245 ldfld 04008199  
+250 xor   
+251 call 06012C92  
+256 ldloc.s  0 
+258 call 06003DD2  
+263 stloc.s  4 
+265 ldc.i4  11 
+270 br   T20
+275 nop   
+276 call 060015C8  
+281 ldc.i4  2 
+286 br   T20
+291 ldloc.s  2 
+293 brfalse   T223
+298 ldc.i4  5 
+303 br   T20
+308 ldsfld 040019B5  
+313 stloc.s  3 
+315 ldc.i4  6 
+320 br   T20
+325 ldloca.s  4 
+327 initobj   
+333 ldc.i4  17 
+338 ldsfld 0400816B  
+343 ldfld 040081A5  
+348 brfalse   T20
+353 pop   
+354 ldc.i4  7 
+359 br   T20
+364 ldc.i4  1963015151 
+369 ldc.i4  978153607 
+374 xor   
+375 ldsfld 0400816B  
+380 ldfld 04008133  
+385 xor   
+386 call 06012C92  
+391 call 06003DCF  
+396 stloc.s  0 
+398 ldc.i4  0 
+403 ldsfld 0400816B  
+408 ldfld 0400812A  
+413 brtrue   T20
+418 pop   
+419 ldc.i4  12 
+424 br   T20
+429 ldloc.s  0 
+431 ldloc.s  4 
+433 ldsflda 04000743  
+438 ldfld 0400070E  
+443 ldsflda 04000743  
+448 ldfld 0400070F  
+453 ldsflda 04000743  
+458 ldfld 04000710  
+463 ldsflda 04000743  
+468 ldfld 04000711  
+473 call 0600153F  
+478 ldc.i4  4 
+483 br   T12
+488 br   T429
+493 ldc.i4  8 
+498 br   T12
+503 br   T185
+508 ldc.i4  1 
+513 ldsfld 0400816B  
+518 ldfld 04008149  
+523 brtrue   T20
+528 pop   
+529 ldc.i4  1 
+534 br   T20

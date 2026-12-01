@@ -1,0 +1,9 @@
+RET conds: brtrue@103=F[stloc.s 0 ldc.i4 6 ldsfld 0400816B ldfld 04008166] ; beq@46=T[ldloc 1 switch T169,70,119 ldloc 1 ldc.i4 9]
+     calls: vmGeneralInfo.get_ListH > 2B0000EC > cSTR_ConfigH.get_ID > cSTR_ConfigH.get_L > cSTR_ConfigH.get_H > cSTR_ConfigH.get_Fi > vmGeneralInfo.get_ListH > 0A000502
+RET conds: brtrue@103=T[stloc.s 0 ldc.i4 6 ldsfld 0400816B ldfld 04008166] ; beq@46=T[ldloc 1 switch T169,70,119 ldloc 1 ldc.i4 9]
+     calls: vmGeneralInfo.get_ListH > 2B0000EC
+dispatcher 20 states 3 explored nodes 88
+states reached [0, 1, 2]
+states NOT reached []
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 2

@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="KCS_LAT.frmMain" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:KCS_LAT" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" x:Name="frmMain" Title="Triển khai Lanh Tô" Width="320" Height="780" AllowsTransparency="True" Background="#00FFFFFF" Left="25" Top="175" WindowStartupLocation="Manual" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_BorderStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_MenuItemStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_TextBoxStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_LabelStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ScrollBarStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+      <Style x:Key="{x:Type Button}" TargetType="{x:Type Button}">
+        <Setter Property="Margin" Value="2.5" />
+        <Setter Property="Background" Value="#00FFFFFF" />
+        <Style.Resources>
+          <ResourceDictionary>
+            <Style x:Key="{x:Type Border}" TargetType="{x:Type Border}">
+              <Setter Property="Border.CornerRadius" Value="5" />
+            </Style>
+          </ResourceDictionary>
+        </Style.Resources>
+      </Style>
+      <Style x:Key="{x:Type TextBox}" TargetType="{x:Type TextBox}">
+        <Setter Property="Margin" Value="5,2.5,5,2.5" />
+        <Setter Property="Width" Value="60" />
+        <Setter Property="TextBox.TextAlignment" Value="Right" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+      </Style>
+      <Style x:Key="{x:Type CheckBox}" TargetType="{x:Type CheckBox}">
+        <Setter Property="Margin" Value="5,2.5,5,2.5" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Style.Resources>
+          <ResourceDictionary>
+            <Style x:Key="{x:Type Border}" TargetType="{x:Type Border}">
+              <Setter Property="Border.CornerRadius" Value="3" />
+            </Style>
+          </ResourceDictionary>
+        </Style.Resources>
+      </Style>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/kcs dsg;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Triển khai lanh tô" />
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_FlatButtonHover}">
+                <materialDesign:PackIcon Kind="Close" />
+                <!--Unknown connection ID: 4-->
+              </Button>
+            </StackPanel>
+          </Grid>
+          <!--Unknown connection ID: 3-->
+        </Border>
+        <Menu Grid.Row="1" Margin="5,0,0,0" Background="{StaticResource KCS_BGWhiteColor}">
+          <MenuItem Height="30" Padding="5,1,5,1" Header="Thiết lập" Style="{StaticResource KCS_MenuItem_White}">
+            <MenuItem Header="Giá trị mặc định chiều cao và cốt thép" Style="{StaticResource KCS_MenuItem_White}" Icon="{materialDesign:PackIcon Kind=Settings}">
+              <!--Unknown connection ID: 5-->
+            </MenuItem>
+          </MenuItem>
+          <MenuItem Height="30" Padding="5,1,5,1" Header="Trợ giúp" Style="{StaticResource KCS_MenuItem_White}">
+            <MenuItem Header="Hướng dẫn sử dụng" Style="{StaticResource KCS_MenuItem_White}" Icon="{materialDesign:PackIcon Kind=BookOpenVariant}">
+              <!--Unknown connection ID: 6-->
+            </MenuItem>
+            <MenuItem Header="Giới thiệu" Style="{StaticResource KCS_MenuItem_White}" Icon="{materialDesign:PackIcon Kind=InformationVariant}">
+              <!--Unknown connection ID: 7-->
+            </MenuItem>
+          </MenuItem>
+        </Menu>
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+          <Border Padding="10">
+            <StackPanel>
+              <GroupBox Header="Loại cấu kiện">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                  </Grid.RowDefinitions>
+                  <RadioButton Name="radLanhTo" Content="Lanh tô" IsChecked="true">
+                    <!--Unknown connection ID: 8-->
+                  </RadioButton>
+                  <RadioButton Name="radGiangTuong" Grid.Row="1" Content="Giằng tường">
+                    <!--Unknown connection ID: 9-->
+                  </RadioButton>
+                  <RadioButton Name="radOV_Type1" Grid.Row="0" Grid.Column="1" Content="Ô văng loại 1">
+                    <!--Unknown connection ID: 10-->
+                  </RadioButton>
+                  <RadioButton Name="radOV_Type2" Grid.Row="1" Grid.Column="1" Content="Ô văng loại 2">
+                    <!--Unknown connection ID: 11-->
+                  </RadioButton>
+                </Grid>
+              </GroupBox>
+              <GroupBox Header="Kích thước">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.1*" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition />
+                    <RowDefinition />
+                  </Grid.RowDefinitions>
+                  <StackPanel>
+                    <Grid>
+                      <Grid.ColumnDefinitions>
+                        <ColumnDefinition />
+                        <ColumnDefinition />
+                      </Grid.ColumnDefinitions>
+                      <Grid.RowDefinitions>
+                        <RowDefinition Height="24" />
+                        <RowDefinition Height="24" />
+                        <RowDefinition Height="24" />
+                        <RowDefinition Height="24" />
+                      </Grid.RowDefinitions>
+                      <TextBlock Text="B (mm)" />
+                      <TextBox Name="txtB" Grid.Column="1" Text="220">
+                        <!--Unknown connection ID: 12-->
+                      </TextBox>
+                      <TextBlock Name="lblPara1" Grid.Row="1" Text="T (mm)">
+                        <!--Unknown connection ID: 13-->
+                      </TextBlock>
+                      <TextBox Name="txtT" Grid.Row="1" Grid.Column="1" Text="60">
+                        <!--Unknown connection ID: 14-->
+                      </TextBox>
+                      <TextBlock Grid.Row="2" Text="L1 (mm)" />
+                      <TextBox Name="txtL1" Grid.Row="2" Grid.Column="1" Text="600">
+                        <!--Unknown connection ID: 15-->
+                      </TextBox>
+                      <TextBlock Grid.Row="3" Text="Ch.dài dầm">
+                        <FrameworkElement.ToolTip>
+                          <StackPanel MaxWidth="300">
+                            <TextBlock Text="Sử dụng trong trường hợp chiều dài đoạn dầm không bằng chiều dài bản của ô văng." TextWrapping="Wrap" />
+                            <TextBlock Text="Ví dụ:" />
+                            <TextBlock Text="Nhập +500: Chiều dài dầm = Chiều dài bản + 500" TextWrapping="Wrap" />
+                            <TextBlock Text="Nhập 2000: Chiều dài dầm = 2000" TextWrapping="Wrap" />
+                            <TextBlock Text="Nhập 0: Chiều dài dầm = Chiều dài bản" TextWrapping="Wrap" />
+                          </StackPanel>
+                        </FrameworkElement.ToolTip>
+                      </TextBlock>
+                      <TextBox Name="txtLDam" Grid.Row="3" Grid.Column="1" Text="0">
+                        <!--Unknown connection ID: 16-->
+                      </TextBox>
+                    </Grid>
+                  </StackPanel>
+                  <Border Grid.Column="1" Width="110" Height="74" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Image Name="picModel" Source="/Assets/Images/Type_OV_1.PNG">
+                      <!--Unknown connection ID: 17-->
+                    </Image>
+                  </Border>
+                </Grid>
+              </GroupBox>
+              <GroupBox Header="Thông số khác">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                  </Grid.RowDefinitions>
+                  <TextBlock Text="Tỉ lệ bản vẽ mặt bằng" />
+                  <TextBox Name="txtPlan_DScale" Grid.Column="1" Text="50">
+                    <!--Unknown connection ID: 18-->
+                  </TextBox>
+                  <TextBlock Grid.Row="1" Text="Độ dày của Polyline" />
+                  <TextBox Name="txtPLWidth" Grid.Row="1" Grid.Column="1" Text="50">
+                    <!--Unknown connection ID: 19-->
+                  </TextBox>
+                  <TextBlock Grid.Row="2" Text="Độ dài đoạn kê lên tường" />
+                  <TextBox Name="txtLk" Grid.Row="2" Grid.Column="1" Text="150">
+                    <!--Unknown connection ID: 20-->
+                  </TextBox>
+                  <CheckBox Name="chkDoanKeLenTuong" Grid.Row="3" Content="Thể hiện đoạn kê lên tường">
+                    <!--Unknown connection ID: 21-->
+                  </CheckBox>
+                  <TextBlock Grid.Row="4" Text="Cốt đai lanh tô và dầm Ô văng" />
+                  <Button Name="lblStirrup" Grid.Row="4" Grid.Column="1" Width="50" Content="D10a300" Style="{StaticResource KCS_LinkButton}">
+                    <!--Unknown connection ID: 22-->
+                  </Button>
+                  <TextBlock Grid.Row="5" Text="Cốt thép chính bản Ô văng" />
+                  <Button Name="lblOVang_Main" Grid.Row="5" Grid.Column="1" Width="50" Content="D10a300" Style="{StaticResource KCS_LinkButton}">
+                    <!--Unknown connection ID: 23-->
+                  </Button>
+                  <TextBlock Grid.Row="6" Text="Cốt thép cấu tạo bản Ô văng" />
+                  <Button Name="lblOVang_Sub" Grid.Row="6" Grid.Column="1" Width="50" Content="D10a300" Style="{StaticResource KCS_LinkButton}">
+                    <!--Unknown connection ID: 24-->
+                  </Button>
+                </Grid>
+              </GroupBox>
+              <GroupBox Header="Chế độ vẽ">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition />
+                    <ColumnDefinition />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="24" />
+                    <RowDefinition Height="24" />
+                  </Grid.RowDefinitions>
+                  <RadioButton Name="radDrawMode_Block" Content="Chọn block">
+                    <!--Unknown connection ID: 25-->
+                  </RadioButton>
+                  <RadioButton Name="radDrawMode_Line" Grid.Column="1" HorizontalAlignment="Center" Content="Chọn line">
+                    <!--Unknown connection ID: 26-->
+                  </RadioButton>
+                  <RadioButton Name="radDrawMode_2Points" Grid.Column="2" HorizontalAlignment="Right" Content="Chọn 2 điểm" IsChecked="True">
+                    <!--Unknown connection ID: 27-->
+                  </RadioButton>
+                  <StackPanel Grid.Row="1" Grid.ColumnSpan="3" Orientation="Horizontal">
+                    <CheckBox Name="chkHienThiSoLuong" Content="Thể hiện SLCK">
+                      <!--Unknown connection ID: 28-->
+                    </CheckBox>
+                    <CheckBox Name="chkIsBlockStyle" Content="Thể hiện dạng block" IsChecked="True">
+                      <!--Unknown connection ID: 29-->
+                    </CheckBox>
+                  </StackPanel>
+                </Grid>
+              </GroupBox>
+              <GroupBox Header="Công cụ">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="1*" />
+                  </Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="35" />
+                    <RowDefinition Height="35" />
+                  </Grid.RowDefinitions>
+                  <Button Width="90" Content="Xóa text">
+                    <!--Unknown connection ID: 30-->
+                  </Button>
+                  <Button Grid.Column="1" Width="90" Content="Đổi bề rộng B">
+                    <!--Unknown connection ID: 31-->
+                  </Button>
+                  <Button Grid.Row="1" Width="90" Content="Đổi đoạn kê">
+                    <!--Unknown connection ID: 32-->
+                  </Button>
+                  <Button Grid.Row="1" Grid.Column="1" Width="90" Content="Đổi góc Anfa">
+                    <!--Unknown connection ID: 33-->
+                  </Button>
+                  <Button Grid.RowSpan="2" Grid.Column="2">
+                    <StackPanel>
+                      <TextBlock HorizontalAlignment="Center" FontWeight="Bold" Text="Thống kê" />
+                      <TextBlock HorizontalAlignment="Center" FontWeight="Bold" Text="(ATK)" />
+                    </StackPanel>
+                    <!--Unknown connection ID: 34-->
+                  </Button>
+                </Grid>
+              </GroupBox>
+              <StackPanel Grid.Row="3" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+                <Button Width="80" Height="36" Padding="5" Content="Vẽ" IsDefault="True" Style="{StaticResource KCS_SuccessButton}">
+                  <!--Unknown connection ID: 35-->
+                </Button>
+                <Button Width="60" Height="36" Margin="2,0,0,0" Padding="5" Content="Hủy bỏ" IsCancel="True" Style="{StaticResource KCS_DangerButton}">
+                  <!--Unknown connection ID: 36-->
+                </Button>
+              </StackPanel>
+            </StackPanel>
+          </Border>
+        </ScrollViewer>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+  <!--Unknown connection ID: 1-->
+</Window>

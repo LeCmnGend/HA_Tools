@@ -1,0 +1,926 @@
+0 br.s   T7
+2 call 2E4DD477  
+7 ldc.i4  73 
+12 stloc  16 
+16 ldloc  16 
+20 switch   T1088,2586,3209,3353,1991,1921,1906,2170,1775,1544,671,3499,3447,3482,961,1221,444,1338,891,2622,3537,1712,1283,1416,874,1300,3694,3391,999,2684,1120,1436,2799,3622,2381,639,2475,2063,1629,1529,836,2891,399,2959,2367,3265,3142,2449,1868,2927,1669,462,3098,1264,1571,3305,814,3002,855,1382,2513,2283,2327,1773,3035,2302,3556,1457,2727,3175,584,378,620,2562,2251,772,1588,925,2208,2266
+345 ldloc  16 
+349 ldc.i4  86 
+354 beq   T3370
+359 ldloc  16 
+363 ldc.i4  1067 
+368 beq   T16
+373 br   T2283
+378 ldloc.s  27 
+380 ldloc.s  18 
+382 ldloc.s  9 
+384 call 06003E00  
+389 ldc.i4  15 
+394 br   T20
+399 ldloc.s  13 
+401 ldloc.s  29 
+403 ldc.i4.1  1 
+404 sub.ovf   
+405 newobj 0A00016B  
+410 ldloc.s  35 
+412 ldsfld 0400820E  
+417 call 06013245  
+422 ldsfld 040081BD  
+427 call 06013101  
+432 stloc.s  30 
+434 ldc.i4  86 
+439 br   T12
+444 ldloca.s  35 
+446 initobj   
+452 ldc.i4  23 
+457 br   T20
+462 nop   
+463 ldloc.s  12 
+465 ldsfld 040081B0  
+470 call 060130CD  
+475 ldc.r8  0.4 
+484 ldsflda 04000743  
+489 ldfld 04000717  
+494 conv.r8   
+495 mul   
+496 add   
+497 newobj 0A00001B  
+502 ldloc.s  21 
+504 ldsfld 040081B0  
+509 call 060130CD  
+514 ldc.r8  0.8 
+523 ldsflda 04000743  
+528 ldfld 04000717  
+533 conv.r8   
+534 mul   
+535 add   
+536 newobj 0A00001B  
+541 ldloc.s  23 
+543 ldsfld 0A000144  
+548 call 06003DEF  
+553 ldc.i4  33 
+558 ldsfld 0400816B  
+563 ldfld 0400816E  
+568 brtrue   T20
+573 pop   
+574 ldc.i4  40 
+579 br   T20
+584 nop   
+585 ldloc.s  1 
+587 stloc.s  28 
+589 ldc.i4  69 
+594 ldsfld 0400816B  
+599 ldfld 04008166  
+604 brfalse   T20
+609 pop   
+610 ldc.i4  79 
+615 br   T20
+620 ldloc.s  0 
+622 ldfld 0400072E  
+627 stloc.s  1 
+629 ldc.i4  62 
+634 br   T20
+639 ldsflda 04000743  
+644 call 06001582  
+649 ldsfld 0400828E  
+654 call 06013445  
+659 stloc.s  11 
+661 ldc.i4  46 
+666 br   T20
+671 nop   
+672 ldloc.s  12 
+674 ldsfld 040081B0  
+679 call 060130CD  
+684 ldc.r8  0.4 
+693 ldsflda 04000743  
+698 ldfld 04000717  
+703 conv.r8   
+704 mul   
+705 add   
+706 newobj 0A00001B  
+711 ldloc.s  22 
+713 ldsfld 040081B0  
+718 call 060130CD  
+723 ldc.r8  0.8 
+732 ldsflda 04000743  
+737 ldfld 04000717  
+742 conv.r8   
+743 mul   
+744 add   
+745 newobj 0A00001B  
+750 ldloc.s  23 
+752 ldsfld 0A000144  
+757 call 06003DEF  
+762 ldc.i4  19 
+767 br   T12
+772 ldloc.s  30 
+774 ldloc.s  19 
+776 ldloc.s  9 
+778 call 06003E00  
+783 ldc.i4  82 
+788 ldsfld 0400816B  
+793 ldfld 0400812E  
+798 brfalse   T20
+803 pop   
+804 ldc.i4  68 
+809 br   T20
+814 ldsflda 04000743  
+819 ldfld 0400071B  
+824 stloc.s  10 
+826 ldc.i4  35 
+831 br   T12
+836 ldloc.s  0 
+838 ldfld 04000725  
+843 stloc.s  4 
+845 ldc.i4  53 
+850 br   T20
+855 nop   
+856 nop   
+857 nop   
+858 ldloc.s  29 
+860 ldc.i4.1  1 
+861 add.ovf   
+862 stloc.s  29 
+864 ldc.i4  38 
+869 br   T20
+874 ldloc.s  33 
+876 brtrue   T1712
+881 ldc.i4  77 
+886 br   T20
+891 nop   
+892 ldloc.s  0 
+894 ldfld 0400072C  
+899 ldc.i4.3  3 
+900 ceq   
+902 ldloc.s  0 
+904 ldfld 0400072C  
+909 ldc.i4.1  1 
+910 ceq   
+912 or   
+913 stloc.s  32 
+915 ldc.i4  79 
+920 br   T20
+925 br   T2959
+930 ldc.i4  21 
+935 ldsfld 0400816B  
+940 ldfld 0400814C  
+945 brtrue   T20
+950 pop   
+951 ldc.i4  68 
+956 br   T20
+961 nop   
+962 nop   
+963 br   T3004
+968 ldc.i4  41 
+973 ldsfld 0400816B  
+978 ldfld 0400812F  
+983 brfalse   T20
+988 pop   
+989 ldc.i4  2 
+994 br   T20
+999 ldloc.s  12 
+1001 ldloc.s  8 
+1003 ldsfld 040081E3  
+1008 call 06013199  
+1013 box   
+1018 ldloc.s  21 
+1020 box   
+1025 ldc.i4  -1107354061 
+1030 ldc.i4  -2026910978 
+1035 xor   
+1036 ldsfld 0400816B  
+1041 ldfld 0400815B  
+1046 xor   
+1047 call 06012C92  
+1052 call 06003E03  
+1057 ldc.i4  51 
+1062 ldsfld 0400816B  
+1067 ldfld 04008149  
+1072 brtrue   T20
+1077 pop   
+1078 ldc.i4  51 
+1083 br   T20
+1088 ldarg.1   
+1089 ldc.i4.2  2 
+1090 ldloc.s  11 
+1092 mul.ovf   
+1093 newobj 0A00016B  
+1098 ldsfld 040081E3  
+1103 call 06013199  
+1108 stloc.s  19 
+1110 ldc.i4  47 
+1115 br   T20
+1120 nop   
+1121 ldloc.s  12 
+1123 ldsfld 040081B0  
+1128 call 060130CD  
+1133 ldc.r8  0.4 
+1142 ldsflda 04000743  
+1147 ldfld 04000717  
+1152 conv.r8   
+1153 mul   
+1154 add   
+1155 newobj 0A00001B  
+1160 ldloc.s  20 
+1162 ldsfld 040081B0  
+1167 call 060130CD  
+1172 ldc.r8  0.8 
+1181 ldsflda 04000743  
+1186 ldfld 04000717  
+1191 conv.r8   
+1192 mul   
+1193 add   
+1194 newobj 0A00001B  
+1199 ldloc.s  23 
+1201 ldsfld 0A000144  
+1206 call 06003DEF  
+1211 ldc.i4  67 
+1216 br   T20
+1221 nop   
+1222 ldloc.s  27 
+1224 ldloc.s  19 
+1226 ldloc.s  9 
+1228 call 06003E00  
+1233 ldc.i4  71 
+1238 ldsfld 0400816B  
+1243 ldfld 04008187  
+1248 brfalse   T20
+1253 pop   
+1254 ldc.i4  4 
+1259 br   T20
+1264 ldloca.s  0 
+1266 call 0600158D  
+1271 stloc.s  5 
+1273 ldc.i4  61 
+1278 br   T20
+1283 ldloc.s  25 
+1285 brtrue   T3556
+1290 ldc.i4  39 
+1295 br   T20
+1300 ldloc.s  24 
+1302 brtrue   T2367
+1307 ldc.i4  1 
+1312 ldsfld 0400816B  
+1317 ldfld 04008132  
+1322 brtrue   T20
+1327 pop   
+1328 ldc.i4  70 
+1333 br   T20
+1338 nop   
+1339 ldloc.s  0 
+1341 ldfld 0400072C  
+1346 ldc.i4.3  3 
+1347 ceq   
+1349 stloc.s  31 
+1351 ldc.i4  72 
+1356 ldsfld 0400816B  
+1361 ldfld 04008190  
+1366 brtrue   T20
+1371 pop   
+1372 ldc.i4  13 
+1377 br   T20
+1382 ldloca.s  8 
+1384 ldsflda 04000743  
+1389 ldfld 04000717  
+1394 conv.r8   
+1395 ldsfld 04000748  
+1400 mul   
+1401 call 0A00001B  
+1406 ldc.i4  9 
+1411 br   T20
+1416 ldloca.s  17 
+1418 ldc.i4.s  50 
+1420 conv.i8   
+1421 call 0A000167  
+1426 ldc.i4  5 
+1431 br   T20
+1436 nop   
+1437 ldloca.s  17 
+1439 ldc.i4.s  50 
+1441 conv.i8   
+1442 call 0A000167  
+1447 ldc.i4  32 
+1452 br   T20
+1457 nop   
+1458 ldloc.s  12 
+1460 ldloc.s  20 
+1462 ldloc.s  14 
+1464 ldsfld 040081B0  
+1469 call 060130CD  
+1474 ldloc.s  17 
+1476 ldsfld 040081B0  
+1481 call 060130CD  
+1486 ldc.r8  0.5 
+1495 mul   
+1496 sub   
+1497 newobj 0A00001B  
+1502 ldloc.s  20 
+1504 ldsfld 04001A80  
+1509 ldstr   
+1514 call 06003DD8  
+1519 ldc.i4  18 
+1524 br   T20
+1529 br   T1669
+1534 ldc.i4  66 
+1539 br   T20
+1544 ldloca.s  9 
+1546 ldsflda 04000743  
+1551 ldfld 04000717  
+1556 call 0A00016B  
+1561 ldc.i4  56 
+1566 br   T20
+1571 nop   
+1572 nop   
+1573 br   T3004
+1578 ldc.i4  43 
+1583 br   T20
+1588 ldloc.s  15 
+1590 ldloc.s  19 
+1592 ldloc.s  19 
+1594 ldloc.s  18 
+1596 ldsfld 040081E3  
+1601 call 06013199  
+1606 ldloc.s  11 
+1608 newobj 0A00016B  
+1613 ldc.i4.1  1 
+1614 call 06003DFE  
+1619 ldc.i4  14 
+1624 br   T20
+1629 ldloc.s  29 
+1631 ldloc.s  28 
+1633 ble   T399
+1638 ldc.i4  78 
+1643 ldsfld 0400816B  
+1648 ldfld 0400819F  
+1653 brfalse   T20
+1658 pop   
+1659 ldc.i4  4 
+1664 br   T20
+1669 ldloc.s  0 
+1671 ldfld 0400072C  
+1676 ldc.i4.1  1 
+1677 ceq   
+1679 stloc.s  26 
+1681 ldc.i4  7 
+1686 ldsfld 0400816B  
+1691 ldfld 0400814E  
+1696 brfalse   T20
+1701 pop   
+1702 ldc.i4  8 
+1707 br   T20
+1712 ldloc.s  13 
+1714 ldloc.s  18 
+1716 ldloc.s  14 
+1718 ldloc.s  13 
+1720 ldsfld 040081E3  
+1725 call 06013199  
+1730 ldloc.s  11 
+1732 newobj 0A00016B  
+1737 call 06003DFD  
+1742 ldc.i4  67 
+1747 ldsfld 0400816B  
+1752 ldfld 04008182  
+1757 brtrue   T20
+1762 pop   
+1763 ldc.i4  54 
+1768 br   T20
+1773 nop   
+1774 ret   
+1775 nop   
+1776 ldloc.s  27 
+1778 ldloc.s  19 
+1780 ldloc.s  27 
+1782 ldsfld 040081B0  
+1787 call 060130CD  
+1792 ldloc.s  17 
+1794 ldsfld 040081B0  
+1799 call 060130CD  
+1804 ldc.r8  0.5 
+1813 mul   
+1814 sub   
+1815 newobj 0A00001B  
+1820 ldloc.s  21 
+1822 ldsfld 04001A80  
+1827 ldstr   
+1832 call 06003DD8  
+1837 ldc.i4  70 
+1842 ldsfld 0400816B  
+1847 ldfld 04008167  
+1852 brfalse   T20
+1857 pop   
+1858 ldc.i4  36 
+1863 br   T20
+1868 ldloc.s  34 
+1870 brfalse   T3209
+1875 ldc.i4  76 
+1880 ldsfld 0400816B  
+1885 ldfld 04008155  
+1890 brtrue   T20
+1895 pop   
+1896 ldc.i4  21 
+1901 br   T20
+1906 br   T1629
+1911 ldc.i4  42 
+1916 br   T20
+1921 ldarg.1   
+1922 ldloc.s  3 
+1924 newobj 0A00016B  
+1929 ldsfld 040081E3  
+1934 call 06013199  
+1939 ldc.i4.2  2 
+1940 ldloc.s  11 
+1942 mul.ovf   
+1943 newobj 0A00016B  
+1948 ldsfld 040081BD  
+1953 call 06013101  
+1958 stloc.s  18 
+1960 ldc.i4  46 
+1965 ldsfld 0400816B  
+1970 ldfld 0400812B  
+1975 brfalse   T20
+1980 pop   
+1981 ldc.i4  0 
+1986 br   T20
+1991 nop   
+1992 ldloc.s  27 
+1994 ldloc.s  18 
+1996 ldloc.s  27 
+1998 ldsfld 040081B0  
+2003 call 060130CD  
+2008 ldloc.s  17 
+2010 ldsfld 040081B0  
+2015 call 060130CD  
+2020 ldc.r8  0.5 
+2029 mul   
+2030 sub   
+2031 newobj 0A00001B  
+2036 ldloc.s  20 
+2038 ldsfld 04001A80  
+2043 ldstr   
+2048 call 06003DD8  
+2053 ldc.i4  8 
+2058 br   T20
+2063 nop   
+2064 ldarg.0   
+2065 ldsfld 040081B0  
+2070 call 060130CD  
+2075 ldloc.s  4 
+2077 conv.r8   
+2078 ldc.r8  2 
+2087 div   
+2088 add   
+2089 newobj 0A00001B  
+2094 ldloc.s  22 
+2096 ldarg.0   
+2097 ldsfld 040081B0  
+2102 call 060130CD  
+2107 ldloc.s  4 
+2109 conv.r8   
+2110 ldc.r8  2 
+2119 div   
+2120 add   
+2121 newobj 0A00001B  
+2126 ldloc.s  18 
+2128 ldloc.s  11 
+2130 newobj 0A00016B  
+2135 ldsfld 040081E3  
+2140 call 06013199  
+2145 ldsfld 04001A80  
+2150 ldstr   
+2155 call 06003DD8  
+2160 ldc.i4  63 
+2165 br   T20
+2170 ldloc.s  26 
+2172 brtrue   T3447
+2177 ldc.i4  74 
+2182 ldsfld 0400816B  
+2187 ldfld 04008187  
+2192 brtrue   T20
+2197 pop   
+2198 ldc.i4  29 
+2203 br   T20
+2208 nop   
+2209 ldloc.s  1 
+2211 ldloc.s  2 
+2213 call 06001552  
+2218 stloc.s  23 
+2220 ldc.i4  34 
+2225 ldsfld 0400816B  
+2230 ldfld 04008149  
+2235 brtrue   T20
+2240 pop   
+2241 ldc.i4  18 
+2246 br   T20
+2251 br   T584
+2256 ldc.i4  12 
+2261 br   T20
+2266 ldloc.s  32 
+2268 brtrue   T999
+2273 ldc.i4  41 
+2278 br   T20
+2283 ldloc.s  0 
+2285 ldfld 04000726  
+2290 stloc.s  6 
+2292 ldc.i4  20 
+2297 br   T20
+2302 nop   
+2303 nop   
+2304 nop   
+2305 ldloc.s  0 
+2307 ldfld 0400072C  
+2312 ldc.i4.2  2 
+2313 ceq   
+2315 stloc.s  33 
+2317 ldc.i4  24 
+2322 br   T20
+2327 ldloc.s  0 
+2329 ldfld 0400072D  
+2334 stloc.s  2 
+2336 ldc.i4  85 
+2341 ldsfld 0400816B  
+2346 ldfld 04008176  
+2351 brfalse   T20
+2356 pop   
+2357 ldc.i4  45 
+2362 br   T20
+2367 ldloc.s  15 
+2369 stloc.s  14 
+2371 ldc.i4  16 
+2376 br   T20
+2381 ldloc.s  12 
+2383 ldloc.s  8 
+2385 ldsfld 040081E3  
+2390 call 06013199  
+2395 box   
+2400 ldloc.s  20 
+2402 box   
+2407 ldc.i4  797729971 
+2412 ldc.i4  2087826753 
+2417 xor   
+2418 ldsfld 0400816B  
+2423 ldfld 04008143  
+2428 xor   
+2429 call 06012C92  
+2434 call 06003E03  
+2439 ldc.i4  30 
+2444 br   T20
+2449 ldloc.s  18 
+2451 ldloc.s  17 
+2453 ldsfld 040081BD  
+2458 call 06013101  
+2463 stloc.s  20 
+2465 ldc.i4  27 
+2470 br   T12
+2475 nop   
+2476 nop   
+2477 br   T2209
+2482 ldc.i4  70 
+2487 ldsfld 0400816B  
+2492 ldfld 0400812A  
+2497 brtrue   T20
+2502 pop   
+2503 ldc.i4  80 
+2508 br   T20
+2513 ldarg.0   
+2514 ldloc.s  4 
+2516 newobj 0A00016B  
+2521 ldsfld 040081BD  
+2526 call 06013101  
+2531 ldc.i4.2  2 
+2532 ldloc.s  11 
+2534 mul.ovf   
+2535 newobj 0A00016B  
+2540 ldsfld 040081E3  
+2545 call 06013199  
+2550 stloc.s  14 
+2552 ldc.i4  64 
+2557 br   T20
+2562 nop   
+2563 ldsfld 04000744  
+2568 ldarg.2   
+2569 ldelem   
+2574 stloc.s  0 
+2576 ldc.i4  72 
+2581 br   T20
+2586 br   T444
+2591 ldc.i4  52 
+2596 ldsfld 0400816B  
+2601 ldfld 04008158  
+2606 brtrue   T20
+2611 pop   
+2612 ldc.i4  44 
+2617 br   T20
+2622 nop   
+2623 ldloc.s  12 
+2625 ldloc.s  22 
+2627 ldarg.0   
+2628 ldsfld 040081B0  
+2633 call 060130CD  
+2638 ldloc.s  4 
+2640 conv.r8   
+2641 ldc.r8  2 
+2650 div   
+2651 add   
+2652 newobj 0A00001B  
+2657 ldloc.s  22 
+2659 ldsfld 04001A80  
+2664 ldstr   
+2669 call 06003DD8  
+2674 ldc.i4  37 
+2679 br   T20
+2684 ldloc.s  21 
+2686 ldarg.1   
+2687 ldc.i4.s  50 
+2689 conv.i8   
+2690 newobj 0A000167  
+2695 ldsfld 040081BD  
+2700 call 06013101  
+2705 ldsfld 0400823D  
+2710 call 06013301  
+2715 stloc.s  21 
+2717 ldc.i4  55 
+2722 br   T20
+2727 nop   
+2728 ldloc.s  30 
+2730 ldloc.s  19 
+2732 ldloc.s  30 
+2734 ldsfld 040081B0  
+2739 call 060130CD  
+2744 ldloc.s  17 
+2746 ldsfld 040081B0  
+2751 call 060130CD  
+2756 ldc.r8  0.5 
+2765 mul   
+2766 sub   
+2767 newobj 0A00001B  
+2772 ldloc.s  21 
+2774 ldsfld 04001A80  
+2779 ldstr   
+2784 call 06003DD8  
+2789 ldc.i4  58 
+2794 br   T20
+2799 ldloc.s  30 
+2801 ldloc.s  18 
+2803 ldloc.s  30 
+2805 ldsfld 040081B0  
+2810 call 060130CD  
+2815 ldloc.s  17 
+2817 ldsfld 040081B0  
+2822 call 060130CD  
+2827 ldc.r8  0.5 
+2836 mul   
+2837 sub   
+2838 newobj 0A00001B  
+2843 ldloc.s  20 
+2845 ldsfld 04001A80  
+2850 ldstr   
+2855 call 06003DD8  
+2860 ldc.i4  17 
+2865 ldsfld 0400816B  
+2870 ldfld 0400812A  
+2875 brtrue   T20
+2880 pop   
+2881 ldc.i4  85 
+2886 br   T20
+2891 br   T2304
+2896 ldc.i4  27 
+2901 ldsfld 0400816B  
+2906 ldfld 04008144  
+2911 brtrue   T20
+2916 pop   
+2917 ldc.i4  28 
+2922 br   T20
+2927 ldarg.0   
+2928 ldc.i4.2  2 
+2929 ldloc.s  11 
+2931 mul.ovf   
+2932 newobj 0A00016B  
+2937 ldsfld 040081BD  
+2942 call 06013101  
+2947 stloc.s  13 
+2949 ldc.i4  60 
+2954 br   T12
+2959 ldloc.s  0 
+2961 ldfld 0400072C  
+2966 ldc.i4.1  1 
+2967 ceq   
+2969 stloc.s  34 
+2971 ldc.i4  40 
+2976 ldsfld 0400816B  
+2981 ldfld 04008127  
+2986 brtrue   T20
+2991 pop   
+2992 ldc.i4  48 
+2997 br   T20
+3002 nop   
+3003 nop   
+3004 ldloc.s  10 
+3006 ldfld 04000735  
+3011 ldloc.s  10 
+3013 ldfld 04000734  
+3018 call 06001553  
+3023 stloc.s  23 
+3025 ldc.i4  26 
+3030 br   T20
+3035 ldloca.s  15 
+3037 ldarg.0   
+3038 ldsfld 040081B0  
+3043 call 060130CD  
+3048 ldloc.s  4 
+3050 conv.r8   
+3051 ldc.r8  2 
+3060 div   
+3061 add   
+3062 call 0A00001B  
+3067 ldc.i4  25 
+3072 ldsfld 0400816B  
+3077 ldfld 04008146  
+3082 brtrue   T20
+3087 pop   
+3088 ldc.i4  11 
+3093 br   T20
+3098 ldloc.s  22 
+3100 ldloc.s  20 
+3102 ldc.i4.s  125 
+3104 conv.i8   
+3105 newobj 0A000167  
+3110 ldsfld 040081E3  
+3115 call 06013199  
+3120 ldsfld 0400823C  
+3125 call 060132FD  
+3130 stloc.s  22 
+3132 ldc.i4  3 
+3137 br   T20
+3142 ldarg.0   
+3143 ldsflda 04000743  
+3148 call 06001581  
+3153 ldsfld 040081E3  
+3158 call 06013199  
+3163 stloc.s  12 
+3165 ldc.i4  49 
+3170 br   T20
+3175 ldc.i4.1  1 
+3176 stloc.s  29 
+3178 ldc.i4  34 
+3183 ldsfld 0400816B  
+3188 ldfld 04008185  
+3193 brfalse   T20
+3198 pop   
+3199 ldc.i4  6 
+3204 br   T20
+3209 nop   
+3210 ldloc.s  13 
+3212 ldloc.s  19 
+3214 ldloc.s  14 
+3216 ldloc.s  13 
+3218 ldsfld 040081E3  
+3223 call 06013199  
+3228 ldloc.s  19 
+3230 ldloc.s  18 
+3232 ldsfld 040081E3  
+3237 call 06013199  
+3242 ldloc.s  11 
+3244 newobj 0A00016B  
+3249 ldc.i4.1  1 
+3250 call 06003DFB  
+3255 ldc.i4  57 
+3260 br   T20
+3265 ldloc.s  0 
+3267 ldfld 0400072B  
+3272 stloc.s  3 
+3274 ldc.i4  40 
+3279 ldsfld 0400816B  
+3284 ldfld 04008194  
+3289 brtrue   T20
+3294 pop   
+3295 ldc.i4  15 
+3300 br   T20
+3305 ldarg.1   
+3306 ldloc.s  3 
+3308 newobj 0A00016B  
+3313 ldsfld 040081E3  
+3318 call 06013199  
+3323 ldc.i4.s  50 
+3325 conv.i8   
+3326 newobj 0A000167  
+3331 ldsfld 040081E3  
+3336 call 06013199  
+3341 stloc.s  22 
+3343 ldc.i4  52 
+3348 br   T20
+3353 ldloc.s  1 
+3355 ldc.i4.1  1 
+3356 cgt   
+3358 stloc.s  25 
+3360 ldc.i4  22 
+3365 br   T20
+3370 ldloc.s  30 
+3372 ldloc.s  18 
+3374 ldloc.s  9 
+3376 call 06003E00  
+3381 ldc.i4  31 
+3386 br   T20
+3391 ldloc.s  20 
+3393 ldc.i4.s  125 
+3395 conv.i8   
+3396 newobj 0A000167  
+3401 ldsfld 040081BD  
+3406 call 06013101  
+3411 ldloc.s  19 
+3413 ldloc.s  17 
+3415 ldsfld 040081BD  
+3420 call 06013101  
+3425 ldsfld 0400823D  
+3430 call 06013301  
+3435 stloc.s  21 
+3437 ldc.i4  29 
+3442 br   T20
+3447 ldloc.s  15 
+3449 stloc.s  27 
+3451 ldc.i4  71 
+3456 ldsfld 0400816B  
+3461 ldfld 040081A6  
+3466 brtrue   T20
+3471 pop   
+3472 ldc.i4  12 
+3477 br   T20
+3482 ldloc.s  31 
+3484 brfalse   T857
+3489 ldc.i4  75 
+3494 br   T20
+3499 ldloc.s  1 
+3501 ldc.i4.1  1 
+3502 ceq   
+3504 stloc.s  24 
+3506 ldc.i4  21 
+3511 ldsfld 0400816B  
+3516 ldfld 04008170  
+3521 brfalse   T20
+3526 pop   
+3527 ldc.i4  25 
+3532 br   T20
+3537 ldloc.s  0 
+3539 ldfld 04000728  
+3544 stloc.s  7 
+3546 ldc.i4  59 
+3551 br   T20
+3556 ldloc.s  14 
+3558 ldloc.s  13 
+3560 ldsfld 040081E3  
+3565 call 06013199  
+3570 ldloc.s  1 
+3572 ldc.i4.1  1 
+3573 sub.ovf   
+3574 newobj 0A00016B  
+3579 ldsfld 04008266  
+3584 call 060133A5  
+3589 stloc.s  35 
+3591 ldc.i4  50 
+3596 ldsfld 0400816B  
+3601 ldfld 04008194  
+3606 brtrue   T20
+3611 pop   
+3612 ldc.i4  0 
+3617 br   T20
+3622 nop   
+3623 ldloc.s  12 
+3625 ldloc.s  21 
+3627 ldloc.s  14 
+3629 ldsfld 040081B0  
+3634 call 060130CD  
+3639 ldloc.s  17 
+3641 ldsfld 040081B0  
+3646 call 060130CD  
+3651 ldc.r8  0.5 
+3660 mul   
+3661 sub   
+3662 newobj 0A00001B  
+3667 ldloc.s  21 
+3669 ldsfld 04001A80  
+3674 ldstr   
+3679 call 06003DD8  
+3684 ldc.i4  65 
+3689 br   T20
+3694 ldloc.s  12 
+3696 ldloc.s  8 
+3698 ldsfld 040081E3  
+3703 call 06013199  
+3708 box   
+3713 ldloc.s  22 
+3715 box   
+3720 ldc.i4  -1371341786 
+3725 neg   
+3726 ldc.i4  1633432815 
+3731 xor   
+3732 ldsfld 0400816B  
+3737 ldfld 0400816E  
+3742 xor   
+3743 call 06012C92  
+3748 call 06003E03  
+3753 ldc.i4  10 
+3758 ldsfld 0400816B  
+3763 ldfld 04008176  
+3768 brtrue   T20
+3773 pop   
+3774 ldc.i4  83 
+3779 br   T20

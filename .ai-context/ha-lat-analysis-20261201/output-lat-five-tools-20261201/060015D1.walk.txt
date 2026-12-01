@@ -1,0 +1,8 @@
+REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
+RET conds: brtrue@701=F[brtrue T716 ldc.i4 20 br T20 ldloc.s 7] ; beq@122=F[ldloc 0 switch T629,508,682,665,532,460,741,345,199,699,388,424,631,251,217,803,716,760,775,329,184,146 ldloc 0 ldc.i4 28] ; beq@136=F[ldc.i4 28 beq T236 ldloc 0 ldc.i4 1009] ; brtrue@148=F[ldc.i4 1009 beq T16 br T775 ldloc.s 8] ; brfalse@168=F[brtrue T424 ldc.i4 18 ldsfld 0400816B ldfld 0400814D] ; brtrue@833=F[stloc.s 4 ldc.i4 0 ldsfld 0400816B ldfld 04008166] ; brtrue@684=F[brfalse T532 ldc.i4 5 br T12 ldloc.s 5] ; brfalse@867=F[stloc.s 9 ldc.i4 19 ldsfld 0400816B ldfld 04008132] ; brfalse@667=F[stloc.s 8 ldc.i4 21 br T20 ldloc.s 9] ; brtrue@313=T[call 060131B9 ldc.i4 0 ldsfld 0400816B ldfld 04008162]
+     calls: DvIS383jk4YXVO3b3U1.TbI3vXBX4T > Qjt1KfuWSZ00rIbLYaO.TbI3vXBX4T > NnyXXlwiFXaGetCcj36.TbI3vXBX4T > clsFunc.Get_Window > b3pjCf2O8K2fEPoKoIB.TbI3vXBX4T > khqQ7GwMQy5g0SMcKqh.TbI3vXBX4T > GSjarbwhBynmHQT43Fc.TbI3vXBX4T > molFunc.Return_ObjectArray_from_SelectionSet_Polyline > oMu6jVbdhHEH79DDhU.iX38Xvt6D > Jkf1SgR1hSmlupYtRrY.TbI3vXBX4T > oMu6jVbdhHEH79DDhU.iX38Xvt6D > lEUulcw6itw1rReefYT.TbI3vXBX4T
+dispatcher 20 states 22 explored nodes 214
+states reached [0, 1, 2, 3, 5, 6, 7, 8, 9, 12, 13, 14, 17, 18, 19, 20, 21]
+states NOT reached [4, 10, 11, 15, 16]
+note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
+ret paths 1

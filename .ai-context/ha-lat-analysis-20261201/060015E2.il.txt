@@ -1,0 +1,152 @@
+0 br.s   T7
+2 call 5B3A1D76  
+7 ldc.i4  7 
+12 stloc  1 
+16 ldloc  1 
+20 switch   T555,334,194,269,540,372,287,353,118,460,312,503,445,406,351
+85 ldloc  1 
+89 ldc.i4  21 
+94 beq   T252
+99 ldloc  1 
+103 ldc.i4  1002 
+108 beq   T16
+113 br   T555
+118 ldloc.s  4 
+120 ldc.i4  -119447468 
+125 ldc.i4  -1137269997 
+130 xor   
+131 ldsfld 0400816B  
+136 ldfld 0400814D  
+141 xor   
+142 call 06012C92  
+147 ldc.i4.0  0 
+148 ldsfld 040081C8  
+153 call 0601312D  
+158 brfalse   T194
+163 ldc.i4  14 
+168 ldsfld 0400816B  
+173 ldfld 04008146  
+178 brtrue   T20
+183 pop   
+184 ldc.i4  0 
+189 br   T20
+194 nop   
+195 ldarg.2   
+196 ldsfld 0400845A  
+201 call 06013B75  
+206 ldsfld 0400845B  
+211 call 06013B79  
+216 brtrue   T610
+221 ldc.i4  5 
+226 ldsfld 0400816B  
+231 ldfld 04008187  
+236 brtrue   T20
+241 pop   
+242 ldc.i4  5 
+247 br   T20
+252 ldloc.s  3 
+254 brfalse   T408
+259 ldc.i4  9 
+264 br   T20
+269 nop   
+270 nop   
+271 nop   
+272 br   T351
+277 ldc.i4  11 
+282 br   T20
+287 nop   
+288 ldloc.s  0 
+290 ldsfld 04008253  
+295 call 06013359  
+300 stloc.s  4 
+302 ldc.i4  8 
+307 br   T20
+312 ldarg.2   
+313 ldc.i4.1  1 
+314 ldsfld 0400845E  
+319 call 06013B85  
+324 ldc.i4  3 
+329 br   T20
+334 ldloc.s  2 
+336 brtrue   T312
+341 ldc.i4  4 
+346 br   T20
+351 nop   
+352 ret   
+353 nop   
+354 ldarg.1   
+355 isinst   
+360 stloc.s  0 
+362 ldc.i4  6 
+367 br   T20
+372 ldarg.2   
+373 ldsfld 0400845C  
+378 call 06013B7D  
+383 ldsfld 0400845D  
+388 call 06013B81  
+393 ldc.i4.1  1 
+394 ceq   
+396 br   T611
+401 br   T610
+406 nop   
+407 nop   
+408 nop   
+409 br   T351
+414 ldc.i4  17 
+419 ldsfld 0400816B  
+424 ldfld 04008145  
+429 brtrue   T20
+434 pop   
+435 ldc.i4  14 
+440 br   T20
+445 br   T351
+450 ldc.i4  2 
+455 br   T12
+460 ldarg.2   
+461 ldc.i4.1  1 
+462 ldsfld 0400845E  
+467 call 06013B85  
+472 ldc.i4  20 
+477 ldsfld 0400816B  
+482 ldfld 0400814B  
+487 brfalse   T20
+492 pop   
+493 ldc.i4  13 
+498 br   T20
+503 nop   
+504 ldarg.2   
+505 ldsfld 0400845A  
+510 call 06013B75  
+515 ldsfld 0400845B  
+520 call 06013B79  
+525 ldc.i4.0  0 
+526 ceq   
+528 stloc.s  3 
+530 ldc.i4  21 
+535 br   T12
+540 br   T271
+545 ldc.i4  10 
+550 br   T20
+555 ldloc.s  4 
+557 ldc.i4  2005110421 
+562 ldc.i4  641105674 
+567 xor   
+568 ldsfld 0400816B  
+573 ldfld 04008149  
+578 xor   
+579 call 06012C92  
+584 ldc.i4.0  0 
+585 ldsfld 040081C8  
+590 call 0601312D  
+595 brfalse   T503
+600 ldc.i4  12 
+605 br   T20
+610 ldc.i4.0  0 
+611 stloc.s  2 
+613 ldc.i4  1 
+618 ldsfld 0400816B  
+623 ldfld 0400814B  
+628 brtrue   T20
+633 pop   
+634 ldc.i4  12 
+639 br   T20

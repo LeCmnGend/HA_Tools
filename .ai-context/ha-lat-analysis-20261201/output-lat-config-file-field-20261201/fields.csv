@@ -1,0 +1,3 @@
+﻿"stage","token","name","declaring_type","field_type","is_static","read_status","value","err"
+"after_init","04001A57","File_KCS_Config","kcs_common.clsSYS_VAR","System.String","True","VALUE","str:C:\KetcauSoft\Com\KCS Config v2023.txt",""
+"after_init","04001A89","SYS_L_LANH_TO","kcs_common.clsSYS_VAR","System.String","True","NULL_VALUE","null",""

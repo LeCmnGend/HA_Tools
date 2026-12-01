@@ -1,0 +1,25 @@
+pc=57 state={"0":6} ldsfld 04001A57 [File_KCS_Config]                 
+pc=5c state={"0":6} ldsfld 040082B9 [System.IO.File (asm mscorlib).Exists]                 
+pc=61 state={"0":6} call 060134F1     {System.IO.File (asm mscorlib).Exists}  args=["File_KCS_Config","System.IO.File (asm mscorlib).Exists"] exprArgs=["File_KCS_Config","System.IO.File (asm mscorlib).Exists"] callArgs=["File_KCS_Config"] byrefArgs=[] watchedLocals={}       
+pc=83 state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=c9 state={"0":13} call 06003034       args=[] exprArgs=[] callArgs=[] byrefArgs=[] watchedLocals={}       
+pc=d3 state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=113 state={"0":13} ldsfld 04001A57 [File_KCS_Config]                 
+pc=119 state={"0":13} newobj 0A0002DB       args=["File_KCS_Config",1] exprArgs=["File_KCS_Config",1] callArgs=["File_KCS_Config",1] byrefArgs=[] watchedLocals={}       
+pc=125 state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=143 state={"0":13} ldsfld 040082BE [System.IO.StreamReader (asm mscorlib).ReadLine]                 
+pc=148 state={"0":13} call 06013505     {System.IO.StreamReader (asm mscorlib).ReadLine}  args=["obj","System.IO.StreamReader (asm mscorlib).ReadLine"] exprArgs=["newobj(0A0002DB:File_KCS_Config,1)","System.IO.StreamReader (asm mscorlib).ReadLine"] callArgs=["newobj(0A0002DB:File_KCS_Config,1)"] byrefArgs=[] watchedLocals={}       
+pc=154 state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=1a2 state={"0":13} call 06003033       args=["obj"] exprArgs=["System.IO.StreamReader (asm mscorlib).ReadLine(newobj(0A0002DB:File_KCS_Config,1))"] callArgs=["System.IO.StreamReader (asm mscorlib).ReadLine(newobj(0A0002DB:File_KCS_Config,1))"] byrefArgs=[] watchedLocals={}       
+pc=1ac state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=1cd state={"0":13} ldsfld 040081FF [Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).SetProjectError]                 
+pc=1d2 state={"0":13} call 06013209     {Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).SetProjectError}  args=["U","U","Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).SetProjectError"] exprArgs=["U","U","Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).SetProjectError"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=1de state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=244 state={"0":13} call 06003034       args=["U"] exprArgs=["U"] callArgs=["U"] byrefArgs=[] watchedLocals={}       
+pc=24e state={"0":13} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+pc=22f state={"0":13} ldsfld 04008202 [Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).ClearProjectError]                 
+pc=234 state={"0":13} call 06013215     {Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).ClearProjectError}  args=["U","U","Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).ClearProjectError"] exprArgs=["U","U","Microsoft.VisualBasic.CompilerServices.ProjectData (asm Microsoft.VisualBasic).ClearProjectError"] callArgs=[] byrefArgs=[] watchedLocals={}       
+pc=a0 state={"0":5} ldsfld 040082BF [System.IO.StreamReader (asm mscorlib).Close]                 
+pc=a5 state={"0":5} call 06013509     {System.IO.StreamReader (asm mscorlib).Close}  args=["U","U","U","obj","System.IO.StreamReader (asm mscorlib).Close"] exprArgs=["U","U","U","newobj(0A0002DB:File_KCS_Config,1)","System.IO.StreamReader (asm mscorlib).Close"] callArgs=["newobj(0A0002DB:File_KCS_Config,1)"] byrefArgs=[] watchedLocals={}       
+pc=af state={"0":5} ldsfld 0400816B [m_ada22846e11640319a8e061754ab65f9]                 
+# steps=122 events=24 visited=122
