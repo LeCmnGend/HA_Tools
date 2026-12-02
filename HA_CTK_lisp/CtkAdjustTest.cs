@@ -1,15 +1,23 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.IO;
 using System.Linq;
+using System.Reflection;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Markup;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using Autodesk.AutoCAD.DatabaseServices;
-using Forms = System.Windows.Forms;
 
 namespace HA_CTK
 {
     // shortcut: test form and writeback are provisional until both original TKM paths are fully traced.
     internal static class CtkAdjustTest
     {
+        private static readonly string[] SingleFieldKeys = { "SH", "DK", "SL1", "SLCK", "L1", "L2", "L3", "L4", "L5", "L6", "L7", "M", "R", "D", "H", "A", "A1", "A2" };
+
         internal static bool Edit(Database db, ObjectId[] ids, bool ctm = false)
         {
             var rows = new List<Dictionary<string, string>>();
@@ -49,128 +57,122 @@ namespace HA_CTK
             bool single = ids.Length == 1;
             var sortedElevations = elevations.OrderByDescending(y => y).ToArray();
             string[] main = { "SH", "DK", "SL1", "SLCK" };
-            var inputs = new Dictionary<string, Forms.TextBox>(StringComparer.OrdinalIgnoreCase);
-            Forms.TableLayoutPanel singleGrid = null;
-            Forms.Panel singleHeader = null;
-            using (var form = new Forms.Form { Text = single ? "Hiệu chỉnh 1 cấu kiện" : "Hiệu chỉnh nhiều", Width = single ? 450 : 200, Height = single ? 300 : 270, StartPosition = Forms.FormStartPosition.CenterScreen, AutoScroll = false, MaximizeBox = false, MinimizeBox = false, ShowInTaskbar = false, Padding = new Forms.Padding(5) })
+            var inputs = new Dictionary<string, TextBox>(StringComparer.OrdinalIgnoreCase);
+            // Original TKM (vHieuChinhNhieu) and CTM (vHieuChinhMot) layouts, recovered from kcs dsg.dll.
+            Window form = LoadForm(single ? "CtkCtmForm.xaml" : "CtkTkmForm.xaml");
+            AttachHeader(form);
+            if (single)
             {
-                    form.FormBorderStyle = Forms.FormBorderStyle.None;
-                    form.BackColor = System.Drawing.Color.White;
-                    var header = new Forms.Panel { Dock = Forms.DockStyle.Top, Height = 26, BackColor = System.Drawing.Color.FromArgb(56, 142, 60) };
-                    var title = new Forms.Label { Text = single ? "☰   Hiệu chỉnh thống kê" : "☰   Hiệu chỉnh nhiều", Dock = Forms.DockStyle.Fill, ForeColor = System.Drawing.Color.White, TextAlign = System.Drawing.ContentAlignment.MiddleLeft, Padding = new Forms.Padding(10, 0, 0, 0) };
-                    var close = new Forms.Button { Text = "×", Dock = Forms.DockStyle.Right, Width = 20, Height = 20, FlatStyle = Forms.FlatStyle.Flat, ForeColor = System.Drawing.Color.White, DialogResult = Forms.DialogResult.Cancel, TabStop = false, Margin = new Forms.Padding(0, 3, 5, 0) };
-                    close.FlatAppearance.BorderSize = 0;
-                    header.Controls.Add(title); header.Controls.Add(close);
-                    System.Drawing.Point dragStart = System.Drawing.Point.Empty;
-                    title.MouseDown += (sender, e) => { if (e.Button == Forms.MouseButtons.Left) dragStart = e.Location; };
-                    title.MouseMove += (sender, e) => { if (e.Button == Forms.MouseButtons.Left) { var p = form.PointToScreen(e.Location); form.Location = new System.Drawing.Point(p.X - dragStart.X, p.Y - dragStart.Y); } };
-                    singleHeader = header;
-                if (single)
+                string mask = GeometryMask(rows[0]["_BLOCK"]);
+                foreach (string key in SingleFieldKeys)
                 {
-                    var grid = new Forms.TableLayoutPanel { Dock = Forms.DockStyle.Top, AutoSize = true, AutoSizeMode = Forms.AutoSizeMode.GrowAndShrink, ColumnCount = 8, RowCount = 5, Padding = new Forms.Padding(10) };
-                    singleGrid = grid;
-                    for (int i = 0; i < 8; i++)
-                        grid.ColumnStyles.Add(i % 2 == 0
-                            ? new Forms.ColumnStyle(Forms.SizeType.Absolute, 30)
-                            : new Forms.ColumnStyle(Forms.SizeType.Percent, 25));
-                    for (int i = 0; i < 5; i++) grid.RowStyles.Add(new Forms.RowStyle(Forms.SizeType.AutoSize));
-                    string mask = GeometryMask(rows[0]["_BLOCK"]);
-                    Action<string, int, int> addField = (key, column, row) =>
+                    var box = (TextBox)form.FindName("txt" + key);
+                    var label = form.FindName("lbl" + key) as Label;
+                    bool shown = Array.IndexOf(main, key) >= 0 || (mask == null ? rows[0].ContainsKey(key) || (key == "L1" && rows[0].ContainsKey("BUOC")) : Array.IndexOf(mask.Split(','), key) >= 0);
+                    if (!shown)
                     {
-                        if (key == null || (Array.IndexOf(main, key) < 0 && (mask == null ? !rows[0].ContainsKey(key) && !(key == "L1" && rows[0].ContainsKey("BUOC")) : Array.IndexOf(mask.Split(','), key) < 0))) return;
-                        var label = new Forms.Label { Text = key, Dock = Forms.DockStyle.Fill, AutoSize = false, Margin = Forms.Padding.Empty, TextAlign = System.Drawing.ContentAlignment.MiddleLeft };
-                        string value = Array.IndexOf(main, key) >= 0 ? Initial(rows[0], key, true) : rows[0].TryGetValue(key, out string found) ? found : key == "L1" && rows[0].TryGetValue("BUOC", out string step) ? step : "";
-                        var box = new Forms.TextBox { Width = 50, Height = 24, Anchor = Forms.AnchorStyles.Left, Margin = new Forms.Padding(0, 3, 0, 3), Text = value };
-                        box.LostFocus += (sender, e) => box.SelectAll();
-                        grid.Controls.Add(label, column, row);
-                        grid.Controls.Add(box, column + 1, row);
-                        inputs.Add(key, box);
-                    };
-                    addField("SH", 0, 0); addField("DK", 0, 1); addField("SL1", 0, 2); addField("SLCK", 0, 3); addField("L1", 0, 4);
-                    addField("L2", 2, 0); addField("L3", 2, 1); addField("L4", 2, 2); addField("L5", 2, 3); addField("L6", 2, 4);
-                    addField("L7", 4, 0); addField("M", 4, 1); addField("R", 4, 2); addField("D", 4, 3); addField("H", 4, 4);
-                    addField("A", 6, 0); addField("A1", 6, 1); addField("A2", 6, 2);
-                    if (inputs.TryGetValue("M", out var m) && int.TryParse(rows[0]["_BLOCK"].Substring(3), out int type) && AutoMType(type))
-                        inputs["DK"].TextChanged += (sender, e) => UpdateM(inputs["DK"].Text, m);
-                    form.Controls.Add(grid);
-                }
-                else
-                {
-                    var panel = new Forms.TableLayoutPanel { Dock = Forms.DockStyle.Fill, Padding = new Forms.Padding(10), ColumnCount = 2, RowCount = 4 };
-                    panel.ColumnStyles.Add(new Forms.ColumnStyle(Forms.SizeType.Absolute, 44));
-                    panel.ColumnStyles.Add(new Forms.ColumnStyle(Forms.SizeType.Percent, 100));
-                    for (int i = 0; i < 4; i++) panel.RowStyles.Add(new Forms.RowStyle(Forms.SizeType.Percent, 25));
-                    for (int i = 0; i < main.Length; i++)
-                    {
-                        string key = main[i];
-                        panel.Controls.Add(new Forms.Label { Text = key, Dock = Forms.DockStyle.Fill, Margin = Forms.Padding.Empty, TextAlign = System.Drawing.ContentAlignment.MiddleLeft }, 0, i);
-                        var box = new Forms.TextBox { Width = 100, MinimumSize = new System.Drawing.Size(0, 24), Anchor = Forms.AnchorStyles.None, Margin = new Forms.Padding(5, 2, 0, 2) };
-                        box.LostFocus += (sender, e) => box.SelectAll();
-                        panel.Controls.Add(box, 1, i); inputs.Add(key, box);
+                        box.Visibility = System.Windows.Visibility.Collapsed;
+                        if (label != null) label.Visibility = System.Windows.Visibility.Collapsed;
+                        continue;
                     }
-                    form.Controls.Add(panel);
+                    box.Text = Array.IndexOf(main, key) >= 0 ? Initial(rows[0], key, true) : rows[0].TryGetValue(key, out string found) ? found : key == "L1" && rows[0].TryGetValue("BUOC", out string step) ? step : "";
+                    box.LostFocus += (sender, e) => box.SelectAll();
+                    inputs.Add(key, box);
                 }
-                form.Controls.Add(header);
-                 var ok = new Forms.Button { Text = "Hoàn thành", DialogResult = Forms.DialogResult.OK, Width = 80, Height = 36, Margin = Forms.Padding.Empty };
-                 var cancel = new Forms.Button { Text = "Hủy bỏ", DialogResult = Forms.DialogResult.Cancel, Width = 60, Height = 36, Margin = new Forms.Padding(2, 0, 0, 0) };
-                var buttons = new Forms.FlowLayoutPanel { Dock = Forms.DockStyle.Bottom, Height = 80, FlowDirection = Forms.FlowDirection.LeftToRight };
-                buttons.Resize += (sender, e) => buttons.Padding = new Forms.Padding(Math.Max(0, (buttons.ClientSize.Width - ok.Width - cancel.Width - ok.Margin.Horizontal - cancel.Margin.Horizontal) / 2), 19, 0, 0);
-                ok.BackColor = System.Drawing.Color.FromArgb(13, 110, 253); ok.ForeColor = System.Drawing.Color.White; cancel.BackColor = System.Drawing.Color.FromArgb(237, 27, 36); cancel.ForeColor = System.Drawing.Color.White; ok.FlatStyle = cancel.FlatStyle = Forms.FlatStyle.Flat;
-                buttons.Controls.Add(ok); buttons.Controls.Add(cancel); form.Controls.Add(buttons); form.AcceptButton = ok; form.CancelButton = cancel;
-                if (single)
+                if (inputs.TryGetValue("M", out var m) && int.TryParse(rows[0]["_BLOCK"].Substring(3), out int type) && AutoMType(type))
+                    inputs["DK"].TextChanged += (sender, e) => UpdateM(inputs["DK"].Text, m);
+            }
+            else
+            {
+                foreach (string key in main)
                 {
-                    form.PerformLayout();
-                    form.ClientSize = new System.Drawing.Size(form.ClientSize.Width, singleHeader.Height + singleGrid.PreferredSize.Height + buttons.Height);
+                    var box = (TextBox)form.FindName("txt" + key);
+                    box.LostFocus += (sender, e) => box.SelectAll();
+                    inputs.Add(key, box);
                 }
-                if (single) ok.Click += (sender, e) => ValidateSingle(form, inputs, rows[0]["_BLOCK"]);
-                else if (!ctm) ok.Click += (sender, e) => ValidateMultiple(form, inputs);
-                if (form.ShowDialog() != Forms.DialogResult.OK) return false;
-                // Multi-block updates apply numeric fields only when the converted value is positive.
-                if (!single && inputs["SH"].Text.Length == 0 && new[] { "DK", "SL1", "SLCK" }.All(key => inputs[key].Text.Length == 0 || Math.Round(Microsoft.VisualBasic.Conversion.Val(inputs[key].Text)) == 0)) return false;
-                if (ctm && rows.Any(fields => Number(fields, "SL1") == 0))
+            }
+            var ok = (Button)form.FindName("butOK");
+            ok.Click += (sender, e) =>
+            {
+                bool valid = single ? ValidateSingle(inputs, rows[0]["_BLOCK"]) : ctm || ValidateMultiple(inputs);
+                if (valid) form.DialogResult = true;
+            };
+            if (form.ShowDialog() != true) return false;
+            // Multi-block updates apply numeric fields only when the converted value is positive.
+            if (!single && inputs["SH"].Text.Length == 0 && new[] { "DK", "SL1", "SLCK" }.All(key => inputs[key].Text.Length == 0 || Math.Round(Microsoft.VisualBasic.Conversion.Val(inputs[key].Text)) == 0)) return false;
+            if (ctm && rows.Any(fields => Number(fields, "SL1") == 0))
+            {
+                MessageBox.Show("Số lượng cấu kiện = 0", "Lỗi:");
+                return false;
+            }
+            var settings = HaCtkSettings.Load(@"C:\HA_TOOL\HA_CONFIG\HA_Config.txt");
+            using (var tr = db.TransactionManager.StartTransaction())
+            {
+                for (int i = 0; i < ids.Length; i++)
                 {
-                    Forms.MessageBox.Show("Số lượng cấu kiện = 0", "Lỗi:");
-                    return false;
-                }
-                var settings = HaCtkSettings.Load(@"C:\HA_TOOL\HA_CONFIG\HA_Config.txt");
-                using (var tr = db.TransactionManager.StartTransaction())
-                {
-                    for (int i = 0; i < ids.Length; i++)
-                    {
-                        var fields = rows[i];
-                        foreach (var item in inputs)
-                            if (item.Value.Text.Length > 0)
-                            {
-                                // shortcut: TK_67 mapping remains provisional pending its original fall-through trace.
-                                bool special = single && (fields["_BLOCK"].Equals("TK_66", StringComparison.OrdinalIgnoreCase) || fields["_BLOCK"].Equals("TK_67", StringComparison.OrdinalIgnoreCase));
-                                string key = special && item.Key == "SL1" && fields.ContainsKey("SV") ? "SV" : item.Key;
-                                string value = item.Key != "SH" ? checked((int)Math.Round(Microsoft.VisualBasic.Conversion.Val(item.Value.Text))).ToString(CultureInfo.CurrentCulture) : item.Value.Text;
-                                if (!single && item.Key != "SH" && int.Parse(value, CultureInfo.CurrentCulture) <= 0) continue;
-                                if (!single && item.Key == "SH")
-                                {
-                                    int rank = Array.FindIndex(sortedElevations, y => Math.Floor(y) == Math.Floor(elevations[i]));
-                                    value = (Microsoft.VisualBasic.Conversion.Val(value) + rank).ToString(CultureInfo.CurrentCulture);
-                                }
-                                if (key == "SLCK" || fields.ContainsKey(key)) fields[key] = value;
-                                if (single && item.Key == "L1" && fields.ContainsKey("BUOC")) fields["BUOC"] = value;
-                            }
-                        Recalculate(fields, settings, single, ctm);
-                        var block = (BlockReference)tr.GetObject(ids[i], OpenMode.ForRead);
-                        foreach (ObjectId aid in block.AttributeCollection)
+                    var fields = rows[i];
+                    foreach (var item in inputs)
+                        if (item.Value.Text.Length > 0)
                         {
-                            var attribute = tr.GetObject(aid, OpenMode.ForWrite) as AttributeReference;
-                            // Multi-block original V176 writes only these seven tags.
-                            if (!single && attribute != null && !new[] { "SH", "DK", "DAI", "SL1", "SLA", "DT", "TL" }.Contains(attribute.Tag, StringComparer.OrdinalIgnoreCase)) continue;
-                            if (attribute != null && fields.TryGetValue(attribute.Tag, out string text)) attribute.TextString = text;
+                            // shortcut: TK_67 mapping remains provisional pending its original fall-through trace.
+                            bool special = single && (fields["_BLOCK"].Equals("TK_66", StringComparison.OrdinalIgnoreCase) || fields["_BLOCK"].Equals("TK_67", StringComparison.OrdinalIgnoreCase));
+                            string key = special && item.Key == "SL1" && fields.ContainsKey("SV") ? "SV" : item.Key;
+                            string value = item.Key != "SH" ? checked((int)Math.Round(Microsoft.VisualBasic.Conversion.Val(item.Value.Text))).ToString(CultureInfo.CurrentCulture) : item.Value.Text;
+                            if (!single && item.Key != "SH" && int.Parse(value, CultureInfo.CurrentCulture) <= 0) continue;
+                            if (!single && item.Key == "SH")
+                            {
+                                int rank = Array.FindIndex(sortedElevations, y => Math.Floor(y) == Math.Floor(elevations[i]));
+                                value = (Microsoft.VisualBasic.Conversion.Val(value) + rank).ToString(CultureInfo.CurrentCulture);
+                            }
+                            if (key == "SLCK" || fields.ContainsKey(key)) fields[key] = value;
+                            if (single && item.Key == "L1" && fields.ContainsKey("BUOC")) fields["BUOC"] = value;
                         }
+                    Recalculate(fields, settings, single, ctm);
+                    var block = (BlockReference)tr.GetObject(ids[i], OpenMode.ForRead);
+                    foreach (ObjectId aid in block.AttributeCollection)
+                    {
+                        var attribute = tr.GetObject(aid, OpenMode.ForWrite) as AttributeReference;
+                        // Multi-block original V176 writes only these seven tags.
+                        if (!single && attribute != null && !new[] { "SH", "DK", "DAI", "SL1", "SLA", "DT", "TL" }.Contains(attribute.Tag, StringComparer.OrdinalIgnoreCase)) continue;
+                        if (attribute != null && fields.TryGetValue(attribute.Tag, out string text)) attribute.TextString = text;
                     }
-                    tr.Commit();
                 }
-                return true;
+                tr.Commit();
+            }
+            return true;
+        }
+
+        private static Window LoadForm(string fileName)
+        {
+            using (Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("HA_CTK.Resources." + fileName))
+            {
+                if (stream == null) throw new InvalidOperationException("Khong tim thay giao dien hieu chinh: " + fileName);
+                return (Window)XamlReader.Load(stream);
             }
         }
 
-        private static void ValidateMultiple(Forms.Form form, Dictionary<string, Forms.TextBox> inputs)
+        private static void AttachHeader(Window form)
+        {
+            var titleBar = (FrameworkElement)form.FindName("titleBar");
+            titleBar.MouseLeftButtonDown += (sender, e) =>
+            {
+                if (e.ButtonState == System.Windows.Input.MouseButtonState.Pressed && !IsInsideButton(e.OriginalSource as DependencyObject, titleBar)) form.DragMove();
+            };
+            using (Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("HA_CTK.Resources.favicon.ico"))
+            {
+                if (stream != null)
+                    ((System.Windows.Controls.Image)form.FindName("icon")).Source = BitmapFrame.Create(stream, BitmapCreateOptions.None, BitmapCacheOption.OnLoad);
+            }
+        }
+
+        private static bool IsInsideButton(DependencyObject source, DependencyObject stop)
+        {
+            for (var current = source; current != null && current != stop; current = VisualTreeHelper.GetParent(current))
+                if (current is Button) return true;
+            return false;
+        }
+
+        private static bool ValidateMultiple(Dictionary<string, TextBox> inputs)
         {
             foreach (string key in new[] { "SH", "DK", "SL1", "SLCK" })
             {
@@ -180,13 +182,13 @@ namespace HA_CTK
                 if (key != "SH") value = Math.Round(value);
                 if ((key == "DK" && value > 40) || (key != "DK" && value < 1) || value > int.MaxValue || value < int.MinValue)
                 {
-                    form.DialogResult = Forms.DialogResult.None;
                     string message = key == "DK" ? "Đường kính không đúng!" : key + " phải là số nguyên > 1!";
-                    Forms.MessageBox.Show(message, "Lỗi:");
+                    MessageBox.Show(message, "Lỗi:");
                     inputs[key].Focus();
-                    return;
+                    return false;
                 }
             }
+            return true;
         }
 
         private static bool AutoMType(int type)
@@ -198,7 +200,7 @@ namespace HA_CTK
             }
         }
 
-        private static void UpdateM(string text, Forms.TextBox m)
+        private static void UpdateM(string text, TextBox m)
         {
             // shortcut: empty or invalid diameter keeps M until original exception handling is verified.
             double diameter;
@@ -210,7 +212,7 @@ namespace HA_CTK
             else if (diameter >= 11) m.Text = "100";
         }
 
-        private static void ValidateSingle(Forms.Form form, Dictionary<string, Forms.TextBox> inputs, string blockName)
+        private static bool ValidateSingle(Dictionary<string, TextBox> inputs, string blockName)
         {
             int.TryParse(blockName.Substring(3), out int type);
             // shortcut: types outside 1..66 and mutable original guards still need runtime verification.
@@ -232,13 +234,13 @@ namespace HA_CTK
                 double value = Math.Round(Microsoft.VisualBasic.Conversion.Val(inputs[key].Text));
                 if ((key == "DK" && value > 40) || (key != "DK" && value < 1))
                 {
-                    form.DialogResult = Forms.DialogResult.None;
                     string message = key == "DK" ? "Đường kính" : key == "SL1" || key == "SLCK" ? "Số lượng" : key;
-                    Forms.MessageBox.Show(message + " không đúng!", "Lỗi:");
+                    MessageBox.Show(message + " không đúng!", "Lỗi:");
                     inputs[key].Focus();
-                    return;
+                    return false;
                 }
             }
+            return true;
         }
 
         private static string GeometryMask(string blockName)

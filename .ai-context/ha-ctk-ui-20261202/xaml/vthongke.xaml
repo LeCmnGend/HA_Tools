@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="kcs_rcs_wpf.vThongKe" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_rcs_wpf" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vMain" AllowsTransparency="True" Background="#00FFFFFF" ResizeMode="NoResize" SizeToContent="WidthAndHeight" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_BorderStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_MenuItemStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_TextBoxStyle.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_LabelStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Grid.ColumnSpan="2" Margin="5,5,5,5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Name="Icon" Height="18" Margin="10,0,0,0" Source="/kcs dsg;component/Assets/Images/Global/favicon.ico">
+                <!--Unknown connection ID: 3-->
+              </Image>
+              <TextBlock Name="txt_TenForm" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thống kê">
+                <!--Unknown connection ID: 4-->
+              </TextBlock>
+            </StackPanel>
+            <Button Width="20" Height="20" Margin="0,0,5,0" HorizontalAlignment="Right" Style="{StaticResource KCS_CloseButton}">
+              <!--Unknown connection ID: 5-->
+            </Button>
+          </Grid>
+          <!--Unknown connection ID: 2-->
+        </Border>
+        <StackPanel Grid.Row="1" Margin="10" Orientation="Vertical">
+          <GroupBox Name="grDanhTuDong">
+            <HeaderedContentControl.Header>
+              <RadioButton Name="rdBtnDanhTuDong" Content="Đánh số tự động" GroupName="danhso" IsChecked="True">
+                <!--Unknown connection ID: 7-->
+              </RadioButton>
+            </HeaderedContentControl.Header>
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100" />
+                <ColumnDefinition Width="100" />
+              </Grid.ColumnDefinitions>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+              </Grid.RowDefinitions>
+              <RadioButton Name="rdBtnTraiPhai" Grid.Row="0" VerticalAlignment="Center" Content="Trái - Phải" IsChecked="True">
+                <!--Unknown connection ID: 8-->
+              </RadioButton>
+              <RadioButton Name="rdBtnTrenDuoi" Grid.Row="1" Width="200" Content="Trên - Dưới">
+                <!--Unknown connection ID: 9-->
+              </RadioButton>
+              <Label Grid.Row="2" VerticalAlignment="Center" Content="Bắt đầu từ" />
+              <TextBox Name="txtTuDongSoBatDau" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center" Text="1">
+                <!--Unknown connection ID: 10-->
+              </TextBox>
+              <Label Grid.Row="3" VerticalAlignment="Center" Content="Bước nhảy" />
+              <TextBox Name="txtTuDongBuocNhay" Grid.Row="3" Grid.Column="1" VerticalAlignment="Center" Text="1">
+                <!--Unknown connection ID: 11-->
+              </TextBox>
+            </Grid>
+            <!--Unknown connection ID: 6-->
+          </GroupBox>
+          <GroupBox Name="grDanhSoLanLuot">
+            <HeaderedContentControl.Header>
+              <RadioButton Name="rdBtnDanhLanLuot" Content="Đánh số lần lượt" GroupName="danhso">
+                <!--Unknown connection ID: 13-->
+              </RadioButton>
+            </HeaderedContentControl.Header>
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100" />
+                <ColumnDefinition Width="100" />
+              </Grid.ColumnDefinitions>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+              </Grid.RowDefinitions>
+              <Label Grid.Row="0" VerticalAlignment="Center" Content="Bắt đầu từ" />
+              <TextBox Name="txtLanLuotSoBatDau" Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" IsEnabled="False" Text="1">
+                <!--Unknown connection ID: 14-->
+              </TextBox>
+              <Label Grid.Row="1" VerticalAlignment="Center" Content="Bước nhảy" />
+              <TextBox Name="txtLanLuotBuocNhay" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center" IsEnabled="False" Text="1">
+                <!--Unknown connection ID: 15-->
+              </TextBox>
+              <Button Name="btnDanhSo" Grid.Row="2" Grid.ColumnSpan="2" Content="Đánh số" IsEnabled="False" Style="{StaticResource KCS_PrimaryButton}">
+                <!--Unknown connection ID: 16-->
+              </Button>
+            </Grid>
+            <!--Unknown connection ID: 12-->
+          </GroupBox>
+          <GroupBox Header="Ký hiệu phụ">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="100" />
+                <ColumnDefinition Width="100" />
+              </Grid.ColumnDefinitions>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+              </Grid.RowDefinitions>
+              <Label Grid.Row="2" VerticalAlignment="Center" Content="Trước số hiệu" />
+              <TextBox Name="txtPrefix" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center">
+                <!--Unknown connection ID: 17-->
+              </TextBox>
+              <Label Grid.Row="3" VerticalAlignment="Center" Content="Sau số hiệu" />
+              <TextBox Name="txtSuffix" Grid.Row="3" Grid.Column="1" VerticalAlignment="Center">
+                <!--Unknown connection ID: 18-->
+              </TextBox>
+            </Grid>
+          </GroupBox>
+          <CheckBox Name="chbxGiuThanhDanhSo" Content="Giữ lại các thanh đánh số">
+            <!--Unknown connection ID: 19-->
+          </CheckBox>
+        </StackPanel>
+        <Border Grid.Row="4" Padding="10">
+          <StackPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+            <Button Name="butOK" Width="80" Height="36" Padding="5" Content="Thống kê" Style="{StaticResource KCS_SuccessButton}">
+              <!--Unknown connection ID: 20-->
+            </Button>
+            <Button Width="60" Height="36" Margin="5,0,0,0" Padding="5" Content="Huỷ bỏ" Style="{StaticResource KCS_DangerButton}">
+              <!--Unknown connection ID: 21-->
+            </Button>
+          </StackPanel>
+        </Border>
+      </Grid>
+      <!--Unknown connection ID: 1-->
+    </Border>
+  </Grid>
+</Window>

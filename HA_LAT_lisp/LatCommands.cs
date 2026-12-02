@@ -4,6 +4,7 @@ using System.Reflection;
 using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.AutoCAD.EditorInput;
+using Autodesk.AutoCAD.Geometry;
 using Autodesk.AutoCAD.Runtime;
 
 [assembly: CommandClass(typeof(HA_LAT.LatCommands))]
@@ -62,6 +63,7 @@ namespace HA_LAT
             PendingDrawEnd = null;
             PendingLineStart = null;
             PendingLineEnd = null;
+            PendingEndpointTrace = null;
             var editor = document.Editor;
             var first = editor.GetPoint(new PromptPointOptions("\nChọn điểm P1: "));
             if (first.Status != PromptStatus.OK) return;
@@ -75,23 +77,69 @@ namespace HA_LAT
             PendingDrawStart = first.Value;
             PendingDrawEnd = second.Value;
             var input = LatMainWindow.PendingDrawInput;
-            if (input != null && input.ShowSupport.HasValue &&
-                int.TryParse(input.SupportLength, out int supportLength))
+            if (input == null || !TryReadPositive(input.Width, out int width) ||
+                !TryReadPositive(input.ParameterT, out int thickness))
             {
-                CalculateDrawLine(first.Value, second.Value, supportLength, input.ShowSupport.Value,
-                    out var lineStart, out var lineEnd);
-                PendingLineStart = lineStart;
-                PendingLineEnd = lineEnd;
+                document.Editor.WriteMessage("\nHA_LAT: Cần nhập B và T lớn hơn 0; chưa tạo cấu kiện.");
+                return;
             }
-            Pending("KCS_VeLanhToEx1 - da chon hai diem; hinh hoc chua trien khai");
+            int supportLength = 0;
+            bool showSupport = input.ShowSupport == true && TryReadPositive(input.SupportLength, out supportLength);
+            CalculateDrawLine(first.Value, second.Value, supportLength, showSupport,
+                out var lineStart, out var lineEnd);
+            PendingLineStart = lineStart;
+            PendingLineEnd = lineEnd;
+            PendingEndpointTrace = LatEndpointTransform.Capture(first.Value, second.Value, showSupport);
+            if (CreateLintelPolyline(document, lineStart, lineEnd, input, width, thickness))
+                document.Editor.WriteMessage("\nHA_LAT: Đã tạo polyline lanh tô và ghi XData HOANGVAN.");
+        }
+
+        private static bool TryReadPositive(string text, out int value)
+        {
+            return int.TryParse(text, out value) && value > 0;
+        }
+
+        // DSG Draw_Lanh_To adds P2 then P1 to an ArrayList, then calls
+        // clsFunc.Add_PLine_with_XData. It does not construct a closed rectangle.
+        private static bool CreateLintelPolyline(Document document, Point2d start, Point2d end,
+            LatMainWindow.DrawInput input, int width, int thickness)
+        {
+            Vector2d axis = end - start;
+            if (axis.Length <= Tolerance.Global.EqualPoint) return false;
+            var polyline = new Polyline(2);
+            // Preserve the original ArrayList order observed before 06003DDC.
+            polyline.AddVertexAt(0, end, 0, 0, 0);
+            polyline.AddVertexAt(1, start, 0, 0, 0);
+            if (int.TryParse(input.PolylineWidth, out int polylineWidth) && polylineWidth > 0)
+                polyline.ConstantWidth = polylineWidth;
+            string length = axis.Length.ToString(System.Globalization.CultureInfo.InvariantCulture);
+            string xdata = LatXData.SerializeFields(
+                ((int)input.ElementType).ToString(), length, width.ToString(), input.L1 ?? "0",
+                input.SupportLength ?? "0", thickness.ToString(), input.BeamLength ?? "0", "", "", "", "", "");
+            using (document.LockDocument())
+            using (var transaction = document.Database.TransactionManager.StartTransaction())
+            {
+                var space = (BlockTableRecord)transaction.GetObject(
+                    SymbolUtilityServices.GetBlockModelSpaceId(document.Database), OpenMode.ForWrite);
+                polyline.Layer = ReadLintelLayer();
+                if (TryGetWidthColor(width, out int color))
+                    polyline.ColorIndex = color;
+                space.AppendEntity(polyline);
+                transaction.AddNewlyCreatedDBObject(polyline, true);
+                LatXData.WriteInTransaction(document.Database, transaction, polyline, xdata);
+                transaction.Commit();
+            }
+            return true;
         }
 
         internal static Autodesk.AutoCAD.Geometry.Point3d? PendingDrawStart { get; private set; }
         internal static Autodesk.AutoCAD.Geometry.Point3d? PendingDrawEnd { get; private set; }
         internal static Autodesk.AutoCAD.Geometry.Point2d? PendingLineStart { get; private set; }
         internal static Autodesk.AutoCAD.Geometry.Point2d? PendingLineEnd { get; private set; }
+        internal static LatEndpointTrace PendingEndpointTrace { get; private set; }
 
-        // DSG Draw_Lanh_To: the support branch extends the two points along the axis.
+        // DSG 0600153F: angle=atan2(dY,dX); when Config_TheHienDoanKe is true,
+        // P1 -= Config_Lke*(cos(angle),sin(angle)); P2 += the same vector.
         private static void CalculateDrawLine(Autodesk.AutoCAD.Geometry.Point3d first,
             Autodesk.AutoCAD.Geometry.Point3d second, int support, bool showSupport,
             out Autodesk.AutoCAD.Geometry.Point2d start, out Autodesk.AutoCAD.Geometry.Point2d end)
@@ -113,9 +161,7 @@ namespace HA_LAT
             end = new Autodesk.AutoCAD.Geometry.Point2d(Convert.ToDouble(x2), Convert.ToDouble(y2));
         }
 
-        [CommandMethod("KCS_VeLanhToEx21")]
         public void DrawEx2() => SelectDrawObjects("INSERT", "\nChọn các block cửa: ", "KCS_VeLanhToEx21");
-        [CommandMethod("KCS_VeLanhToEx31")]
         public void DrawEx3() => SelectDrawObjects("LINE", "\nChọn các line cửa: ", "KCS_VeLanhToEx31");
 
         internal static ObjectId[] PendingDrawObjects { get; private set; }
@@ -128,6 +174,9 @@ namespace HA_LAT
             internal ObjectId Id;
             internal Autodesk.AutoCAD.Geometry.Point3d Position;
             internal double Rotation;
+            internal Autodesk.AutoCAD.Geometry.Point3d AxisStart;
+            internal Autodesk.AutoCAD.Geometry.Point3d AxisEnd;
+            internal bool HasAxis;
         }
         internal static System.Collections.Generic.IReadOnlyList<BlockSelectionInfo> PendingDrawBlocks { get; private set; }
 
@@ -140,6 +189,7 @@ namespace HA_LAT
             PendingDrawSegments = null;
             PendingDrawAxes = null;
             PendingDrawBlocks = null;
+            PendingEndpointTrace = null;
             var options = new PromptSelectionOptions { MessageForAdding = message };
             var filter = new SelectionFilter(new[] { new TypedValue((int)DxfCode.Start, dxfType) });
             var result = document.Editor.GetSelection(options, filter);
@@ -153,7 +203,14 @@ namespace HA_LAT
                     foreach (ObjectId id in PendingDrawObjects)
                     {
                         var block = (BlockReference)transaction.GetObject(id, OpenMode.ForRead);
-                        blocks.Add(new BlockSelectionInfo { Id = id, Position = block.Position, Rotation = block.Rotation });
+                        var info = new BlockSelectionInfo
+                        {
+                            Id = id,
+                            Position = block.Position,
+                            Rotation = block.Rotation
+                        };
+                        info.HasAxis = TryGetBlockAxis(block, out info.AxisStart, out info.AxisEnd);
+                        blocks.Add(info);
                     }
                     transaction.Commit();
                 }
@@ -181,12 +238,128 @@ namespace HA_LAT
                     {
                         CalculateDrawLine(segment.Item1, segment.Item2, supportLength, input.ShowSupport.Value,
                             out var start, out var end);
+                        PendingEndpointTrace = LatEndpointTransform.Capture(segment.Item1, segment.Item2, input.ShowSupport.Value);
                         axes.Add(System.Tuple.Create(start, end));
                     }
                     PendingDrawAxes = axes;
                 }
             }
-            Pending(command + " - da chon doi tuong; xu ly hinh hoc chua trien khai");
+            DrawSelectedObjects(document, command);
+        }
+
+        // The original protected DLL reaches Draw_Lanh_To after the selection helpers.
+        // The exact steel/section construction remains unavailable; this keeps the
+        // verified selection axes and routes both selection modes through the same
+        // XData-writing drawing path as the two-point command.
+        private static void DrawSelectedObjects(Document document, string command)
+        {
+            var input = LatMainWindow.PendingDrawInput;
+            if (input == null || !TryReadPositive(input.Width, out int width) ||
+                !TryReadPositive(input.ParameterT, out int thickness))
+            {
+                document.Editor.WriteMessage("\nHA_LAT: Cần nhập B và T lớn hơn 0; chưa tạo cấu kiện.");
+                return;
+            }
+
+            int supportLength = 0;
+            bool showSupport = input.ShowSupport == true &&
+                TryReadPositive(input.SupportLength, out supportLength);
+            int created = 0;
+            var axes = new System.Collections.Generic.List<System.Tuple<Point2d, Point2d>>();
+
+            if (PendingDrawSegments != null)
+            {
+                foreach (var segment in PendingDrawSegments)
+                {
+                    CalculateDrawLine(segment.Item1, segment.Item2, supportLength, showSupport,
+                        out var start, out var end);
+                    PendingEndpointTrace = LatEndpointTransform.Capture(segment.Item1, segment.Item2, showSupport);
+                    axes.Add(System.Tuple.Create(start, end));
+                    if (CreateLintelPolyline(document, start, end, input, width, thickness))
+                        created++;
+                }
+            }
+
+            if (PendingDrawBlocks != null)
+            {
+                foreach (var block in PendingDrawBlocks)
+                {
+                    if (!TryBuildBlockAxis(block, input, out var first, out var second))
+                        continue;
+                    CalculateDrawLine(first, second, supportLength, showSupport,
+                        out var start, out var end);
+                    PendingEndpointTrace = LatEndpointTransform.Capture(first, second, showSupport);
+                    axes.Add(System.Tuple.Create(start, end));
+                    if (CreateLintelPolyline(document, start, end, input, width, thickness))
+                        created++;
+                }
+            }
+
+            PendingDrawAxes = axes;
+
+            document.Editor.WriteMessage(created > 0
+                ? "\nHA_LAT: Đã tạo " + created + " polyline lanh tô và ghi XData HOANGVAN."
+                : "\nHA_LAT: Không suy ra được trục từ đối tượng đã chọn.");
+        }
+
+        private static bool TryGetBlockAxis(BlockReference block, out Point3d start, out Point3d end)
+        {
+            start = Point3d.Origin;
+            end = Point3d.Origin;
+            try
+            {
+                Extents3d extents = block.GeometricExtents;
+                var corners = new[]
+                {
+                    new Point3d(extents.MinPoint.X, extents.MinPoint.Y, block.Position.Z),
+                    new Point3d(extents.MinPoint.X, extents.MaxPoint.Y, block.Position.Z),
+                    new Point3d(extents.MaxPoint.X, extents.MinPoint.Y, block.Position.Z),
+                    new Point3d(extents.MaxPoint.X, extents.MaxPoint.Y, block.Position.Z)
+                };
+                Vector2d axis = new Vector2d(Math.Cos(block.Rotation), Math.Sin(block.Rotation));
+                double min = double.MaxValue, max = double.MinValue;
+                foreach (Point3d corner in corners)
+                {
+                    double projection = corner.X * axis.X + corner.Y * axis.Y;
+                    min = Math.Min(min, projection);
+                    max = Math.Max(max, projection);
+                }
+                if (max - min <= Tolerance.Global.EqualPoint) return false;
+                Point3d center = block.Position;
+                double centerProjection = center.X * axis.X + center.Y * axis.Y;
+                start = new Point3d(center.X + (min - centerProjection) * axis.X,
+                    center.Y + (min - centerProjection) * axis.Y, center.Z);
+                end = new Point3d(center.X + (max - centerProjection) * axis.X,
+                    center.Y + (max - centerProjection) * axis.Y, center.Z);
+                return true;
+            }
+            catch (Autodesk.AutoCAD.Runtime.Exception)
+            {
+                return false;
+            }
+        }
+
+        private static bool TryBuildBlockAxis(BlockSelectionInfo block, LatMainWindow.DrawInput input,
+            out Point3d start, out Point3d end)
+        {
+            if (block.HasAxis)
+            {
+                start = block.AxisStart;
+                end = block.AxisEnd;
+                return true;
+            }
+            int span;
+            if (!TryReadPositive(input.BeamLength, out span) && !TryReadPositive(input.L1, out span))
+            {
+                start = Point3d.Origin;
+                end = Point3d.Origin;
+                return false;
+            }
+            Vector3d axis = new Vector3d(Math.Cos(block.Rotation), Math.Sin(block.Rotation), 0.0);
+            double half = span / 2.0;
+            start = block.Position - axis * half;
+            end = block.Position + axis * half;
+            return true;
         }
         [CommandMethod("latxoatext1")]
         public void DeleteText()
@@ -260,6 +433,45 @@ namespace HA_LAT
 
         internal static System.Collections.Generic.IReadOnlyList<ObjectId> PendingToolObjects { get; private set; }
         internal static System.Collections.Generic.IReadOnlyDictionary<ObjectId, LatXData.CompleteRecord> PendingToolXData { get; private set; }
+        internal static System.Collections.Generic.IReadOnlyList<LatXData.CompleteRecord> PendingGroupedXData { get; private set; }
+        internal static System.Collections.Generic.IReadOnlyList<LatSteelRow> PendingSteelRows { get; private set; }
+
+        // Exact key recovered from 06001557 Return_Element_List. A matching
+        // record increments Quantity; no other field participates in the
+        // recovered equality branch.
+        private static System.Collections.Generic.List<LatXData.CompleteRecord> GroupLintelRecords(
+            System.Collections.Generic.IEnumerable<LatXData.CompleteRecord> records)
+        {
+            var grouped = new System.Collections.Generic.List<LatXData.CompleteRecord>();
+            foreach (var record in records)
+            {
+                LatXData.CompleteRecord match = null;
+                foreach (var candidate in grouped)
+                {
+                    if (candidate.TypeId == record.TypeId &&
+                        candidate.ModifiedLength == record.ModifiedLength &&
+                        candidate.SupportLength == record.SupportLength &&
+                        candidate.ModifiedHeight == record.ModifiedHeight &&
+                        candidate.BarDiameter == record.BarDiameter &&
+                        candidate.BarCount == record.BarCount &&
+                        candidate.Width == record.Width)
+                    {
+                        match = candidate;
+                        break;
+                    }
+                }
+                if (match == null)
+                {
+                    record.Quantity = record.Quantity > 0 ? record.Quantity : 1;
+                    grouped.Add(record);
+                }
+                else
+                {
+                    match.Quantity += record.Quantity > 0 ? record.Quantity : 1;
+                }
+            }
+            return grouped;
+        }
 
         private static void SelectPendingTool(string name)
         {
@@ -267,6 +479,8 @@ namespace HA_LAT
             if (document == null) return;
             PendingToolObjects = null;
             PendingToolXData = null;
+            PendingGroupedXData = null;
+            PendingSteelRows = null;
             var selection = SelectToolWindow(document.Editor);
             if (selection == null) return;
             string layer;
@@ -301,7 +515,24 @@ namespace HA_LAT
             if (name == "thongkelanhto1")
             {
                 if (parsed.Count != objects.Count) return;
-                document.Editor.WriteMessage("\nHA_LAT: Đã chọn và đọc XData lanh tô; chưa xuất thống kê vì nhánh gom cấu kiện và tạo dòng thép chưa xác minh đầy đủ.");
+                var grouped = GroupLintelRecords(parsed.Values);
+                PendingGroupedXData = grouped;
+                var steelRows = new System.Collections.Generic.List<LatSteelRow>();
+                try
+                {
+                    for (int i = 0; i < grouped.Count; i++)
+                        steelRows.AddRange(LatSteelRows.Build(grouped[i], i + 1));
+                    PendingSteelRows = steelRows;
+                    document.Editor.WriteMessage("\nHA_LAT: Đã gom " + parsed.Count + " cấu kiện thành " + grouped.Count +
+                        " nhóm; đã dựng " + steelRows.Count + " dòng gọi CTK theo 0600155D.");
+                    foreach (var row in steelRows)
+                        document.Editor.WriteMessage("\nHA_LAT: " + row.Describe());
+                }
+                catch (System.Exception ex)
+                {
+                    PendingSteelRows = null;
+                    document.Editor.WriteMessage("\nHA_LAT: Luồng dòng thép dừng tại dữ liệu cấu hình/helper chưa giải: " + ex.Message);
+                }
                 return;
             }
             if (name == "latdoiberongb1")
@@ -353,7 +584,7 @@ namespace HA_LAT
                     {
                         var entity = transaction.GetObject(id, OpenMode.ForWrite);
                         var record = parsed[id];
-                        if (isSupport) record.Support = number;
+                        if (isSupport) record.SupportLength = number;
                         else record.Thickness = number;
                         LatXData.Write(entity, record.Serialize());
                     }

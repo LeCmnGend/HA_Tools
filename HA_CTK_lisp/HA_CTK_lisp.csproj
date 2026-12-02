@@ -15,6 +15,9 @@
     <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\RebarTypes\T*.bmp" LogicalName="HA_CTK.Resources.%(Filename)%(Extension)" />
     <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\Forms\CtkMainForm.xaml" LogicalName="HA_CTK.Resources.CtkMainForm.xaml" />
     <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\Forms\CtkQuickCalculator.xaml" LogicalName="HA_CTK.Resources.CtkQuickCalculator.xaml" />
+    <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\Forms\CtkTkmForm.xaml" LogicalName="HA_CTK.Resources.CtkTkmForm.xaml" />
+    <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\Forms\CtkCtmForm.xaml" LogicalName="HA_CTK.Resources.CtkCtmForm.xaml" />
+    <EmbeddedResource Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\Original\assets\images\global\favicon.ico" LogicalName="HA_CTK.Resources.favicon.ico" />
     <!-- Static CTK assets and shared config template are maintained under $(MSBuildProjectDirectory)\..\Resources. -->
     <Content Include="$(MSBuildProjectDirectory)\..\Resources\HA_CTK\HA_STYLE.dwg" Link="HA_STYLE.dwg" CopyToOutputDirectory="PreserveNewest" />
     <None Include="$(MSBuildProjectDirectory)\..\Resources\HA_CONFIG\HA_CONFIG.txt" Link="HA_Config.txt" CopyToOutputDirectory="PreserveNewest" />

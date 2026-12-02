@@ -26,14 +26,14 @@ namespace HA_LAT
         // Empty modified fields use the bounded default-table lookup below.
         internal sealed class CompleteRecord
         {
-            internal int TypeId, Support, Width, CanopyLength, Thickness;
-            internal int ModifiedLength, ModifiedHeight, SectionType, BarDiameter, BarCount;
+            internal int TypeId, Width, L1, SupportLength, Thickness;
+            internal int ModifiedLength, ModifiedHeight, SectionType, BarDiameter, BarCount, Quantity;
             internal string Length, BeamLength;
 
             internal string Serialize()
             {
-                return SerializeFields(TypeId.ToString(), Length, Support.ToString(), Width.ToString(),
-                    CanopyLength.ToString(), Thickness.ToString(), BeamLength, ModifiedLength.ToString(),
+                return SerializeFields(TypeId.ToString(), Length, Width.ToString(), L1.ToString(),
+                    SupportLength.ToString(), Thickness.ToString(), BeamLength, ModifiedLength.ToString(),
                     ModifiedHeight.ToString(), SectionType.ToString(), BarDiameter.ToString(), BarCount.ToString());
             }
         }
@@ -45,6 +45,10 @@ namespace HA_LAT
             var fields = value.Split('^');
             if (fields.Length < 12) return false;
             var numbers = new int[10];
+            // STR_ELEMENT_INFO serialization order is:
+            // Type_ID^Kichthuoc_L^Kichthuoc_B^Kichthuoc_L1^
+            // Kichthuoc_Ladd^Kichthuoc_T^Kichthuoc_LDam^
+            // Modify_L^Modify_H^Modify_SecType^Modify_BarFi^Modify_BarNum.
             int[] baseIndices = { 0, 2, 3, 4, 5 };
             for (int i = 0; i < baseIndices.Length; i++)
                 if (!int.TryParse(fields[baseIndices[i]], out numbers[i])) return false;
@@ -62,15 +66,21 @@ namespace HA_LAT
             }
             record = new CompleteRecord
             {
-                TypeId = numbers[0], Length = fields[1], Support = numbers[1], Width = numbers[2],
-                CanopyLength = numbers[3], Thickness = numbers[4], BeamLength = fields[6],
+                TypeId = numbers[0], Length = fields[1], Width = numbers[1], L1 = numbers[2],
+                SupportLength = numbers[3], Thickness = numbers[4], BeamLength = fields[6],
                 ModifiedLength = numbers[5], ModifiedHeight = numbers[6], SectionType = numbers[7],
-                BarDiameter = numbers[8], BarCount = numbers[9]
+                BarDiameter = numbers[8], BarCount = numbers[9], Quantity = 1
             };
             return true;
         }
 
-        // Bounded to ordered numeric tables and component IDs observed in the DSG probes.
+        // Bounded to the two ordered tables observed in WORK_LOG_INFO:
+        // Config_Limit_B_for_SecType_BarNum (B#SL) is field 11 and
+        // Config_Limit_L_for_H_BarFi (L#H#Fi) is field 12.
+        // Return_Section_Type_by_B_L(Type_ID,B,L) uses the first active
+        // threshold in each ordered table. Runtime matrix evidence confirms:
+        // B below the second B-row => 1; otherwise type 4 stays at 2;
+        // other types use the second L-row as the 2/3 boundary.
         private static bool TryCalculateDefaults(string lengthText, int typeId, int width, int[] values)
         {
             if (typeId < 1 || typeId > 4 || !int.TryParse(lengthText, out int length)) return false;
@@ -80,17 +90,42 @@ namespace HA_LAT
             try { config = System.IO.File.ReadAllText(path).Trim().Split('$'); }
             catch (System.IO.IOException) { return false; }
             catch (UnauthorizedAccessException) { return false; }
-            if (config.Length < 13 || !TryParseTable(config[11], 2, out var widths) ||
-                !TryParseTable(config[12], 3, out var heights) || widths.Length < 2 || heights.Length < 2 ||
-                width < widths[0][0] || length < heights[0][0]) return false;
-            int widthRow = FindThreshold(widths, width);
-            int lengthRow = typeId == 4 ? 0 : FindThreshold(heights, length);
-            int section = width < widths[1][0] ? 1 : typeId == 4 || length < heights[1][0] ? 2 : 3;
+            if (config.Length < 13 || !TryParseTable(config[11], 2, out var widthRows) ||
+                !TryParseTable(config[12], 3, out var lengthRows) || widthRows.Length == 0 ||
+                lengthRows.Length == 0 || width < widthRows[0][0] || length < lengthRows[0][0]) return false;
+            int widthRow = FindThreshold(widthRows, width);
+            int lengthRow = FindThreshold(lengthRows, length);
             values[5] = length;
-            values[6] = section == 1 ? heights[1][1] : section == 2 ? heights[0][1] : heights[lengthRow][1];
-            values[7] = section;
-            values[8] = heights[lengthRow][2];
-            values[9] = widths[widthRow][1];
+            values[6] = lengthRows[lengthRow][1];
+            values[8] = lengthRows[lengthRow][2];
+            values[9] = widthRows[widthRow][1];
+            if (!TryResolveSectionType(typeId, width, length, widthRows, lengthRows,
+                out values[7])) return false;
+            return true;
+        }
+
+        private static bool TryResolveSectionType(int typeId, int width, int length,
+            int[][] widthRows, int[][] lengthRows, out int sectionType)
+        {
+            sectionType = 0;
+            if (typeId < 1 || typeId > 4 || widthRows == null || lengthRows == null ||
+                widthRows.Length < 2 || lengthRows.Length < 2) return false;
+
+            int widthBoundary = widthRows[1][0];
+            int lengthBoundary = lengthRows[1][0];
+            if (width < widthBoundary)
+            {
+                sectionType = 1;
+                return true;
+            }
+
+            if (typeId == 4 || length < lengthBoundary)
+            {
+                sectionType = 2;
+                return true;
+            }
+
+            sectionType = 3;
             return true;
         }
 
@@ -137,17 +172,22 @@ namespace HA_LAT
             if (document == null) throw new InvalidOperationException("Không có bản vẽ đang mở.");
             using (var transaction = document.TransactionManager.StartTransaction())
             {
-                var table = (RegAppTable)transaction.GetObject(document.Database.RegAppTableId, OpenMode.ForRead);
-                if (!table.Has(ApplicationName))
+                WriteInTransaction(document.Database, transaction, (Entity)entity, value);
+                transaction.Commit();
+            }
+        }
+
+        internal static void WriteInTransaction(Database database, Transaction transaction, Entity entity, string value)
+        {
+            var table = (RegAppTable)transaction.GetObject(database.RegAppTableId, OpenMode.ForRead);
+            if (!table.Has(ApplicationName))
+            {
+                table.UpgradeOpen();
+                using (var record = new RegAppTableRecord())
                 {
-                    table.UpgradeOpen();
-                    using (var record = new RegAppTableRecord())
-                    {
-                        record.Name = ApplicationName;
-                        table.Add(record);
-                        transaction.AddNewlyCreatedDBObject(record, true);
-                    }
-                    transaction.Commit();
+                    record.Name = ApplicationName;
+                    table.Add(record);
+                    transaction.AddNewlyCreatedDBObject(record, true);
                 }
             }
             using (var data = new ResultBuffer(

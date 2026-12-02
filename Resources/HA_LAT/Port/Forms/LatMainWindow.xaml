@@ -54,7 +54,7 @@
         <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
           <Grid HorizontalAlignment="Stretch">
             <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-              <Image Height="18" Margin="10,0,0,0" Source="/HA_LAT;component/Original/Images/favicon.ico" />
+              <Image Height="18" Margin="10,0,0,0" Source="/HA_LAT;component/Original/Images/ha-icon.png" />
               <TextBlock Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Triển khai lanh tô" />
             </StackPanel>
             <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
@@ -205,25 +205,14 @@
               </GroupBox>
               <GroupBox Header="Chế độ vẽ">
                 <Grid>
-                  <Grid.ColumnDefinitions>
-                    <ColumnDefinition />
-                    <ColumnDefinition />
-                    <ColumnDefinition />
-                  </Grid.ColumnDefinitions>
                   <Grid.RowDefinitions>
                     <RowDefinition Height="24" />
                     <RowDefinition Height="24" />
                   </Grid.RowDefinitions>
-                  <RadioButton Name="radDrawMode_Block" Content="Chọn block">
-                    <!--Unknown connection ID: 25-->
-                  </RadioButton>
-                  <RadioButton Name="radDrawMode_Line" Grid.Column="1" HorizontalAlignment="Center" Content="Chọn line">
-                    <!--Unknown connection ID: 26-->
-                  </RadioButton>
-                  <RadioButton Name="radDrawMode_2Points" Grid.Column="2" HorizontalAlignment="Right" Content="Chọn 2 điểm" IsChecked="True">
+                  <RadioButton Name="radDrawMode_2Points" Content="Chọn 2 điểm" IsChecked="True">
                     <!--Unknown connection ID: 27-->
                   </RadioButton>
-                  <StackPanel Grid.Row="1" Grid.ColumnSpan="3" Orientation="Horizontal">
+                  <StackPanel Grid.Row="1" Orientation="Horizontal">
                     <CheckBox Name="chkHienThiSoLuong" Content="Thể hiện SLCK">
                       <!--Unknown connection ID: 28-->
                     </CheckBox>

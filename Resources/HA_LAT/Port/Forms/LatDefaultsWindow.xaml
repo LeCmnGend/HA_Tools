@@ -38,7 +38,7 @@
         <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
           <Grid HorizontalAlignment="Stretch">
             <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-              <Image Height="18" Margin="10,0,0,0" Source="/HA_LAT;component/Original/Images/favicon.ico" />
+              <Image Height="18" Margin="10,0,0,0" Source="/HA_LAT;component/Original/Images/ha-icon.png" />
               <TextBlock Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thiết lập giá trị mặc định" />
             </StackPanel>
             <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
