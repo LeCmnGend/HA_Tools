@@ -1,13 +1,13 @@
 {
-  "active_task": "Migrate HA STK desktop to Rust",
+  "active_task": "Close UI placeholders using REA static evidence",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Corrected the form title to HA STK",
-  "next_step": "Inspect original features and finish STK1.",
+  "last_completed_item": "Capture exact KSM resolver with REA CLI and document encrypted delimiter boundary",
+  "next_step": "Await verified protocol or audit-VM deobfuscation before enabling KSM.",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "IN_PROGRESS",
-  "updated_at": "2026-12-02T11:20:26+07:00",
-  "updated_by": "c",
+  "status": "PARTIAL",
+  "updated_at": "2026-12-03T00:24:17+07:00",
+  "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

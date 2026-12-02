@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="kcs_common_wpf.vNotification" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_common_wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vNotification" Width="300" Height="auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_ButtonStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="0" Background="#222222" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="0" CornerRadius="0">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Border Background="#393939" CornerRadius="0,0,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/TMT_2023;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblApp_title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="KCS Project Manager">
+                <!--Unknown connection ID: 3-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel Margin="0,0,5,0" HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+              <Button Width="20" Height="20" IsCancel="True" Style="{StaticResource KCS_CloseButton}">
+                <!--Unknown connection ID: 4-->
+              </Button>
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Padding="10,5,10,5">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="20" />
+              <RowDefinition Height="auto" />
+            </Grid.RowDefinitions>
+            <TextBlock Name="txtMessage_Title" FontWeight="SemiBold" Foreground="#FFFFFFFF" Text="Nguyễn Văn Hoàn">
+              <!--Unknown connection ID: 6-->
+            </TextBlock>
+            <TextBlock Name="txtMessage_Content" Grid.Row="1" Margin="0,0,0,5" FontSize="10" Foreground="#FFF5F5F5" Text="KetcauSoft là một hệ thống hoàn chỉnh cho quy trình thiết kế kết cấu, từ các bước tính toán, thiết kế, thể hiện bản vẽ, biên tập và xuất bản hồ sơ; đi kèm theo đó là những hướng dẫn để các bạn có thể thực hiện các nội dung đó một cách thuận tiện nhất !" TextWrapping="Wrap">
+              <!--Unknown connection ID: 7-->
+            </TextBlock>
+          </Grid>
+          <!--Unknown connection ID: 5-->
+        </Border>
+      </Grid>
+      <!--Unknown connection ID: 2-->
+    </Border>
+  </Grid>
+  <!--Unknown connection ID: 1-->
+</Window>

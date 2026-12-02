@@ -1,0 +1,442 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_Colors.xaml" />
+  </ResourceDictionary.MergedDictionaries>
+  <Style x:Key="KCS_PrimaryButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_DarkPrimaryColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="BorderBrush" Value="#00FFFFFF" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="Padding" Value="5" />
+    <Setter Property="Width" Value="auto" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="{TemplateBinding Control.BorderThickness}" CornerRadius="3">
+            <ContentPresenter HorizontalAlignment="{TemplateBinding Control.HorizontalContentAlignment}" VerticalAlignment="Center" TextBlock.Foreground="{TemplateBinding Control.Foreground}" TextElement.Foreground="{TemplateBinding Control.Foreground}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_LightPrimaryColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Background" Value="{StaticResource KCS_LightPrimaryColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_SuccessButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_SuccessColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_SuccessLightColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Background" Value="{StaticResource KCS_SuccessLightColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_PurpleButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_PurpleColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_PurpleLightColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Background" Value="{StaticResource KCS_PurpleLightColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_WhiteButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_BGLightColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextPrimaryColor}" />
+    <Setter Property="BorderBrush" Value="{StaticResource KCS_TextPrimaryColor}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_SuccessLightColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Background" Value="{StaticResource KCS_SuccessLightColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_DangerButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_DangerColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_DangerLightColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_DangerDarkColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_WarningButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_WarningColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextPrimaryColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_WarningLightColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_WarningDarkColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_GrayButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_BGGrayColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextSecondaryColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_BGLightColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_GrayColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_CollapseButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderBrush" Value="#00FFFFFF" />
+    <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+    <Setter Property="Width" Value="20" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Path Width="13" Height="13" Margin="0,2,0,0" Data="M12,1 Q13,0.7 13,2 L13,11 Q13,12.3 12,12 L2,7 Q1,6.5 2,6" Fill="{TemplateBinding Control.Foreground}" Stretch="Fill" />
+            </Grid>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_DangerLightColor}" />
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_BGWhiteColor}" />
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_MinimizeButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderBrush" Value="#00FFFFFF" />
+    <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+    <Setter Property="Width" Value="20" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Path Width="16" Height="5" HorizontalAlignment="Center" VerticalAlignment="Center" Data="M2,3 L14,3" Stroke="{TemplateBinding Control.Foreground}" StrokeEndLineCap="Round" StrokeStartLineCap="Round" StrokeThickness="2" />
+            </Grid>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_DangerLightColor}" />
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_BGWhiteColor}" />
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_CloseButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderBrush" Value="#00FFFFFF" />
+    <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+    <Setter Property="Width" Value="20" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="0">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center" Stretch="Uniform">
+                <Path Margin="0,0,2.5,2.5" Data="M5,5 L15,15 M15,5 L5,15" Stroke="{TemplateBinding Control.Foreground}" StrokeEndLineCap="Round" StrokeStartLineCap="Round" StrokeThickness="2" />
+              </Viewbox>
+            </Grid>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_DangerColor}" />
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_DangerDarkColor}" />
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_SettingButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderBrush" Value="#00FFFFFF" />
+    <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+    <Setter Property="Width" Value="20" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Viewbox Width="14" Height="14">
+                <Canvas Width="24" Height="24">
+                  <Path Data="M11,1 L13,1 L13.5,3 L15.5,3.8 L17,2.5 L18.5,4 L17.2,5.5 L18,7.5 L20,8 L20,10 L18,10.5 L17.2,12.5 L18.5,14 L17,15.5 L15.5,14.2 L13.5,15 L13,17 L11,17 L10.5,15 L8.5,14.2 L7,15.5 L5.5,14 L6.8,12.5 L6,10.5 L4,10 L4,8 L6,7.5 L6.8,5.5 L5.5,4 L7,2.5 L8.5,3.8 L10.5,3" Fill="{TemplateBinding Control.Foreground}" />
+                  <Ellipse Canvas.Left="9" Canvas.Top="6" Width="6" Height="6" Fill="{TemplateBinding Control.Background}" Stroke="{TemplateBinding Control.Foreground}" StrokeThickness="2" />
+                </Canvas>
+              </Viewbox>
+            </Grid>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_DangerLightColor}" />
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+              <Setter Property="Foreground" Value="{StaticResource KCS_BGWhiteColor}" />
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_CloseButton_Red" BasedOn="{StaticResource KCS_CloseButton}" TargetType="{x:Type Button}">
+    <Setter Property="Foreground" Value="{StaticResource KCS_DangerColor}" />
+  </Style>
+  <Style x:Key="KCS_InfoButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="BorderBrush" Value="#00FFFFFF" />
+    <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+    <Setter Property="Width" Value="20" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="0">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Image RenderOptions.BitmapScalingMode="Fant" RenderOptions.EdgeMode="Aliased" Source="/TMT_2023;component/Assets/Images/Button/info-128.png" />
+            </Grid>
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_FlatButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Width" Value="auto" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Control.Background}" CornerRadius="5">
+            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" TextElement.Foreground="{TemplateBinding Control.Foreground}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="FontStyle" Value="Italic" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Foreground" Value="{StaticResource KCS_GrayColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_FlatButtonHover" BasedOn="{StaticResource KCS_FlatButton}" TargetType="{x:Type Button}">
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_AccentColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_FlatButtonHover_Red" BasedOn="{StaticResource KCS_FlatButton}" TargetType="{x:Type Button}">
+    <Setter Property="Foreground" Value="{StaticResource KCS_DangerColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_DangerLightColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_FlatButtonHover_White" BasedOn="{StaticResource KCS_FlatButton}" TargetType="{x:Type Button}">
+    <Setter Property="Foreground" Value="{StaticResource KCS_BGWhiteColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_DeviderColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_FlatButtonHover_Primary" BasedOn="{StaticResource KCS_FlatButton}" TargetType="{x:Type Button}">
+    <Setter Property="Foreground" Value="{StaticResource KCS_PrimaryColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_FlatButtonHover_Success" BasedOn="{StaticResource KCS_FlatButton}" TargetType="{x:Type Button}">
+    <Setter Property="Foreground" Value="{StaticResource KCS_SuccessColor}" />
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_SuccessDarkColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_SideMenuButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Height" Value="52" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Height="{TemplateBinding FrameworkElement.Height}" Margin="{TemplateBinding FrameworkElement.Margin}" Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Control.Background}">
+            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" TextBlock.Foreground="{TemplateBinding Control.Foreground}" TextElement.Foreground="{TemplateBinding Control.Foreground}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_DarkPrimaryColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_ToggleButton_SideMenu" TargetType="{x:Type ToggleButton}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="FrameworkElement.FocusVisualStyle" Value="{x:Null}" />
+    <Setter Property="Height" Value="60" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type ToggleButton}">
+          <Border Background="{TemplateBinding Control.Background}">
+            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Style.Triggers>
+      <Trigger Property="ToggleButton.IsChecked" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_DarkPrimaryColor}" />
+        <Setter Property="Foreground" Value="#ffffff" />
+      </Trigger>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_DarkPrimaryColor}" />
+        <Setter Property="Foreground" Value="#ffffff" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_LinkButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="#00FFFFFF" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextLink}" />
+    <Setter Property="Margin" Value="0" />
+    <Setter Property="Padding" Value="1" />
+    <Setter Property="Width" Value="auto" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Margin="{TemplateBinding FrameworkElement.Margin}" Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Control.Background}" CornerRadius="5">
+            <ContentPresenter HorizontalAlignment="Left" VerticalAlignment="Center" TextBlock.Foreground="{TemplateBinding Control.Foreground}" TextElement.Foreground="{TemplateBinding Control.Foreground}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextLinkHover}" />
+      </Trigger>
+      <Trigger Property="IsPressed" Value="True">
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextPrimaryColor}" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextMuteColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="KCS_ToggleButton_SlideButton" TargetType="{x:Type ToggleButton}">
+    <Setter Property="Background" Value="{StaticResource KCS_BGWhiteColor}" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Width" Value="20" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="BorderBrush" Value="{StaticResource KCS_TextPrimaryColor}" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type ToggleButton}">
+          <Grid Name="RootGrid" Width="{TemplateBinding FrameworkElement.Width}" Height="{TemplateBinding FrameworkElement.Height}">
+            <UIElement.RenderTransform>
+              <RotateTransform x:Name="RootRotate" Angle="180" CenterX="10" CenterY="10" />
+            </UIElement.RenderTransform>
+            <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="{TemplateBinding Control.BorderThickness}" CornerRadius="20" Opacity="{TemplateBinding UIElement.Opacity}">
+              <Image RenderOptions.BitmapScalingMode="HighQuality" Source="/TMT_2023;component/Assets/Images/Button/up-arrow.png" Stretch="Uniform" />
+            </Border>
+          </Grid>
+          <ControlTemplate.Triggers>
+            <Trigger Property="ToggleButton.IsChecked" Value="True">
+              <TriggerBase.EnterActions>
+                <BeginStoryboard>
+                  <Storyboard>
+                    <DoubleAnimation Storyboard.TargetName="RootRotate" Storyboard.TargetProperty="Angle" From="-180" To="0" Duration="0:0:0.5" />
+                  </Storyboard>
+                </BeginStoryboard>
+              </TriggerBase.EnterActions>
+              <TriggerBase.ExitActions>
+                <BeginStoryboard>
+                  <Storyboard>
+                    <DoubleAnimation Storyboard.TargetName="RootRotate" Storyboard.TargetProperty="Angle" From="0" To="180" Duration="0:0:0.5" />
+                  </Storyboard>
+                </BeginStoryboard>
+              </TriggerBase.ExitActions>
+            </Trigger>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter TargetName="RootGrid" Property="UIElement.Opacity" Value="1" />
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_SignInButton" TargetType="{x:Type Button}">
+    <Setter Property="Background" Value="{StaticResource KCS_DarkPrimaryColor}" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Width" Value="auto" />
+    <Setter Property="Height" Value="20" />
+    <Setter Property="Content" Value="Đăng nhập" />
+    <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Button}">
+          <Border Width="{TemplateBinding FrameworkElement.Width}" Height="{TemplateBinding FrameworkElement.Height}" Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Control.Background}" CornerRadius="20">
+            <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14" FontWeight="SemiBold" Foreground="{TemplateBinding Control.Foreground}" Text="{TemplateBinding ContentControl.Content}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver" Value="True">
+        <Setter Property="Background" Value="{StaticResource KCS_LightPrimaryColor}" />
+        <Setter Property="Foreground" Value="{StaticResource KCS_TextPrimaryColor}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+</ResourceDictionary>

@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="kcs_assistant.vSetting_Folder" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_assistant" xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vSetting_Folder" Width="400" Height="300" AllowsTransparency="True" Background="#00FFFFFF" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" WindowStyle="None" DataContext="{Binding Source={x:Static local:MainViewModel.vmMain}}">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/TMT_2023;component/Themes/KCS_ScrollBarStyle.xaml" />
+        <ResourceDictionary Source="../Themes/Local_ProgressBarStyle.xaml" />
+        <ResourceDictionary Source="../Themes/Local_ListItemStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/TMT_2023;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thiết lập">
+                <!--Unknown connection ID: 3-->
+              </TextBlock>
+            </StackPanel>
+            <StackPanel Margin="0,0,5,0" HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+              <Button Margin="5,0,0,0" Style="{StaticResource KCS_FlatButtonHover_White}">
+                <wpf:PackIcon xmlns:wpf="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" Kind="QuestionMarkCircleOutline" />
+                <!--Unknown connection ID: 4-->
+              </Button>
+              <Button Width="20" Height="20" Margin="5,0,0,0" IsCancel="True" Style="{StaticResource KCS_CloseButton}" />
+            </StackPanel>
+          </Grid>
+          <!--Unknown connection ID: 2-->
+        </Border>
+        <Border Grid.Row="1" Padding="10">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="auto" />
+              <RowDefinition />
+              <RowDefinition Height="auto" />
+            </Grid.RowDefinitions>
+            <Grid />
+            <GroupBox Grid.Row="1" Header="Danh sách thư mục tìm kiếm">
+              <ListView Name="lstFolderList" Background="#00FFFFFF" BorderThickness="0" ItemContainerStyle="{StaticResource KCS_Folder_ItemStyle}" ScrollViewer.CanContentScroll="True" VirtualizingPanel.CacheLength="2" VirtualizingPanel.CacheLengthUnit="Page" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.IsVirtualizingWhenGrouping="True" VirtualizingPanel.ScrollUnit="Pixel" VirtualizingPanel.VirtualizationMode="Recycling" ItemsSource="{Binding folder_list}">
+                <ItemsControl.ItemsPanel>
+                  <ItemsPanelTemplate>
+                    <VirtualizingStackPanel />
+                  </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <!--Unknown connection ID: 5-->
+              </ListView>
+            </GroupBox>
+            <Grid Row="2" HorizontalAlignment="Stretch">
+              <StackPanel Orientation="Horizontal">
+                <Button Margin="0,0,5,0" Style="{StaticResource KCS_SuccessButton}">
+                  <PackIcon Kind="Add" xmlns="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" />
+                  <!--Unknown connection ID: 6-->
+                </Button>
+                <Button Margin="0,0,5,0" Style="{StaticResource KCS_DangerButton}">
+                  <PackIcon Kind="Trash" xmlns="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" />
+                  <!--Unknown connection ID: 7-->
+                </Button>
+              </StackPanel>
+              <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+                <Button Margin="5,0,0,0" Content="Hoàn thành" Style="{StaticResource KCS_SuccessButton}">
+                  <!--Unknown connection ID: 8-->
+                </Button>
+              </StackPanel>
+            </Grid>
+          </Grid>
+        </Border>
+      </Grid>
+      <!--Unknown connection ID: 1-->
+    </Border>
+  </Grid>
+</Window>
