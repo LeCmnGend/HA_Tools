@@ -1,5 +1,26 @@
-"""tMemory rules operations; dependencies supplied by CLI assembly."""
+"""tMemory rules operations; explicit imports, no shared namespace."""
 from __future__ import annotations
+
+import fnmatch
+import re
+from constants import (
+    ACTIVE_FILE_LINES_MAX, AI_ARTIFACT_HINT, AI_NOTE_SUFFIXES, BOOT_BEGIN, BOOT_END, BOOT_SIG,
+    CHECKPOINT, DEFAULT_ROOT_FILES, HANDOVER_BYTES_MAX, HANDOVER_LINES_MAX,
+    HANDOVER_LINES_TARGET, LAYOUT_FILE, LEGACY_BOOT_BEGIN, LEGACY_BOOT_END, MARKER,
+    PROTOCOL_SIGNATURE, ROOT_FILES_MAX, RULES_BEGIN, RULES_END, SNAPSHOT, SNAPSHOT_BYTES_MAX,
+    SYSTEM_ROOT_ENTRIES, TRACKED, TRACKED_MAX, VERSION,
+)
+from integrity import (
+    check_status, checkpoint_bytes, protocol_compatible, shared_rules_read, state_validate,
+    tracked_artifacts, validate_project,
+)
+from privacy import (
+    entry_format_ok, has_non_english,
+)
+from storage import (
+    MemoryErrorT, atomic, configured_root_files, digest, emit, exclusive_commit_lock, fail,
+    internal_path, load_json, mempath, read_bytes, read_utf8, safe_path, utc_now,
+)
 
 def layout_config(root):
     """User-declared root entries (exact names or fnmatch globs); no LAYOUT.json = none declared."""
@@ -116,36 +137,10 @@ def do_doctor(root):
     return status, issues
 
 
-def shared_block(raw):
-    """(before, block, after) of a root file; None unless exactly one marker pair is present."""
-    raw = norm_bytes(raw)
-    if raw.count(RULES_BEGIN) != 1 or raw.count(RULES_END) != 1:
-        return None
-    start, end = raw.index(RULES_BEGIN), raw.index(RULES_END) + len(RULES_END)
-    if end <= start:
-        return None
-    return raw[:start], raw[start:end], raw[end:]
 
 
-def shared_rules_read(root):
-    """(before, block, after) per native root file, or None when any file lacks a usable marker pair."""
-    out = {}
-    for name in DEFAULT_ROOT_FILES:
-        raw = read_bytes(safe_path(root, name))
-        parts = shared_block(raw) if raw is not None else None
-        if parts is None:
-            return None
-        out[name] = parts
-    return out
 
 
-def shared_rules_record(root):
-    """Checkpoint field: digests of each root file's block and of its text outside the block."""
-    parts = shared_rules_read(root)
-    if parts is None:
-        return None
-    return {"block": {n: digest(p[1]) for n, p in parts.items()},
-            "outside": {n: digest(p[0] + p[2]) for n, p in parts.items()}}
 
 
 def shared_rules_plan(root):

@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="ctk_net.vMain" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:ctk_net" xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vMain" Width="500" Height="350" AllowsTransparency="True" Background="#00FFFFFF" WindowStartupLocation="CenterScreen" WindowStyle="None">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/kcs dsg;component/Themes/KCS_ButtonStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+        <Border Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Height="18" Margin="10,0,0,0" Source="/kcs dsg;component/Assets/Images/Global/favicon.ico" />
+              <TextBlock Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thống kê" />
+            </StackPanel>
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+              <Button Width="20" Height="20" Margin="0,0,5,0" IsCancel="True" Style="{StaticResource KCS_FlatButtonHover}">
+                <materialDesign:PackIcon Kind="Close" />
+                <!--Unknown connection ID: 3-->
+              </Button>
+            </StackPanel>
+          </Grid>
+          <!--Unknown connection ID: 2-->
+        </Border>
+        <Border Grid.Row="1" Padding="10">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="60" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="30" />
+              <ColumnDefinition Width="0" />
+              <ColumnDefinition Width="40" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="30" />
+              <ColumnDefinition Width="40" />
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="30" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+              <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Grid.RowSpan="2" Grid.Column="0" Grid.ColumnSpan="2" BorderBrush="#FF000000" BorderThickness="1">
+              <Image Name="picType" RenderOptions.BitmapScalingMode="HighQuality" Source="/kcs dsg;component/Resources/T47.bmp" Stretch="Fill">
+                <!--Unknown connection ID: 4-->
+              </Image>
+            </Border>
+            <Label Grid.Row="2" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Số hiệu" Foreground="#FF000000" />
+            <TextBox Name="txtSH" Grid.Row="2" Grid.Column="1" Height="25" Text="1">
+              <!--Unknown connection ID: 5-->
+            </TextBox>
+            <Label Grid.Row="3" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" Content="F" FontFamily="Symbol" Foreground="#FF000000" />
+            <TextBox Name="txtFi" Grid.Row="3" Grid.Column="1" Height="25" Text="18">
+              <!--Unknown connection ID: 6-->
+            </TextBox>
+            <Label Name="lblSL" Grid.Row="4" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Số lượng" Foreground="#FF000000">
+              <!--Unknown connection ID: 7-->
+            </Label>
+            <TextBox Name="txtSL" Grid.Row="4" Grid.Column="1" Height="25" Text="2">
+              <!--Unknown connection ID: 8-->
+            </TextBox>
+            <Button Grid.Row="4" Grid.Column="2" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Tính nhanh số lượng" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="Calculator" />
+              <!--Unknown connection ID: 9-->
+            </Button>
+            <Label Grid.Row="6" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Lớp bảo vệ" Foreground="#FF000000" Visibility="Collapsed" />
+            <TextBox Name="txtAo" Grid.Row="6" Grid.Column="1" Height="25" Text="25" Visibility="Collapsed">
+              <!--Unknown connection ID: 10-->
+            </TextBox>
+            <Label Name="lblL1" Grid.Row="0" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L1" Foreground="#FF000000">
+              <!--Unknown connection ID: 11-->
+            </Label>
+            <TextBox Name="txtL1" Grid.Row="0" Grid.Column="5" Height="25" Text="1000">
+              <!--Unknown connection ID: 12-->
+            </TextBox>
+            <Button Name="btnL1" Grid.Row="0" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 13-->
+            </Button>
+            <Label Grid.Row="1" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L2" Foreground="#FF000000" />
+            <TextBox Name="txtL2" Grid.Row="1" Grid.Column="5" Height="25" Text="4000">
+              <!--Unknown connection ID: 14-->
+            </TextBox>
+            <Button Name="btnL2" Grid.Row="1" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 15-->
+            </Button>
+            <Label Grid.Row="2" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L3" Foreground="#FF000000" />
+            <TextBox Name="txtL3" Grid.Row="2" Grid.Column="5" Height="25" Text="1000">
+              <!--Unknown connection ID: 16-->
+            </TextBox>
+            <Button Name="btnL3" Grid.Row="2" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 17-->
+            </Button>
+            <Label Grid.Row="3" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L4" Foreground="#FF000000" />
+            <TextBox Name="txtL4" Grid.Row="3" Grid.Column="5" Height="25" Text="1000">
+              <!--Unknown connection ID: 18-->
+            </TextBox>
+            <Button Name="btnL4" Grid.Row="3" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 19-->
+            </Button>
+            <Label Grid.Row="4" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L5" Foreground="#FF000000" />
+            <TextBox Name="txtL5" Grid.Row="4" Grid.Column="5" Height="25" Text="1000">
+              <!--Unknown connection ID: 20-->
+            </TextBox>
+            <Button Name="btnL5" Grid.Row="4" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 21-->
+            </Button>
+            <Label Grid.Row="5" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L6" Foreground="#FF000000" />
+            <TextBox Name="txtL6" Grid.Row="5" Grid.Column="5" Height="25" Text="1000">
+              <!--Unknown connection ID: 22-->
+            </TextBox>
+            <Button Name="btnL6" Grid.Row="5" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 23-->
+            </Button>
+            <Label Grid.Row="6" Grid.Column="4" HorizontalAlignment="Center" VerticalAlignment="Center" Content="L7" Foreground="#FF000000" />
+            <TextBox Name="txtL7" Grid.Row="6" Grid.Column="5" Height="25" Text="1000">
+              <!--Unknown connection ID: 24-->
+            </TextBox>
+            <Button Name="btnL7" Grid.Row="6" Grid.Column="6" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 25-->
+            </Button>
+            <Label Grid.Row="0" Grid.Column="7" HorizontalAlignment="Center" VerticalAlignment="Center" Content="M" Foreground="#FF000000" />
+            <TextBox Name="txtM" Grid.Row="0" Grid.Column="8" Height="25" Text="60">
+              <!--Unknown connection ID: 26-->
+            </TextBox>
+            <Button Name="btnM" Grid.Row="0" Grid.Column="9" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 27-->
+            </Button>
+            <Label Grid.Row="1" Grid.Column="7" HorizontalAlignment="Center" VerticalAlignment="Center" Content="R" Foreground="#FF000000" />
+            <TextBox Name="txtR" Grid.Row="1" Grid.Column="8" Height="25" Text="50">
+              <!--Unknown connection ID: 28-->
+            </TextBox>
+            <Button Name="btnR" Grid.Row="1" Grid.Column="9" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 29-->
+            </Button>
+            <Label Grid.Row="2" Grid.Column="7" HorizontalAlignment="Center" VerticalAlignment="Center" Content="D" Foreground="#FF000000" />
+            <TextBox Name="txtD" Grid.Row="2" Grid.Column="8" Height="25" Text="300">
+              <!--Unknown connection ID: 30-->
+            </TextBox>
+            <Button Name="btnD" Grid.Row="2" Grid.Column="9" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 31-->
+            </Button>
+            <Label Grid.Row="3" Grid.Column="7" HorizontalAlignment="Center" VerticalAlignment="Center" Content="H" Foreground="#FF000000" />
+            <TextBox Name="txtH" Grid.Row="3" Grid.Column="8" Height="25" Text="200">
+              <!--Unknown connection ID: 32-->
+            </TextBox>
+            <Button Name="btnH" Grid.Row="3" Grid.Column="9" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Đo khoảng cách" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="VectorLine" />
+              <!--Unknown connection ID: 33-->
+            </Button>
+            <Label Grid.Row="5" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Tỉ lệ chèn" Foreground="#FF000000" />
+            <TextBox Name="txtScale" Grid.Row="5" Grid.Column="1" Height="25" HorizontalContentAlignment="Right" Text="1">
+              <!--Unknown connection ID: 34-->
+            </TextBox>
+            <Button Grid.Row="5" Grid.Column="2" Width="20" Height="20" Foreground="#FF000000" Style="{StaticResource KCS_FlatButtonHover}" ToolTip="Lấy tỉ lệ Block" ToolTipService.BetweenShowDelay="100" ToolTipService.InitialShowDelay="10" ToolTipService.ShowDuration="2000">
+              <materialDesign:PackIcon Kind="Calculator" />
+              <!--Unknown connection ID: 35-->
+            </Button>
+          </Grid>
+        </Border>
+        <Separator Grid.Row="2" VerticalAlignment="Top" />
+        <Border Grid.Row="2">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="30" />
+              <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <CheckBox Name="chk_Auto_Get_Data" Grid.Row="0" Margin="5" Content="Tự động lấy dữ liệu">
+              <!--Unknown connection ID: 36-->
+            </CheckBox>
+            <StackPanel Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+              <Button Name="butUpdate" Width="80" Height="36" Padding="5" Content="Cập nhật" IsDefault="True" Style="{StaticResource KCS_SuccessButton}">
+                <!--Unknown connection ID: 37-->
+              </Button>
+              <Button Name="butInsert" Width="80" Height="36" Margin="5,0,0,0" Padding="5" Content="Chèn" IsDefault="True" Style="{StaticResource KCS_SuccessButton}">
+                <!--Unknown connection ID: 38-->
+              </Button>
+              <Button Width="60" Height="36" Margin="5,0,0,0" Padding="5" Content="Hủy bỏ" IsCancel="True" Style="{StaticResource KCS_DangerButton}">
+                <!--Unknown connection ID: 39-->
+              </Button>
+            </StackPanel>
+          </Grid>
+        </Border>
+      </Grid>
+      <!--Unknown connection ID: 1-->
+    </Border>
+  </Grid>
+</Window>

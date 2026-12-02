@@ -1,5 +1,21 @@
-"""tMemory integrity operations; dependencies supplied by CLI assembly."""
+"""tMemory integrity operations; explicit imports, no shared namespace."""
 from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+from constants import (
+    CHECKPOINT, DECISION_LINE, DEFAULT_ROOT_FILES, INDEX_KEY_CHARS, PROTOCOL_SIGNATURE,
+    RULES_BEGIN, RULES_END, SCOPE_TAG, SNAPSHOT, SNAPSHOT_BYTES_MAX, STATE_STATUSES, TRACKED,
+    TRACKED_ARTIFACT_PREFIX, TRACKED_MAX, VERSION,
+)
+from retention import (
+    trim_oldest,
+)
+from storage import (
+    configured_root_files, detect_conflicts, digest, fail, jbytes, load_json, lock_path,
+    mempath, read_bytes, read_utf8, safe_path, unfinished, utc_now,
+)
 
 def tracked_artifacts(root):
     cfg = load_json(mempath(root, "TRACKED_FILES.json"))
@@ -227,3 +243,29 @@ def validate_project(root):
     return state_validate(load_json(mempath(root, "STATE.json")))
 
 
+def shared_block(raw):
+    """(before, block, after) of a root file; None unless exactly one marker pair is present."""
+    raw = norm_bytes(raw)
+    if raw.count(RULES_BEGIN) != 1 or raw.count(RULES_END) != 1:
+        return None
+    start, end = raw.index(RULES_BEGIN), raw.index(RULES_END) + len(RULES_END)
+    if end <= start:
+        return None
+    return raw[:start], raw[start:end], raw[end:]
+def shared_rules_read(root):
+    """(before, block, after) per native root file, or None when any file lacks a usable marker pair."""
+    out = {}
+    for name in DEFAULT_ROOT_FILES:
+        raw = read_bytes(safe_path(root, name))
+        parts = shared_block(raw) if raw is not None else None
+        if parts is None:
+            return None
+        out[name] = parts
+    return out
+def shared_rules_record(root):
+    """Checkpoint field: digests of each root file's block and of its text outside the block."""
+    parts = shared_rules_read(root)
+    if parts is None:
+        return None
+    return {"block": {n: digest(p[1]) for n, p in parts.items()},
+            "outside": {n: digest(p[0] + p[2]) for n, p in parts.items()}}

@@ -1,8 +1,27 @@
-"""tMemory setup operations; dependencies supplied by CLI assembly."""
+"""tMemory setup operations; explicit imports, no shared namespace."""
 from __future__ import annotations
 
-RUNTIME_FILES = ("tmemory.py", "storage.py", "integrity.py", "records.py",
-                 "transactions.py", "privacy.py", "setup.py", "rules.py", "retention.py")
+from pathlib import Path
+import difflib
+import re
+from constants import (
+    BOOT_BEGIN, BOOT_END, BOOT_SIG, BOOT_TEXT, CHECKPOINT, DEFAULT_ROOT_FILES,
+    LEGACY_BOOT_BEGIN, LEGACY_BOOT_END, PROTOCOL_MARKER, PROTOCOL_SIGNATURE, ROOT_FILES_MAX,
+    SNAPSHOT, TOOL_VERSION, TRACKED, VERSION,
+)
+from integrity import (
+    check_status, checkpoint_bytes, snapshot_bytes, state_validate, validate_project,
+)
+from retention import (
+    trim_oldest,
+)
+from storage import (
+    atomic, configured_root_files, contextual, emit, fail, hash_of, internal_dir, jbytes,
+    load_json, mempath, read_bytes, read_utf8, safe_path, unfinished, utc_now, valid_actor,
+)
+
+RUNTIME_FILES = ("tmemory.py", "constants.py", "storage.py", "integrity.py", "records.py",
+                 "transactions.py", "privacy.py", "setup.py", "rules.py", "retention.py")  # entry point first; installed last
 
 
 def runtime_payload():
@@ -82,7 +101,7 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 6. CLI checks preconditions + hashes, replaces each file atomically; CHECKPOINT last
 7. unfinished transaction => stop ordinary writes; `recover` reports safe rollback options
 8. no Python => ! no multi-file update without equal backup/conflict/approval checks; read safely + report blocker
-9. ! older clients must not write this 1.5.1 protocol; run approved `upgrade` or `bootstrap` first
+9. ! older clients must not write this protocol version; run approved `upgrade` or `bootstrap` first
 
 ## CLI reference (run from project root; `--root .` before subcommand; exit 0 ok, 1 stale/warning, 2 blocked)
 - read-only: `check`, `doctor`, `read --mode fast|normal|safe [--tail N] [--scope NAME]`, `search "<text>"`
@@ -199,9 +218,9 @@ def upgrade_project(root, approved_by):
         or not isinstance(checkpoint_current, dict)
         or checkpoint_current.get("protocol_version") != VERSION
     )
-    evidence_path = mempath(root, "MIGRATION_PROTOCOL_1.5.1.json")
+    evidence_path = mempath(root, "MIGRATION_PROTOCOL_" + VERSION + ".json")
     if not needs_material_change:
-        evidence = ".ai-context/MIGRATION_PROTOCOL_1.5.1.json" if evidence_path.exists() else None
+        evidence = ".ai-context/MIGRATION_PROTOCOL_" + VERSION + ".json" if evidence_path.exists() else None
         return old_version, [], evidence
     planned = {"PROTOCOL.md": new_protocol.encode("utf-8"), SNAPSHOT: snapshot}
     for name, text in native.items():
@@ -239,7 +258,7 @@ def upgrade_project(root, approved_by):
         fail("VERIFY", "Protocol version did not upgrade")
     if runtime_changes(root):
         fail("VERIFY", "Project runtime did not upgrade")
-    return old_version, changed, ".ai-context/MIGRATION_PROTOCOL_1.5.1.json"
+    return old_version, changed, ".ai-context/MIGRATION_PROTOCOL_" + VERSION + ".json"
 
 
 def cmd_upgrade(args, root):

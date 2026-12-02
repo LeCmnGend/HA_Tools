@@ -10,10 +10,23 @@
   </PropertyGroup>
   <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0-windows'">
     <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="..\Resources\HA_STK\Images\KCS_STK.g.resources__resources_t*.png">
       <LogicalName>HA_STK.Images.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <!-- Original STK icons reused by the message boxes (shared STK assets). -->
+    <EmbeddedResource Include="..\Resources\HA_STK\Images\KCS_STK.g.resources__assets_images_button_caution-128.png;..\Resources\HA_STK\Images\KCS_STK.g.resources__assets_images_button_info-128.png">
+      <LogicalName>HA_STK.Images.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <!-- WPF forms generated from the DSG theme (kcs dsg.dll) with STK labels. -->
+    <EmbeddedResource Include="..\Resources\HA_STK\Forms\*.xaml">
+      <LogicalName>HA_STK.Resources.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <!-- Header logo: the repo's HA STK logo, kept as decided. -->
+    <EmbeddedResource Include="..\Resources\HA_STK\Logo\HA_STK.ico">
+      <LogicalName>HA_STK.Resources.HA_STK.ico</LogicalName>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
@@ -21,6 +34,10 @@
     <Reference Include="AcDbMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\acdbmgd.dll</HintPath><Private>False</Private></Reference>
     <Reference Include="AcCoreMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2024\accoremgd.dll</HintPath><Private>False</Private></Reference>
     <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' != 'net48'">
     <Reference Include="AcMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acmgd.dll</HintPath><Private>False</Private></Reference>

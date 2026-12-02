@@ -6,7 +6,8 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
-using Forms = System.Windows.Forms;
+using Ctl = System.Windows.Controls;
+using Wpf = System.Windows;
 
 namespace HA_STK;
 
@@ -63,9 +64,9 @@ internal static class StkAdjustFlow
         }
 
         bool single = rows.Count == 1;
-        using (var form = new StkAdjustForm(rows, single))
         {
-            if (form.ShowDialog() != Forms.DialogResult.OK) return;
+            var form = new StkAdjustForm(rows, single);
+            if (form.ShowDialog() != true) return;
             try
             {
                 WriteRows(document, rows, form.Values, single, StkRoundingSettings.Load().Statistics);
@@ -216,18 +217,8 @@ internal static class StkAdjustFlow
         }
     }
 
-    private sealed class StkAdjustForm : Forms.Form
+    private sealed class StkAdjustForm
     {
-        private static readonly int[][] PickerLayout =
-        {
-            new[] { 1, 2, 3 }, new[] { 2, 60, 3 }, new[] { 3, 118, 3 }, new[] { 4, 176, 3 }, new[] { 5, 234, 3 }, new[] { 6, 292, 3 },
-            new[] { 7, 2, 61 }, new[] { 8, 60, 61 }, new[] { 9, 118, 61 }, new[] { 10, 176, 61 },
-            new[] { 11, 2, 119 },
-            new[] { 12, 2, 177 }, new[] { 98, 60, 177 },
-            new[] { 13, 2, 235 },
-            new[] { 99, 2, 293 }, new[] { 91, 60, 293 }
-        };
-
         private static readonly Dictionary<int, string> PickerResourceNames =
             new Dictionary<int, string>
             {
@@ -241,18 +232,19 @@ internal static class StkAdjustFlow
         private readonly bool _single;
         private int _typeCode;
         private bool _typeChanged;
-        private readonly Forms.ComboBox _show;
-        private readonly Forms.PictureBox _icon;
-        private readonly Forms.TextBox _mo;
-        private readonly Dictionary<string, Forms.TextBox> _inputs =
-            new Dictionary<string, Forms.TextBox>(StringComparer.OrdinalIgnoreCase);
+        private readonly Wpf.Window _window;
+        private readonly Ctl.Image _imgType;
+        private readonly Ctl.ComboBox _show;
+        private readonly Ctl.TextBox _mo;
+        private readonly Dictionary<string, Ctl.TextBox> _inputs =
+            new Dictionary<string, Ctl.TextBox>(StringComparer.OrdinalIgnoreCase);
 
         internal IReadOnlyDictionary<string, string> Values
         {
             get
             {
                 var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-                if (_single) result["SHOW"] = _show.Text;
+                if (_single) result["SHOW"] = ComboText();
                 if (_single || _typeChanged) result["TYPE"] = _typeCode.ToString(CultureInfo.InvariantCulture);
                 foreach (var item in _inputs) result[item.Key] = item.Value.Text;
                 return result;
@@ -263,110 +255,153 @@ internal static class StkAdjustFlow
         {
             _single = single;
             _typeCode = ReadTypeCode(rows);
-            Text = "HA STK";
-            ClientSize = new System.Drawing.Size(380, 285);
-            FormBorderStyle = Forms.FormBorderStyle.FixedDialog;
-            StartPosition = Forms.FormStartPosition.CenterScreen;
-            MaximizeBox = false;
-            MinimizeBox = false;
-            ShowInTaskbar = false;
+            _window = StkWpfDialogs.LoadWindow(single ? "StkAdjustSingle.xaml" : "StkAdjustMulti.xaml");
+            StkWpfDialogs.AttachHeader(_window);
 
             if (!single)
             {
-                Text = "Hieu chinh thong ke";
-                ClientSize = new System.Drawing.Size(265, 145);
-                var panel = new Forms.Panel { Location = new System.Drawing.Point(12, 8), Size = new System.Drawing.Size(116, 128), BorderStyle = Forms.BorderStyle.FixedSingle };
-                string[] names = { "SH", "SL1", "SLCK" };
-                for (int i = 0; i < names.Length; i++)
+                foreach (string tag in new[] { "SH", "SL1", "SLCK" })
+                    _inputs[tag] = (Ctl.TextBox)_window.FindName("txt" + tag);
+                ((Ctl.Button)_window.FindName("butOK")).Click += (sender, e) =>
                 {
-                    panel.Controls.Add(new Forms.Label { Text = names[i], Location = new System.Drawing.Point(10, 14 + 27 * i), AutoSize = true });
-                    var box = new Forms.TextBox { Location = new System.Drawing.Point(50, 10 + 27 * i), Size = new System.Drawing.Size(48, 21) };
-                    _inputs[names[i]] = box;
-                    panel.Controls.Add(box);
-                }
-                Controls.Add(panel);
-                var accept = new Forms.Button { Text = "Chấp nhận", Location = new System.Drawing.Point(173, 20), Size = new System.Drawing.Size(78, 29) };
-                accept.Click += (sender, e) => { if (ValidateInput()) DialogResult = Forms.DialogResult.OK; };
-                var clear = new Forms.Button { Text = "Hủy nhập", Location = new System.Drawing.Point(173, 56), Size = new System.Drawing.Size(78, 29) };
-                clear.Click += (sender, e) => { foreach (var box in _inputs.Values) box.Clear(); };
-                var cancel = new Forms.Button { Text = "Thoát", Location = new System.Drawing.Point(173, 92), Size = new System.Drawing.Size(78, 29), DialogResult = Forms.DialogResult.Cancel };
-                Controls.Add(accept); Controls.Add(clear); Controls.Add(cancel);
-                AcceptButton = accept; CancelButton = cancel;
+                    if (ValidateInput()) _window.DialogResult = true;
+                };
+                ((Ctl.Button)_window.FindName("butNew")).Click += (sender, e) =>
+                {
+                    foreach (var box in _inputs.Values) box.Clear();
+                };
                 return;
             }
 
-            var group = new Forms.GroupBox
+            _imgType = (Ctl.Image)_window.FindName("imgType");
+            _imgType.Source = LoadTypeBitmap(_typeCode);
+            _imgType.MouseLeftButtonUp += (sender, e) => ShowTypePicker();
+            _show = (Ctl.ComboBox)_window.FindName("cmbShow");
+            _mo = (Ctl.TextBox)_window.FindName("txtMo");
+            foreach (string tag in new[] { "SH", "SL1", "DAI" })
             {
-                Text = "Thống Kê",
-                Location = new System.Drawing.Point(10, 8),
-                Size = new System.Drawing.Size(360, 210)
-            };
-
-            _icon = new Forms.PictureBox
-            {
-                Location = new System.Drawing.Point(10, 24),
-                Size = new System.Drawing.Size(52, 52),
-                BorderStyle = Forms.BorderStyle.Fixed3D,
-                SizeMode = Forms.PictureBoxSizeMode.Zoom,
-                Image = LoadTypeIcon(_typeCode)
-            };
-            _icon.Click += (sender, e) => ShowTypePicker();
-            group.Controls.Add(_icon);
+                _inputs[tag] = (Ctl.TextBox)_window.FindName("txt" + tag);
+                _inputs[tag].Text = GetCommonValue(rows, tag);
+            }
 
             string showValue = GetCommonValue(rows, "SHOW");
-            _show = new Forms.ComboBox
-            {
-                Location = new System.Drawing.Point(10, 80),
-                Size = new System.Drawing.Size(155, 23),
-                DropDownStyle = Forms.ComboBoxStyle.DropDown,
-                Text = showValue
-            };
-            _show.TextChanged += (sender, e) => RefreshMassUnit();
+            _show.AddHandler(Ctl.TextBox.TextChangedEvent, new Ctl.TextChangedEventHandler((sender, e) => RefreshMassUnit()), true);
             LoadShowOptions(_typeCode, showValue);
-            group.Controls.Add(_show);
+            _mo.Text = ResolveMo(showValue);
 
-            AddField(group, rows, "Số hiệu", "SH", new System.Drawing.Point(10, 120), 48);
-            AddField(group, rows, "Số lượng", "SL1", new System.Drawing.Point(10, 156), 48);
-            _mo = AddReadOnlyField(group, "mo (kg/m) ....", ResolveMo(showValue), new System.Drawing.Point(180, 120), 82);
-            AddField(group, rows, "L ..............", "DAI", new System.Drawing.Point(180, 156), 82);
-            Controls.Add(group);
-
-            var update = new Forms.Button
+            ((Ctl.Button)_window.FindName("butOK")).Click += (sender, e) =>
             {
-                Text = "Cập nhật",
-                Location = new System.Drawing.Point(155, 245),
-                Size = new System.Drawing.Size(95, 34)
+                if (ValidateInput()) _window.DialogResult = true;
             };
-            update.Click += (sender, e) =>
-            {
-                if (ValidateInput()) DialogResult = Forms.DialogResult.OK;
-            };
-            var exit = new Forms.Button
-            {
-                Text = "Thoát",
-                Location = new System.Drawing.Point(265, 245),
-                Size = new System.Drawing.Size(95, 34)
-            };
-            exit.Click += (sender, e) => DialogResult = Forms.DialogResult.Cancel;
-            Controls.Add(update);
-            Controls.Add(exit);
-            AcceptButton = update;
-            CancelButton = exit;
         }
 
-        private static System.Drawing.Image LoadTypeIcon(int typeCode)
+        internal bool? ShowDialog()
         {
-            var assembly = typeof(StkAdjustForm).Assembly;
-            string prefix = typeCode.ToString("00", CultureInfo.InvariantCulture);
-            string resourcePrefix = "HA_STK.Images.KCS_STK.g.resources__resources_t" + prefix + "_";
-            string resourceName = Array.Find(assembly.GetManifestResourceNames(),
-                name => name.StartsWith(resourcePrefix, StringComparison.OrdinalIgnoreCase));
-            if (resourceName == null) return null;
+            StkWpfDialogs.SetOwner(_window, null);
+            return _window.ShowDialog();
+        }
 
-            using (var stream = assembly.GetManifestResourceStream(resourceName))
-            using (var source = System.Drawing.Image.FromStream(stream))
+        private static System.Windows.Media.Imaging.BitmapSource LoadTypeBitmap(int typeCode)
+        {
+            string prefix = "HA_STK.Images.KCS_STK.g.resources__resources_t" + typeCode.ToString("00", CultureInfo.InvariantCulture) + "_";
+            string resourceName = Array.Find(typeof(StkAdjustForm).Assembly.GetManifestResourceNames(),
+                name => name.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
+            return resourceName == null ? null : StkWpfDialogs.DecodeEmbedded(resourceName);
+        }
+
+        private string ComboText()
+        {
+            if (_show.IsEditable) return _show.Text ?? string.Empty;
+            return _show.SelectedItem as string ?? string.Empty;
+        }
+
+        private void ShowTypePicker()
+        {
+            var picker = new StkTypePickerForm(_typeCode, _window);
+            if (picker.ShowDialog() != true) return;
+            ApplyTypeSelection(picker.SelectedTypeCode);
+        }
+
+        private void ApplyTypeSelection(int typeCode)
+        {
+            if (!PickerResourceNames.ContainsKey(typeCode)) return;
+            _typeCode = typeCode;
+            _typeChanged = true;
+            _imgType.Source = LoadTypeBitmap(typeCode);
+            LoadShowOptions(typeCode, ComboText());
+            RefreshMassUnit();
+        }
+
+        private void LoadShowOptions(int typeCode, string preferred)
+        {
+            List<string> options = LoadCatalogDesignations(typeCode);
+            if (typeCode == 91) options = LoadUserDesignations();
+            _show.Items.Clear();
+            foreach (string option in options) _show.Items.Add(option);
+            _show.IsEditable = options.Count == 0;
+            int selected = options.FindIndex(option => option.Equals(preferred, StringComparison.OrdinalIgnoreCase));
+            if (selected >= 0) _show.SelectedIndex = selected;
+            else if (options.Count > 0) _show.SelectedIndex = 0;
+            else _show.Text = preferred ?? string.Empty;
+        }
+
+        private void RefreshMassUnit()
+        {
+            if (_mo != null) _mo.Text = ResolveMo(ComboText());
+        }
+
+        private bool ValidateInput()
+        {
+            if (!_single && !string.IsNullOrWhiteSpace(_inputs["SH"].Text) &&
+                (!TryParseDecimal(_inputs["SH"].Text, out decimal sh) || sh <= 1 || sh != decimal.Truncate(sh)))
             {
-                return new System.Drawing.Bitmap(source);
+                StkWpfDialogs.ShowMessage(_window, "SH phải là số nguyên > 1!", "Lỗi:", true);
+                _inputs["SH"].Focus();
+                return false;
+            }
+            foreach (string tag in (_single ? new[] { "SL1", "DAI" } : new[] { "SL1", "SLCK" }))
+            {
+                string text = _inputs[tag].Text.Trim();
+                if (!_single && text.Length == 0) continue;
+                if (TryParseDecimal(text, out decimal number) && number > (_single ? 0 : 1) &&
+                    (tag == "DAI" || number == decimal.Truncate(number))) continue;
+                string message = !_single ? tag + " phải là số nguyên > 1!" : tag + " phải là số dương hợp lệ.";
+                StkWpfDialogs.ShowMessage(_window, message, "Lỗi:", true);
+                _inputs[tag].Focus();
+                return false;
+            }
+            return true;
+        }
+
+        private sealed class StkTypePickerForm
+        {
+            private readonly Wpf.Window _window;
+
+            internal int SelectedTypeCode { get; private set; }
+
+            internal StkTypePickerForm(int currentTypeCode, Wpf.Window owner)
+            {
+                SelectedTypeCode = currentTypeCode;
+                _window = StkWpfDialogs.LoadWindow("StkTypePicker.xaml");
+                StkWpfDialogs.AttachHeader(_window);
+                foreach (int typeCode in PickerResourceNames.Keys)
+                {
+                    var image = (Ctl.Image)_window.FindName("picT" + typeCode.ToString("00", CultureInfo.InvariantCulture));
+                    if (image == null) continue;
+                    image.Source = LoadTypeBitmap(typeCode);
+                    int code = typeCode;
+                    image.MouseLeftButtonUp += (sender, e) =>
+                    {
+                        SelectedTypeCode = code;
+                        _window.DialogResult = true;
+                    };
+                }
+                StkWpfDialogs.SetOwner(_window, owner);
+            }
+
+            internal bool? ShowDialog()
+            {
+                return _window.ShowDialog();
             }
         }
 
@@ -379,97 +414,12 @@ internal static class StkAdjustFlow
             return first ?? string.Empty;
         }
 
-        private void AddField(Forms.Control parent, IReadOnlyList<StkAdjustRow> rows, string label, string tag, System.Drawing.Point location, int width)
-        {
-            parent.Controls.Add(new Forms.Label
-            {
-                Text = label,
-                Location = location,
-                AutoSize = true
-            });
-            string value = tag.Equals("SH", StringComparison.OrdinalIgnoreCase) && !_single
-                ? string.Empty
-                : GetCommonValue(rows, tag);
-            var box = new Forms.TextBox
-            {
-                Location = new System.Drawing.Point(location.X + 78, location.Y - 3),
-                Size = new System.Drawing.Size(width, 21),
-                Text = value,
-                TextAlign = Forms.HorizontalAlignment.Right
-            };
-            _inputs[tag] = box;
-            parent.Controls.Add(box);
-        }
-
-        private static Forms.TextBox AddReadOnlyField(Forms.Control parent, string label, string value, System.Drawing.Point location, int width)
-        {
-            parent.Controls.Add(new Forms.Label
-            {
-                Text = label,
-                Location = location,
-                AutoSize = true
-            });
-            var box = new Forms.TextBox
-            {
-                Location = new System.Drawing.Point(location.X + 100, location.Y - 3),
-                Size = new System.Drawing.Size(width, 21),
-                Text = value,
-                ReadOnly = true,
-                Enabled = false,
-                TextAlign = Forms.HorizontalAlignment.Right
-            };
-            parent.Controls.Add(box);
-            return box;
-        }
-
         private static int ReadTypeCode(IReadOnlyList<StkAdjustRow> rows)
         {
             if (rows.Count == 0 || !rows[0].Values.TryGetValue("TYPE", out string typeText)) return 1;
             return int.TryParse(typeText, NumberStyles.Integer, CultureInfo.InvariantCulture, out int type) && PickerResourceNames.ContainsKey(type)
                 ? type
                 : 1;
-        }
-
-        private void ShowTypePicker()
-        {
-            using (var picker = new StkTypePickerForm(_typeCode))
-            {
-                if (picker.ShowDialog(this) != Forms.DialogResult.OK) return;
-                ApplyTypeSelection(picker.SelectedTypeCode);
-            }
-        }
-
-        private void ApplyTypeSelection(int typeCode)
-        {
-            if (!PickerResourceNames.ContainsKey(typeCode)) return;
-            _typeCode = typeCode;
-            _typeChanged = true;
-            var old = _icon.Image;
-            _icon.Image = LoadTypeIcon(typeCode);
-            if (old != null) old.Dispose();
-            LoadShowOptions(typeCode, _show.Text);
-            RefreshMassUnit();
-        }
-
-        private void LoadShowOptions(int typeCode, string preferred)
-        {
-            List<string> options = LoadCatalogDesignations(typeCode);
-            if (typeCode == 91) options = LoadUserDesignations();
-            _show.BeginUpdate();
-            try
-            {
-                _show.Items.Clear();
-                foreach (string option in options) _show.Items.Add(option);
-                _show.DropDownStyle = options.Count > 0 ? Forms.ComboBoxStyle.DropDownList : Forms.ComboBoxStyle.DropDown;
-                int selected = options.FindIndex(option => option.Equals(preferred, StringComparison.OrdinalIgnoreCase));
-                if (selected >= 0) _show.SelectedIndex = selected;
-                else if (options.Count > 0) _show.SelectedIndex = 0;
-                else _show.Text = preferred ?? string.Empty;
-            }
-            finally
-            {
-                _show.EndUpdate();
-            }
         }
 
         private static List<string> LoadCatalogDesignations(int typeCode)
@@ -500,11 +450,6 @@ internal static class StkAdjustFlow
                 if (designation.Length > 0 && !result.Contains(designation, StringComparer.OrdinalIgnoreCase)) result.Add(designation);
             }
             return result;
-        }
-
-        private void RefreshMassUnit()
-        {
-            if (_mo != null) _mo.Text = ResolveMo(_show.Text);
         }
 
         internal static string ResolveMo(string show)
@@ -577,69 +522,6 @@ internal static class StkAdjustFlow
             int end = 0;
             while (end < number.Length && (char.IsDigit(number[end]) || number[end] == '.' || number[end] == '-')) end++;
             return number.Substring(0, end);
-        }
-
-        private sealed class StkTypePickerForm : Forms.Form
-        {
-            internal int SelectedTypeCode { get; private set; }
-
-            internal StkTypePickerForm(int currentTypeCode)
-            {
-                Text = "Chọn loại thép";
-                Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-                FormBorderStyle = Forms.FormBorderStyle.FixedSingle;
-                MaximizeBox = false;
-                MinimizeBox = false;
-                ShowIcon = false;
-                StartPosition = Forms.FormStartPosition.CenterParent;
-                ClientSize = new System.Drawing.Size(347, 348);
-                SelectedTypeCode = currentTypeCode;
-
-                foreach (int[] item in PickerLayout)
-                {
-                    int typeCode = item[0];
-                    var button = new Forms.PictureBox
-                    {
-                        Name = "picType" + typeCode.ToString("00", CultureInfo.InvariantCulture),
-                        Location = new System.Drawing.Point(item[1], item[2]),
-                        Size = new System.Drawing.Size(52, 52),
-                        SizeMode = Forms.PictureBoxSizeMode.Zoom,
-                        BorderStyle = Forms.BorderStyle.Fixed3D,
-                        Image = LoadTypeIcon(typeCode),
-                        Cursor = Forms.Cursors.Hand,
-                        TabStop = false
-                    };
-                    button.Click += (sender, e) =>
-                    {
-                        SelectedTypeCode = typeCode;
-                        DialogResult = Forms.DialogResult.OK;
-                    };
-                    Controls.Add(button);
-                }
-            }
-        }
-
-        private bool ValidateInput()
-        {
-            if (!_single && !string.IsNullOrWhiteSpace(_inputs["SH"].Text) &&
-                (!TryParseDecimal(_inputs["SH"].Text, out decimal sh) || sh <= 1 || sh != decimal.Truncate(sh)))
-            {
-                Forms.MessageBox.Show("SH phải là số nguyên > 1!", "Lỗi:", Forms.MessageBoxButtons.OK, Forms.MessageBoxIcon.Error);
-                _inputs["SH"].Focus();
-                return false;
-            }
-            foreach (string tag in (_single ? new[] { "SL1", "DAI" } : new[] { "SL1", "SLCK" }))
-            {
-                string text = _inputs[tag].Text.Trim();
-                if (!_single && text.Length == 0) continue;
-                if (TryParseDecimal(text, out decimal number) && number > (_single ? 0 : 1) &&
-                    (tag == "DAI" || number == decimal.Truncate(number))) continue;
-                string message = !_single ? tag + " phải là số nguyên > 1!" : tag + " phải là số dương hợp lệ.";
-                Forms.MessageBox.Show(message, "Lỗi:", Forms.MessageBoxButtons.OK, Forms.MessageBoxIcon.Error);
-                _inputs[tag].Focus();
-                return false;
-            }
-            return true;
         }
     }
 }

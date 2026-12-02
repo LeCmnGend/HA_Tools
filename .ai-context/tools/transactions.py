@@ -1,5 +1,38 @@
-"""tMemory transactions operations; dependencies supplied by CLI assembly."""
+"""tMemory transactions operations; explicit imports, no shared namespace."""
 from __future__ import annotations
+
+from pathlib import Path
+import argparse
+import datetime as dt
+import os
+import re
+import sys
+import uuid
+from constants import (
+    BACKUP_EXT, CANONICAL_INTERNAL, CHECKPOINT, CLOCK_DRIFT_MINUTES, CONFLICT_NAMES,
+    DECISION_LINE, DECISION_QUOTE, DONE_MARK, ENTRY_TIME, EVENT_ID, HANDOVER_LINES_MAX,
+    HANDOVER_LINES_TARGET, LEGACY_INTERNAL, MARKER, NO_BACKUP, NO_EVIDENCE, SNAPSHOT,
+    STATE_STATUSES, TRACKED,
+)
+from integrity import (
+    check_status, checkpoint_bytes, manifest, protocol_compatible, snapshot_bytes,
+    state_validate, unscoped, validate_project,
+)
+from privacy import (
+    HIGH, LOW, PROPOSAL_KEYS, has_non_english, scan_proposal,
+)
+from retention import (
+    persist_trim,
+)
+from rules import (
+    auto_sync_rules,
+)
+from storage import (
+    atomic, before_image, configured_root_files, detect_conflicts, digest, drop_backups, emit,
+    exclusive_commit_lock, fail, hash_of, internal_dirs, internal_path, jbytes, load_json,
+    history_sources, mempath, read_bytes, read_utf8, safe_path, tree_fingerprint, unfinished, utc_now,
+    valid_actor,
+)
 
 def validate_proposal(p):
     if not isinstance(p, dict):

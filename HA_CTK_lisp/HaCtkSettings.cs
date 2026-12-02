@@ -57,6 +57,11 @@ namespace HA_CTK
             }
             if (!hasStatisticsRounding || !hasSummaryRounding || result.LapFactor < 0 || result.RoundingDigits < 0 || result.RoundingDigits > 28 || result.SummaryRoundingDigits < 0 || result.SummaryRoundingDigits > 15 || result.Scale <= 0)
                 throw new InvalidDataException("Invalid HA_CONFIG statistics settings.");
+
+            // Original CTK stores this value in the shared SYS_KCS_CONFIG state;
+            // STR_Thong_Ke_Info.Get_M reads that state for every stirrup row.
+            // Keep the reconstructed static Add_TK_* helpers on the same value.
+            CtkStatistics.StirrupHookFactor = result.StirrupHookFactor;
             return result;
         }
     }

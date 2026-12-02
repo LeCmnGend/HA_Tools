@@ -23,8 +23,9 @@ namespace HA_CTK
         public int Q_H;
         public string xData;
 
-        // REA IL 06002B00: C_Type 66 -> F_L1+G_L2+H_L3+I_L4 (IL_075D);
-        // C_Type 67 -> F_L1+G_L2+H_L3+I_L4+M_M (IL_14E9).
+        // Original kcs_common.clsCTK.Get_SicmaL has no C_Type=66 case;
+        // the switch falls through to zero for 66. C_Type 67 uses
+        // F_L1+G_L2+H_L3+I_L4+M_M (then its dedicated drawing path).
         // The geometric mesh length is a separate Add_TK_Type67_Ex drawing path.
         public bool TryGetSicmaL(out int length)
         {
@@ -43,7 +44,7 @@ namespace HA_CTK
                     case 12: length = F_L1 + 2 * G_L2 + 2 * M_M; return true;
                     case 13: length = 2 * F_L1 + 2 * G_L2 + 2 * M_M; return true;
                     case 14: length = 2 * F_L1 + 2 * G_L2 + H_L3; return true;
-                    case 15: length = System.Convert.ToInt32(new decimal(3.14159265358979 * P_D + 2 * M_M)); return true;
+                    case 15: length = System.Convert.ToInt32(new decimal(System.Math.PI * P_D + 2 * M_M)); return true;
                     case 16: case 20: case 38: case 39: case 46: case 47: case 52: case 54: case 61: case 62: case 63:
                         length = F_L1 + G_L2 + H_L3; return true;
                     case 17: case 58: case 59: case 60: length = F_L1 + G_L2; return true;
@@ -59,13 +60,12 @@ namespace HA_CTK
                     case 32: length = 2 * F_L1 + 2 * G_L2 + 2 * M_M + N_R; return true;
                     case 33: length = 2 * F_L1 + 2 * G_L2 + 2 * H_L3 + I_L4; return true;
                     case 34: length = 2 * F_L1 + 2 * G_L2 + H_L3 + 2 * M_M; return true;
-                    case 40: length = System.Convert.ToInt32(new decimal((double)(2 * F_L1 + 2 * G_L2) + 3.14159265358979 * N_R)); return true;
+                    case 40: length = System.Convert.ToInt32(new decimal((double)(2 * F_L1 + 2 * G_L2) + System.Math.PI * N_R)); return true;
                     case 41: length = 2 * F_L1 + G_L2; return true;
                     case 43: case 50: case 65: length = F_L1 + G_L2 + H_L3 + I_L4 + M_M; return true;
                     case 44: length = F_L1 + G_L2 + 2 * H_L3 + 2 * I_L4 + J_L5 + K_L6; return true;
                     case 45: length = F_L1 + G_L2 + H_L3 + 2 * I_L4 + 2 * J_L5 + K_L6 + L_L7; return true;
                     case 48: case 53: case 55: case 56: length = F_L1 + G_L2 + H_L3 + M_M; return true;
-                    case 66: length = F_L1 + G_L2 + H_L3 + I_L4; return true;
                     case 67: length = F_L1 + G_L2 + H_L3 + I_L4 + M_M; return true;
                     default: length = 0; return false;
                 }
@@ -83,9 +83,9 @@ namespace HA_CTK
                     case 32: length = Conversions.ToInteger(3.14 * N_R + 2 * F_L1 + 2 * G_L2 + 2 * M_M); return true;
                     case 35: length = F_L1 + 2 * G_L2 + 2 * M_M; return true;
                     case 40: length = Conversions.ToInteger(3.14 * N_R + 2 * F_L1 + 2 * G_L2); return true;
-                    // Type 66 has no block writer in Draw_TK_Unit; callers that need
-                    // its mass length still use the verified Get_SicmaL branch above.
-                    case 67: length = Conversions.ToInteger(System.Math.Pow(System.Math.Pow(P_D * 3.14159265358979, 2) + System.Math.Pow(F_L1, 2), 0.5) * E_SL); return true;
+                    // Type 66 has no block writer in Draw_TK_Unit and no
+                    // Get_SicmaL case in the reference switch.
+                    case 67: length = Conversions.ToInteger(System.Math.Pow(System.Math.Pow(P_D * System.Math.PI, 2) + System.Math.Pow(F_L1, 2), 0.5) * E_SL); return true;
                     default: return TryGetSicmaL(out length);
                 }
             }
@@ -108,33 +108,39 @@ namespace HA_CTK
         // shortcut: record layout follows the CTK app; verify against files produced by DSG.
         public void Set_from_String(string record)
         {
-            foreach (string field in record.Split('$'))
+            try
             {
-                int separator = field.IndexOf(':');
-                if (separator < 0)
-                    continue;
-
-                string value = field.Substring(separator + 1);
-                switch (field.Substring(0, separator))
+                foreach (string field in record.Split('$'))
                 {
-                    case "A_Symbol": A_Symbol = Conversions.ToInteger(value); break;
-                    case "B_Name": B_Name = value; break;
-                    case "C_Type": C_Type = Conversions.ToInteger(value); break;
-                    case "D_Fi": D_Fi = Conversions.ToInteger(value); break;
-                    case "E_SL": E_SL = Conversions.ToInteger(value); break;
-                    case "F_L1": F_L1 = Conversions.ToInteger(value); break;
-                    case "G_L2": G_L2 = Conversions.ToInteger(value); break;
-                    case "H_L3": H_L3 = Conversions.ToInteger(value); break;
-                    case "I_L4": I_L4 = Conversions.ToInteger(value); break;
-                    case "J_L5": J_L5 = Conversions.ToInteger(value); break;
-                    case "K_L6": K_L6 = Conversions.ToInteger(value); break;
-                    case "L_L7": L_L7 = Conversions.ToInteger(value); break;
-                    case "M_M": M_M = Conversions.ToInteger(value); break;
-                    case "N_R": N_R = Conversions.ToInteger(value); break;
-                    case "P_D": P_D = Conversions.ToInteger(value); break;
-                    case "Q_H": Q_H = Conversions.ToInteger(value); break;
-                    case "xData": xData = value; break;
+                    int separator = field.IndexOf(':');
+                    if (separator < 0) continue;
+                    string value = field.Substring(separator + 1);
+                    switch (field.Substring(0, separator))
+                    {
+                        case "A_Symbol": A_Symbol = Conversions.ToInteger(value); break;
+                        case "B_Name": B_Name = value; break;
+                        case "C_Type": C_Type = Conversions.ToInteger(value); break;
+                        case "D_Fi": D_Fi = Conversions.ToInteger(value); break;
+                        case "E_SL": E_SL = Conversions.ToInteger(value); break;
+                        case "F_L1": F_L1 = Conversions.ToInteger(value); break;
+                        case "G_L2": G_L2 = Conversions.ToInteger(value); break;
+                        case "H_L3": H_L3 = Conversions.ToInteger(value); break;
+                        case "I_L4": I_L4 = Conversions.ToInteger(value); break;
+                        case "J_L5": J_L5 = Conversions.ToInteger(value); break;
+                        case "K_L6": K_L6 = Conversions.ToInteger(value); break;
+                        case "L_L7": L_L7 = Conversions.ToInteger(value); break;
+                        case "M_M": M_M = Conversions.ToInteger(value); break;
+                        case "N_R": N_R = Conversions.ToInteger(value); break;
+                        case "P_D": P_D = Conversions.ToInteger(value); break;
+                        case "Q_H": Q_H = Conversions.ToInteger(value); break;
+                        case "xData": xData = value; break;
+                    }
                 }
+            }
+            catch
+            {
+                // Match clsCTK.Set_from_String: preserve fields parsed before
+                // the malformed value and suppress the conversion exception.
             }
         }
 

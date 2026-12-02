@@ -1,4 +1,5 @@
 """Lossless retention and active-log sizing."""
+
 TRIM_FRACTION = 0.30
 
 def trim_oldest(items, limit):

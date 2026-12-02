@@ -132,7 +132,8 @@ namespace HA_CTK
                         {
                             int group = row.D_Fi <= 10 ? 0 : row.D_Fi <= 18 ? 1 : 2;
                             // Type 67 uses Add_TK_Type67_Ex's geometric length for drawing/mass.
-                            // Type 66 is blockless, but its verified Get_SicmaL branch still contributes mass.
+                            // Type 66 is blockless and Get_SicmaL has no case for it;
+                            // retain an unknown mass instead of inventing a length.
                             int length;
                             bool resolved;
                             if (row.C_Type == 67) resolved = row.TryGetDrawingLength(out length);

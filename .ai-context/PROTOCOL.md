@@ -1,9 +1,9 @@
-# tMemory project protocol v1.5.1
-tMemory protocol_version: 1.5.1
-
+# tMemory project protocol v3.3.0.0
+tMemory protocol_version: 3.3.0.0
 memory_location: .ai-context/ (project root)
 client_agnostic: true
 runtime: Python 3.9+ stdlib preferred; manual read-only fallback
+tmemory-cli: <tmemory-cli> = scripts/tmemory.py of the client's installed global tMemory skill; project holds no runtime copy; never a project path
 clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare an actor id + native root file; sync provider names = examples only
 
 ## Resource editing (all clients)
@@ -32,7 +32,7 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 ## Startup (any AI client)
 1. read active client's native root file; keep other file's non-conflicting project rules
 2. read this PROTOCOL.md; follow project routing + canonical task-local journals
-3. Python => `python -I .ai-context/tools/tmemory.py --root . check`
+3. Python => `python -I <tmemory-cli> --root . check`
    - UNCHANGED => fast snapshot for ordinary context; technical conclusions need direct evidence; before work in a scope listed under `rules_scoped` run `read --scope <name>`; a rule shown only as an index key => `search` it before acting
    - CHANGED/NO_SNAPSHOT => read STATE, CURRENT_HANDOVER, relevant WORK_LOG, active OPEN_PROBLEMS; review before regenerating checkpoint
    - WARNING => keep conflict copies; use canonical filenames; writes remain allowed

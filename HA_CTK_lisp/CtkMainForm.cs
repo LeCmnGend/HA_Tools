@@ -30,6 +30,11 @@ namespace HA_CTK
                 if (stream == null) throw new InvalidOperationException("Khong tim thay giao dien thong ke.");
                 form = (Window)XamlReader.Load(stream);
             }
+            using (Stream icon = Assembly.GetExecutingAssembly().GetManifestResourceStream("HA_CTK.Resources.favicon.ico"))
+            {
+                if (icon != null)
+                    ((Image)form.FindName("icon")).Source = System.Windows.Media.Imaging.BitmapFrame.Create(icon, System.Windows.Media.Imaging.BitmapCreateOptions.None, System.Windows.Media.Imaging.BitmapCacheOption.OnLoad);
+            }
             var titleBar = (FrameworkElement)form.FindName("titleBar");
             titleBar.MouseLeftButtonDown += (sender, e) => { if (e.ButtonState == System.Windows.Input.MouseButtonState.Pressed) form.DragMove(); };
             ((Button)form.FindName("closeButton")).Click += (sender, e) => form.Close();

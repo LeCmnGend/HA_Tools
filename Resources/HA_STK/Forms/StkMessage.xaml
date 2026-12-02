@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="vMessageBox" Width="400" Height="Auto" AllowsTransparency="True" Background="#00FFFFFF" SizeToContent="Height" WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize">
+    <FrameworkElement.Resources>
+    <ResourceDictionary>
+        <SolidColorBrush x:Key="KCS_LightPrimaryColor" Color="#C8E6C9" />
+        <SolidColorBrush x:Key="KCS_DarkPrimaryColor" Color="#388E3C" />
+        <SolidColorBrush x:Key="KCS_TextPrimaryColor" Color="#212121" />
+        <SolidColorBrush x:Key="KCS_TextMuteColor" Color="#E4E4E4" />
+        <SolidColorBrush x:Key="KCS_TextIconColor" Color="#FFFFFF" />
+        <SolidColorBrush x:Key="KCS_DangerColor" Color="#ED1B24" />
+        <SolidColorBrush x:Key="KCS_DangerDarkColor" Color="#B30208" />
+        <SolidColorBrush x:Key="KCS_SuccessColor" Color="#0D6EFD" />
+        <SolidColorBrush x:Key="KCS_SuccessLightColor" Color="#A8CBFE" />
+        <SolidColorBrush x:Key="KCS_BGWhiteColor" Color="White" />
+        <SolidColorBrush x:Key="KCS_BGLightColor" Color="#F9F9F9" />
+        <DropShadowEffect x:Key="KCS_DropShadow" BlurRadius="2" Direction="-60" RenderingBias="Quality" ShadowDepth="2" Color="LightGray" />
+        <Style x:Key="{x:Type Button}" TargetType="{x:Type Button}">
+          <Setter Property="Margin" Value="2.5" />
+        </Style>
+        <Style x:Key="{x:Type Image}" TargetType="{x:Type Image}">
+          <Setter Property="RenderOptions.BitmapScalingMode" Value="Fant" />
+          <Setter Property="RenderOptions.EdgeMode" Value="Aliased" />
+        </Style>
+        <Style x:Key="{x:Type TextBlock}" TargetType="{x:Type TextBlock}">
+          <Setter Property="Foreground" Value="{StaticResource KCS_TextPrimaryColor}" />
+          <Setter Property="Margin" Value="0,2.5,0,2.5" />
+          <Setter Property="TextBlock.Padding" Value="0" />
+          <Setter Property="VerticalAlignment" Value="Center" />
+          <Style.Triggers>
+            <Trigger Property="IsEnabled" Value="False">
+              <Setter Property="Foreground" Value="{StaticResource KCS_TextMuteColor}" />
+            </Trigger>
+          </Style.Triggers>
+        </Style>
+        <Style x:Key="KCS_PrimaryButton" TargetType="{x:Type Button}">
+          <Setter Property="Background" Value="{StaticResource KCS_DarkPrimaryColor}" />
+          <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+          <Setter Property="BorderBrush" Value="#00FFFFFF" />
+          <Setter Property="HorizontalContentAlignment" Value="Center" />
+          <Setter Property="BorderThickness" Value="0" />
+          <Setter Property="Padding" Value="5" />
+          <Setter Property="Width" Value="auto" />
+          <Setter Property="Template">
+            <Setter.Value>
+              <ControlTemplate TargetType="{x:Type Button}">
+                <Border Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="{TemplateBinding Control.BorderThickness}" CornerRadius="3">
+                  <ContentPresenter HorizontalAlignment="{TemplateBinding Control.HorizontalContentAlignment}" VerticalAlignment="Center" TextBlock.Foreground="{TemplateBinding Control.Foreground}" TextElement.Foreground="{TemplateBinding Control.Foreground}" />
+                </Border>
+              </ControlTemplate>
+            </Setter.Value>
+          </Setter>
+          <Style.Triggers>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter Property="Background" Value="{StaticResource KCS_LightPrimaryColor}" />
+              <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+            </Trigger>
+            <Trigger Property="IsEnabled" Value="False">
+              <Setter Property="Background" Value="{StaticResource KCS_LightPrimaryColor}" />
+              <Setter Property="Foreground" Value="{StaticResource KCS_DarkPrimaryColor}" />
+            </Trigger>
+          </Style.Triggers>
+        </Style>
+        <Style x:Key="KCS_SuccessButton" BasedOn="{StaticResource KCS_PrimaryButton}" TargetType="{x:Type Button}">
+          <Setter Property="Background" Value="{StaticResource KCS_SuccessColor}" />
+          <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+          <Style.Triggers>
+            <Trigger Property="UIElement.IsMouseOver" Value="True">
+              <Setter Property="Background" Value="{StaticResource KCS_SuccessLightColor}" />
+              <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+            </Trigger>
+            <Trigger Property="IsEnabled" Value="False">
+              <Setter Property="Background" Value="{StaticResource KCS_SuccessLightColor}" />
+            </Trigger>
+          </Style.Triggers>
+        </Style>
+        <Style x:Key="KCS_CloseButton" TargetType="{x:Type Button}">
+          <Setter Property="Background" Value="#00FFFFFF" />
+          <Setter Property="BorderBrush" Value="#00FFFFFF" />
+          <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+          <Setter Property="Width" Value="20" />
+          <Setter Property="Height" Value="20" />
+          <Setter Property="Foreground" Value="{StaticResource KCS_TextIconColor}" />
+          <Setter Property="Template">
+            <Setter.Value>
+              <ControlTemplate TargetType="{x:Type Button}">
+                <Border Background="{TemplateBinding Control.Background}" BorderBrush="{TemplateBinding Control.BorderBrush}" BorderThickness="0">
+                  <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center" Stretch="Uniform">
+                      <Path Margin="0,0,2.5,2.5" Data="M5,5 L15,15 M15,5 L5,15" Stroke="{TemplateBinding Control.Foreground}" StrokeEndLineCap="Round" StrokeStartLineCap="Round" StrokeThickness="2" />
+                    </Viewbox>
+                  </Grid>
+                </Border>
+                <ControlTemplate.Triggers>
+                  <Trigger Property="UIElement.IsMouseOver" Value="True">
+                    <Setter Property="Foreground" Value="{StaticResource KCS_DangerColor}" />
+                  </Trigger>
+                  <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Foreground" Value="{StaticResource KCS_DangerDarkColor}" />
+                  </Trigger>
+                </ControlTemplate.Triggers>
+              </ControlTemplate>
+            </Setter.Value>
+          </Setter>
+        </Style>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid>
+    <Border Name="borMain" Margin="5" Background="{StaticResource KCS_BGWhiteColor}" BorderBrush="{StaticResource KCS_DarkPrimaryColor}" BorderThickness="1" CornerRadius="5" Effect="{StaticResource KCS_DropShadow}">
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="26" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="60" />
+        </Grid.RowDefinitions>
+        <Border Name="titleBar" Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
+          <Grid HorizontalAlignment="Stretch">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+              <Image Name="icon" Height="18" Margin="10,0,0,0" />
+              <TextBlock Name="lblForm_Title" Margin="10,1,0,0" Foreground="{StaticResource KCS_TextIconColor}" Text="Thông báo" />
+            </StackPanel>
+            <StackPanel Margin="0,0,5,0" HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+              <Button Name="closeButton" Width="20" Height="20" IsCancel="True" Style="{StaticResource KCS_CloseButton}" />
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" MinHeight="80" Padding="20,10,20,10">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="60" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Name="imgMain" Width="48" Height="48" VerticalAlignment="Center" />
+            <TextBlock Name="txtMessage" Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" TextWrapping="Wrap" />
+          </Grid>
+        </Border>
+        <Border Grid.Row="2" Padding="0" Background="{StaticResource KCS_BGLightColor}" CornerRadius="0,0,5,5">
+          <StackPanel Margin="0,0,20,0" HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+            <Button Name="butOK" Width="80" Height="36" Padding="5" Content="Đã hiểu" IsDefault="True" IsCancel="True" Style="{StaticResource KCS_SuccessButton}" />
+          </StackPanel>
+        </Border>
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

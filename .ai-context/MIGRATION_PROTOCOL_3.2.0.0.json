@@ -1,0 +1,26 @@
+{
+  "approved_by": "claude",
+  "changed": [
+    ".ai-context/PROTOCOL.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".ai-context/tools/constants.py",
+    ".ai-context/tools/storage.py",
+    ".ai-context/tools/integrity.py",
+    ".ai-context/tools/records.py",
+    ".ai-context/tools/transactions.py",
+    ".ai-context/tools/privacy.py",
+    ".ai-context/tools/setup.py",
+    ".ai-context/tools/rules.py",
+    ".ai-context/tools/retention.py",
+    ".ai-context/tools/tmemory.py",
+    ".ai-context/MEMORY_SNAPSHOT.md",
+    ".ai-context/CHECKPOINT.json"
+  ],
+  "custom_protocol_content_preserved": true,
+  "from_protocol": "1.5.1",
+  "migrated_at": "2026-12-02T14:02:06+07:00",
+  "migration": "unified release upgrade",
+  "to_protocol": "3.2.0.0",
+  "tool_version": "3.2.0.0"
+}

@@ -1,4 +1,5 @@
 """Proposal privacy scanning for tMemory."""
+
 import re
 
 PROPOSAL_KEYS = ("event_id", "updated_by", "work_log_entry", "handover_text", "state_patch", "open_problems_text")

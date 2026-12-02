@@ -1,5 +1,22 @@
-"""tMemory storage operations; dependencies supplied by CLI assembly."""
+"""tMemory storage operations; explicit imports, no shared namespace."""
 from __future__ import annotations
+
+from contextlib import contextmanager
+from pathlib import Path
+import argparse
+import datetime as dt
+import hashlib
+import json
+import os
+import tempfile
+import time
+from constants import (
+    ACTOR_ID, BACKUP_EXT, CANONICAL_INTERNAL, CONFLICT_NAMES, DEFAULT_ROOT_FILES, DONE_MARK,
+    LEGACY_BACKUP_EXT, LOCK_WAIT_SECONDS, ROOT_FILES_MAX, ROOT_FILE_NAME,
+)
+from retention import (
+    trim_oldest,
+)
 
 def utc_now():
     return dt.datetime.now(dt.timezone.utc).astimezone().isoformat(timespec="seconds")
@@ -333,3 +350,6 @@ def unfinished(root, legacy_done=None):
     return result
 
 
+def history_sources(root, name):
+    """Current text only; tMemory keeps no history/ archive."""
+    yield name, read_utf8(mempath(root, name)) or ""

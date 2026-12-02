@@ -8,6 +8,14 @@ namespace HA_CTK
         public static int StirrupHookFactor = 10;
         public static ThongKeInfo[] TK_List = new ThongKeInfo[1001];
 
+        // CTK_Start_New (original kcs_common.clsCTK, 06000C8A): reset the
+        // one-based table and keep slot zero as the required sentinel.
+        public static void CTK_Start_New()
+        {
+            TK_Num = 0;
+            TK_List = new ThongKeInfo[1];
+        }
+
         // CTK molThongKe.Get_M (06000CB7) multiplies the diameter by the configured factor.
         internal static int GetMainFormM(int diameter, HaCtkSettings settings) => checked(diameter * settings.StirrupHookFactor);
 

@@ -1,0 +1,17 @@
+{
+  "approved_by": "claude",
+  "changed": [
+    ".ai-context/PROTOCOL.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".ai-context/MEMORY_SNAPSHOT.md",
+    ".ai-context/CHECKPOINT.json"
+  ],
+  "custom_protocol_content_preserved": true,
+  "from_protocol": "3.2.0.0",
+  "migrated_at": "2026-12-02T14:26:33+07:00",
+  "migration": "unified release upgrade",
+  "project_local_tools_left_in_place": true,
+  "to_protocol": "3.3.0.0",
+  "tool_version": "3.3.0.0"
+}

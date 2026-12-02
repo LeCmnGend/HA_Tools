@@ -1,5 +1,15 @@
-"""tMemory records operations; dependencies supplied by CLI assembly."""
+"""tMemory records operations; explicit imports, no shared namespace."""
 from __future__ import annotations
+
+from constants import (
+    SEARCH_TEXT_CAP, SNAPSHOT, TERMINAL_EVENT,
+)
+from integrity import (
+    check_status, handover_rules, rule_scope, scope_counts, validate_project,
+)
+from storage import (
+    emit, fail, history_sources, mempath, read_utf8,
+)
 
 def recent_lines(text, n):
     lines = [l for l in text.splitlines() if l.strip().startswith("-")]

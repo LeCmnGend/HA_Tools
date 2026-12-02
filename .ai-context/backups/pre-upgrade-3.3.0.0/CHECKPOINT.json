@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-12-02T14:03:06+07:00",
+  "last_event_id": "baseline-reviewed",
+  "manifest": {
+    "AGENTS.md": {
+      "sha256": "d4cd3e2cf2f809dbd3cf40d3ab3ee775a0e8c5837bf39ac1ef013c7c62324bd3",
+      "size": 749
+    },
+    "CLAUDE.md": {
+      "sha256": "d4cd3e2cf2f809dbd3cf40d3ab3ee775a0e8c5837bf39ac1ef013c7c62324bd3",
+      "size": 749
+    },
+    "CURRENT_HANDOVER.md": {
+      "sha256": "11c95d5ce89fd6649d091f9b249a6ac9e39cc5083cf35c1f3c9fe1cf7cb30eb9",
+      "size": 1037
+    },
+    "DECISIONS.md": {
+      "sha256": "e6243912b6409b362be9689e46a344bf7adeec56287f1a12d7f26466c242dc57",
+      "size": 29868
+    },
+    "MEMORY_SNAPSHOT.md": {
+      "sha256": "e6e35b7cb222791f11351720b734eed8578df2f721f87740349ddc50eb76a732",
+      "size": 7406
+    },
+    "OPEN_PROBLEMS.md": {
+      "sha256": "54df04f613b200b6a20aa77cd1bd8d0cdd04a429d43e1b2dbf011887c811198d",
+      "size": 16
+    },
+    "PROTOCOL.md": {
+      "sha256": "8f25e79aad9215668082af49d103112f9a3227a80bcf52ee37def89ece5cf79a",
+      "size": 9992
+    },
+    "STATE.json": {
+      "sha256": "c83d53e883232809cc856d3097e0028abc68dd1359f5f1af35956b73f90b3091",
+      "size": 462
+    },
+    "WORK_LOG.md": {
+      "sha256": "6400a28e7766c36d4a3285a69412104dfa9889a54ff1f5c6f1c142377e786dfe",
+      "size": 104912
+    }
+  },
+  "protocol_version": "3.2.0.0",
+  "shared_rules": {
+    "block": {
+      "AGENTS.md": "135989ef02bbbf795c92450a065b6e3bce9f5837e597c0137635d6443ba1adfe",
+      "CLAUDE.md": "135989ef02bbbf795c92450a065b6e3bce9f5837e597c0137635d6443ba1adfe"
+    },
+    "outside": {
+      "AGENTS.md": "641a1e8035fbaf84c0e846df1f7be955b939287ad9b211a1fa46202634bfe8cc",
+      "CLAUDE.md": "641a1e8035fbaf84c0e846df1f7be955b939287ad9b211a1fa46202634bfe8cc"
+    }
+  },
+  "state_updated_at": "2026-12-02T12:31:31+07:00"
+}
