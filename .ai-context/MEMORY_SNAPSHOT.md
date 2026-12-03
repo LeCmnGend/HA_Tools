@@ -5,7 +5,7 @@ active_task: CTK desktop asset parity
 updated_at: 2026-12-04T01:07:22+07:00
 status: PARTIAL
 next_step: Verify suffixed commands in AutoCAD and build net10 when references are available
-updated_at: 2026-12-04T01:17:41+07:00
+updated_at: 2026-12-04T01:32:38+07:00
 updated_by: codex
 NOW: HA TTHT static parity sweep is complete. The Excel template structure is closed statically; source fixes and evidence are local on branch CCU12; no build or runtime was performed.
 DECISIONS: Preserve original UI behavior, protect shipped default material data, keep KSM disabled without verified protocol, and do not build without explicit user authorization.
