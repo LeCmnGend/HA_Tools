@@ -356,3 +356,4 @@
 - Static image parity verified: 208 canonical CTK image assets (assets 23, Form/Resources 52, resources 116, MaterialDesign 17) are deployed under C:\\HA_TOOL\\HA_CTK\\HA CTK Resources with exact SHA-256 matches; no REA decompilation is required for image files. Source references the shared Resources/HA_CTK/Original tree. [event:ctk-desktop-image-assets-20261203-r13]
 - 2026-12-04 01:07+07 [c] HA_CONFIG resource links | PASS | did: linked 13 C-only HA_CONFIG files into Resources/HA_CONFIG; removed temporary HA_CONFIG/deploy links after user correction | ev: Resources/HA_CONFIG; live directory comparison | risk: symlinks target the local C deployment folder and are not portable | next: none [event:ha-config-resource-links-20261204]
 - Recorded the HA_CONFIG build-implies-deploy rule and target C:\HA_TOOL\HA_CONFIG. [event:20261204-ha-config-build-deploy]
+- Recorded the successful-build commit-and-push rule. [event:20261204-build-commit-push]
