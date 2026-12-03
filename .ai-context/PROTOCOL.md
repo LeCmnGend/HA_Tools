@@ -13,10 +13,9 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 ! @ctk_lisp HA_CTK_lisp uses only the shared project memory at `F:\HA TOOLS\.ai-context`; do not create, read, or use a nested `HA_CTK_lisp\.ai-context`.
 
 ## Sub-app build output (all clients)
-! After a sub-app builds successfully, overwrite-copy its deliverables to `C:\HA_TOOL\{app name}`; the copy replaces existing files. Failed builds are never copied.
-- confirmed targets: `HA_CTK_desktop` => `C:\HA_TOOL\HA_CTK` (user-confirmed 2026-11-24); `HA_CTK_lisp` => `C:\HA_TOOL\HA_CTK_lisp` (user-selected 2026-12-01); `HA_STK_lisp` => `C:\HA_TOOL\HA_STK_LISP` (user-confirmed 2026-11-26)
-- unconfirmed targets: `HA_CONFIG` => no copy until the user confirms a target and it is recorded in DECISIONS.md
-- `HA_CONFIG.csproj` currently deploys to the legacy `F:\Resources`; it conflicts with `@resources` above and needs a user decision before this rule applies to it
+! A successful sub-app build and deployment are one operation: immediately overwrite-copy its deliverables to `C:\HA_TOOL\{app name}`; the copy replaces existing files. Failed builds are never deployed.
+- confirmed targets: `HA_CTK_desktop` => `C:\HA_TOOL\HA_CTK` (user-confirmed 2026-11-24); `HA_CTK_lisp` => `C:\HA_TOOL\HA_CTK_lisp` (user-selected 2026-12-01); `HA_STK_lisp` => `C:\HA_TOOL\HA_STK_LISP` (user-confirmed 2026-11-26); `HA_CONFIG` => `C:\HA_TOOL\HA_CONFIG` (user-confirmed 2026-12-04)
+- `HA_CONFIG.csproj` may still reference the legacy `F:\Resources`; successful HA_CONFIG builds deploy to `C:\HA_TOOL\HA_CONFIG` under this rule.
 
 ## Git commits with shared memory (all clients)
 ! Every git commit also includes all `.ai-context/` files, and each commit records the current state of the whole `.ai-context/` tree, not only the files that changed.
