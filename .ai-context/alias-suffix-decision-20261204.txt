@@ -1,0 +1,1 @@
+! DECISION 2026-12-04 all-aliases-suffix-one: Apply suffix 1 to user-facing HA aliases including CTKCONFIG and STKCONFIG; supersedes the CTKCONFIG exception. | user (English translation): "I told you to add the suffix 1 to all of them." | why: user corrected the alias naming requirement.

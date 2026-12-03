@@ -11,7 +11,7 @@ namespace HA_CTK
         [CommandMethod("HA_CTK_MAIN")]
         public void CtkMain() => CtkCommandHandlers.CtkMain();
 
-        [CommandMethod("CTKCONFIG")]
+        [CommandMethod("CTKCONFIG1")]
         public void OpenCtkConfig()
         {
             const string path = @"C:\HA_TOOL\HA_CONFIG\HA CONFIG.exe";
