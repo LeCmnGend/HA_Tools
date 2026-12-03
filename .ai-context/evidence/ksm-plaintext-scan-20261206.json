@@ -1,0 +1,9 @@
+{
+  "artifact": "C:\\Ketcausoft\\TMT 2023\\TMT_2023.exe",
+  "sha256": "590c937f0411cfbdeacdef470268be22a09cd4a5e09525f14e78352da03a23a5",
+  "method": "static PE byte and managed-string scan",
+  "observed_transport_strings": ["TcpClient", "StreamWriter", "Message_Come", "IPAddress.Loopback"],
+  "plaintext_candidates_absent": ["localhost", "127.0.0.1", "\\r\\n", "\\n"],
+  "conclusion": "Static bytes confirm the transport symbols but contain no plaintext host or delimiter. The remaining KSM values require controlled emulation or a trusted capture.",
+  "runtime_or_build": false
+}

@@ -1,0 +1,10 @@
+{
+  "artifacts": [
+    {"path":"C:\\Ketcausoft\\KCS Structural Modelling\\ksm_common.dll","exports":0,"native_imports":["mscoree.dll!_CorDllMain"]},
+    {"path":"C:\\Ketcausoft\\KCS Structural Modelling\\KSM Net CAD2013.dll","exports":0,"native_imports":["mscoree.dll!_CorDllMain"]}
+  ],
+  "method": "REA inspect_native_exports and inspect_pe_imports",
+  "coverage": "complete",
+  "conclusion": "Both KSM dependencies are managed-only at the PE boundary and expose no native transport API to recover statically.",
+  "runtime_or_build": false
+}

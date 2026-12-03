@@ -1,0 +1,8 @@
+{
+  "source": [".ai-context/evidence/tmt-baml-extra-20261203/TMT_2023/vmMain.cs", "HA_TTHT/MainWindow.xaml.cs"],
+  "method": "static vmMain constructor/default comparison",
+  "original_defaults": {"IsTinhHSTamQTDongDatTheoTang": true, "IdSoTang": 1, "Is4Den8Tang": true, "IdHSTamQTDongDat": 0, "IdLoaiDat": 2},
+  "old_ttht_defaults": {"IsTinhHSTamQTDongDatTheoTang": false, "IdSoTang": 2, "Is4Den8Tang": false},
+  "change": "TTHT new-project defaults and missing-key fallbacks now match the original vmMain state.",
+  "runtime_or_build": false
+}

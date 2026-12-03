@@ -1,0 +1,9 @@
+{
+  "artifact": "D:\\HA_TOOLS\\HA_TTHT\\References\\HandyControl.dll",
+  "method": "REA managed static member inspection",
+  "requested_types": ["HandyControl.Controls.TabControl", "HandyControl.Controls.TabItem"],
+  "resolved_types": ["HandyControl.Controls.TabControl", "HandyControl.Controls.TabItem"],
+  "unmatched_types": [],
+  "coverage": "complete",
+  "runtime_or_build": false
+}

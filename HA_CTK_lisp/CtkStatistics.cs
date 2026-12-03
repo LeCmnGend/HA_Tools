@@ -107,7 +107,7 @@ namespace HA_CTK
         }
 
         // shortcut: assignments follow recovered IL; verify control flow and proxy bindings at runtime.
-        public static void Add_TK_Rebar_L1_L2_L3_L4(int Type_ID, string SH, int Fi, int SL, decimal L1, decimal L2, decimal L3, decimal L4)
+        public static void Add_TK_Rebar_L1_L2_L3_L4(int Type_ID, string SH, int Fi, int SL, decimal L1, decimal L2, decimal L3, decimal L4, string xData = "")
         {
             if (SL == 0) return;
             TK_Num = checked(TK_Num + 1);
@@ -115,6 +115,7 @@ namespace HA_CTK
             Array.Copy(TK_List, resized, Math.Min(TK_List.Length, resized.Length));
             TK_List = resized;
             TK_List[TK_Num].B_Name = SH;
+            TK_List[TK_Num].xData = xData;
             TK_List[TK_Num].I_L4 = Convert.ToInt32(L4);
             TK_List[TK_Num].C_Type = Type_ID;
             TK_List[TK_Num].F_L1 = Convert.ToInt32(L1);

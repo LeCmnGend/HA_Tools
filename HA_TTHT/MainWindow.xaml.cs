@@ -22,7 +22,11 @@ namespace HA_TTHT;
 public partial class MainWindow : Window
 {
     private string AssetsRoot => Path.Combine(AppContext.BaseDirectory, "Assets");
-    private const string SharedConfigRoot = @"C:\HA_TOOL\HA_CONFIG";
+    private const string LegacySharedConfigRoot = @"C:\HA_TOOL\HA_CONFIG";
+    // Keep the established C: location when deployed there, but remain portable on another machine.
+    private string SharedConfigRoot => Directory.Exists(LegacySharedConfigRoot)
+        ? LegacySharedConfigRoot
+        : Path.Combine(AppContext.BaseDirectory, "HA_CONFIG");
     private string ConfigPath => Path.Combine(SharedConfigRoot, "TMT2023_Config.txt");
     private readonly List<ProvinceOption> _provinces = [];
     private readonly List<DistrictOption> _districts = [];
@@ -69,7 +73,9 @@ public partial class MainWindow : Window
             var table = string.Empty;
             foreach (var rawLine in File.ReadLines(path))
             {
-                var line = rawLine.Trim();
+                // The shipped QC table starts with a UTF-8 BOM before its first TABLE marker.
+                // Remove it so the province table is parsed instead of silently skipped.
+                var line = rawLine.Trim().TrimStart('\uFEFF');
                 if (line.Length == 0)
                 {
                     continue;
@@ -114,9 +120,11 @@ public partial class MainWindow : Window
         _customMaterialCatalog.Clear();
         ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Default.mat"), _defaultMaterialCatalog);
         ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Custom.mat"), _customMaterialCatalog);
-        // The custom file is the complete working catalogue, not a list of additions.
-        var customPath = Path.Combine(AssetsRoot, "Material Custom.mat");
-        _materialCatalog.AddRange(File.Exists(customPath) ? _customMaterialCatalog : _defaultMaterialCatalog);
+        // TMT keeps the shipped default catalogue and layers custom rows on top of it.
+        // Never replace the protected default rows merely because a custom file exists.
+        _materialCatalog.AddRange(_defaultMaterialCatalog);
+        _materialCatalog.AddRange(_customMaterialCatalog.Where(custom =>
+            !_defaultMaterialCatalog.Any(original => SameMaterial(original, custom))));
         _materialCatalog.Sort((a, b) => StringComparer.CurrentCulture.Compare(a.Name, b.Name));
     }
 
@@ -125,7 +133,7 @@ public partial class MainWindow : Window
         if (!File.Exists(path)) return;
         foreach (var rawLine in File.ReadLines(path))
         {
-            var fields = rawLine.Split('$');
+            var fields = rawLine.TrimStart('\uFEFF').Split('$');
             if (fields.Length < 5 || !TryParseCatalogNumber(fields[2], out var weight) ||
                 !TryParseCatalogNumber(fields[4], out var reliability))
             {
@@ -153,11 +161,15 @@ public partial class MainWindow : Window
         a.TaiPhanBoTieuChuan.Equals(b.TaiPhanBoTieuChuan) && a.HSDoTinCay.Equals(b.HSDoTinCay) &&
         a.PhanDaiHan.Equals(b.PhanDaiHan) && a.TaiPhanBoTinhToan.Equals(b.TaiPhanBoTinhToan);
 
+    private static bool SameMaterial(MaterialOption a, MaterialOption b) =>
+        a.Name == b.Name && a.Weight.Equals(b.Weight) && a.UnitCode == b.UnitCode && a.Reliability.Equals(b.Reliability);
+
     private static void ReadLiveLoadCatalogFile(string path, List<LiveLoadRow> target)
     {
         if (!File.Exists(path)) return;
-        foreach (var line in File.ReadLines(path))
+        foreach (var rawLine in File.ReadLines(path))
         {
+            var line = rawLine.TrimStart('\uFEFF');
             var fields = line.Split('$');
             if (fields.Length < 8 || !int.TryParse(fields[0], out var id) || !TryParseCatalogNumber(fields[4], out var standard) || !TryParseCatalogNumber(fields[5], out var reliability) || !TryParseCatalogNumber(fields[6], out var longTerm) || !TryParseCatalogNumber(fields[7], out var calculated)) continue;
             target.Add(new LiveLoadRow(new JsonObject { ["ID"] = id, ["KyHieuKhuVuc"] = fields[1], ["TenKhuVuc"] = fields[2], ["PhanLoai"] = fields[3], ["TaiPhanBoTieuChuan"] = standard, ["HSDoTinCay"] = reliability, ["PhanDaiHan"] = longTerm, ["TaiPhanBoTinhToan"] = calculated }));
@@ -1041,8 +1053,12 @@ public partial class MainWindow : Window
         return result;
     }
 
-    private static bool TryParseCatalogNumber(string text, out double value) =>
-        double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && IsFinite(value);
+    private static bool TryParseCatalogNumber(string text, out double value)
+    {
+        var valid = double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) ||
+                    double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value);
+        return valid && IsFinite(value);
+    }
 
     private void MoveLiveLoad(int from, int to)
     {
@@ -1263,10 +1279,9 @@ public partial class MainWindow : Window
             return;
         }
 
-        // The original ViewModel holds three importance-factor values; the
-        // original form shows C1 paired with 0.8. C3-a and C3-b share the
-        // third value because the original factor list has three entries.
-        ImportanceFactorComboBox.SelectedIndex = Clamp(ImportanceClassComboBox.SelectedIndex, 0, 2);
+        // Original TMT stores one factor per class: C1=0.8, C2=1.0,
+        // C3-a=1.2, C3-b=1.4.
+        ImportanceFactorComboBox.SelectedIndex = Clamp(ImportanceClassComboBox.SelectedIndex, 0, 3);
         MarkProjectModified();
     }
 
@@ -1291,16 +1306,32 @@ public partial class MainWindow : Window
         MarkProjectModified();
     }
 
+    private void KhuVucComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e) => MarkProjectModified();
+
     private void RefreshLocationValues(DistrictOption? district, bool updateArea)
     {
         WindZoneValue.Text = district?.WindZone ?? "—";
         GroundAccelerationValue.Text = district?.GroundAcceleration ?? "—";
         WindPressureValue.Text = district?.WindPressure ?? "—";
         WindVelocityValue.Text = district?.WindVelocity ?? "—";
-        if (updateArea && district is not null)
+        var selected = updateArea ? null : KhuVucComboBox.SelectedItem?.ToString();
+        RefreshKhuVucOptions(district, selected);
+    }
+
+    private void RefreshKhuVucOptions(DistrictOption? district, string? selected)
+    {
+        var options = new List<string> { "Tất cả các khu vực" };
+        if (district is not null && !string.IsNullOrWhiteSpace(district.Area))
         {
-            KhuVucValue.Text = string.IsNullOrWhiteSpace(district.Area) ? "Tất cả các khu vực" : district.Area;
+            options.AddRange(district.Area.Split(',').Select(part => part.Trim()).Where(part => part.Length > 0));
         }
+
+        var distinctOptions = options.Distinct(StringComparer.Ordinal).ToList();
+        KhuVucComboBox.ItemsSource = distinctOptions;
+        var desired = string.IsNullOrWhiteSpace(selected) ? distinctOptions[0] : selected;
+        KhuVucComboBox.SelectedItem = distinctOptions.Any(option => string.Equals(option, desired, StringComparison.Ordinal))
+            ? desired
+            : distinctOptions[0];
     }
 
     private void SoilType_Changed(object sender, RoutedEventArgs e) => MarkProjectModified();
@@ -1459,25 +1490,25 @@ public partial class MainWindow : Window
     {
         ["SoftwareVersion"] = 0,
         ["TinhId"] = ProvinceComboBox.SelectedItem is ProvinceOption province ? province.Id : _provinces.FirstOrDefault()?.Id ?? 1,
-        ["HuyenId"] = Math.Max(DistrictComboBox.SelectedIndex, 0),
+        ["HuyenId"] = DistrictComboBox.SelectedItem is DistrictOption district ? district.Id : 0,
         ["KhuVuc"] = "",
-        ["IdHSTamQTDongDat"] = 1,
-        ["IsTinhHSTamQTDongDatTheoTang"] = false,
-        ["IdSoTang"] = 2,
+        ["IdHSTamQTDongDat"] = 0,
+        ["IsTinhHSTamQTDongDatTheoTang"] = true,
+        ["IdSoTang"] = 1,
         ["IsKhongTinhDongDat"] = false,
-        ["IdLoaiDat"] = 3,
+        ["IdLoaiDat"] = 2,
         ["ListSlab"] = new JsonArray(),
         ["ListWall"] = new JsonArray(),
         ["ListStory"] = new JsonArray(),
         ["ListLiveLoad"] = new JsonArray(),
         ["ListTaiQuyDoi"] = new JsonArray(),
-        ["Is4Den8Tang"] = false,
+        ["Is4Den8Tang"] = true,
         ["Is9Den24"] = false,
         ["IsTren24"] = false,
         ["IsLoaiA"] = false,
         ["IsLoaiB"] = false,
-        ["IsLoaiC"] = false,
-        ["IsLoaiD"] = true
+        ["IsLoaiC"] = true,
+        ["IsLoaiD"] = false
     };
 
     private void LoadProjectIntoForm(JsonObject data)
@@ -1528,18 +1559,17 @@ public partial class MainWindow : Window
         var province = _provinces.FirstOrDefault(option => option.Id == provinceId);
         ProvinceComboBox.SelectedItem = province;
 
-        var districtIndex = ReadInt(data, "HuyenId", 0);
+        // TMT stores the district identifier, not the row index.
+        var districtId = ReadInt(data, "HuyenId", 0);
         var provinceDistricts = GetDistrictsForProvince(provinceId);
         DistrictComboBox.ItemsSource = provinceDistricts;
-        DistrictComboBox.SelectedIndex = provinceDistricts.Count == 0
-            ? -1
-            : districtIndex >= 0 && districtIndex < provinceDistricts.Count ? districtIndex : -1;
+        DistrictComboBox.SelectedItem = provinceDistricts.FirstOrDefault(district => district.Id == districtId);
         RefreshLocationValues(DistrictComboBox.SelectedItem as DistrictOption, updateArea: false);
         var khuVuc = ReadString(data, "KhuVuc");
-        KhuVucValue.Text = string.IsNullOrWhiteSpace(khuVuc) ? "Tất cả các khu vực" : khuVuc;
+        RefreshKhuVucOptions(DistrictComboBox.SelectedItem as DistrictOption, khuVuc);
 
-        ImportanceClassComboBox.SelectedIndex = Clamp(ReadInt(data, "IdHSTamQTDongDat", 1) - 1, 0, 3);
-        var soilType = Clamp(ReadInt(data, "IdLoaiDat", 3), 0, 3);
+        ImportanceClassComboBox.SelectedIndex = Clamp(ReadInt(data, "IdHSTamQTDongDat", 0), 0, 3);
+        var soilType = Clamp(ReadInt(data, "IdLoaiDat", 2), 0, 3);
         SoilTypeA.IsChecked = soilType == 0;
         SoilTypeB.IsChecked = soilType == 1;
         SoilTypeC.IsChecked = soilType == 2;
@@ -1550,9 +1580,6 @@ public partial class MainWindow : Window
 
     private List<DistrictOption> GetDistrictsForProvince(int provinceId) => _districts
         .Where(district => district.ProvinceId == provinceId)
-        .OrderBy(district => district.Name, StringComparer.CurrentCultureIgnoreCase)
-        .GroupBy(district => district.Name, StringComparer.Ordinal)
-        .Select(group => group.First())
         .ToList();
 
     private static int ReadInt(JsonObject data, string key, int fallback)
@@ -1561,7 +1588,7 @@ public partial class MainWindow : Window
         {
             return data[key]?.GetValue<int>() ?? fallback;
         }
-        catch (InvalidOperationException)
+        catch (Exception ex) when (ex is InvalidOperationException or FormatException)
         {
             return fallback;
         }
@@ -1573,7 +1600,7 @@ public partial class MainWindow : Window
         {
             return data[key]?.GetValue<bool>() ?? fallback;
         }
-        catch (InvalidOperationException)
+        catch (Exception ex) when (ex is InvalidOperationException or FormatException)
         {
             return fallback;
         }
@@ -1618,11 +1645,12 @@ public partial class MainWindow : Window
         {
             data["TinhId"] = province.Id;
         }
-        // TMT SaveData.HuyenId is the selected index within the current province's district list.
-        data["HuyenId"] = Math.Max(DistrictComboBox.SelectedIndex, 0);
-        if (KhuVucValue.Text != "Tất cả các khu vực")
+        // TMT SaveData.HuyenId is the selected district identifier.
+        data["HuyenId"] = DistrictComboBox.SelectedItem is DistrictOption district ? district.Id : 0;
+        var khuVuc = KhuVucComboBox.SelectedItem?.ToString() ?? "Tất cả các khu vực";
+        if (khuVuc != "Tất cả các khu vực")
         {
-            data["KhuVuc"] = KhuVucValue.Text;
+            data["KhuVuc"] = khuVuc;
         }
         else if (!data.ContainsKey("KhuVuc"))
         {
@@ -1630,14 +1658,15 @@ public partial class MainWindow : Window
         }
 
         // Keep original SaveData options that the reconstructed form does not expose yet.
-        data["IsTinhHSTamQTDongDatTheoTang"] = ReadBool(data, "IsTinhHSTamQTDongDatTheoTang", false);
-        data["IdSoTang"] = ReadInt(data, "IdSoTang", 2);
+        data["IsTinhHSTamQTDongDatTheoTang"] = ReadBool(data, "IsTinhHSTamQTDongDatTheoTang", true);
+        data["IdSoTang"] = ReadInt(data, "IdSoTang", 1);
         data["IsKhongTinhDongDat"] = ReadBool(data, "IsKhongTinhDongDat", false);
-        data["Is4Den8Tang"] = ReadBool(data, "Is4Den8Tang", false);
+        data["Is4Den8Tang"] = ReadBool(data, "Is4Den8Tang", true);
         data["Is9Den24"] = ReadBool(data, "Is9Den24", false);
         data["IsTren24"] = ReadBool(data, "IsTren24", false);
 
-        data["IdHSTamQTDongDat"] = Math.Max(ImportanceClassComboBox.SelectedIndex, 0) + 1;
+        // TMT stores the zero-based ENUM_CAPHAUQUACONGTRINH value directly.
+        data["IdHSTamQTDongDat"] = Math.Max(ImportanceClassComboBox.SelectedIndex, 0);
         var soilType = SoilTypeA.IsChecked == true ? 0 : SoilTypeB.IsChecked == true ? 1 : SoilTypeC.IsChecked == true ? 2 : 3;
         data["IdLoaiDat"] = soilType;
         data["IsLoaiA"] = soilType == 0;
@@ -1843,11 +1872,11 @@ public partial class MainWindow : Window
         SetExcelCharacterStyle(sheet, 1290, 2, 22, 5, "Subscript");
         SetExcelCell(sheet, 1294, 2, location);
         SetExcelCell(sheet, 1295, 2, $"- Đỉnh gia tốc nền tham chiếu (Agr) : {GroundAccelerationValue.Text}*g m/s2");
-        var factor = new[] { 0.8, 1.0, 1.2 }[Clamp(ImportanceFactorComboBox.SelectedIndex, 0, 2)];
-        if (_projectData is not null && ReadBool(_projectData, "IsTinhHSTamQTDongDatTheoTang", false))
+        var factor = new[] { 0.8, 1.0, 1.2, 1.4 }[Clamp(ImportanceFactorComboBox.SelectedIndex, 0, 3)];
+        if (_projectData is not null && ReadBool(_projectData, "IsTinhHSTamQTDongDatTheoTang", true))
         {
             factor = 0;
-            if (ReadBool(_projectData, "Is4Den8Tang", false)) factor = 0.8;
+            if (ReadBool(_projectData, "Is4Den8Tang", true)) factor = 0.8;
             if (ReadBool(_projectData, "Is9Den24", false)) factor = 1.0;
             if (ReadBool(_projectData, "IsTren24", false)) factor = 1.2;
             if (ReadBool(_projectData, "IsKhongTinhDongDat", false))
@@ -2078,15 +2107,17 @@ public partial class MainWindow : Window
             var kind = converted.DangQuyDoiName;
             var unit = kind.Contains("Diện tích", StringComparison.OrdinalIgnoreCase) ? "m²" : "m";
             SetExcelCell(sheet, row, 2, i + 1);
-            SetExcelCell(sheet, row, 3, ReadString(loadCase ?? new JsonObject(), "TenKhuVuc"));
-            SetExcelCell(sheet, row, 4, ReadString(loadCase ?? new JsonObject(), "PhanLoai"));
+            var areaName = ReadString(loadCase ?? new JsonObject(), "TenKhuVuc");
+            var category = ReadString(loadCase ?? new JsonObject(), "PhanLoai");
+            if (string.IsNullOrWhiteSpace(areaName)) areaName = converted.TenTaiTrong;
+            if (string.IsNullOrWhiteSpace(category)) category = converted.NhomTaiTrong;
+            SetExcelCell(sheet, row, 3, areaName);
+            SetExcelCell(sheet, row, 4, category);
             SetExcelCell(sheet, row, 6, kind);
             var loadUnit = unit == "m²" ? "kN" : "kN/m";
             SetExcelCell(sheet, row, 7, $"{Math.Round(converted.GiaTriQuyDoi, 2)} {unit}");
             SetExcelCell(sheet, row, 8, $"{Math.Round(converted.TaiTieuChuan, 2)} {loadUnit}");
             SetExcelCell(sheet, row, 9, $"{Math.Round(converted.TaiTinhToan, 2)} {loadUnit}");
-            var areaName = ReadString(loadCase ?? new JsonObject(), "TenKhuVuc");
-            var category = ReadString(loadCase ?? new JsonObject(), "PhanLoai");
             var standardText = $"{Math.Round(converted.TaiTieuChuan, 2)} {loadUnit}";
             var calculatedText = $"{Math.Round(converted.TaiTinhToan, 2)} {loadUnit}";
             var lines = new[] { (int)Math.Ceiling(areaName.Length / 30d), (int)Math.Ceiling(category.Length / 15d),
@@ -2792,8 +2823,9 @@ public partial class MainWindow : Window
 
     private static bool ValidateCatalogFile(string path, string assetName)
     {
-        foreach (var line in File.ReadLines(path))
+        foreach (var rawLine in File.ReadLines(path))
         {
+            var line = rawLine.TrimStart('\uFEFF');
             var fields = line.Split('$');
             if (assetName.StartsWith("Material", StringComparison.Ordinal))
             {
@@ -2839,9 +2871,11 @@ public partial class MainWindow : Window
         bool IsUsed(MaterialOption item) => _slabRows.Select(x => x.Data).Concat(_wallRows.Select(x => x.Data))
             .SelectMany(x => GetLayerRows(x, "ListVatLieuCauTao"))
             .Any(x => x["VatLieu"] is JsonObject m && ReadString(m, "Name") == item.Name && ReadDouble(m, "TrongLuong") == item.Weight && ReadDouble(m, "HSDoTinCay") == item.Reliability && ReadString(m, "DonVi") == item.Unit);
+        bool IsProtectedMaterial(MaterialOption item) => _defaultMaterialCatalog.Any(original => SameMaterial(original, item));
         void EditSelected()
         {
             if (grid.SelectedItem is not MaterialOption item) return;
+            if (IsProtectedMaterial(item)) { MessageBox.Show(dialog, "Vật liệu gốc chỉ được xem và không thể sửa.", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Information); return; }
             if (IsUsed(item)) { MessageBox.Show(dialog, "Vật liệu đang được sử dụng trong cấu tạo sàn hoặc tường.", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); return; }
             var replacement = Prompt(item);
             if (replacement is not null) rows[rows.IndexOf(item)] = replacement;
@@ -2849,14 +2883,14 @@ public partial class MainWindow : Window
         add.Click += (_, _) => { var item = Prompt(new MaterialOption(0, "", 0, "0", "kN/m³", 1.1)); if (item is not null) rows.Add(item); };
         edit.Click += (_, _) => EditSelected();
         grid.MouseDoubleClick += (_, _) => EditSelected();
-        remove.Click += (_, _) => { foreach (var item in grid.SelectedItems.Cast<MaterialOption>().ToList()) { if (IsUsed(item)) { MessageBox.Show(dialog, $"Vật liệu đang được sử dụng: {item.Name}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); continue; } rows.Remove(item); } };
+        remove.Click += (_, _) => { foreach (var item in grid.SelectedItems.Cast<MaterialOption>().ToList()) { if (IsProtectedMaterial(item)) { MessageBox.Show(dialog, $"Vật liệu gốc không thể xóa: {item.Name}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Information); continue; } if (IsUsed(item)) { MessageBox.Show(dialog, $"Vật liệu đang được sử dụng: {item.Name}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); continue; } rows.Remove(item); } };
         library.Click += (_, _) => { foreach (var item in SelectMaterialLibrary()) if (!rows.Any(x => x.Name == item.Name && x.Weight == item.Weight && x.Unit == item.Unit && x.Reliability == item.Reliability)) rows.Add(item); };
         ok.Click += (_, _) => dialog.DialogResult = true;
         var toolbar = new StackPanel { Orientation = Orientation.Horizontal, Height = 40, VerticalAlignment = VerticalAlignment.Top };
         toolbar.Children.Add(add); toolbar.Children.Add(remove); toolbar.Children.Add(edit); toolbar.Children.Add(library);
         var panel = new DockPanel(); DockPanel.SetDock(toolbar, Dock.Top); panel.Children.Add(toolbar); DockPanel.SetDock(ok, Dock.Bottom); panel.Children.Add(ok); panel.Children.Add(grid); dialog.Content = panel;
         if (dialog.ShowDialog() != true) return;
-        try { SaveCustomMaterials(rows.Select((item, index) => item with { Id = index + 1 })); LoadMaterialCatalog(); SetStatus("Đã lưu danh mục vật liệu trong Assets."); }
+        try { SaveCustomMaterials(rows.Where(item => !IsProtectedMaterial(item)).Select((item, index) => item with { Id = index + 1 })); LoadMaterialCatalog(); SetStatus("Đã lưu danh mục vật liệu trong Assets."); }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { MessageBox.Show(this, $"Không lưu được danh mục vật liệu.\n{ex.Message}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Error); }
     }
 
@@ -3228,7 +3262,7 @@ public partial class MainWindow : Window
         {
             return data[key]?.GetValue<string>() ?? "";
         }
-        catch (InvalidOperationException)
+        catch (Exception ex) when (ex is InvalidOperationException or FormatException)
         {
             return data[key]?.ToString() ?? "";
         }
@@ -3240,7 +3274,7 @@ public partial class MainWindow : Window
         {
             return data[key]?.GetValue<double>() ?? 0;
         }
-        catch (InvalidOperationException)
+        catch (Exception ex) when (ex is InvalidOperationException or FormatException)
         {
             return 0;
         }

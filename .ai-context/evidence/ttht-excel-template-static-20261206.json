@@ -1,0 +1,10 @@
+{
+  "source": "Resources/HA_TTHT/Assets/Form/Default/Load And Action Form.xlsx",
+  "method": "static OOXML ZIP/XML inspection",
+  "zip_integrity": true,
+  "sheets": ["Sheet1"],
+  "worksheet_dimension": "A1:K1300",
+  "required_write_rows_present": [40, 41, 515, 516, 895, 908, 1287, 1300],
+  "runtime_or_build": false,
+  "conclusion": "The shipped template is structurally present for all current TTHT write ranges; Excel COM availability and PDF export remain runtime-only unknowns."
+}

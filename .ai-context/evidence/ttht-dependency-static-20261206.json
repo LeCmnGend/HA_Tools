@@ -1,0 +1,11 @@
+{
+  "source": ["HA_TTHT/HA_TTHT.csproj", "HA_TTHT/References/HandyControl.dll", "C:\\Users\\Administrator\\.nuget\\packages\\system.text.json\\8.0.5"],
+  "method": "static path and dependency presence check",
+  "handycontrol_reference_present": true,
+  "handycontrol_size_bytes": 1811968,
+  "system_text_json_8_0_5_cache_present": true,
+  "application_icon_present": true,
+  "asset_tree_entries": 26,
+  "runtime_or_build": false,
+  "conclusion": "The declared WPF, HandyControl, icon, content, and System.Text.Json dependency paths are present; no additional dependency-path blocker was found."
+}

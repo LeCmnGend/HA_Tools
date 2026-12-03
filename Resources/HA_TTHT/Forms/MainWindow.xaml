@@ -247,7 +247,7 @@
                   <TextBlock Grid.Row="1" Grid.Column="0" Text="Quận/Huyện" Style="{StaticResource FieldLabel}" />
                   <ComboBox Grid.Row="1" Grid.Column="1" x:Name="DistrictComboBox" Margin="2,2,40,2" Style="{StaticResource LocationComboBox}" DisplayMemberPath="Name" SelectedIndex="0" SelectionChanged="DistrictComboBox_SelectionChanged" />
                   <TextBlock Grid.Row="2" Grid.Column="0" Text="Khu vực" Style="{StaticResource FieldLabel}" />
-                  <TextBlock Grid.Row="2" Grid.Column="1" x:Name="KhuVucValue" Text="Tất cả các khu vực" VerticalAlignment="Center" />
+                  <ComboBox Grid.Row="2" Grid.Column="1" x:Name="KhuVucComboBox" Margin="2,2,40,2" Style="{StaticResource LocationComboBox}" DisplayMemberPath="." SelectionChanged="KhuVucComboBox_SelectionChanged" />
                   <Grid Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="2">
                     <Grid.ColumnDefinitions><ColumnDefinition Width="140" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
                     <TextBlock Grid.Column="0" Text="Vùng gió" Style="{StaticResource FieldLabel}" />
@@ -281,7 +281,7 @@
                   <Grid.ColumnDefinitions><ColumnDefinition Width="260" /><ColumnDefinition Width="100" /><ColumnDefinition Width="100" /></Grid.ColumnDefinitions>
                   <TextBlock Grid.Column="0" Text="Hệ số tầm quan trọng (Động đất)" Style="{StaticResource FieldLabel}" Margin="2" VerticalAlignment="Center" />
                   <ComboBox Grid.Column="1" x:Name="ImportanceClassComboBox" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" SelectionChanged="ImportanceClassComboBox_SelectionChanged"><ComboBoxItem Content="C1" /><ComboBoxItem Content="C2" /><ComboBoxItem Content="C3-a" /><ComboBoxItem Content="C3-b" /></ComboBox>
-                  <ComboBox Grid.Column="2" x:Name="ImportanceFactorComboBox" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" IsEnabled="False"><ComboBoxItem Content="0.8" /><ComboBoxItem Content="1.0" /><ComboBoxItem Content="1.2" /></ComboBox>
+                  <ComboBox Grid.Column="2" x:Name="ImportanceFactorComboBox" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" IsEnabled="False"><ComboBoxItem Content="0.8" /><ComboBoxItem Content="1.0" /><ComboBoxItem Content="1.2" /><ComboBoxItem Content="1.4" /></ComboBox>
                 </Grid>
               </Border>
               <Border Grid.Column="1" Style="{StaticResource SectionHeader}" Height="25" Margin="5,0,0,0"><TextBlock Text="Loại nền đất" Style="{StaticResource SectionTitle}" /></Border>
@@ -289,8 +289,8 @@
                 <StackPanel>
                   <RadioButton x:Name="SoilTypeA" Content="Loại A (Đá)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,3" />
                   <RadioButton x:Name="SoilTypeB" Content="Loại B (SPT &gt; 50)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,8,0,3" />
-                  <RadioButton x:Name="SoilTypeC" Content="Loại C (SPT từ 15 đến 50)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,8,0,3" />
-                  <RadioButton x:Name="SoilTypeD" Content="Loại D (SPT &lt; 15)" GroupName="SoilType" IsChecked="True" Checked="SoilType_Changed" Margin="0,8,0,3" />
+          <RadioButton x:Name="SoilTypeC" Content="Loại C (SPT từ 15 đến 50)" GroupName="SoilType" IsChecked="True" Checked="SoilType_Changed" Margin="0,8,0,3" />
+          <RadioButton x:Name="SoilTypeD" Content="Loại D (SPT &lt; 15)" GroupName="SoilType" Checked="SoilType_Changed" Margin="0,8,0,3" />
                   <TextBlock Text="SPT được lấy trung bình của 30m đất trên bề mặt" Foreground="#E53935" Margin="0,12,0,0" TextWrapping="Wrap" />
                 </StackPanel>
               </Border>

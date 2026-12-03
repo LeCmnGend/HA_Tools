@@ -1,0 +1,10 @@
+{
+  "source": ["Resources/HA_TTHT/Forms/MainWindow.xaml", "HA_TTHT/MainWindow.xaml.cs"],
+  "method": "static XAML/code-behind name and event scan",
+  "xaml_named_elements": 21,
+  "xaml_event_bindings": 29,
+  "missing_code_behind_names": [],
+  "missing_handlers_after_IsChecked_filter": [],
+  "runtime_or_build": false,
+  "conclusion": "All named controls and declared event handlers are represented in the code-behind; no additional XAML contract blocker was found."
+}

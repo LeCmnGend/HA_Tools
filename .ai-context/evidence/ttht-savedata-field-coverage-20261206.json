@@ -1,0 +1,8 @@
+{
+  "source": [".ai-context/evidence/tmt-baml-extra-20261203/TMT_2023/mol_SYS_Type.cs", "HA_TTHT/MainWindow.xaml.cs"],
+  "method": "static SaveData field coverage scan",
+  "original_field_count": 22,
+  "fields_without_tt​​ht_mentions": [],
+  "conclusion": "Every original SaveData field has a TTHT code-behind mention; no unmapped persistence field was found in the static scan.",
+  "runtime_or_build": false
+}
