@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-03T10:29:56+07:00",
-  "last_event_id": "ttht-unsaved-prompt-named-only-20261203",
+  "created_at": "2026-12-03T18:26:30+07:00",
+  "last_event_id": "ctk-ui-main-menu-contracts-20261203-r12",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -19,8 +19,8 @@
       "size": 30748
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "08456f918b37ebd4716ce901403a6bc18c371beccc2f3f6e4effa56670207973",
-      "size": 7459
+      "sha256": "5a9e168edc87a9d91c5333e35fb9bd3ccca9c9f8ef8df1bf2aa3fc210c717623",
+      "size": 7497
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "9085a374ce36a0bb88d737fc851bccee4ee7b8912a996c1f681ea0bbb36e978a",
@@ -31,12 +31,12 @@
       "size": 10125
     },
     "STATE.json": {
-      "sha256": "c77ffb94c9ea7fd6a6ff8b128807b0cdd11f7f1073658e438a388ef52366969d",
-      "size": 544
+      "sha256": "42a64ab36560e31fc6c7adf9dddd67855f655f332090b43c9f81f3b022ca8058",
+      "size": 574
     },
     "WORK_LOG.md": {
-      "sha256": "a8a9a571f9efb99cf3020c6c9cabf1a6e30145852fad7c4d3eb62636fa3150b9",
-      "size": 131304
+      "sha256": "0da41f13659053c7ff888a89083ccfeb83bd80d02250551b0e1f6d815380244d",
+      "size": 139329
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-03T10:29:56+07:00"
+  "state_updated_at": "2026-12-03T18:26:30+07:00"
 }

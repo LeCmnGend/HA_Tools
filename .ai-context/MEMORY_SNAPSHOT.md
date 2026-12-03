@@ -1,11 +1,11 @@
 # tMemory 3.3.0.0 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: Resolve remaining TTHT blockers
-status: PARTIAL
-next_step: Wait for runtime/build authorization or a real .tmt2023 fixture; KSM protocol remains encrypted.
-updated_at: 2026-12-03T10:29:56+07:00
-updated_by: claude
+active_task: Static UI parity for CTK desktop main window and remaining dialogs
+status: IN_PROGRESS
+next_step: Apply menu and tooltip contracts to the Rust shell without changing unverified command semantics
+updated_at: 2026-12-03T18:26:30+07:00
+updated_by: codex
 NOW: HA TTHT static parity sweep is complete. The Excel template structure is closed statically; source fixes and evidence are local on branch CCU12; no build or runtime was performed.
 DECISIONS: Preserve original UI behavior, protect shipped default material data, keep KSM disabled without verified protocol, and do not build without explicit user authorization.
 NEXT: Await explicit build/runtime authority, a .tmt2023 fixture, KSM protocol evidence, or a commit/push instruction.

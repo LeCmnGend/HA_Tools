@@ -1079,7 +1079,7 @@ impl eframe::App for App {
                 ui.ctx(),
                 "export-status",
                 "Trạng thái xuất",
-                [300.0, 140.0],
+                view::ORIGINAL_EXPORT_WINDOW_SIZE,
                 |ui| {
                     view::dialog_header(ui, "Trạng thái", self.dialog_icon.as_ref(), None);
                     egui::Frame::new()
@@ -1094,7 +1094,7 @@ impl eframe::App for App {
                                 } else {
                                     i as f32 / n as f32
                                 })
-                                .fill(egui::Color32::from_rgb(49, 131, 60)),
+                                .fill(egui::Color32::from_rgb(56, 142, 60)),
                             );
                         });
                 },
@@ -1183,7 +1183,7 @@ impl eframe::App for App {
             view::popup(
                 ui.ctx(),
                 "quick-calc",
-                "Quick Calculator",
+                view::ORIGINAL_QUICK_WINDOW_TITLE,
                 [300.0, 265.0],
                 |ui| {
                     if ui.ctx().input(|i| {
@@ -1193,7 +1193,7 @@ impl eframe::App for App {
                     }
                     let close = view::dialog_header(
                         ui,
-                        "Quick Calculator",
+                        view::ORIGINAL_QUICK_HEADER_TITLE,
                         self.dialog_icon.as_ref(),
                         None,
                     );
@@ -1282,7 +1282,7 @@ impl eframe::App for App {
                 ui.ctx(),
                 "simple-beam",
                 "Thêm dầm đơn giản",
-                [550.0, 565.0],
+                [view::ORIGINAL_SIMPLE_BEAM_WIDTH, 565.0],
                 |ui| {
                     if ui.ctx().input(|i| {
                         i.key_pressed(egui::Key::Escape) || i.viewport().close_requested()
@@ -1583,7 +1583,7 @@ impl eframe::App for App {
                                         egui::RichText::new("Hoàn thành")
                                             .color(egui::Color32::WHITE),
                                     )
-                                    .fill(egui::Color32::from_rgb(0, 110, 255)),
+                                    .fill(egui::Color32::from_rgb(13, 110, 253)),
                                 )
                                 .clicked();
                             if ui
@@ -1592,7 +1592,7 @@ impl eframe::App for App {
                                     egui::Button::new(
                                         egui::RichText::new("Hủy bỏ").color(egui::Color32::WHITE),
                                     )
-                                    .fill(egui::Color32::from_rgb(225, 0, 0)),
+                                    .fill(egui::Color32::from_rgb(237, 27, 36)),
                                 )
                                 .clicked()
                             {
@@ -1636,7 +1636,7 @@ fn main() -> eframe::Result {
         "HA CTK",
         eframe::NativeOptions {
             viewport: egui::ViewportBuilder::default()
-                .with_inner_size([550.0, 670.0])
+                .with_inner_size(view::ORIGINAL_WORKBENCH_SIZE)
                 .with_icon(icon_data)
                 .with_decorations(false)
                 .with_min_inner_size([500.0, 600.0]),
@@ -1646,7 +1646,7 @@ fn main() -> eframe::Result {
             cc.egui_ctx.set_theme(egui::Theme::Light);
             let mut style = (*cc.egui_ctx.style_of(egui::Theme::Light)).clone();
             style.visuals = egui::Visuals::light();
-            style.visuals.override_text_color = Some(egui::Color32::from_rgb(20, 20, 20));
+            style.visuals.override_text_color = Some(egui::Color32::from_rgb(33, 33, 33));
             style.visuals.selection.bg_fill = egui::Color32::from_rgb(13, 110, 253);
             style
                 .text_styles

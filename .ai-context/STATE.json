@@ -1,13 +1,13 @@
 {
-  "active_task": "Resolve remaining TTHT blockers",
+  "active_task": "Static UI parity for CTK desktop main window and remaining dialogs",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Close the available static TTHT parity and dependency audits",
-  "next_step": "Wait for runtime/build authorization or a real .tmt2023 fixture; KSM protocol remains encrypted.",
+  "last_completed_item": "Recorded verified frmMain menu and tooltip contracts",
+  "next_step": "Apply menu and tooltip contracts to the Rust shell without changing unverified command semantics",
   "open_problem_count": 4,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "PARTIAL",
-  "updated_at": "2026-12-03T10:29:56+07:00",
-  "updated_by": "claude",
+  "status": "IN_PROGRESS",
+  "updated_at": "2026-12-03T18:26:30+07:00",
+  "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
