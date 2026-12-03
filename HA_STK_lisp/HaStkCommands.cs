@@ -30,7 +30,7 @@ public sealed class HaStkCommands
         StkAdjustFlow.Run(document);
     }
 
-    [CommandMethod("STKCONFIG")]
+    [CommandMethod("STKCONFIG1")]
     public void OpenStkConfig()
     {
         const string path = @"C:\HA_TOOL\HA_CONFIG\HA CONFIG.exe";

@@ -357,3 +357,5 @@
 - 2026-12-04 01:07+07 [c] HA_CONFIG resource links | PASS | did: linked 13 C-only HA_CONFIG files into Resources/HA_CONFIG; removed temporary HA_CONFIG/deploy links after user correction | ev: Resources/HA_CONFIG; live directory comparison | risk: symlinks target the local C deployment folder and are not portable | next: none [event:ha-config-resource-links-20261204]
 - Recorded the HA_CONFIG build-implies-deploy rule and target C:\HA_TOOL\HA_CONFIG. [event:20261204-ha-config-build-deploy]
 - Recorded the successful-build commit-and-push rule. [event:20261204-build-commit-push]
+- 2026-12-04 [codex] HA aliases | IN_PROGRESS | did: recorded suffix correction | ev: .ai-context/alias-suffix-decision-20261204.txt | risk: build pending | next: correct aliases and deploy [event:alias-suffix-correction-20261204]
+- 2026-12-04 [codex] HA aliases | PARTIAL | did: renamed config commands and deployed CTK STK net48 and central loader | ev: HA_CTK_lisp/CtkCommands.cs; HA_STK_lisp/HaStkCommands.cs; Resources/CAD/HA_command.lsp | risk: AutoCAD runtime and net10 not verified | next: verify aliases in AutoCAD [event:alias-suffix-deploy-20261204]
