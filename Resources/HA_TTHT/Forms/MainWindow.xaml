@@ -81,12 +81,19 @@
       <Setter Property="Height" Value="30" />
       <Setter Property="Background" Value="#F0F0F0" />
       <Setter Property="Foreground" Value="{StaticResource TmtText}" />
+      <Setter Property="ContentTemplate">
+        <Setter.Value>
+          <DataTemplate>
+            <TextBlock Text="{Binding}" TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Center" />
+          </DataTemplate>
+        </Setter.Value>
+      </Setter>
       <Setter Property="VerticalContentAlignment" Value="Center" />
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="DataGridColumnHeader">
-            <Border Background="{TemplateBinding Background}" BorderBrush="#D8D8D8" BorderThickness="1">
-              <ContentPresenter Margin="5,0,0,0" VerticalAlignment="Center" />
+            <Border Background="{TemplateBinding Background}" BorderBrush="#D8D8D8" BorderThickness="0,0,1,0">
+              <ContentPresenter Margin="7,0,7,0" HorizontalAlignment="Stretch" VerticalAlignment="Center" ContentTemplate="{TemplateBinding ContentTemplate}" />
             </Border>
           </ControlTemplate>
         </Setter.Value>
@@ -121,11 +128,14 @@
         <Setter.Value>
           <ControlTemplate TargetType="DataGridCell">
             <Border Background="{TemplateBinding Background}">
-              <ContentPresenter Margin="5,0,0,0" VerticalAlignment="Center" />
+              <ContentPresenter Margin="7,0,7,0" VerticalAlignment="Center" />
             </Border>
           </ControlTemplate>
         </Setter.Value>
       </Setter>
+    </Style>
+    <Style x:Key="NumericCellText" TargetType="TextBlock">
+      <Setter Property="HorizontalAlignment" Value="Right" />
     </Style>
     <Style x:Key="RootMenuItem" TargetType="MenuItem">
       <Setter Property="Foreground" Value="White" />
@@ -395,15 +405,15 @@
                 <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa hoạt tải lên" Tag="Up" Click="LiveLoadAction_Click" />
                 <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa hoạt tải xuống" Tag="Down" Click="LiveLoadAction_Click" />
               </StackPanel>
-              <DataGrid x:Name="TemporaryLoadsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" HeadersVisibility="Column" SelectionUnit="FullRow" Margin="5" Background="White" BorderBrush="Transparent" BorderThickness="0" GridLinesVisibility="None" RowHeight="30" ColumnHeaderHeight="30">
+              <DataGrid x:Name="TemporaryLoadsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" CanUserResizeColumns="False" CanUserReorderColumns="False" CanUserSortColumns="False" HeadersVisibility="Column" SelectionUnit="FullRow" Margin="5" Background="White" BorderBrush="#DDDDDD" BorderThickness="1" GridLinesVisibility="None" RowHeaderWidth="0" RowHeight="30" ColumnHeaderHeight="40" FontSize="12">
                 <DataGrid.Columns>
-                  <DataGridTextColumn Header="Tên khu vực" Binding="{Binding TenKhuVuc}" Width="2*" />
-                  <DataGridTextColumn Header="Phân loại" Binding="{Binding PhanLoai}" Width="*" />
-                  <DataGridTextColumn Header="Ký hiệu" Binding="{Binding KyHieuKhuVuc}" Width="*" />
-                  <DataGridTextColumn Header="Tải tiêu chuẩn" Binding="{Binding TaiPhanBoTieuChuan}" Width="*" />
-                  <DataGridTextColumn Header="Hệ số độ tin cậy" Binding="{Binding HSDoTinCay}" Width="*" />
-                  <DataGridTextColumn Header="Phần dài hạn" Binding="{Binding PhanDaiHan}" Width="*" />
-                  <DataGridTextColumn Header="Tải tính toán" Binding="{Binding TaiPhanBoTinhToan}" Width="*" />
+                  <DataGridTextColumn Header="Tên khu vực" Binding="{Binding TenKhuVuc}" Width="2.4*" />
+                  <DataGridTextColumn Header="Phân loại" Binding="{Binding PhanLoai}" Width="2.6*" />
+                  <DataGridTextColumn Header="Ký hiệu" Binding="{Binding KyHieuKhuVuc}" Width="0.9*" />
+                  <DataGridTextColumn Header="Tải tiêu chuẩn" Binding="{Binding TaiPhanBoTieuChuan}" Width="1.2*" ElementStyle="{StaticResource NumericCellText}" />
+                  <DataGridTextColumn Header="Hệ số độ tin cậy" Binding="{Binding HSDoTinCay}" Width="1.2*" ElementStyle="{StaticResource NumericCellText}" />
+                  <DataGridTextColumn Header="Phần dài hạn" Binding="{Binding PhanDaiHan}" Width="1.2*" ElementStyle="{StaticResource NumericCellText}" />
+                  <DataGridTextColumn Header="Tải tính toán" Binding="{Binding TaiPhanBoTinhToan}" Width="1.2*" ElementStyle="{StaticResource NumericCellText}" />
                 </DataGrid.Columns>
               </DataGrid>
             </Grid>

@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-03T10:23:40+07:00",
-  "last_event_id": "ttht-build-fix-20261203",
+  "created_at": "2026-12-03T10:29:56+07:00",
+  "last_event_id": "ttht-unsaved-prompt-named-only-20261203",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -15,12 +15,12 @@
       "size": 1203
     },
     "DECISIONS.md": {
-      "sha256": "e6243912b6409b362be9689e46a344bf7adeec56287f1a12d7f26466c242dc57",
-      "size": 29868
+      "sha256": "45d64aa7b098d7b47ade886686c9be977c440866448a520192ffb1f19dded8c0",
+      "size": 30748
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "f5ede1dfe6bffa6adc40a88e3c25372e2fbdb13d201659c2dded27a74082ca04",
-      "size": 7395
+      "sha256": "08456f918b37ebd4716ce901403a6bc18c371beccc2f3f6e4effa56670207973",
+      "size": 7459
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "9085a374ce36a0bb88d737fc851bccee4ee7b8912a996c1f681ea0bbb36e978a",
@@ -31,12 +31,12 @@
       "size": 10125
     },
     "STATE.json": {
-      "sha256": "104bca04ae96deb23949a934324bbf54f69342cee60bed743dd7b1692c5c7282",
+      "sha256": "c77ffb94c9ea7fd6a6ff8b128807b0cdd11f7f1073658e438a388ef52366969d",
       "size": 544
     },
     "WORK_LOG.md": {
-      "sha256": "ad78856b99b317b585800bbc67dfa77266b43551b9868c9d96fd8adc575f80a7",
-      "size": 130538
+      "sha256": "a8a9a571f9efb99cf3020c6c9cabf1a6e30145852fad7c4d3eb62636fa3150b9",
+      "size": 131304
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-03T10:23:39+07:00"
+  "state_updated_at": "2026-12-03T10:29:56+07:00"
 }

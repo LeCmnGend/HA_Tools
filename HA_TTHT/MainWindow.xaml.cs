@@ -1415,9 +1415,12 @@ public partial class MainWindow : Window
         }
     }
 
+    // Unsaved-data prompts apply only to projects that already have a file name.
+    private bool HasUnsavedNamedChanges() => _isDirty && !string.IsNullOrWhiteSpace(_projectPath);
+
     private bool ConfirmSavePendingChanges()
     {
-        if (!_isDirty)
+        if (!HasUnsavedNamedChanges())
         {
             return true;
         }
@@ -3057,7 +3060,7 @@ public partial class MainWindow : Window
 
     private void Exit_Click(object sender, RoutedEventArgs e)
     {
-        if (!_isDirty)
+        if (!HasUnsavedNamedChanges())
         {
             ShutdownApplication();
             return;
