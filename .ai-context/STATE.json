@@ -1,13 +1,13 @@
 {
-  "active_task": "Static UI parity for CTK desktop main window and remaining dialogs",
+  "active_task": "CTK desktop asset parity",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Recorded verified frmMain menu and tooltip contracts",
-  "next_step": "Apply menu and tooltip contracts to the Rust shell without changing unverified command semantics",
-  "open_problem_count": 4,
+  "last_completed_item": "Linked 13 C-only HA_CONFIG files into Resources/HA_CONFIG",
+  "next_step": "none",
+  "open_problem_count": 0,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "IN_PROGRESS",
-  "updated_at": "2026-12-03T18:26:30+07:00",
+  "status": "PASS",
+  "updated_at": "2026-12-04T01:07:22+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
