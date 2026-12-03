@@ -359,3 +359,4 @@
 - Recorded the successful-build commit-and-push rule. [event:20261204-build-commit-push]
 - 2026-12-04 [codex] HA aliases | IN_PROGRESS | did: recorded suffix correction | ev: .ai-context/alias-suffix-decision-20261204.txt | risk: build pending | next: correct aliases and deploy [event:alias-suffix-correction-20261204]
 - 2026-12-04 [codex] HA aliases | PARTIAL | did: renamed config commands and deployed CTK STK net48 and central loader | ev: HA_CTK_lisp/CtkCommands.cs; HA_STK_lisp/HaStkCommands.cs; Resources/CAD/HA_command.lsp | risk: AutoCAD runtime and net10 not verified | next: verify aliases in AutoCAD [event:alias-suffix-deploy-20261204]
+- 2026-12-04 [codex] HA_CONFIG | PASS | did: corrected style drawing path in source and deployed configs | ev: Resources/HA_CONFIG/HA_CONFIG.txt | risk: AutoCAD runtime not tested | next: retry the affected command [event:ha-style-config-path-20261204]
