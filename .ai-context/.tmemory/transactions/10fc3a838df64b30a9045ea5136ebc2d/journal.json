@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "64a46795c6606381a99972d104caa61a8940ef0a8cf321d002ce9bac080ff595",
+    "MEMORY_SNAPSHOT.md": "6e5a74ae2fd883b5e073ce4dca338dfd2b9682ad30ba5eb339b0d77172343abd",
+    "STATE.json": "4ffe4d72293f5cdc5478add3ade912f64c7fb876aa487cb3f3919dbc40133ced",
+    "WORK_LOG.md": "9278d9ecd0634ddfc9a4984d06b11c9f59f08487fd6384fe66c4f3671e49d12b"
+  },
+  "approval_reason": "Compared independent loaders and verified CUIX archive",
+  "before": {
+    "CHECKPOINT.json": "78092537d772325dae2435c48d574eef212c9ff3390534aa2c844bf6e0e1c920",
+    "MEMORY_SNAPSHOT.md": "d2462798e83cf7209034cd8f594e0370e630f857bbe986dbd48fa4ba052734f5",
+    "STATE.json": "1b161c1ca9b2fedb516384ef5cf92480823dd5f0ff3f48e5373b793e0a6aa4c2",
+    "WORK_LOG.md": "3c9f62533a20544f9807af8a31c8a38ef91404e3b0b341cadea7dc9f5839ec7e"
+  },
+  "created_at": "2026-11-28T00:24:09+07:00",
+  "event_id": "20261128-ctk-independent-loaders",
+  "finished_at": "2026-11-28T00:24:09+07:00",
+  "status": "COMMITTED",
+  "token": "10fc3a838df64b30a9045ea5136ebc2d"
+}

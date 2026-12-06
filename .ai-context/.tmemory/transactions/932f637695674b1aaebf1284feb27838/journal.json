@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "73bc6eb233f85b862958f2d1ce438df714b9ca4593ddfcbf28b2ce49f704ae88",
+    "MEMORY_SNAPSHOT.md": "bd514c2f2862124de2701a2a3647f09c55bf7aeddb66dff92fbfaf8acf8345d9",
+    "STATE.json": "c71437b4e2cf65bb4748d54bb18b114a2948dae5ad285813b70c64891678ca67",
+    "WORK_LOG.md": "7f5b6ed2ae3f50e5c6a25d2daeea70d24ec7c5047f25c4b7158d6f681223da39"
+  },
+  "approval_reason": "Record STK total length data preservation",
+  "before": {
+    "CHECKPOINT.json": "26cea383bce24f709598644a366b3bdbd143b4effcf6f405fb325692ae454786",
+    "MEMORY_SNAPSHOT.md": "b81f74a081d8694d0b934d78961caf425f9aa10329f84f833e0a3f5cbb04f9f9",
+    "STATE.json": "9e62dce7c497c03e138f0448c48e9aa764e7fc277628c0baab03fae78cb7960b",
+    "WORK_LOG.md": "11c8520eca1c8ce33734187339f12d4ed07b35aff2c7ea1f0890b708c69925a3"
+  },
+  "created_at": "2026-12-07T01:46:05+07:00",
+  "event_id": "stk-length-precision-20261207",
+  "finished_at": "2026-12-07T01:46:05+07:00",
+  "status": "COMMITTED",
+  "token": "932f637695674b1aaebf1284feb27838"
+}

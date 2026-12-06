@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9d9a057f084f17b29b56d74d045c30d40e934829ee341b3b5585689d2f0c56d7",
+    "MEMORY_SNAPSHOT.md": "6722018863cb0c229971db786d13d10b9fc02aae9552d28e8fd08ac25624ca64",
+    "STATE.json": "2e87fc0724119a585f018d4549955f1d79aa9857aa5d50028d7753422ed4c9ff",
+    "WORK_LOG.md": "438d4c350695f31a91417dcb95e9cd28bbbb18e55575b35cd75330dc92991044"
+  },
+  "approval_reason": "Prevent unintended hidden row changes in Power Insert",
+  "before": {
+    "CHECKPOINT.json": "349433ed09139be5988a9ec68a4ffee5f6a67550cb0441db3c7355c00ca5d260",
+    "MEMORY_SNAPSHOT.md": "dba7ba1e358538429764ea0e50d5eb1b236293873b720deeae2980a01a224b64",
+    "STATE.json": "6249314bb3f96ef9f9f1c515693b99d2c8311ed25f3cf1ce05422e37c86e9d5a",
+    "WORK_LOG.md": "1b1d413bead281aa7286b76f822afa0eaf17b3820ece369b0e8b97a7dbb736a7"
+  },
+  "created_at": "2026-12-07T01:39:46+07:00",
+  "event_id": "stk-desktop-hidden-group-guard-20261207",
+  "finished_at": "2026-12-07T01:39:46+07:00",
+  "status": "COMMITTED",
+  "token": "b9064b95f19b4e8a9390d18448173a08"
+}

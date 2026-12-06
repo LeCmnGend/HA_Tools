@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1a0be5cef636e224446286a338f1ea245cafcd9334e788f156447310dfa0950c",
+    "MEMORY_SNAPSHOT.md": "372299ef6250c76c072b089bd7c3a922e1d0c4c3f909d5e0ae844af2e1f9ccc4",
+    "STATE.json": "73287998e47ba0740d00771c12d5195cace45d29efd970ed7ec2d721ea72a37d",
+    "WORK_LOG.md": "5e4be1cd859a76b15040c3b375a4d30cca342a4fff228068b41e1d3075524cc7"
+  },
+  "approval_reason": "Record why the shared token dictionary cannot be applied to this source without a matching CTK assembly map.",
+  "before": {
+    "CHECKPOINT.json": "808404f9a3e7dd4e930036685f6fbbd1878e83ef9756dec39e5bc5dfd23c8fb8",
+    "MEMORY_SNAPSHOT.md": "c065c2548145ea26350ed806f66291edc133efc50ba22afc004bc350e6000593",
+    "STATE.json": "bf1eff5e18349e607a6803586d19c3e07060e035aa6a1c22f0d460e0cd19ea9d",
+    "WORK_LOG.md": "73688487d7190adec4b64f05dda748750c5cf8adb444c1152bad4a85df7186d0"
+  },
+  "created_at": "2026-11-24T22:17:49+07:00",
+  "event_id": "codex-ctk-shared-dictionary-scope-20261124",
+  "finished_at": "2026-11-24T22:17:49+07:00",
+  "status": "COMMITTED",
+  "token": "55f23ab6aec8478aa7c58bcfef750565"
+}

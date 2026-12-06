@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cc7d0e7eacbf835ca63fc8a5635e65bdecfaced27d25cb6231b454ad8913c348",
+    "DECISIONS.md": "c9c96440c11fd5c2d6aabb58f2598d468ee77cd56551281737816d4ebad93000",
+    "MEMORY_SNAPSHOT.md": "e1922323644aeb991c7d19c0d8233eefbcceea4fc485965c38420de001feeac3",
+    "STATE.json": "a999e5a8764eb1faac1b88e0376bc729f8bf2c68e21b0d0069a349361292d5b6",
+    "WORK_LOG.md": "f40301c171a6a954430cf27f6d8150ac5b301dede85e9fc8bf863ceffc45d506"
+  },
+  "approval_reason": "Initialized shared project protocol and applied the user-selected resource root",
+  "before": {
+    "CHECKPOINT.json": "0916d0d9e0d31f454535e7af061307728fb6e0152dc95e05d14707c219bfd8e9",
+    "DECISIONS.md": "2cce984feac8953790a34cb9a7176e7bb9b7dc08d81140ee7a42766571afb28d",
+    "MEMORY_SNAPSHOT.md": "ee70c1c31362ee335925b17c77e5babc3c1c78f78d00d17e6829162c46624bf1",
+    "STATE.json": "b8931f8400b4f6e5b364323e472bb50aecf293e1cc5d1018504e83bcac41abff",
+    "WORK_LOG.md": "59cf10f6dd0d89dd4bb3559c4b1bbbb5820a21a87a38e577bbd0dc2134496b99"
+  },
+  "created_at": "2026-11-24T19:49:08+07:00",
+  "event_id": "ha-tools-resource-root-20261124",
+  "finished_at": "2026-11-24T19:49:08+07:00",
+  "status": "COMMITTED",
+  "token": "abf309d6d5424fa68ec41aa7ce24191c"
+}

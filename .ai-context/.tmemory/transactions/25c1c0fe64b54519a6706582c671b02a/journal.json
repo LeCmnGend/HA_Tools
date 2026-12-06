@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1be288ba580d8c5632c9d59cac788e2844f909f8eb6c1010eef5484edc605f9c",
+    "MEMORY_SNAPSHOT.md": "615b6c4efe86572b8e8ad09e11a27bf51ec0522000119f6a6a4e2f06bef6a140",
+    "STATE.json": "e5915ec70a7251f7e6e12a98fdb776047619e919bdcdd8b805fcbf53ba6f9d14",
+    "WORK_LOG.md": "cd93501a26f50fffe4d7d6ba7a2947f2ab13167fd906d2a03767d7ddefeeca37"
+  },
+  "approval_reason": "Copied files were SHA256 verified; deletion command rejected by execution policy",
+  "before": {
+    "CHECKPOINT.json": "9281652400e38268baa9117513345d2868682d704667035aabd76ee59598d1d1",
+    "MEMORY_SNAPSHOT.md": "182df2678e81382f80433b9520f9c890d33d882e1403417800c7b348e8df07d5",
+    "STATE.json": "70f44f32a42a0ac07a0fac9434d390ff0b5113ebfd08183ff5b4466d2932c410",
+    "WORK_LOG.md": "dadacac47cb46e4cf9843364a8aabff81845aa569455d77a310b0415804d21d7"
+  },
+  "created_at": "2026-12-06T22:20:10+07:00",
+  "event_id": "evidence-move-delete-blocked-20261206",
+  "finished_at": "2026-12-06T22:20:10+07:00",
+  "status": "COMMITTED",
+  "token": "25c1c0fe64b54519a6706582c671b02a"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "129281983eda33b100de22570a1261db7c223634c781c20de864c026a1e6fb37",
+    "MEMORY_SNAPSHOT.md": "dca0a98233f624cdcd65f512fe93ec5d425554130d68c10de5d75254e1f91363",
+    "STATE.json": "b6075e7d2b4e76b052a463219d95aa6e29258f69ef67b130ef66928945bf861b",
+    "WORK_LOG.md": "da8c2ce4b236c64512391153bb631c9e4907a27f6f9d3604378f0bb3193ea544"
+  },
+  "approval_reason": "Keep missing custom identity visible",
+  "before": {
+    "CHECKPOINT.json": "6329f1697e87b40728b9d2093b7c711d79499b2b56c12010357395261d7564e2",
+    "MEMORY_SNAPSHOT.md": "81c4670fa9f81d0e3ed8b639f123a752e7dc262020b15868ff4e5865a69202c0",
+    "STATE.json": "dadd2f60d5aec71c12dd575ee6c0777d1c0fd70997da1f87e4999b48beefc47f",
+    "WORK_LOG.md": "468a402d2bd55c5f7eb5ab2912b88a08e052de97dc25e6f44580de9b216e6c5e"
+  },
+  "created_at": "2026-12-07T01:42:47+07:00",
+  "event_id": "stk-desktop-missing-custom-label-20261207",
+  "finished_at": "2026-12-07T01:42:47+07:00",
+  "status": "COMMITTED",
+  "token": "c3ab36a232fd4242b9897cdad78458dd"
+}

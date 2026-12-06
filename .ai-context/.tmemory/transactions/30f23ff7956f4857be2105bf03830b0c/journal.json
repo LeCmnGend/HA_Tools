@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f280a7e77cf8cc1f5116eddb7d0fb17d494e0916a0ecae4e1f1d8fdf69958bd0",
+    "MEMORY_SNAPSHOT.md": "f44a117175e79dd50a8adec0e904733c1ba4900dff5c3b8249265c8ae2c2541c",
+    "STATE.json": "ae0b5339fdbde340b0718f69c05a402cad4a81c50631550c5451a6e4ad97cbe3",
+    "WORK_LOG.md": "b96654208ed4abd16feea466e98f0e633bd540ff112c5c165fff9d013c52b334"
+  },
+  "approval_reason": "Reviewed command registration and verified CommandMethod supports multiple attributes",
+  "before": {
+    "CHECKPOINT.json": "0f00a2752a789bd5a772417020fd85895af25b04903cc9a50eda65154d19a032",
+    "MEMORY_SNAPSHOT.md": "db7620a22394cf7da63a8d5348fadc86daa25fe2578caed8e244d63a4547166b",
+    "STATE.json": "0e0b2aa1c4a5d01958a54d8469ec5544d6da3819c85fb63d8b7fa45947a09983",
+    "WORK_LOG.md": "2d89a725a13e4c6fbcb5962b40d72ab8069439de73dfb9eb61ca9f58eeb4b880"
+  },
+  "created_at": "2026-11-27T22:38:07+07:00",
+  "event_id": "20261127-stm1-pickfirst-source",
+  "finished_at": "2026-11-27T22:38:07+07:00",
+  "status": "COMMITTED",
+  "token": "30f23ff7956f4857be2105bf03830b0c"
+}

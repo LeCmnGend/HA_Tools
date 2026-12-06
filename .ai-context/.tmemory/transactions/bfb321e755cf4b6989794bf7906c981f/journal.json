@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b36acacdeb8864644604e1bd30b52847855bff22684306b90539492cd97a8d96",
+    "MEMORY_SNAPSHOT.md": "9d34c36d80c36830f4ad5ac48ee15a22573050970a01d9364e8fb04f5b045464",
+    "STATE.json": "c2921e0f4a539aea80a6b2df511dcca71b4f6ac4efe7b64e52db04829aa67458",
+    "WORK_LOG.md": "e12e93a23c4659f9f3a771398d7dd153e6994d26f0e3002e3075d13446411c80"
+  },
+  "approval_reason": "Verified the renamed Rust executable hash and the WPF baseline hash.",
+  "before": {
+    "CHECKPOINT.json": "bf304bb2a2a7e9c853929a70a0c1caf98c47f8404cfc1d40be151806d7470ada",
+    "MEMORY_SNAPSHOT.md": "b5cf5c568aa5bc8b8f87a10f8ce202f13bd0a98df3780076fe8a0b007c326286",
+    "STATE.json": "e938d25a1edf5a4176eff7ab4f3000778276a69c7f2a3135fb1634730ec88dce",
+    "WORK_LOG.md": "994aaa778598813c2a0eb789e00c2813a6b8d8bbbd81f58b27e3ded5372074b8"
+  },
+  "created_at": "2026-11-26T23:09:27+07:00",
+  "event_id": "ha-config-final-name-applied-20261126",
+  "finished_at": "2026-11-26T23:09:27+07:00",
+  "status": "COMMITTED",
+  "token": "bfb321e755cf4b6989794bf7906c981f"
+}

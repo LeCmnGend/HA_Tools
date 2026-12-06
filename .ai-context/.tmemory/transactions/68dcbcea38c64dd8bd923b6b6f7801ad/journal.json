@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f6fa16aa65a7f4c48109ce312bc5ed5dd47724eaddf8f43250beaeb6d8387d52",
+    "MEMORY_SNAPSHOT.md": "6e4a5934b4b6b3b53bc6873e222b19609d226cf30adfbc394d6368f6eb208596",
+    "STATE.json": "eb5c29e4e8f3dee59880f0699d46848c9e7501ab4d436a7e5d02472b4a82f859",
+    "WORK_LOG.md": "23a81f13f244c5fd3cd6aaa5753a0d57ca130a41bac0d655c461393a90ca1745"
+  },
+  "approval_reason": "Record dictionary results and interrupted probe",
+  "before": {
+    "CHECKPOINT.json": "88c09830f17ca3dcaea3efd30f0f7ca36b2678d7e12be16e8638a2b299c59ddf",
+    "MEMORY_SNAPSHOT.md": "4450424d7d99f4176d6a099055f1102a88db8fc0907d5ae27b334b1ec1dd68ce",
+    "STATE.json": "a392fc8c711697516429122c4c19d19efd5d70b6125062047e8d42cf68aff55c",
+    "WORK_LOG.md": "4339bf2dc6d647d5b3322eed7004ba3f2544affae186640fafd0f433452ec06a"
+  },
+  "created_at": "2026-12-07T01:53:43+07:00",
+  "event_id": "stk-visibility-results-stop-20261207",
+  "finished_at": "2026-12-07T01:53:43+07:00",
+  "status": "COMMITTED",
+  "token": "68dcbcea38c64dd8bd923b6b6f7801ad"
+}

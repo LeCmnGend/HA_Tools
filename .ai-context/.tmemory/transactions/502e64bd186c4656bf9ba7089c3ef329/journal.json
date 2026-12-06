@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "daa59b2a9ccabaea9ac135a937981375e706d3967a4da522e0636a4a44397959",
+    "MEMORY_SNAPSHOT.md": "94b143aa90549f93c698a021250359fb22ba609f5b593247214a92c8731a9676",
+    "STATE.json": "7d50c651c605903b6835048e6f0d6f24f0a97da98f0ef6c32d82616df6f78c16",
+    "WORK_LOG.md": "11601b0cd4d2479ad861a80b7f8e2af086a2ad6e9c1a562bba94877479673c30"
+  },
+  "approval_reason": "Organize restored RCS assets while preserving old deployed paths",
+  "before": {
+    "CHECKPOINT.json": "d6506c86a4d2dfe80f7703952a8d2d19bd74ccc032e03191c7d875835f7952c2",
+    "MEMORY_SNAPSHOT.md": "8a695a191deab0a9a58d6b8bdc08b8eda0442fb3de068fd0da449a8cb89129ec",
+    "STATE.json": "4f3f049518fd0a45cdc57268fd1e233f980a4576cc2f6e3c6a76d48f3429b34c",
+    "WORK_LOG.md": "a8c16da57015748db5aa4e29b03e2e90494caa9d236b162d8c44df4f7da2c9a4"
+  },
+  "created_at": "2026-12-06T22:38:40+07:00",
+  "event_id": "rcs-resource-layout-before-20261206",
+  "finished_at": "2026-12-06T22:38:40+07:00",
+  "status": "COMMITTED",
+  "token": "502e64bd186c4656bf9ba7089c3ef329"
+}

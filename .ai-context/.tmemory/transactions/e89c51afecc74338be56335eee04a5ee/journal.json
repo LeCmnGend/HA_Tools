@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "350698e2a7c9ee0882dba46e66d89e338327d6aecaffb34218b3caa822de21bb",
+    "MEMORY_SNAPSHOT.md": "c74c9ca0b8611833c0b74d0ba46549e8f1c9eed8fa11be6f58e23f1286c688c3",
+    "STATE.json": "20a80e74fa21352267b8173defcc95edf8f84fc198757f38211130fced97aaae",
+    "WORK_LOG.md": "4fc31fe417a7ae082decf035aa7b30fb0f149ce4ebd48b286077757df8d32609"
+  },
+  "approval_reason": "Found and SHA256 verified additional evidence files after user removal",
+  "before": {
+    "CHECKPOINT.json": "1be288ba580d8c5632c9d59cac788e2844f909f8eb6c1010eef5484edc605f9c",
+    "MEMORY_SNAPSHOT.md": "615b6c4efe86572b8e8ad09e11a27bf51ec0522000119f6a6a4e2f06bef6a140",
+    "STATE.json": "e5915ec70a7251f7e6e12a98fdb776047619e919bdcdd8b805fcbf53ba6f9d14",
+    "WORK_LOG.md": "cd93501a26f50fffe4d7d6ba7a2947f2ab13167fd906d2a03767d7ddefeeca37"
+  },
+  "created_at": "2026-12-06T22:22:13+07:00",
+  "event_id": "ha-rcc-evidence-copy-20261206",
+  "finished_at": "2026-12-06T22:22:13+07:00",
+  "status": "COMMITTED",
+  "token": "e89c51afecc74338be56335eee04a5ee"
+}

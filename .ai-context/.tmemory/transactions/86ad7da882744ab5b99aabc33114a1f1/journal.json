@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d98dd4eab0110d70c2a7fefe7067ad4760eaf107cd1ff745ced210e9559502a9",
+    "DECISIONS.md": "756c0ce6ed667d7034f4fed99a8d1fe2cc194406a91970bf9e84a5360edddcbd",
+    "MEMORY_SNAPSHOT.md": "e9649754bb7395d549b60fb15638ceff82fc440a3d420129f11b2bfb1b2adb5f",
+    "STATE.json": "fb54be50b655e781269216b02345cd8e566701f206ff01cade6e43ba7f80b7ef",
+    "WORK_LOG.md": "424c23c15d8af7dc61fb97496059940490659eff831ee6906c15ce6242cee912"
+  },
+  "approval_reason": "User explicitly authorized evidence-backed inference for unresolved behavior",
+  "before": {
+    "CHECKPOINT.json": "00e8b0d62b30374a15855bc2d9d111f2daf431576ff2801d09f3765c72b90851",
+    "DECISIONS.md": "a997396cb748201255006f76b55cc2e26f195200004de5fb49440bff87f54a08",
+    "MEMORY_SNAPSHOT.md": "00a91589d1746afbd49ae3adf4f8b0fb21aad5d8506966a70f917bb6fa9507b2",
+    "STATE.json": "9c5f6b1cd548ad56fa81b66953c71a368b5cc5ef688badf7f4d67935fc092a82",
+    "WORK_LOG.md": "30eee5fa652c60c37eb5748119019ec1609d083729d08bf713dd0a3d4915c45f"
+  },
+  "created_at": "2026-12-06T22:41:06+07:00",
+  "event_id": "ttht-bounded-inference-20261206",
+  "finished_at": "2026-12-06T22:41:06+07:00",
+  "status": "COMMITTED",
+  "token": "86ad7da882744ab5b99aabc33114a1f1"
+}

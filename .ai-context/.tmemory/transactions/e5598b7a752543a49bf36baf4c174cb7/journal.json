@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "dda95bf80afe17f5c3aea84444acbad3b09bdee086d88b1279650793578f44b8",
+    "CURRENT_HANDOVER.md": "b5c3ac7a357c7a6e52c5839d05016ed48ef8fa34c207abb3d08877f511099f12",
+    "MEMORY_SNAPSHOT.md": "f95a0a1653519904324080adec9e21fec2ace5ebf7fb71dcd05b0279fcb73a7b",
+    "STATE.json": "65e79baa24c24ab4e896c9ca288e8a2490ddc3fb8cf3753de8abe6fea73651e2",
+    "WORK_LOG.md": "79c72accd4d917d43e392f0363ad2e1c310a1a95c0a583cbc6d9af6659eff665"
+  },
+  "approval_reason": "Record the captured WPF visual baseline before Rust UI implementation",
+  "before": {
+    "CHECKPOINT.json": "194c148a9f0bd9a8da51a700b2dccb84d396b62e3443b7f55f042a314e75229f",
+    "CURRENT_HANDOVER.md": "eb35050d50c0c62e6ba01d556b69435d6ec7f846ca7a13176345ea7149781054",
+    "MEMORY_SNAPSHOT.md": "76c4c19b8faddc8d268a932c79a8dc386293bfa38f212586b6ca7a4a8da36139",
+    "STATE.json": "dca429570219c656abc80c5383867607f0ca7bb3f5671d42de4a76bb146cbb14",
+    "WORK_LOG.md": "81118cbfa74ae551c1008d787778986cbc34cf4c90243f59943ff14a8803c491"
+  },
+  "created_at": "2026-11-26T22:31:00+07:00",
+  "event_id": "ha-config-wpf-baseline-20261126",
+  "finished_at": "2026-11-26T22:31:00+07:00",
+  "status": "COMMITTED",
+  "token": "e5598b7a752543a49bf36baf4c174cb7"
+}

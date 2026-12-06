@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e08e299da562bf59dde7d3a67b82d84bd07371c57d8fee542e3e837fd0df2b9f",
+    "MEMORY_SNAPSHOT.md": "856a560077c0e1f58a7de1bcb198265ef60d3f676975ea837da2c1180ec6cb8b",
+    "STATE.json": "8ef078e2e8f990be70d7c15eff874af23794c78f03a767bc625e25b2f5448fcf",
+    "WORK_LOG.md": "c21bf1e5247cf03ca80e707095bbfcbf8627727e2b995268b0b6aa6010937cad"
+  },
+  "approval_reason": "Applied requested SH-style validation to multi-block quantity inputs",
+  "before": {
+    "CHECKPOINT.json": "9f8fea994dae81f5d50a73f3e321f459a613f494de88a8ee492e57abcf67d9a7",
+    "MEMORY_SNAPSHOT.md": "ff8252e55386310dcba45b0b56fb803c706088830625cb1128444d27347c9adb",
+    "STATE.json": "a362906610767fb14c30221a438ee4b1cb24d58c5088e8890c4c5172a23eb683",
+    "WORK_LOG.md": "17a47c79f18debb64bc74834794d9a7304a5d8c37b1d4e27e8ff6024e5a17e21"
+  },
+  "created_at": "2026-11-27T22:55:11+07:00",
+  "event_id": "20261127-stm-quantity-integer-validation",
+  "finished_at": "2026-11-27T22:55:12+07:00",
+  "status": "COMMITTED",
+  "token": "c5242367c0094b5f93a3688caae844fe"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "00e8b0d62b30374a15855bc2d9d111f2daf431576ff2801d09f3765c72b90851",
+    "MEMORY_SNAPSHOT.md": "00a91589d1746afbd49ae3adf4f8b0fb21aad5d8506966a70f917bb6fa9507b2",
+    "STATE.json": "9c5f6b1cd548ad56fa81b66953c71a368b5cc5ef688badf7f4d67935fc092a82",
+    "WORK_LOG.md": "30eee5fa652c60c37eb5748119019ec1609d083729d08bf713dd0a3d4915c45f"
+  },
+  "approval_reason": "Verified restored files against extracted original bytes",
+  "before": {
+    "CHECKPOINT.json": "8eab32229c07d0e731481454c8e8e4cb3bf3f9947fb2612edf93557710e6bf83",
+    "MEMORY_SNAPSHOT.md": "c8d020363ab4101f22fd0448a81eb33ab3a1549ceef1380993135ecc6ba61197",
+    "STATE.json": "46eff3e49b57aaddb8dd7183a6e29dad0d5a9588214032f4b832e02bb533475a",
+    "WORK_LOG.md": "ef041f934be4ffcd3151d66ae7379fb8a7302dada078cb697f6cbf5eb510b7f5"
+  },
+  "created_at": "2026-12-06T22:40:42+07:00",
+  "event_id": "rcs-original-wpf-67-restore-20261206",
+  "finished_at": "2026-12-06T22:40:42+07:00",
+  "status": "COMMITTED",
+  "token": "00fa7dc6eaae4d208d7a06c46bfb55e8"
+}

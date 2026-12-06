@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "64b030107e499efd5a44dc997ff955e6d7b2cd610a1cf6e0b5ca16ca03b562a6",
+    "MEMORY_SNAPSHOT.md": "abe93810f1c6845d017d72af44c8222197b0dc3df9727ffa8b416809f73e6ffa",
+    "STATE.json": "bc64dd5edf301f7e09a45f80a0bee73c5fefa8469b2ffd99eb905606bdc2e4e0",
+    "WORK_LOG.md": "b91c1528e30203bf82519fa6265a7955f8417355535ebc85515ae5d8bbbfecf1"
+  },
+  "approval_reason": "Protect custom data during UI workflow audit",
+  "before": {
+    "CHECKPOINT.json": "d8c41d5245ac3d2f054a96fd13091f1c284bd639d8d679b596064a72a16e6fa3",
+    "MEMORY_SNAPSHOT.md": "02562e6a571bdf371705da7fd47e2ba83c1c60a1b83a0ba25d4eebf009722bdd",
+    "STATE.json": "733a408673250d4cecb23f15309df22cbfeb99fadce1b3d7a223204770587405",
+    "WORK_LOG.md": "86246bdea2eba43738482be3d75552ad96fa36c5d89600f11fb9320e30638c96"
+  },
+  "created_at": "2026-12-07T01:32:46+07:00",
+  "event_id": "stk-desktop-custom-loss-guard-20261207",
+  "finished_at": "2026-12-07T01:32:46+07:00",
+  "status": "COMMITTED",
+  "token": "60e5533e553241c98d2df81861fada03"
+}

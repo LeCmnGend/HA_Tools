@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "acbb31c38c1c6635445fe806424541c37ceb7e073225b8cc8738c3a881a8a483",
+    "MEMORY_SNAPSHOT.md": "b9c2d3ae4f416a040023934db1e7dac0d7797ba3a2e0db7fe93b8e420c24c0dd",
+    "STATE.json": "0d7c5a6bff1af6d13f5fb5f5a38560fe926bc2be2a32a076207b8187fe34689c",
+    "WORK_LOG.md": "7a2cf2e5e8d4bce2b05dbc62870756e9f1c3d05bf1adaacfa41af4256e2c08a7"
+  },
+  "approval_reason": "Matched STKCONFIG launch path and behavior",
+  "before": {
+    "CHECKPOINT.json": "2380edc36478a543dcb6aa14a628ca994c5897d728352a658cd5edc777640771",
+    "MEMORY_SNAPSHOT.md": "46b0678fc3b15a3012a4dd7746ce3c64010d7a9452781348bfef12f4273ed2d2",
+    "STATE.json": "4775f0ad57cef63cbf799e31c63d91c471473924df867d6bd3c96e5f74dfb846",
+    "WORK_LOG.md": "4056a1514be4e2d8e713351d9dd65dab7bd780e85fdabed9571c027dbf58c845"
+  },
+  "created_at": "2026-11-28T00:14:04+07:00",
+  "event_id": "20261128-ctkconfig-command",
+  "finished_at": "2026-11-28T00:14:04+07:00",
+  "status": "COMMITTED",
+  "token": "f58d25fde1514d268f6d3f2c50f95771"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c8e246a9aff4f2de750b803250f1c5b61e38d2744c3be3ed293849162a18319a",
+    "MEMORY_SNAPSHOT.md": "b851c9d82fe4d5442bbdf95bbcccbc2a7e0d23b5163652c71603f006854b68b9",
+    "STATE.json": "b157f4cafb6d50645d20e5734bc8778f08b7fa119e435e16cd13849e6e2bbf3c",
+    "WORK_LOG.md": "796e849413d69be485158e5777d78aac2aa3ea9d731ceef325d09fc9c6ee0668"
+  },
+  "approval_reason": "Compared TMT live-load category predicate bodies and material dialog XAML with HA source",
+  "before": {
+    "CHECKPOINT.json": "d9d4eaedff7755e7be777ee43259b521912fdbd566df98d60b028606c3b746aa",
+    "MEMORY_SNAPSHOT.md": "b037e572a3beaf915aea9e06f5bc49819bb818b07a7ea6b7bd0b96a28cf6a999",
+    "STATE.json": "c7a8811e1b0d03bd0a6ad758c3736581bdbcd2417825aa3712a21a64d13dd037",
+    "WORK_LOG.md": "99a69918278034e22ad3878d33dceafed4277f35a10d78b6e2d2dbd04ec5830f"
+  },
+  "created_at": "2026-12-06T22:54:30+07:00",
+  "event_id": "ttht-liveload-filter-id-20261206",
+  "finished_at": "2026-12-06T22:54:30+07:00",
+  "status": "COMMITTED",
+  "token": "b3907e96a6c64c74bad9dc3b7e5237f1"
+}

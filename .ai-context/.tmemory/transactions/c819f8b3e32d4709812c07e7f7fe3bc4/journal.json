@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "52cfe5953c66036f331e020b442d8513df1b51fcebcbfb6869b4c957bcbd3fc6",
+    "MEMORY_SNAPSHOT.md": "0b9b7529c49bce1b8d51a6419573f5cd9b24a6521c96c3099ca6f80ac9edc6cc",
+    "STATE.json": "5285bbbde4da5596e354168342a05b668c8bee12a3ab1f53534d1328e9458a4b",
+    "WORK_LOG.md": "2e42de37100b398e22c1330a708ecb02f6023376fc51bbaa0f93a5f953a5905d"
+  },
+  "approval_reason": "Compared SL1 and SLA with STK row planning and corrected form binding",
+  "before": {
+    "CHECKPOINT.json": "541ed427c6d31090e166e9cc35aaca7577581ae299ac5ecd39b2dde33cc34296",
+    "MEMORY_SNAPSHOT.md": "bbba672977c9552e6088b4eaa94e6a6492c5d2eec08f1f4be8d471a232377db1",
+    "STATE.json": "929b98d61618be39b9fe0e5b7beef4e1bb545d8b06fd6559e6983d656e517e1f",
+    "WORK_LOG.md": "85b7a53155327df9b366fe040112aae0dcd4925102925b0f854cfa23851dd618"
+  },
+  "created_at": "2026-11-27T22:40:27+07:00",
+  "event_id": "20261127-stk-quantity-per-unit",
+  "finished_at": "2026-11-27T22:40:27+07:00",
+  "status": "COMMITTED",
+  "token": "c819f8b3e32d4709812c07e7f7fe3bc4"
+}

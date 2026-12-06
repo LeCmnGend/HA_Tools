@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bf2ecffa506a6cd27bea221620eb6f6bb6425c6d5a048c1e0321d94b5543a855",
+    "MEMORY_SNAPSHOT.md": "26ef4322f26b5c5da5327b3aa8bdb8c4ca337c58725a551c8822192df21f1ffd",
+    "STATE.json": "ad67d651a44546e7e3d4ea6c7727591cde080ec5add5563c8f1b137bb02cd416",
+    "WORK_LOG.md": "1e465ed1f7a2b2a5d672df96bede3a15e730086f44a4d816df1acb05203abf98"
+  },
+  "approval_reason": "User authorized necessary Rust build and deployment; verified binary and configuration hashes",
+  "before": {
+    "CHECKPOINT.json": "fcd5143aa42ee9357a7a5fb1e6008e214d4bb5cdabfe1ac9443297bb0a49c2bb",
+    "MEMORY_SNAPSHOT.md": "c2a0841fcffcdcdda48eb8a523a1ce2600a438f9c268fd660c188598cdeee4ac",
+    "STATE.json": "207e311ad0376cc644c917667fa5f6bf5810e414252d7bd1892855e32168f405",
+    "WORK_LOG.md": "21a89aec1f425c83ab5c5fd00d21c1a9baf4155520b108199854dac492e69bc2"
+  },
+  "created_at": "2026-11-28T08:27:31+07:00",
+  "event_id": "20261128-ha-config-inside-rust-build",
+  "finished_at": "2026-11-28T08:27:31+07:00",
+  "status": "COMMITTED",
+  "token": "06aaf9a1cfca4d60b0941dae8d535b6a"
+}

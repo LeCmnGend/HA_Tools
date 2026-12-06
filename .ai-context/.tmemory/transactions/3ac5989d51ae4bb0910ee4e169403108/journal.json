@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "41c3bee0339ed8149e1cb41467a89cde0355cf78820a381ff038a3d4969eca9d",
+    "CURRENT_HANDOVER.md": "4a3220981e4a78cb41e2a3fa19c800a703fcb2c77dd6f20d43c396311559dc37",
+    "MEMORY_SNAPSHOT.md": "2fdfb789351ff816dd886367599ca680b46244114e15e338deab391430ffd9e4",
+    "OPEN_PROBLEMS.md": "dac7aa49e22d74b429eb9f6f879fc24de8f22d7e27f0ce0d1d71fb8bc2ef9366",
+    "STATE.json": "f9f10874a8f2a039308395acb51e7bc4f9ae9d5f0609001dc35044a6a630a084",
+    "WORK_LOG.md": "6d31f0ef41143fe849d274f0be21e5806a36a9eff460efd522ee2409b23db973"
+  },
+  "approval_reason": "Reviewed existing handover and problem history against current user choice and source findings",
+  "before": {
+    "CHECKPOINT.json": "f6409f81b44e10ff4410d90f72553680e60368fe779822a6944a000f57f2f8aa",
+    "CURRENT_HANDOVER.md": "c3ac8107a615f858fe7a24746676123fcdca48e964a24c061e45ee46dbc81131",
+    "MEMORY_SNAPSHOT.md": "e74fdbaaaeca811db6c59ea979d180011e6b5889403a08542b57c0a2584b8c58",
+    "OPEN_PROBLEMS.md": "f34b38fc1da730d1cc4cc3f7e118a384c9addf569cd5fc3d229d1c6d2fdbeaf4",
+    "STATE.json": "eb90b9524ccc8e0d20ce140fd15851ded85e368618e3b0534681327feb96901a",
+    "WORK_LOG.md": "11b1e287e3738ec01e1af680c595d5da9fd394a23f327d5788ceaa75ed7c7002"
+  },
+  "created_at": "2026-12-06T22:45:17+07:00",
+  "event_id": "ttht-stale-memory-corrections-20261206",
+  "finished_at": "2026-12-06T22:45:17+07:00",
+  "status": "COMMITTED",
+  "token": "3ac5989d51ae4bb0910ee4e169403108"
+}

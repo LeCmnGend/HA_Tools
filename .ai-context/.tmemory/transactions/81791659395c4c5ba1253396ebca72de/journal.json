@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7b9d213000323f68c6e8ab52a91b414015843df38793add9c6a70dafc5432e29",
+    "MEMORY_SNAPSHOT.md": "de94e9617d263e4fadee11e3322a0837d04355b58936a0dc9d0b05baccaed4f7",
+    "STATE.json": "2183c6b7ef855978295f1f152790ecd59a41854bff67fed4757fe82d9f9dc347",
+    "WORK_LOG.md": "4719c05a4030eaea62c4a41083554259c80503a46acc84890e8c3b550573e3fd"
+  },
+  "approval_reason": "Compared same-hash static helpers and isolated synthetic formatter and mass samples",
+  "before": {
+    "CHECKPOINT.json": "c14659d0e3835fa79b67749f07d7c8b467f9c46486e043a5c5407d29e53ea97e",
+    "MEMORY_SNAPSHOT.md": "e66d90c1ff22f004a188f64844da4b54cd023dd9c23207813c29de4c01bb2e81",
+    "STATE.json": "309e3eb2f6a4635612b106b8b882c667684ee4079d6e73f7e6a0bdef26c5c1c7",
+    "WORK_LOG.md": "b561b6b7c9099ef57b10fa4dece5ee70e411cd6f2dc1a0f02b8ca5d81992cf8b"
+  },
+  "created_at": "2026-12-07T01:29:13+07:00",
+  "event_id": "stk-lisp-special-types-20261207",
+  "finished_at": "2026-12-07T01:29:13+07:00",
+  "status": "COMMITTED",
+  "token": "81791659395c4c5ba1253396ebca72de"
+}

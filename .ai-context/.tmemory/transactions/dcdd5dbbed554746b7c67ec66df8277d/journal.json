@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "05e49b1ba4b9c9473b6006910b2b37ae39d2ad54271642d5bccf67aae5c06afe",
+    "MEMORY_SNAPSHOT.md": "c2503afab4f8b498b3bec3d8485da3af3106d46a5bc7b92e67719a4124bf4f12",
+    "STATE.json": "35e9ae11816f1f9ed1896a2bc0cb375aaa0068062b298ccf319395388622e5ca",
+    "WORK_LOG.md": "7186886aab85c56543652233e14c51b1db4ee94a3166d656669047ba6b4004a8"
+  },
+  "approval_reason": "Compared requested reference and CTK component count flow",
+  "before": {
+    "CHECKPOINT.json": "4d81bcbfb22a967e2d9e9685129b11ef469fee9e176929e37a8a46fa8cd99eff",
+    "MEMORY_SNAPSHOT.md": "78f81d3459a6617aa3887a4c8a35993cb521ba415c16378f7c96dd6d8e2f0694",
+    "STATE.json": "1156a04a65e1be0850262c9e40f5cc5be8fbce7e466c2cee71c2ff78c19b7bb9",
+    "WORK_LOG.md": "417c0c28dbb666777a473ec0a5ace011b856428b181642ca6508fe8da0aaeaf2"
+  },
+  "created_at": "2026-11-27T22:50:34+07:00",
+  "event_id": "20261127-stm-multiform",
+  "finished_at": "2026-11-27T22:50:34+07:00",
+  "status": "COMMITTED",
+  "token": "dcdd5dbbed554746b7c67ec66df8277d"
+}

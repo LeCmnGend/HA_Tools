@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e169a26f63abb0911e11426b20f098a440572ada499f8fcfceec3b3ff581ee8b",
+    "DECISIONS.md": "7cc480f7113377d7efb40f3bb294132aac20ebdc99cb8d7d3dea9f9d3f19ebe8",
+    "MEMORY_SNAPSHOT.md": "2a1bcd954ee4d66c33722e471ffedee08da9e415ddef71c61a6fec52ac953661",
+    "STATE.json": "8726635cff7ea1ab3d09ba456e77ecba9a0ed459ec65897e9c0ea41e2addf56b",
+    "WORK_LOG.md": "7a6e8f6421a4da492324753c66894460849c7d7163c191b1e3fe669f9f21dbb5"
+  },
+  "approval_reason": "User corrected comparison source",
+  "before": {
+    "CHECKPOINT.json": "94fe9688678e1fff4138e29effec1d3c39fbf8c410fab4dcfac18ff1e93367ad",
+    "DECISIONS.md": "82650fcb2318793f478b497edf16759c90a5e2c4a481193a9a50b82834723d63",
+    "MEMORY_SNAPSHOT.md": "3e7373ac945cb37493831083c8383f8f75b399eaa53567b7de7734582030ad27",
+    "STATE.json": "3d5a2caea1a53de4b49aecef4e7bd17f8657886f60875f7518ca1918bec46796",
+    "WORK_LOG.md": "b40b182860430e96e6e896aba69e088beb551f2ee0399a2fc01494fdd9fafb85"
+  },
+  "created_at": "2026-12-07T01:30:06+07:00",
+  "event_id": "stk-desktop-original-reference-20261207",
+  "finished_at": "2026-12-07T01:30:06+07:00",
+  "status": "COMMITTED",
+  "token": "e9e4be6a4c574a9b8c9b1ee420b0df88"
+}

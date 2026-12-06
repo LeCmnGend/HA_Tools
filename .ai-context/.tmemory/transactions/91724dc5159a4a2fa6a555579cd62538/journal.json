@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "fb04fbabff97cdea5a4ea992b47c5dfb87b752fff806905e83371a86f42a0dfd",
+    "DECISIONS.md": "a0c0f3e474b295982351bc01ffd9113a9c50cfd9b46aec4433ad70483469f8f3",
+    "MEMORY_SNAPSHOT.md": "61fc1d5a151509d701e242cea8fbcf63c64a890cbcc1e5c7f5e9e6dfa6c2e3a6",
+    "STATE.json": "91b9bf3d65da29ab31e4f219339fc4ad245d550dda371e9d94a73a7e18fb9829",
+    "WORK_LOG.md": "bd8050d3fca8eca3c1401e034e9320f9544a37d695c7eb217aeace96bc1302e8"
+  },
+  "approval_reason": "Record user correction before further changes",
+  "before": {
+    "CHECKPOINT.json": "a2064e021b821942db3e950ba0610158f128546dc399ac98a8d826bb4071af9f",
+    "DECISIONS.md": "81b9e196d9d980e9b677fbd34332a997e3a3e73c644aa99713063b5e6e850046",
+    "MEMORY_SNAPSHOT.md": "d9feb641d17aa863b53b525b9b10cfef954ab7dce5ea5f60747eaa5d8f20fa26",
+    "STATE.json": "af7718e6eadfec509889accdbaf9edb7dac0081ce0b1fe900e5f14626a466b6b",
+    "WORK_LOG.md": "890a98bcfee87796d7c93e2978d4e89e099faac735f6ac85a1005d78cadd7e9c"
+  },
+  "created_at": "2026-12-07T01:44:52+07:00",
+  "event_id": "stk2-skip-user-choice-20261207",
+  "finished_at": "2026-12-07T01:44:52+07:00",
+  "status": "COMMITTED",
+  "token": "91724dc5159a4a2fa6a555579cd62538"
+}

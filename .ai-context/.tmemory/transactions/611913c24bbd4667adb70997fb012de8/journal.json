@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8b8cf6fc2dbbaf226f0f740e19c510c84911d57d128c30b3f43df2dd75e589ee",
+    "DECISIONS.md": "fbbc46797101e5dc7fc085266497495b1cc3b1d3714e062cde000951c3001c82",
+    "MEMORY_SNAPSHOT.md": "9dad89edbe94ea182992c4a358112a7be19e3ff059a3c278c2561e1f72882c74",
+    "STATE.json": "1b511fd10fe795e45067e395ac7d4a098271329ae0473e50189a8761b7f414aa",
+    "WORK_LOG.md": "67e966aaf4580ac7d413081da082283029393ba65fee63dbbf97a8f5fcce9aea"
+  },
+  "approval_reason": "User explicitly requested build and launch",
+  "before": {
+    "CHECKPOINT.json": "c8e246a9aff4f2de750b803250f1c5b61e38d2744c3be3ed293849162a18319a",
+    "DECISIONS.md": "01a2036fc3eae8a6911725bae3b39f56fa8525b11ad3eca932c7f213622bfa83",
+    "MEMORY_SNAPSHOT.md": "b851c9d82fe4d5442bbdf95bbcccbc2a7e0d23b5163652c71603f006854b68b9",
+    "STATE.json": "b157f4cafb6d50645d20e5734bc8778f08b7fa119e435e16cd13849e6e2bbf3c",
+    "WORK_LOG.md": "796e849413d69be485158e5777d78aac2aa3ea9d731ceef325d09fc9c6ee0668"
+  },
+  "created_at": "2026-12-06T22:55:05+07:00",
+  "event_id": "ttht-build-authorized-20261206",
+  "finished_at": "2026-12-06T22:55:05+07:00",
+  "status": "COMMITTED",
+  "token": "611913c24bbd4667adb70997fb012de8"
+}

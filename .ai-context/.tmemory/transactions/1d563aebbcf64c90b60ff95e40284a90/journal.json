@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "541ed427c6d31090e166e9cc35aaca7577581ae299ac5ecd39b2dde33cc34296",
+    "MEMORY_SNAPSHOT.md": "bbba672977c9552e6088b4eaa94e6a6492c5d2eec08f1f4be8d471a232377db1",
+    "STATE.json": "929b98d61618be39b9fe0e5b7beef4e1bb545d8b06fd6559e6983d656e517e1f",
+    "WORK_LOG.md": "85b7a53155327df9b366fe040112aae0dcd4925102925b0f854cfa23851dd618"
+  },
+  "approval_reason": "Source and deployed catalogue SHA256 matched",
+  "before": {
+    "CHECKPOINT.json": "f280a7e77cf8cc1f5116eddb7d0fb17d494e0916a0ecae4e1f1d8fdf69958bd0",
+    "MEMORY_SNAPSHOT.md": "f44a117175e79dd50a8adec0e904733c1ba4900dff5c3b8249265c8ae2c2541c",
+    "STATE.json": "ae0b5339fdbde340b0718f69c05a402cad4a81c50631550c5451a6e4ad97cbe3",
+    "WORK_LOG.md": "b96654208ed4abd16feea466e98f0e633bd540ff112c5c165fff9d013c52b334"
+  },
+  "created_at": "2026-11-27T22:39:05+07:00",
+  "event_id": "20261127-stk-catalog-copy",
+  "finished_at": "2026-11-27T22:39:05+07:00",
+  "status": "COMMITTED",
+  "token": "1d563aebbcf64c90b60ff95e40284a90"
+}

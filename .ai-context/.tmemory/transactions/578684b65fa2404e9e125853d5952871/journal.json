@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4dc509d545b443c3b6f8b45819a152801a5508a0da4d7cc5c242d3bac3cbd679",
+    "MEMORY_SNAPSHOT.md": "06104e5876df5d0a089c2883dd27957fbebd0addbeb6e13d75e8329f0c7b2b4a",
+    "STATE.json": "370a66980693fd73cf3c556d107804b17b4077051d66d7f785a89ba284eedf3d",
+    "WORK_LOG.md": "b3783063fc90b2626ee79f343466fe4ffc9f80719de0bc1dfcd9d01e03bfd3d4"
+  },
+  "approval_reason": "Compared current picker to user-selected archive and its documented original capture",
+  "before": {
+    "CHECKPOINT.json": "6ac967e383ac266a241959d2e7ae1cd1fcf281f9de8f466be8b6ea06754ebc5c",
+    "MEMORY_SNAPSHOT.md": "26557d8b5a0312fb502ef2807109050bbe477af3a639cc1d95cab124290bad09",
+    "STATE.json": "d59712507a5a9f7f46af7ac869dc1855b3184fb256ac85cdcc7429c184ed8ae1",
+    "WORK_LOG.md": "55070d97cf6868cc53043bb7b6238f81acfcd98202a0d7459b62be957e9ea572"
+  },
+  "created_at": "2026-12-07T01:08:56+07:00",
+  "event_id": "stk-desktop-picker-layout-20261207",
+  "finished_at": "2026-12-07T01:08:56+07:00",
+  "status": "COMMITTED",
+  "token": "578684b65fa2404e9e125853d5952871"
+}

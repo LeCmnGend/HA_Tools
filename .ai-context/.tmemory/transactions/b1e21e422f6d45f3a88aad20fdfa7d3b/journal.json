@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3320def1734eae502324c4299cc5e79a3b475497ce5e90c781e1aa8acfa99e12",
+    "MEMORY_SNAPSHOT.md": "17f23cf5e12e9601acbb0f78de212f4ae5a76a0afd72194bc1f6e16e7fac7258",
+    "STATE.json": "f81699e8e968f92ba919d52cd7b8d9c1cfb4d8a2b5eb46a64eeac990ff4da513",
+    "WORK_LOG.md": "d1b59fe30e9bdd5c6eb5058cf8b5a8391e1f595f12b77f053dd429e9fd9d919f"
+  },
+  "approval_reason": "Record the verified CTK desktop test deployment.",
+  "before": {
+    "CHECKPOINT.json": "c5217076ca0229367ccc92a137cf0bfc8a401c2e5c22c44c41ae9e33214f63c3",
+    "MEMORY_SNAPSHOT.md": "5623d61729fc798b064e141abeac69e68c969ea50ac60ac7b2eff4cebb669ccd",
+    "STATE.json": "1257040d5647aaeb9773b5c024555c12ee0e7104a48e77108b4a207d58989e1c",
+    "WORK_LOG.md": "ef8e6d6d856f8db065fd861557171121873c3122a16d6741d767a6bd802ef4c0"
+  },
+  "created_at": "2026-11-24T21:52:13+07:00",
+  "event_id": "codex-ctk-desktop-test-deploy-20261124",
+  "finished_at": "2026-11-24T21:52:13+07:00",
+  "status": "COMMITTED",
+  "token": "b1e21e422f6d45f3a88aad20fdfa7d3b"
+}

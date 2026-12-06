@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6eab66dc81b0216bd9f6f696ac3f5f10658b298131154d1d4336490791c84781",
+    "MEMORY_SNAPSHOT.md": "d10f626c5edcc422cab09f33bcafe5f54de922cf21a4898018772a7cbc2f7ea6",
+    "STATE.json": "497164e0e99e326f04895d6928153c75acfd0b0f84735befc1a570ed7790d790",
+    "WORK_LOG.md": "3a1f2d8e7073b7d015a5f7abed94fcdcce301ce9708cd8b3d3104a0e1b79a32a"
+  },
+  "approval_reason": "Compared grouping and summary boundaries with CTK THL",
+  "before": {
+    "CHECKPOINT.json": "0b537aac9347e6db638b8d0d88b6841eb242b4c15d0d09f8f1b89c5314d05d23",
+    "MEMORY_SNAPSHOT.md": "f6ada644577e3272bcfbc3fd47d943c3769a0cc7d3e0faf9ec3baad446b1caf3",
+    "STATE.json": "93dfa7f8219a9028e5a2239422e3f684a0c247effd5842821e3d835fe14b06ee",
+    "WORK_LOG.md": "af8e7a429be1d87d8a2ea10449d0f0f13130b5a92bdcef4916dff84215273a01"
+  },
+  "created_at": "2026-11-27T23:13:10+07:00",
+  "event_id": "20261127-tst-group-multiple",
+  "finished_at": "2026-11-27T23:13:10+07:00",
+  "status": "COMMITTED",
+  "token": "500871f146ce477bbcdd8df3c856a29e"
+}

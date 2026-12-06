@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "237f7808d40be4e617e50b7a74dccc5c3bb04501320321c627280d304ae1d6dc",
+    "MEMORY_SNAPSHOT.md": "ae87c86d27d61c4d9d08920ac8b73ca0c3a2db6a6e130dbfc99f3f955d1f8312",
+    "STATE.json": "90db588e201d63cc274425df6623c93be5a43bf3232ab4e46e6f24537c368612",
+    "WORK_LOG.md": "56fffd8f910d6e32cca6c3253b9d661986a791edaa2a60363a30a5b8f74b584a"
+  },
+  "approval_reason": "Prevent stale edits on Power Insert selection changes",
+  "before": {
+    "CHECKPOINT.json": "e280cfce52070adedf3d6338841dfbe30dd35ebb075bdbfd9cd389a44bd91f8d",
+    "MEMORY_SNAPSHOT.md": "c258098762d23ba106dbd47e9e316e245897f5ca92c9cb3033df6dae6e24d493",
+    "STATE.json": "a6a7549b84ca6ceeb332b55efc6623e027b7aea1a8d5252eab44bbc69487bbf6",
+    "WORK_LOG.md": "cb3ed191d8e823ddcb11aa897f09535e96185e28a4c9fdbf2bb1c0feb9162f09"
+  },
+  "created_at": "2026-12-07T01:41:16+07:00",
+  "event_id": "stk-desktop-power-selection-sync-20261207",
+  "finished_at": "2026-12-07T01:41:16+07:00",
+  "status": "COMMITTED",
+  "token": "35b2b6958173480c93829ff0c89022a1"
+}

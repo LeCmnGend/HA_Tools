@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8998d3bfd5255e88def6c3680f8dde76ac2b6d81d00d693a6e8fe2af0ee4c455",
+    "MEMORY_SNAPSHOT.md": "9e4e276d03f07564089031689a8d872ed3ba1db5e27f70e63d61daa1d0945f1b",
+    "STATE.json": "a931705de103f4847dade97152f69bddcf22d7b2928c930f645151e9dbf270c6",
+    "WORK_LOG.md": "6fbdb029f48872488bd1fe70dfdb39bb6726c27e5ba434ae2810edc09adb1383"
+  },
+  "approval_reason": "Align displayed mass and written value",
+  "before": {
+    "CHECKPOINT.json": "74c037bf390aeeffc1ae3494385b6de7116f2919d0803a90bf08e9047e37bc12",
+    "MEMORY_SNAPSHOT.md": "844d5b963f087ec63f4415641775b24943cdac2854149f539715aadda8bdbbdf",
+    "STATE.json": "a1275a81a05210a85205a4051ca14c4d100ba326d2027d783e14afb86fd5371c",
+    "WORK_LOG.md": "d84eabad837216413c8b2fd16e8d64efed6417c400d8bb403edd6bdc658a9be4"
+  },
+  "created_at": "2026-12-07T01:40:32+07:00",
+  "event_id": "stk-desktop-visible-mass-consistency-20261207",
+  "finished_at": "2026-12-07T01:40:32+07:00",
+  "status": "COMMITTED",
+  "token": "b315d7f786bc43b3a782cbc2b36a1d0a"
+}

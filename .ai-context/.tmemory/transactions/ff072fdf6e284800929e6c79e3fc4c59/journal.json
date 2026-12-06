@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ad07f3d1143a0fdab5a53a1b12e7f01983f3a9ed2374322e253adfd8b1b80a91",
+    "MEMORY_SNAPSHOT.md": "3d7e45b16fbddaf368ad627c97bf3a023f12ebc9d05f7ae0dac60d9e8e8c1b3d",
+    "STATE.json": "378fd9f9f20d36ad318f08607d3824b04b11996c742f263c190ef70aa359f047",
+    "WORK_LOG.md": "cf28fff1110d30adf1e06ecf6396b8b311c05a2df7127f1e30f6833bf1bd1291"
+  },
+  "approval_reason": "Traced CTK insertion config and numeric output formatting",
+  "before": {
+    "CHECKPOINT.json": "a073a7af0822e0dd8cde4263c9a4284fdfbd363ea988d3d1502352be3db96e6d",
+    "MEMORY_SNAPSHOT.md": "568cd45c44ea861202349b2f641dae7f1ec722eef6537ee91eb7ab7aad83417f",
+    "STATE.json": "a467e8bc08a80c28e4d5c884419bd17dc1a3baa21831ce34910b14bf0b640b42",
+    "WORK_LOG.md": "2bcc5695305ddb815cb586f7d3a77017cf2ea9c9a4abe6f74759d8a57435fdc4"
+  },
+  "created_at": "2026-11-28T00:16:51+07:00",
+  "event_id": "20261128-ctk-insert-precision-format",
+  "finished_at": "2026-11-28T00:16:51+07:00",
+  "status": "COMMITTED",
+  "token": "ff072fdf6e284800929e6c79e3fc4c59"
+}

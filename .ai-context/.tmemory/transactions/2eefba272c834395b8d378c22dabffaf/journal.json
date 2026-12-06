@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d7c0390fa923df9c9138ec48bd54e32089688ba62d945b15b8cb33d89821afa5",
+    "MEMORY_SNAPSHOT.md": "9502b9d717ef2808e26baca5b5485610e26a2d02b6d9db1ca924a7743600db39",
+    "STATE.json": "145aba1307b44074de20dcd0c1e987b46fe3776760edb39db170844929c31051",
+    "WORK_LOG.md": "3c8649cb20cb99d5adc04a5af8e1675e51c55265d7f44402176af6a59a540802"
+  },
+  "approval_reason": "User rejected inferred behavior; reviewed CTK initialization and recalculation",
+  "before": {
+    "CHECKPOINT.json": "bbdb6f8f266396871b2c6bb397891484059b126b4f90b6380fa63b0935572c31",
+    "MEMORY_SNAPSHOT.md": "48f10ec5e0116137513d1ba9984c820090b3a48e74ce222905fd4ac686b53edc",
+    "STATE.json": "c5e392db374aedb3f6037e35f214323d34459924e2b8f9d4fd381c56b2aaa131",
+    "WORK_LOG.md": "0940db0f85e37381d41c9a71b605608f49bdc922c4e1c9d536d13e614e1190a3"
+  },
+  "created_at": "2026-11-27T22:46:15+07:00",
+  "event_id": "20261127-stk-rollback-count-inference",
+  "finished_at": "2026-11-27T22:46:15+07:00",
+  "status": "COMMITTED",
+  "token": "2eefba272c834395b8d378c22dabffaf"
+}

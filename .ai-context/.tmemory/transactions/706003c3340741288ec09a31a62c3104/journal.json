@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cbb39bb42f4b0a88642a6cac0ea371c9c824f7098d8a26d1d954c746e55bbb51",
+    "DECISIONS.md": "14a6e1de8a8802b3102c8baaf3de7c21dc6af5835f44029b36f953f7123e4893",
+    "MEMORY_SNAPSHOT.md": "fda03fdf3e7139f2a5cab968c9cf75c79af541d4f2664fa25197f61fb2caf6e4",
+    "STATE.json": "f491c4eeaa790b4cf87b1199ad463d0370e2733baa6eb696f7ea0da1966b86a2",
+    "WORK_LOG.md": "05b02fd6c8eb55b822d8d31091e74cd5c8b728f4424dca1f37bb266ff5ee25fd"
+  },
+  "approval_reason": "User declined building during current audit",
+  "before": {
+    "CHECKPOINT.json": "a75d031a1a4bb5718069e7da8f63daab1aabaa3deabcfe710a25bdc3a04844d2",
+    "DECISIONS.md": "cb55402d99ad4e7ff8b1de9858a48e279b2a266f88937a4156f966ff4f7783f6",
+    "MEMORY_SNAPSHOT.md": "59ba84293a9e7b2677336ae1297ae02cd7e25a6594a8431bd7d557cd59902b54",
+    "STATE.json": "17297e9b948b654048707ca52ede6062b6ea3b797cc3b7f59d0b075dac5b210b",
+    "WORK_LOG.md": "6c13890e722fce0db7d7fc95301c408bd3d4b64412e6e047a0acb7772299bc5f"
+  },
+  "created_at": "2026-12-06T22:17:12+07:00",
+  "event_id": "ttht-window-audit-no-build-20261206",
+  "finished_at": "2026-12-06T22:17:12+07:00",
+  "status": "COMMITTED",
+  "token": "706003c3340741288ec09a31a62c3104"
+}

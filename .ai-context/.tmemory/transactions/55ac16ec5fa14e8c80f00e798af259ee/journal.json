@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b7b411810919e9060dedda1e80a4e74a150796d434ef88f2a41af567a22b7511",
+    "MEMORY_SNAPSHOT.md": "d12de1d3836b6c56dc1c808c0093010c0f7642f9c0ac9d231ace66e445c01dc5",
+    "STATE.json": "e13b5f4a7566f6ac1a17d5fe53d4e69a89d618b79c10769e77785e55bdb4143f",
+    "WORK_LOG.md": "ce9ef8c0577079ff21c4ac8423869c7d887fe31835f3004fbf8bebcb098854ab"
+  },
+  "approval_reason": "Record provisional fix for screenshot showing clipped controls",
+  "before": {
+    "CHECKPOINT.json": "41a36040eefce645f5d9e7444fdf1a0b926f1d7f563e19d076af2647b5027b93",
+    "MEMORY_SNAPSHOT.md": "b0b8ac79a2ccb8290298e35552813cb40646232738541bbae76f9760122ece6d",
+    "STATE.json": "b8e9c21200639b716536e9f5bffbaf94a249278d686f2183804149a267c00642",
+    "WORK_LOG.md": "385f525ef6b6edefac537a6de9dfbf84f429c876d7524336896ac4f623beab8d"
+  },
+  "created_at": "2026-12-07T02:02:14+07:00",
+  "event_id": "stk-desktop-viewport-clipping-20261207",
+  "finished_at": "2026-12-07T02:02:14+07:00",
+  "status": "COMMITTED",
+  "token": "55ac16ec5fa14e8c80f00e798af259ee"
+}

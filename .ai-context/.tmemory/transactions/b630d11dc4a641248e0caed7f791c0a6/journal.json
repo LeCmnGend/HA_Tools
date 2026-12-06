@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "aa89e01b693144c6aaa2ecca65783d4416589b35f44a34cf4730db088da9d664",
+    "CURRENT_HANDOVER.md": "180b3b937bc6fad47bd5cb8d6730915125c87b8e20bf54336f42a41bedefc834",
+    "MEMORY_SNAPSHOT.md": "70ebe5fd937ccadd7a77777025d604dfdb5d59d7d53c6587466ad0b16dd01ec8",
+    "STATE.json": "17445b2f836a244917654a2a3e1fb5c0714ab051ef00e7d967fbd0199a535ad5",
+    "WORK_LOG.md": "3a096158e83c06b163529b6365e20a6065e29d82178f31cb17402cb1345ee20c"
+  },
+  "approval_reason": "Aligned current handover with the project resource-root decision",
+  "before": {
+    "CHECKPOINT.json": "cc7d0e7eacbf835ca63fc8a5635e65bdecfaced27d25cb6231b454ad8913c348",
+    "CURRENT_HANDOVER.md": "0a669af0dc6c306df82e40cb413ec5fba2461a34b54628518bff7b2c1c0558df",
+    "MEMORY_SNAPSHOT.md": "e1922323644aeb991c7d19c0d8233eefbcceea4fc485965c38420de001feeac3",
+    "STATE.json": "a999e5a8764eb1faac1b88e0376bc729f8bf2c68e21b0d0069a349361292d5b6",
+    "WORK_LOG.md": "f40301c171a6a954430cf27f6d8150ac5b301dede85e9fc8bf863ceffc45d506"
+  },
+  "created_at": "2026-11-24T19:50:05+07:00",
+  "event_id": "ha-tools-handover-20261124",
+  "finished_at": "2026-11-24T19:50:05+07:00",
+  "status": "COMMITTED",
+  "token": "b630d11dc4a641248e0caed7f791c0a6"
+}

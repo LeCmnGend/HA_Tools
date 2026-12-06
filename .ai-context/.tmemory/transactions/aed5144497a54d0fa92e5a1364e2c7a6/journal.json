@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8108d66958ba52d335c4650844a8323109697e455ec838e97ac0f8d4c0e9689c",
+    "MEMORY_SNAPSHOT.md": "a8201ca558424fb69b6834250bd8e831bd8b662df457f60bdfc44e3ad09047a5",
+    "STATE.json": "b7159e349850df98200525843bcf36ecdd41c498f55cc9676ba0a64a13e46eb7",
+    "WORK_LOG.md": "4fa6f78539a46c309301bdd8311bac6c20a38490e3c1fb31a567126644e53d90"
+  },
+  "approval_reason": "Compared three load-case dialogs with recovered TMT XAML",
+  "before": {
+    "CHECKPOINT.json": "d44a3e458b88514004c694c64af23dfe2b76fec18124d2cf052074f1bf837b6c",
+    "MEMORY_SNAPSHOT.md": "22a9e7d3f6ce376443784948cc7ce1cc380f8549be91313d48e1363e2fba1e5e",
+    "STATE.json": "fb10278a43decb7457868afc93e6db38d641d939f15ed27131f8fecb253bd38e",
+    "WORK_LOG.md": "df57b77de9036acbce8d17210340320f1dfccc1512133f51370f5698ae4253a0"
+  },
+  "created_at": "2026-12-06T22:51:34+07:00",
+  "event_id": "ttht-loadcase-button-layout-20261206",
+  "finished_at": "2026-12-06T22:51:34+07:00",
+  "status": "COMMITTED",
+  "token": "aed5144497a54d0fa92e5a1364e2c7a6"
+}

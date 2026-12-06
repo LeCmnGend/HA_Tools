@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c64f7dd74531ccfbeb67c3de48027a5fd32060c2ecdf804766cbeec720fbe74f",
+    "MEMORY_SNAPSHOT.md": "b127c8fd74c515983ff3a62210cd6da61b9c0d2e2f3b7ffdf61c1259e4a839a9",
+    "STATE.json": "d4f05da5d46644acb4c2006f77c7f1075e2bcf6fb6bfc0f55f49d064d4abb31a",
+    "WORK_LOG.md": "2645b22059387056d038dd91ab51efeba2da209bb8516e11d32bd972b3749543"
+  },
+  "approval_reason": "Prevent stale selection overwriting stored sections",
+  "before": {
+    "CHECKPOINT.json": "c8fcff68c6ebfe24a668a43a8817347156e5c1ff7cf8f80d017c433ba5a3831b",
+    "MEMORY_SNAPSHOT.md": "42ebb66fe31cf606e49d645386b04c887045c79027e595e18548daab05c2bfb9",
+    "STATE.json": "844127ca242a9f82675146d39f74b79d8e68f7fadc8907e2f6afe44f40750b38",
+    "WORK_LOG.md": "a6e81ac65294cc2588894f070048f9e790b67952595ec97df1f3fdd3c18a7d94"
+  },
+  "created_at": "2026-12-07T01:38:14+07:00",
+  "event_id": "stk-desktop-unmatched-section-20261207",
+  "finished_at": "2026-12-07T01:38:14+07:00",
+  "status": "COMMITTED",
+  "token": "4ad7aed837f642c5a67f2d5dabfde0b1"
+}

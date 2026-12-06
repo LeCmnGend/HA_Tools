@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c73639a4137bd807e7c1cd31b0f90b31ba8ea0b256b79c44c4d18c95ab2b0593",
+    "MEMORY_SNAPSHOT.md": "4e3dd5ec6553fa8a8415099c692dd442b316304ca83b7798fb8cd1a37432d306",
+    "STATE.json": "a9ba371b9a3cca90cab576845c18aae3e4db497b12b645971ed978775fa5d470",
+    "WORK_LOG.md": "50a977f2744d6c079096a8c3242804afa0ed7f13046ddbe77ea2eca761bc88b0"
+  },
+  "approval_reason": "Reviewed user decisions, DSG extracted XAML, STK source and parser results",
+  "before": {
+    "CHECKPOINT.json": "49482ec7e2f54ff18b96b3dbd333790fb3d3fc4210e82f0f62b4e1a81952ad5d",
+    "MEMORY_SNAPSHOT.md": "629b597d8c8a0a725e4cc4a3e3adaf717124f0655198060e47973c60f788b01a",
+    "STATE.json": "bec8931c06e653405ac7f2bbfacb47b3b2c16bc4a7195a2da4efee9f1709087c",
+    "WORK_LOG.md": "891785029eafd96dbfc1890237885253259db07a72bc8f7586c09a24c17b9cd3"
+  },
+  "created_at": "2026-12-07T01:12:19+07:00",
+  "event_id": "stk-lisp-mass-selection-audit-20261207",
+  "finished_at": "2026-12-07T01:12:19+07:00",
+  "status": "COMMITTED",
+  "token": "0b5c1327cabb428ca9f0acfae21c6a34"
+}

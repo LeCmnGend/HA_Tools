@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d3277caa9c9713a67e4aff59e4959952dcdc5d3cc9b10c47e1b9f4976a0e2c04",
+    "MEMORY_SNAPSHOT.md": "b6460a7e23c47e59123d43aa82a835090708886c29f68f1be608c527bb99e10e",
+    "STATE.json": "04e80ca67c21955c4624278c30287d4e32bde7d3ef041cf7334ae45bbaee5d6e",
+    "WORK_LOG.md": "0b71b387e803bc9c071685a1e21476f5571ef20ebfccc61489c4ebfcab499111"
+  },
+  "approval_reason": "Inspected selected CAD sample entities and dimensions",
+  "before": {
+    "CHECKPOINT.json": "c7e46b02a3f30262867989e2f8ed317f71f525f747ed83dac4b24e7b13a54d8f",
+    "MEMORY_SNAPSHOT.md": "fad9ea2309d276100f58980e748ae9bd7ef516ca22b5915b04fb02e8dbde0c01",
+    "STATE.json": "1c2e7c9180f7079791510646505ee4c08a57890c9b2fb6e6da22836f8174cfd5",
+    "WORK_LOG.md": "b7bc9d30fcc585e1b8bd7343efbcb6626e83eebdce99dab28ee1a558072bb7b2"
+  },
+  "created_at": "2026-11-27T23:23:22+07:00",
+  "event_id": "20261127-tst21-cad-sample-geometry",
+  "finished_at": "2026-11-27T23:23:22+07:00",
+  "status": "COMMITTED",
+  "token": "506bb703f21b4f00a9c89824b445a815"
+}

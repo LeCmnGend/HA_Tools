@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5ea7cec7ae9a998a5ce69114a35f6907ccfd94288ee492f916086e809fb637b6",
+    "MEMORY_SNAPSHOT.md": "43ada26fadcd272fee60678443da46f26a9dcef644a4000ce4bf497de4210bb2",
+    "STATE.json": "e69d303063bd46741588e70a5c757e9cab0c7361bf7142411431f25263ae76d4",
+    "WORK_LOG.md": "fc9fbe5b5dfd3618d5d99fa758804a2399c8f243ee41b448d7f2e297f7bf905d"
+  },
+  "approval_reason": "Reproduced exit code 2 without CLI arguments and verified the deployed fix opens a window without arguments.",
+  "before": {
+    "CHECKPOINT.json": "8c751a58de8a3faca8ee66498d76db9de7bb06fdc1f0ab5cd76d9679b1471fad",
+    "MEMORY_SNAPSHOT.md": "faa9b5b19a29fb6069e08456b32ce26896d753ff35472a8b10c015ad4fb10cc2",
+    "STATE.json": "18c457bd31d5c228813a77aec4c9175298b4b4fbc75e0dbf19923a1b93ce1204",
+    "WORK_LOG.md": "1aae721db60e522f3382b5ca4c165f2ad80e93f7ffb903f6fc83255f74b6aa13"
+  },
+  "created_at": "2026-11-26T22:50:53+07:00",
+  "event_id": "ha-config-rust-compare-launch-20261126",
+  "finished_at": "2026-11-26T22:50:53+07:00",
+  "status": "COMMITTED",
+  "token": "c011a611dbcf40209d410e851de955eb"
+}

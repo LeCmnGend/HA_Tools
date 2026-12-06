@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1c54200fc40e790f5b242d678e799a74ba2f052744a3bbb16db07f18ecdc2fab",
+    "MEMORY_SNAPSHOT.md": "288bdbf81b532beb4a8b6239c320cddf60182cea9793e744ca6543d0e8c82e9d",
+    "STATE.json": "1283dbd82169af83f70c0b4e4cd4b9cab3df337f2a444b9a668827a79b450b0f",
+    "WORK_LOG.md": "4670b33b2ed8d1c49a256b67868ec8262dabe10a94d8c7690da4fa85f3029d28"
+  },
+  "approval_reason": "Record verified math proxies and bounded bolt table adaptation",
+  "before": {
+    "CHECKPOINT.json": "7709bc62d900b0aff3292325d2bba831407dcb352ec2500a61f0914a457a93fb",
+    "MEMORY_SNAPSHOT.md": "de47eebab25b1ecaf3ce8187b00f2cc5cced04ee7c2deb7d72e0a9a5a58c36c1",
+    "STATE.json": "44470d3bb47bdc2913d62d97becab4dfb3af07394c767c74a6587ed433d7b35b",
+    "WORK_LOG.md": "87f04dc9384f7947449c8977aad49d51c92354f8fd921029d61098be2ab2e3e0"
+  },
+  "created_at": "2026-12-07T01:48:45+07:00",
+  "event_id": "stk-summary-proxies-bolt-20261207",
+  "finished_at": "2026-12-07T01:48:45+07:00",
+  "status": "COMMITTED",
+  "token": "107643d989304051aacee44a1e0c5cb5"
+}

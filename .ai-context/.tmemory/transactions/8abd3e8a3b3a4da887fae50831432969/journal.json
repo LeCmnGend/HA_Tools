@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d7a2f6f5669158bcaaa8f80ba28da27f2bf35b16f2744fcd324b8aab55d894a9",
+    "MEMORY_SNAPSHOT.md": "9bf184a1dd2b593bd9afba0eaca6cda665e386957dc3c8c5298601059e4e100e",
+    "STATE.json": "0fe634494ea3e505c5834b5e20e5e45c730ec20f436d11fc5d6dea7553f11665",
+    "WORK_LOG.md": "4c698dbdadc80d11f61348566852dae995f6724530722a1f84e291ead8fbffcf"
+  },
+  "approval_reason": "User comparison shows selection-order output differs from original",
+  "before": {
+    "CHECKPOINT.json": "131fee63e16807390e7270dac0442572676477c835c3320925808ea9d582b3be",
+    "MEMORY_SNAPSHOT.md": "d16448d6bf848e69554413f58f272b46757a29e7108178998be9ed37e6cff0dd",
+    "STATE.json": "15d832339667e630c8410f63af0b073bada2205c88a9c0dba8fdfb5947ed6718",
+    "WORK_LOG.md": "95c60074e3ff56f8df37f0cfe5cd3ce5152e5214e2b8f605ac347bcd08708b5d"
+  },
+  "created_at": "2026-11-27T23:27:17+07:00",
+  "event_id": "20261127-tst21-sort-type",
+  "finished_at": "2026-11-27T23:27:18+07:00",
+  "status": "COMMITTED",
+  "token": "8abd3e8a3b3a4da887fae50831432969"
+}

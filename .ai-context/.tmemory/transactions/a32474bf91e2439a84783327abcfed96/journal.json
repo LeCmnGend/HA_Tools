@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ab3d23babde9436ce957337bb04b5cf048519fc22cb98557bfb71acabf119114",
+    "MEMORY_SNAPSHOT.md": "4020e53a9893110501ed882fd0f3b9f6c09b1f05143335981efbf4f3bc326173",
+    "STATE.json": "f142563ee5ff37ac0182ba09d14471fb1b1e1278ead80b0acf922a29fe851e79",
+    "WORK_LOG.md": "4da209f8872c70249752fb60d2dc7bfea69e8ab1b55a06c975fff91cca3142a7"
+  },
+  "approval_reason": "Record bounded legacy special-type summaries and import error handling",
+  "before": {
+    "CHECKPOINT.json": "9d81f931aded472a2be6e4f8799114f903664ec1933ef3ee5cb7e73ad18a7753",
+    "MEMORY_SNAPSHOT.md": "c19142f1c796d5c8665cdcd1ae83aa8d302858e136f9e79196aaea38368024fc",
+    "STATE.json": "dfd153631757fdf538b36fbedd70ef89b35b8e9c5dcbe838e066de8d7a0e1a57",
+    "WORK_LOG.md": "7455e0022bcc27fd3a0e33e27fb413f1c5751e1dd264a949772e7a0845d4d47a"
+  },
+  "created_at": "2026-12-07T01:42:05+07:00",
+  "event_id": "stk-line-special-static-20261207",
+  "finished_at": "2026-12-07T01:42:05+07:00",
+  "status": "COMMITTED",
+  "token": "a32474bf91e2439a84783327abcfed96"
+}

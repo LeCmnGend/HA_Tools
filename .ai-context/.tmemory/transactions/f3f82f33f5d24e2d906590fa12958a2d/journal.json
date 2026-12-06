@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bdee484fb4fa7d9ea78ce87053b6215e278c86ad5d1d271359c77f69a2f0337d",
+    "MEMORY_SNAPSHOT.md": "1c043fe12b59e7fb7f7682450a454dbaf4f5776bcb646e28a0d31cbd6a461c81",
+    "STATE.json": "65f4c116974ea4074fb7c60a0fa8fb344b7abbd45a79cfc4592a62c5fd30a494",
+    "WORK_LOG.md": "0fc6c62aa0ad25a0376cd16ae28fca3a3cb8f1182382dd40e2c66c89d6039a3c"
+  },
+  "approval_reason": "Record evidence-backed provisional single-editor and quantity corrections",
+  "before": {
+    "CHECKPOINT.json": "c64f7dd74531ccfbeb67c3de48027a5fd32060c2ecdf804766cbeec720fbe74f",
+    "MEMORY_SNAPSHOT.md": "b127c8fd74c515983ff3a62210cd6da61b9c0d2e2f3b7ffdf61c1259e4a839a9",
+    "STATE.json": "d4f05da5d46644acb4c2006f77c7f1075e2bcf6fb6bfc0f55f49d064d4abb31a",
+    "WORK_LOG.md": "2645b22059387056d038dd91ab51efeba2da209bb8516e11d32bd972b3749543"
+  },
+  "created_at": "2026-12-07T01:38:20+07:00",
+  "event_id": "stk-single-dimensions-scale-20261207",
+  "finished_at": "2026-12-07T01:38:21+07:00",
+  "status": "COMMITTED",
+  "token": "f3f82f33f5d24e2d906590fa12958a2d"
+}

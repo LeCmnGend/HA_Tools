@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8c751a58de8a3faca8ee66498d76db9de7bb06fdc1f0ab5cd76d9679b1471fad",
+    "MEMORY_SNAPSHOT.md": "faa9b5b19a29fb6069e08456b32ce26896d753ff35472a8b10c015ad4fb10cc2",
+    "STATE.json": "18c457bd31d5c228813a77aec4c9175298b4b4fbc75e0dbf19923a1b93ce1204",
+    "WORK_LOG.md": "1aae721db60e522f3382b5ca4c165f2ad80e93f7ffb903f6fc83255f74b6aa13"
+  },
+  "approval_reason": "Debug build succeeded after disabling eframe default features and using the glow backend; deployed comparison executable hash matches build output.",
+  "before": {
+    "CHECKPOINT.json": "3575c36fd69431120737297315e4d4a8bd8df684b0541e4a6da20712b77392bc",
+    "MEMORY_SNAPSHOT.md": "d430ee2cf216292dc8574a596fb516ac7968257d4927050176a08bb2625ad395",
+    "STATE.json": "d03199d285be2dfcdafc02638f9ba9fb8a557d490d2542d2e2150cbc7426f81a",
+    "WORK_LOG.md": "1402cba8847fc7b830aae6abfe3a5802bdd2384a8896a50d793ae8f6f4dcd4fa"
+  },
+  "created_at": "2026-11-26T22:49:14+07:00",
+  "event_id": "ha-config-rust-compare-build-20261126",
+  "finished_at": "2026-11-26T22:49:14+07:00",
+  "status": "COMMITTED",
+  "token": "a0475b56983e4938a31eab9bae41a256"
+}

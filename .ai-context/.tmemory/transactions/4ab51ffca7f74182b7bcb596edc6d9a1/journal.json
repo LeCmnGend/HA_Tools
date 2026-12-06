@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d9d4eaedff7755e7be777ee43259b521912fdbd566df98d60b028606c3b746aa",
+    "MEMORY_SNAPSHOT.md": "b037e572a3beaf915aea9e06f5bc49819bb818b07a7ea6b7bd0b96a28cf6a999",
+    "STATE.json": "c7a8811e1b0d03bd0a6ad758c3736581bdbcd2417825aa3712a21a64d13dd037",
+    "WORK_LOG.md": "99a69918278034e22ad3878d33dceafed4277f35a10d78b6e2d2dbd04ec5830f"
+  },
+  "approval_reason": "Compared recovered TMT dialog XAML and traced converted-load edit serialization",
+  "before": {
+    "CHECKPOINT.json": "9ebdf139127cf362b94069fd27306575cc0b05844fe11577fcdb6c7f838b3df4",
+    "MEMORY_SNAPSHOT.md": "5217a4cb53cb85c928ea66af20d1965b4bd60468cdca1e5e13730300183049cd",
+    "STATE.json": "e1b8fb65255c1d2765ae041ef4ff89a12294b131acd217c285a0708c766e255f",
+    "WORK_LOG.md": "5c7bada104e50087b79576de1a8d5fc1ab5233aabeb17ba303bc2aaf98943bc7"
+  },
+  "created_at": "2026-12-06T22:54:01+07:00",
+  "event_id": "ttht-converted-load-preserve-20261206",
+  "finished_at": "2026-12-06T22:54:01+07:00",
+  "status": "COMMITTED",
+  "token": "4ab51ffca7f74182b7bcb596edc6d9a1"
+}

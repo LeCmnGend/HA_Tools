@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0a29feba485680df94e278341feaa9e00ace9574decbb8f6cc77f863809b4bbf",
+    "MEMORY_SNAPSHOT.md": "713ac2692de65f5532647c861a3287fbb37afe4a802889b32ffe6c60806cd061",
+    "STATE.json": "7e71e784c9ac7680ec4cba72bed0cabb4b646b65cb944901a2b3c7650e31d7b6",
+    "WORK_LOG.md": "a6bfcfa024bf6595fed6b2c51ec9010dd0f675bbc1c638d74e28a1a1e1cc52cf"
+  },
+  "approval_reason": "Verified user removed original evidence and tool directories and preserved branch-specific copies",
+  "before": {
+    "CHECKPOINT.json": "b93f4d6e7e2bf4316b92bbd45e89ffcfd25992f5ba73c360f87eb7ea5b587fba",
+    "MEMORY_SNAPSHOT.md": "6e5a58d495f01c45356ce78db883212b11598a1b2855b5963fdd9314ba9bde60",
+    "STATE.json": "663111a20105df676efa236006fbceafe3a80d3709c06bb9de26046638bbb238",
+    "WORK_LOG.md": "5c9b39c16c902b26947634be35f8b9bae453c4f36393d03b33458354bf3ca7f2"
+  },
+  "created_at": "2026-12-06T22:30:39+07:00",
+  "event_id": "ccu12-evidence-removal-verified-20261206",
+  "finished_at": "2026-12-06T22:30:39+07:00",
+  "status": "COMMITTED",
+  "token": "491ebbf85fd6464f9a942dfb95a9ad30"
+}

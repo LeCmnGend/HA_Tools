@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5e18ef5728e62490fda79c7182f47885338aad0b33cc23f27fd259c62c980aba",
+    "MEMORY_SNAPSHOT.md": "5a4cc1d2ff9e9a2f46da66b839b660dc32ac78f21d3ad2da03b94b513a3d1cbe",
+    "STATE.json": "376d4f102473213dd4eb31222698e2b3922c6104c21ea90f34948e24d6f2f3cb",
+    "WORK_LOG.md": "1c26eced1e57472b083eb9465e956843070ed595d4c793227220491845664aa8"
+  },
+  "approval_reason": "Verified the comparison build hash, embedded icon group, GUI subsystem, and responding HA CONFIG window on drive C.",
+  "before": {
+    "CHECKPOINT.json": "67ff61c5159a8d2b6ca85b6a91420238af728d7c4d7f3420aa08dedd2aaac312",
+    "MEMORY_SNAPSHOT.md": "dd256eabb01b572c313bdf74ff34b04f2d0000b72d63a93ab689ff6b5c91303a",
+    "STATE.json": "9f1c92ca697a85b9083f814a2bdef55ad6442a47bec8328164861214c6c86be5",
+    "WORK_LOG.md": "cdda40b9610f38e006da6d731775c74de9b3658e7f03c7f5ec4b515e1fd8c014"
+  },
+  "created_at": "2026-11-26T23:07:16+07:00",
+  "event_id": "ha-config-tab-build-deploy-20261126",
+  "finished_at": "2026-11-26T23:07:16+07:00",
+  "status": "COMMITTED",
+  "token": "9923cc704ba9403394d0999029a50feb"
+}

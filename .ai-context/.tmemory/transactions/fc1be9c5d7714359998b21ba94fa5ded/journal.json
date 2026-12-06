@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c5911be1b31103307f1a4acc2cec2497fed1fc76855d03e6a2c79533aadd23f6",
+    "MEMORY_SNAPSHOT.md": "fcb28df14e5e0498a25ce931f3a947be710e1ab3a0184d69d7b5d408c4cfba56",
+    "STATE.json": "ded9289f569519ec959620d8ad8cbd2e123b543a667ce61757eb0b392fae7a3f",
+    "WORK_LOG.md": "977ad8ef5c1c9077e52d1866a2a1b8cda38a8554abcda6be20631d828c070ff7"
+  },
+  "approval_reason": "User accepted current result and requested commit and push",
+  "before": {
+    "CHECKPOINT.json": "5752d7dd355ab1ffaf0618d64c2558772c733ca7e1b16e10f1e28cb1676909ed",
+    "MEMORY_SNAPSHOT.md": "4aa6ffe2690f68dfbe5d1ede36110f6bd18ea8e9cd36d2f7f1e7219d81709072",
+    "STATE.json": "bf818d0ea75edac3a4555a64d6128fc375fdb005c0c07bcc42c17399118460ca",
+    "WORK_LOG.md": "c4fda6cb4f7c7a7687b1bd76a0a3bbbb7a4171e1fbcf5b05a45c9df8de6a00f3"
+  },
+  "created_at": "2026-11-27T23:50:08+07:00",
+  "event_id": "20261127-stk-user-accepted",
+  "finished_at": "2026-11-27T23:50:08+07:00",
+  "status": "COMMITTED",
+  "token": "fc1be9c5d7714359998b21ba94fa5ded"
+}

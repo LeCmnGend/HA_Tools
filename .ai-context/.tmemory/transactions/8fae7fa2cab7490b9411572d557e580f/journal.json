@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0b537aac9347e6db638b8d0d88b6841eb242b4c15d0d09f8f1b89c5314d05d23",
+    "MEMORY_SNAPSHOT.md": "f6ada644577e3272bcfbc3fd47d943c3769a0cc7d3e0faf9ec3baad446b1caf3",
+    "STATE.json": "93dfa7f8219a9028e5a2239422e3f684a0c247effd5842821e3d835fe14b06ee",
+    "WORK_LOG.md": "af8e7a429be1d87d8a2ea10449d0f0f13130b5a92bdcef4916dff84215273a01"
+  },
+  "approval_reason": "Matched summary target and text format to import row plan",
+  "before": {
+    "CHECKPOINT.json": "4e6b112636978ead722b2b00e1a61ee55e7d31c8f7a2769620c739ccad179a97",
+    "MEMORY_SNAPSHOT.md": "179218bfd677b69c880276e832e72a5ee09dc40edbbaba2eaa6d694c7bc86978",
+    "STATE.json": "c2c5a272b785b5611ffa1fc42d33e2c22c76c1bf8ed79778ae5cfd93b117eb14",
+    "WORK_LOG.md": "5dc83e0779aaa700ed78c8b9f0bdbe494367c548e75aa50b97a926f496462e0d"
+  },
+  "created_at": "2026-11-27T23:12:03+07:00",
+  "event_id": "20261127-stk-tst-summary",
+  "finished_at": "2026-11-27T23:12:03+07:00",
+  "status": "COMMITTED",
+  "token": "8fae7fa2cab7490b9411572d557e580f"
+}

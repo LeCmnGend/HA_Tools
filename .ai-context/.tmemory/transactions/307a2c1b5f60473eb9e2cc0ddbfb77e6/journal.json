@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1c0db60eb2a167bafa8417ebadf95d3e715f71c742b5cffa8aa172e22c6f8736",
+    "MEMORY_SNAPSHOT.md": "ee2f676dcf7329177679b7468380dbfa97972d3667ff5b18a1f93828a4d424a7",
+    "STATE.json": "b695569724b3d2255c02340a43069125d696890cb86299604f9eef4bddc3d0fd",
+    "WORK_LOG.md": "2a048cb1cb07b8ec1465e79e03c2b2cb0ad3d3e835482ed6f025444ab441b9b3"
+  },
+  "approval_reason": "Record bounded adjustment correction",
+  "before": {
+    "CHECKPOINT.json": "accc2ec1616c40df3f88ddea1367994dd609df0f91e8a2c218f8d234c9d94fd5",
+    "MEMORY_SNAPSHOT.md": "6288bf09582c197467c5c4ed100d8145803248da86030a3741f768550a3980c1",
+    "STATE.json": "cbcfce8141e4346bd6f0fa149d1ff28bf2b087d8fd9f6b25a15abe4cef1b62de",
+    "WORK_LOG.md": "ae117489e40ae5105eeca52e46208aa07c9cf559cedc27eed357be1537cf3818"
+  },
+  "created_at": "2026-12-07T01:34:16+07:00",
+  "event_id": "stk-adjust-special-totals-20261207",
+  "finished_at": "2026-12-07T01:34:16+07:00",
+  "status": "COMMITTED",
+  "token": "307a2c1b5f60473eb9e2cc0ddbfb77e6"
+}

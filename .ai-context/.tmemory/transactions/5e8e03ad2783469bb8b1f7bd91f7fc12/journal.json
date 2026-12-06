@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "49820790c3dda2a8b106e396d561f566080b4efad6fa7aa3220fa124ab114103",
+    "CURRENT_HANDOVER.md": "35bd7770430983b2a611369a24d9b5ef649c46d0a48fadb1b6a44b0903859588",
+    "MEMORY_SNAPSHOT.md": "2c6251e763d230788d0461f895a28624a5b37c2ae200b00f2c8d76550c61de84",
+    "STATE.json": "28956a87d216f79880fd56967a881e57a5ff5d94f4ae586e9cd98e4c1e70bb8a",
+    "WORK_LOG.md": "cd4080c63833866863c1ac60fa0226fdd811b4fc6d8c7d376752dc1f6d2d84c6"
+  },
+  "approval_reason": "Record the user-requested Rust migration scenario draft and its review status",
+  "before": {
+    "CHECKPOINT.json": "87d6d103e0ba9c2f9e4aa7f91ee5162645ba09323b24593c8d718f78d0e417e1",
+    "CURRENT_HANDOVER.md": "4e273ca0896c2e18ab656dc5dca7c8011b4c71bdfc2a1bbf66d804229c2584f2",
+    "MEMORY_SNAPSHOT.md": "3acb1532a298125fa80a4b9926209bca67c23f7893127a9892ba5adccf9e5511",
+    "STATE.json": "5394961bd3554f06ffe1192a95285c74bdb6481da8e54d96f457dacc86f2f2ef",
+    "WORK_LOG.md": "9e6f65727f4e55ab1285aacf182261177d95bd5cd55ed9fd3d038104da6ab6eb"
+  },
+  "created_at": "2026-11-26T22:16:29+07:00",
+  "event_id": "ha-config-rust-scenario-20261126",
+  "finished_at": "2026-11-26T22:16:29+07:00",
+  "status": "COMMITTED",
+  "token": "5e8e03ad2783469bb8b1f7bd91f7fc12"
+}

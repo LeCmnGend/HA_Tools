@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3575c36fd69431120737297315e4d4a8bd8df684b0541e4a6da20712b77392bc",
+    "DECISIONS.md": "b5c3072b9bc5078e91edb42e2adb3ab68bded36da2370baf5d1b1df3b6bbae82",
+    "MEMORY_SNAPSHOT.md": "d430ee2cf216292dc8574a596fb516ac7968257d4927050176a08bb2625ad395",
+    "STATE.json": "d03199d285be2dfcdafc02638f9ba9fb8a557d490d2542d2e2150cbc7426f81a",
+    "WORK_LOG.md": "1402cba8847fc7b830aae6abfe3a5802bdd2384a8896a50d793ae8f6f4dcd4fa"
+  },
+  "approval_reason": "Recorded the user's current deployment target for the requested comparison binary.",
+  "before": {
+    "CHECKPOINT.json": "c8df60fc3bafa8edddcdf5f84de82d2ff56ffab750bc047b2e8dae26023dcfdd",
+    "DECISIONS.md": "7863821fbaa6fdeb6ce09ea6687f7f12cbca3367afecf9860a095524a9403eee",
+    "MEMORY_SNAPSHOT.md": "86af6686c9c2b0dda0886b3fc0c2924cfa6ca9e53dacda858593e3b1eb826093",
+    "STATE.json": "b882990be40843f0aeffb21898a6f01a13a8cdcd167bd60b9137c7a0787c6263",
+    "WORK_LOG.md": "a749bdfb32f761250399b1899c55b1a39da5f48833f057e3244aae2121e7775b"
+  },
+  "created_at": "2026-11-26T22:38:32+07:00",
+  "event_id": "ha-config-rust-compare-deploy-20261126",
+  "finished_at": "2026-11-26T22:38:32+07:00",
+  "status": "COMMITTED",
+  "token": "ba0d9ef2d54742c3b8c3485449732576"
+}

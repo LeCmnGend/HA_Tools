@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "194c148a9f0bd9a8da51a700b2dccb84d396b62e3443b7f55f042a314e75229f",
+    "CURRENT_HANDOVER.md": "eb35050d50c0c62e6ba01d556b69435d6ec7f846ca7a13176345ea7149781054",
+    "MEMORY_SNAPSHOT.md": "76c4c19b8faddc8d268a932c79a8dc386293bfa38f212586b6ca7a4a8da36139",
+    "STATE.json": "dca429570219c656abc80c5383867607f0ca7bb3f5671d42de4a76bb146cbb14",
+    "WORK_LOG.md": "81118cbfa74ae551c1008d787778986cbc34cf4c90243f59943ff14a8803c491"
+  },
+  "approval_reason": "Record the user-authorized WPF source move and empty Rust source folder creation",
+  "before": {
+    "CHECKPOINT.json": "49820790c3dda2a8b106e396d561f566080b4efad6fa7aa3220fa124ab114103",
+    "CURRENT_HANDOVER.md": "35bd7770430983b2a611369a24d9b5ef649c46d0a48fadb1b6a44b0903859588",
+    "MEMORY_SNAPSHOT.md": "2c6251e763d230788d0461f895a28624a5b37c2ae200b00f2c8d76550c61de84",
+    "STATE.json": "28956a87d216f79880fd56967a881e57a5ff5d94f4ae586e9cd98e4c1e70bb8a",
+    "WORK_LOG.md": "cd4080c63833866863c1ac60fa0226fdd811b4fc6d8c7d376752dc1f6d2d84c6"
+  },
+  "created_at": "2026-11-26T22:26:28+07:00",
+  "event_id": "ha-config-archive-wpf-20261126",
+  "finished_at": "2026-11-26T22:26:28+07:00",
+  "status": "COMMITTED",
+  "token": "de0ff9739f2048f7a809268d0670ae1e"
+}

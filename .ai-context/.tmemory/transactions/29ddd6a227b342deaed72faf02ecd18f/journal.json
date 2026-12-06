@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bf304bb2a2a7e9c853929a70a0c1caf98c47f8404cfc1d40be151806d7470ada",
+    "DECISIONS.md": "022e0558f92be3442dff23b64a270b240f25e964086bd51224e3190a5fcdd74b",
+    "MEMORY_SNAPSHOT.md": "b5cf5c568aa5bc8b8f87a10f8ce202f13bd0a98df3780076fe8a0b007c326286",
+    "STATE.json": "e938d25a1edf5a4176eff7ab4f3000778276a69c7f2a3135fb1634730ec88dce",
+    "WORK_LOG.md": "994aaa778598813c2a0eb789e00c2813a6b8d8bbbd81f58b27e3ded5372074b8"
+  },
+  "approval_reason": "Recorded the final name and user acceptance of visual similarity.",
+  "before": {
+    "CHECKPOINT.json": "0b5f7ac2e17414b06a6e422481b4861543d29da08611184274273c43a0442263",
+    "DECISIONS.md": "acc66ca8d590bae5a85102748e4c77c86acaeb22cc6251d72b72f45b05420fc8",
+    "MEMORY_SNAPSHOT.md": "e004bd42d304baf26b1e886a332d166c47bc4b808dc3efe45f284a71b61006dc",
+    "STATE.json": "e932bca4ca7cd50e37505df2fa3b9582c79bd33a619ed91955cf8df64b2fa386",
+    "WORK_LOG.md": "528e4912c2a194d39da41949254aa58a2e3fc14ad25e86827d2dfb62887797f5"
+  },
+  "created_at": "2026-11-26T23:09:26+07:00",
+  "event_id": "ha-config-final-name-order-20261126",
+  "finished_at": "2026-11-26T23:09:26+07:00",
+  "status": "COMMITTED",
+  "token": "29ddd6a227b342deaed72faf02ecd18f"
+}

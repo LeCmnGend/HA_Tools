@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "478621bdd24f532423f71dac043856ec3743a05cc092180a3d9f750fce0ad428",
+    "MEMORY_SNAPSHOT.md": "507bae0158efa7e0507eb1447fb8c6e84c15c30fe62afecb3b84403590822c10",
+    "STATE.json": "ddf7366b7da535ce3dd29d238be170dfc4dd591b4216b8f8aeec5a05dd44028d",
+    "WORK_LOG.md": "1ea6a62056276c3f01d6499dd62d09a0dd9056da4b2b57734373b8ce78d794cf"
+  },
+  "approval_reason": "Continue archive layout and preserve hidden records",
+  "before": {
+    "CHECKPOINT.json": "6dcb719db64d40187061147959b3427d99db1e298c058744eb32dc0983e56031",
+    "MEMORY_SNAPSHOT.md": "d9c489d620ad0bbc679ef00c6dc19eeb59bd2802098678b7d1f558f190f941c7",
+    "STATE.json": "1c6a198eed50f9162b913a09e03178f964d5f861cd365f821d273ce43c4e88fe",
+    "WORK_LOG.md": "08b0cdf294c15659823b9625fa506b13c102482c315f70afba4b8005ec286f9a"
+  },
+  "created_at": "2026-12-07T01:20:19+07:00",
+  "event_id": "stk-desktop-archive-grid-power-20261207",
+  "finished_at": "2026-12-07T01:20:19+07:00",
+  "status": "COMMITTED",
+  "token": "8764c46711a94c9caab3fb6f6706e5ea"
+}

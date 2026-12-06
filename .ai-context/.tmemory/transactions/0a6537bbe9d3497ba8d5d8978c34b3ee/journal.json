@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6ccb78cdaff9120b7baf0513dcce7d42dd53cd97dd4029cf0a2d0fee79744da8",
+    "DECISIONS.md": "cb44dcfb5ac4c2531c5ebbe3a274eb7378d66e0cd91d80dbcf35ada7e6f94f1d",
+    "MEMORY_SNAPSHOT.md": "ee1c004a3d66c055270f7efc4c5b6493ad38cc890224b931e51fe6724e839635",
+    "STATE.json": "b49b9db140ddb401c1005f500430648e0a670a2ccb14a8f5fd3fd801bdf16b84",
+    "WORK_LOG.md": "eaeb193dc5b0185123e0dd769eaac9b8d3b2437c4a0600bcb3f2cc1c7764a844"
+  },
+  "approval_reason": "User corrected the original reference",
+  "before": {
+    "CHECKPOINT.json": "5e93ec0c240763e7e416dada5b6ea39cd067236420c00a10d08e53bfaf333861",
+    "DECISIONS.md": "21cfa494fb1360352383bdfb0c4bd6499e3f0f6bcea80a9f26ff3b71392e9916",
+    "MEMORY_SNAPSHOT.md": "978a29bdb246cf50e7b1c8d8a7c4561b993e65d1704747d70059ff3d04776a55",
+    "STATE.json": "640dbbeef6c583aad05f91fedf6420c6e67372b6526babb08ca7230522901cad",
+    "WORK_LOG.md": "e836fcb37210dc0fb2420e452ab53854094b7a214b5250fb950b743f70c857b9"
+  },
+  "created_at": "2026-12-07T01:05:46+07:00",
+  "event_id": "stk-desktop-legacy-reference-20261207",
+  "finished_at": "2026-12-07T01:05:46+07:00",
+  "status": "COMMITTED",
+  "token": "0a6537bbe9d3497ba8d5d8978c34b3ee"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8eab32229c07d0e731481454c8e8e4cb3bf3f9947fb2612edf93557710e6bf83",
+    "MEMORY_SNAPSHOT.md": "c8d020363ab4101f22fd0448a81eb33ab3a1549ceef1380993135ecc6ba61197",
+    "STATE.json": "46eff3e49b57aaddb8dd7183a6e29dad0d5a9588214032f4b832e02bb533475a",
+    "WORK_LOG.md": "ef041f934be4ffcd3151d66ae7379fb8a7302dada078cb697f6cbf5eb510b7f5"
+  },
+  "approval_reason": "Inspected original managed IL and source; verified parser and recorded evidence limits",
+  "before": {
+    "CHECKPOINT.json": "22cd6433e0565a3909b55c6c5623994a5859a446a247f3444e39709b63fea180",
+    "MEMORY_SNAPSHOT.md": "2bf058466b0962aa98bf5e308b4bb6c5485d4cc500681ffd4c99f4410dcb1ee8",
+    "STATE.json": "e6cef62b3ab9103ba5ade2e4dd3b499bc503a497c43893c60fecb6c06b1c8252",
+    "WORK_LOG.md": "850dc55446e8f87ffab4e3bfc420d30b16735250eb1f3d76057b4a17b1411ade"
+  },
+  "created_at": "2026-12-06T22:39:26+07:00",
+  "event_id": "ccu12-loadcase-entry-static-20261206",
+  "finished_at": "2026-12-06T22:39:26+07:00",
+  "status": "COMMITTED",
+  "token": "f8083cb173ee4a5f9545ecac11d6be20"
+}

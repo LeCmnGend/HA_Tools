@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "dfd4b3ae02505a3cab5730d7aa1bcc00a80eac50da7dc718cfebd77b225cd8f8",
+    "MEMORY_SNAPSHOT.md": "6c1fea4ad674612aaa7bbef50f5996942f75a951f6bbfe12bd87f462cb87bf16",
+    "STATE.json": "5466406fd3b0221721789e264424af5b8ba1c5dfb53a02a709356c115de79f52",
+    "WORK_LOG.md": "d6655b872bb9db500316d805cdf249ec8affc10d27020aee27b3fad93e443036"
+  },
+  "approval_reason": "Reviewed CTK TKM and THL mass formatting",
+  "before": {
+    "CHECKPOINT.json": "ad07f3d1143a0fdab5a53a1b12e7f01983f3a9ed2374322e253adfd8b1b80a91",
+    "MEMORY_SNAPSHOT.md": "3d7e45b16fbddaf368ad627c97bf3a023f12ebc9d05f7ae0dac60d9e8e8c1b3d",
+    "STATE.json": "378fd9f9f20d36ad318f08607d3824b04b11996c742f263c190ef70aa359f047",
+    "WORK_LOG.md": "cf28fff1110d30adf1e06ecf6396b8b311c05a2df7127f1e30f6833bf1bd1291"
+  },
+  "created_at": "2026-11-28T00:18:35+07:00",
+  "event_id": "20261128-ctk-tkm-thl-precision",
+  "finished_at": "2026-11-28T00:18:35+07:00",
+  "status": "COMMITTED",
+  "token": "5debb9e1ff1b49dea9d8bc65a7e87b06"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0f92d5c79d46de3d6092aab0c1ed1dc38df60d944e099e05fd49ba12784cf2eb",
+    "MEMORY_SNAPSHOT.md": "304718713161d8a2e277f769680bc719691df81a7df82c0f08e7294b9d6f4aa3",
+    "STATE.json": "9c110362187395fcc4e16d72e9a921e0a41345498a5142d98f13ca1672e0e3ef",
+    "WORK_LOG.md": "0f0919ac75bc665bc12c6f35236be30ee11b46f21d1fe0b8e461308307a5f823"
+  },
+  "approval_reason": "User clarified single and multiple selection behavior; source reviewed",
+  "before": {
+    "CHECKPOINT.json": "52cfe5953c66036f331e020b442d8513df1b51fcebcbfb6869b4c957bcbd3fc6",
+    "MEMORY_SNAPSHOT.md": "0b9b7529c49bce1b8d51a6419573f5cd9b24a6521c96c3099ca6f80ac9edc6cc",
+    "STATE.json": "5285bbbde4da5596e354168342a05b668c8bee12a3ab1f53534d1328e9458a4b",
+    "WORK_LOG.md": "2e42de37100b398e22c1330a708ecb02f6023376fc51bbaa0f93a5f953a5905d"
+  },
+  "created_at": "2026-11-27T22:41:27+07:00",
+  "event_id": "20261127-stk-sla-single-multi",
+  "finished_at": "2026-11-27T22:41:27+07:00",
+  "status": "COMMITTED",
+  "token": "ae0c48c47e104b29b1a1f422c01e6f6f"
+}

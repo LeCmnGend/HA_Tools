@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9ab5be42ffef28d304226339bb8a57e1a682af8588f6a4ea99093ab5dc147ba6",
+    "MEMORY_SNAPSHOT.md": "dfee2fb2095802d7bdc78c136e86ebe4bd98dc698ada8c33aef9d0a40f1284a9",
+    "STATE.json": "7fb5cb9527be6fa05e0acd0c8eccbcfacf7d46d403e2ffd72dd6eaeb6b547362",
+    "WORK_LOG.md": "fd3b8b866490bcaa5b77dad93572ca470e8f19ab139c8b5e1e891c07443c9bfe"
+  },
+  "approval_reason": "Verified HA CONFIG deployed path and source default tab",
+  "before": {
+    "CHECKPOINT.json": "70420032290700cc2211b541ae3577fe8315ed8c39cc450f1bd27b83c13240ab",
+    "MEMORY_SNAPSHOT.md": "70fa2cada473593a34d3a30ec95a0db74d45e267edc7e332b88ec924460e9d11",
+    "STATE.json": "aeea21bc3ad60e3bc9ec1f15066a445919f92a5eb9770927263f406b86b0659c",
+    "WORK_LOG.md": "6b0aaf5ff136c5d78a3ae422f5efe4d6ce571630d6586b36bc1fd2f1688ddc03"
+  },
+  "created_at": "2026-11-28T00:10:00+07:00",
+  "event_id": "20261128-stkconfig-command",
+  "finished_at": "2026-11-28T00:10:00+07:00",
+  "status": "COMMITTED",
+  "token": "ad5ebe4d443e40c58ac88092afd42084"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5e385ebf6722fe3c96ebfbec52054e10842e79a10e2740ce9d083684c74d06b1",
+    "DECISIONS.md": "78340db89e9925dab728aed99e987cfc43c39c0cd103cdf2489a60d1108eb5df",
+    "MEMORY_SNAPSHOT.md": "cfe3d7739b4f7708b47d3d77d754cb30b74e0f7f14968c999edeb42e9626a394",
+    "STATE.json": "19ffe31494f7945d41789e305d4a36b6bc3b8db3704b8e848aa6a90df9d693bd",
+    "WORK_LOG.md": "f537b1440c690fce36d4a70480c83e467af1556b172769a0dc7f9c8511e055fa"
+  },
+  "approval_reason": "User redirected audit away from Power Insert",
+  "before": {
+    "CHECKPOINT.json": "742e551640945a51b5bf2ede0ff26a03d818618a661de905e28b2a7729d3ca8b",
+    "DECISIONS.md": "a0c0f3e474b295982351bc01ffd9113a9c50cfd9b46aec4433ad70483469f8f3",
+    "MEMORY_SNAPSHOT.md": "cc65bd8a6a52f927fd5c7ca2c71cd459f741e627c09d11c92c70c4f6741a0657",
+    "STATE.json": "1e071f90b2f05d8576f00b26dac1085abb13a94d76707494e5bbff03e1ceb5e7",
+    "WORK_LOG.md": "db3704c5d901acfb848e3a49624cbb103ad7e366dcd580c24c6bba70d6f932c1"
+  },
+  "created_at": "2026-12-07T01:51:32+07:00",
+  "event_id": "stk-skip-power-20261207",
+  "finished_at": "2026-12-07T01:51:32+07:00",
+  "status": "COMMITTED",
+  "token": "4c13e923a4f64428be4143cca5124ee3"
+}

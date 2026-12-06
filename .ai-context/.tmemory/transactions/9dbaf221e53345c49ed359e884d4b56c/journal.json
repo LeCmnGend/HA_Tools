@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3f6f9074048c0b3c022fa1a209cbe9bf82fddd1d921e11d54b6fe8fed02c975d",
+    "MEMORY_SNAPSHOT.md": "e87dcc4ba0be2acf121bfd96433251c013e7969653d940ce4f6f57cb7b4f6a1f",
+    "STATE.json": "f900419126c1866d830de9892b5eb8bb8354404c22486f9ce2de709c294361d9",
+    "WORK_LOG.md": "eed43c98cba979d662962e980aca69f2370824787274bf8d1b11dc62ca91d3f5"
+  },
+  "approval_reason": "Observe original custom Add handler in isolation",
+  "before": {
+    "CHECKPOINT.json": "73bc6eb233f85b862958f2d1ce438df714b9ca4593ddfcbf28b2ce49f704ae88",
+    "MEMORY_SNAPSHOT.md": "bd514c2f2862124de2701a2a3647f09c55bf7aeddb66dff92fbfaf8acf8345d9",
+    "STATE.json": "c71437b4e2cf65bb4748d54bb18b114a2948dae5ad285813b70c64891678ca67",
+    "WORK_LOG.md": "7f5b6ed2ae3f50e5c6a25d2daeea70d24ec7c5047f25c4b7158d6f681223da39"
+  },
+  "created_at": "2026-12-07T01:46:26+07:00",
+  "event_id": "stk-desktop-custom-add-observation-20261207",
+  "finished_at": "2026-12-07T01:46:26+07:00",
+  "status": "COMMITTED",
+  "token": "9dbaf221e53345c49ed359e884d4b56c"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6d434f9647e6de60e87a3eb2b9a2491fe81d7549f519dd3840d1d9f929e1489d",
+    "MEMORY_SNAPSHOT.md": "1fc4c268487b5c9d5d503dc7aa87ae9fa76d2da80980a110214b8d4aaaf638db",
+    "STATE.json": "8dbcd81f898d421eab17c6adac5bf367c454ab1057c7db035430257df86dea0e",
+    "WORK_LOG.md": "b79fe7e17bf9d17122f8e322143c9f63f15e9d2d6418888876a75e59b1fe55f8"
+  },
+  "approval_reason": "Build output and installed tools reviewed",
+  "before": {
+    "CHECKPOINT.json": "0203f472bc32efff3cda7acf3789d1e7357028f423a29a2549d0950d41141bf7",
+    "MEMORY_SNAPSHOT.md": "036725c73af51651a8514e8569c4b1f40e2b33355671c087e2e36590c7bdec04",
+    "STATE.json": "8e2e23be01fc79a029595e009b0ecb34bf92f4cea4c33bfe7b64193ed6dbc77f",
+    "WORK_LOG.md": "bf5d94e5d920c237ec14ba8d1627cbe9074e03caa7c1d334cede517b6b9f1eef"
+  },
+  "created_at": "2026-12-04T00:57:24+07:00",
+  "event_id": "build-deploy-blocked-20261204",
+  "finished_at": "2026-12-04T00:57:24+07:00",
+  "status": "COMMITTED",
+  "token": "3a28920436d5493e871df0093e896498"
+}

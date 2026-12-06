@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "26cea383bce24f709598644a366b3bdbd143b4effcf6f405fb325692ae454786",
+    "MEMORY_SNAPSHOT.md": "b81f74a081d8694d0b934d78961caf425f9aa10329f84f833e0a3f5cbb04f9f9",
+    "STATE.json": "9e62dce7c497c03e138f0448c48e9aa764e7fc277628c0baab03fae78cb7960b",
+    "WORK_LOG.md": "11c8520eca1c8ce33734187339f12d4ed07b35aff2c7ea1f0890b708c69925a3"
+  },
+  "approval_reason": "Investigate protected custom manager handlers",
+  "before": {
+    "CHECKPOINT.json": "8dd4019ca444190a353743ea780f04a204b239377d1466ad3b24478e6bb8b1bd",
+    "MEMORY_SNAPSHOT.md": "6b573bac396df7169557862cc7727ff60bbb478c02a98ad7c861ca75b35000b9",
+    "STATE.json": "9a52acace431919302016659285c5a895c806d6358bfdeb72c0c1af73c3d54e3",
+    "WORK_LOG.md": "08b5ff3f416763b6f58380251325c8bcd487410b094909c086247505d13533a7"
+  },
+  "created_at": "2026-12-07T01:45:49+07:00",
+  "event_id": "stk-userdefine-handler-reflection-20261207",
+  "finished_at": "2026-12-07T01:45:49+07:00",
+  "status": "COMMITTED",
+  "token": "5cf3749ec8034d25b96d656720642cc8"
+}

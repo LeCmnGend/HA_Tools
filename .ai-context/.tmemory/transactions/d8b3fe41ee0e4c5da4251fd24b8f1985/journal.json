@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5752d7dd355ab1ffaf0618d64c2558772c733ca7e1b16e10f1e28cb1676909ed",
+    "MEMORY_SNAPSHOT.md": "4aa6ffe2690f68dfbe5d1ede36110f6bd18ea8e9cd36d2f7f1e7219d81709072",
+    "STATE.json": "bf818d0ea75edac3a4555a64d6128fc375fdb005c0c07bcc42c17399118460ca",
+    "WORK_LOG.md": "c4fda6cb4f7c7a7687b1bd76a0a3bbbb7a4171e1fbcf5b05a45c9df8de6a00f3"
+  },
+  "approval_reason": "Both Release builds passed and deployed files matched outputs",
+  "before": {
+    "CHECKPOINT.json": "571f978900874c3354813b55144b4771824134032630cf154fbbe984951f7092",
+    "MEMORY_SNAPSHOT.md": "ed569db93b36d962acd8fc022f59282349669cd139966051aec731829e4b3918",
+    "STATE.json": "3869fd73ff5b2da8c5412a45d41330f4991bb17ce2591a597d731f435b645d05",
+    "WORK_LOG.md": "278d4ef2a4447ddb493ab012c8b5e7faa4c59bf0282a6e7f76d097fe493bf0d0"
+  },
+  "created_at": "2026-11-27T23:48:38+07:00",
+  "event_id": "20261127-tst31-build-deploy",
+  "finished_at": "2026-11-27T23:48:38+07:00",
+  "status": "COMMITTED",
+  "token": "d8b3fe41ee0e4c5da4251fd24b8f1985"
+}
