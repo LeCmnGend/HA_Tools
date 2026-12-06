@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk-desktop-build-current: Build HA STK desktop, repair compilation errors, deploy and launch to check startup. | user (English translation): "Build, fix compilation errors, and open it to see whether it runs." | verbatim source: .ai-context/stk-desktop-build-user-20261207.txt | why: explicit build and launch request.
