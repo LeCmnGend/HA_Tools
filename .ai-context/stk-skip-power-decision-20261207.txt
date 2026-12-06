@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk-skip-power: Temporarily skip Power Insert and continue other STK UI and data flows. | user (English translation): "Temporarily skip Power Insert; why are you fixated on it?" | verbatim source: .ai-context/stk-skip-power-user-20261207.txt | why: user redirected the current audit.

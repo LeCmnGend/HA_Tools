@@ -36,16 +36,27 @@ internal static class StkAdjustFlow
         var values = new Dictionary<string, string>(initial, StringComparer.OrdinalIgnoreCase);
         foreach (var item in form.Values) values[item.Key] = item.Value;
         if (!StkAdjustForm.TryParseDecimal(values["SL1"], out decimal quantity) ||
-            !StkAdjustForm.TryParseDecimal(values["DAI"], out decimal length)) return;
+            !StkAdjustForm.TryParseDecimal(values["DAI"], out decimal length) ||
+            !StkAdjustForm.TryParseDecimal(values["SCALE"], out decimal scale)) return;
         values["SLA"] = values["SL1"];
-        values["TCD"] = (length * quantity / 1000m).ToString("0.###", CultureInfo.InvariantCulture);
+        values["TCD"] = (length * quantity / 1000m).ToString("0.############################", CultureInfo.InvariantCulture);
         values["TDT"] = "-";
         try
         {
             int digits = StkRoundingSettings.Load().Statistics;
-            if (!TryCalculateMass(values, digits, out string mass))
-                throw new InvalidOperationException("Không xác định được khối lượng đơn vị của tiết diện đã chọn.");
-            values["TL"] = mass;
+            int type = int.TryParse(values["TYPE"], NumberStyles.Integer, CultureInfo.InvariantCulture, out int parsed) ? parsed : 0;
+            if (type == 11 || type == 12 || type == 13 || type == 98)
+            {
+                // ASSUMPTION stk-lisp-insert-single: reuse special-section totals from import.
+                if (!RecalculateSpecialTotals(values, type, digits))
+                    throw new InvalidOperationException("Không xác định được kích thước tiết diện đã chọn.");
+            }
+            else
+            {
+                if (!TryCalculateMass(values, digits, out string mass))
+                    throw new InvalidOperationException("Không xác định được khối lượng đơn vị của tiết diện đã chọn.");
+                values["TL"] = mass;
+            }
             PromptPointResult point = document.Editor.GetPoint("\nChọn điểm chèn: ");
             if (point.Status != PromptStatus.OK) return;
             using (document.LockDocument())
@@ -58,7 +69,7 @@ internal static class StkAdjustFlow
                     var blocks = (BlockTable)tr.GetObject(document.Database.BlockTableId, OpenMode.ForRead);
                     var space = (BlockTableRecord)tr.GetObject(document.Database.CurrentSpaceId, OpenMode.ForWrite);
                     if (!StkBlockInserter.TryInsertNamed(tr, blocks, space, StkBlockNames.SharedStatisticsUnit,
-                        point.Value, StkScale.InitialInsertionScale, out BlockReference block))
+                        point.Value, scale, out BlockReference block))
                         throw new InvalidOperationException("Không tìm thấy block STK_UNIT.");
                     StkRowPlan.FillAttributes(tr, block, values);
                     tr.Commit();
@@ -185,29 +196,49 @@ internal static class StkAdjustFlow
                         effective[item.Key] = item.Value;
                 }
 
-                if (single || (values.TryGetValue("SL1", out string changedSl1) && !string.IsNullOrWhiteSpace(changedSl1)) ||
+                bool Changed(string key) => values.TryGetValue(key, out string newValue) &&
+                    (!row.Values.TryGetValue(key, out string oldValue) || !string.Equals(newValue, oldValue,
+                        key.Equals("SHOW", StringComparison.OrdinalIgnoreCase) ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal));
+                if (single && !Changed("SHOW") && row.Values.TryGetValue("SHOW", out string originalShow))
+                    effective["SHOW"] = originalShow;
+                bool singleQuantityChanged = single && Changed("SL1");
+                if (singleQuantityChanged || (!single && values.TryGetValue("SL1", out string changedSl1) && !string.IsNullOrWhiteSpace(changedSl1)) ||
                     (values.TryGetValue("SLCK", out string changedCount) && !string.IsNullOrWhiteSpace(changedCount)))
                 {
-                    if (!row.Values.TryGetValue("SL1", out string oldSl1Text) ||
-                        !row.Values.TryGetValue("SLA", out string oldSlaText) ||
-                        !effective.TryGetValue("SL1", out string newSl1Text) ||
-                        !StkAdjustForm.TryParseDecimal(oldSl1Text, out decimal oldSl1) ||
-                        !StkAdjustForm.TryParseDecimal(oldSlaText, out decimal oldSla) ||
-                        !StkAdjustForm.TryParseDecimal(newSl1Text, out decimal newSl1) || oldSl1 <= 0)
-                        throw new InvalidOperationException("Không đọc được SL1 và SLA để xác định số cấu kiện.");
-                    decimal count = decimal.Floor(oldSla / oldSl1);
+                    if (!effective.TryGetValue("SL1", out string newSl1Text) ||
+                        !StkAdjustForm.TryParseDecimal(newSl1Text, out decimal newSl1) || newSl1 <= 0)
+                        throw new InvalidOperationException("Không đọc được SL1 để tính số lượng.");
+                    decimal count;
                     if (!single && values.TryGetValue("SLCK", out string countText) && !string.IsNullOrWhiteSpace(countText) &&
                         StkAdjustForm.TryParseDecimal(countText, out decimal enteredCount)) count = enteredCount;
+                    else
+                    {
+                        if (!row.Values.TryGetValue("SL1", out string oldSl1Text) ||
+                            !row.Values.TryGetValue("SLA", out string oldSlaText) ||
+                            !StkAdjustForm.TryParseDecimal(oldSl1Text, out decimal oldSl1) ||
+                            !StkAdjustForm.TryParseDecimal(oldSlaText, out decimal oldSla) || oldSl1 <= 0)
+                            throw new InvalidOperationException("Không đọc được SL1 và SLA để xác định số cấu kiện.");
+                        // ASSUMPTION stk-lisp-single-count-ctk: single follows CTK's rounded internal count.
+                        count = single ? Convert.ToInt32(oldSla / oldSl1) : decimal.Floor(oldSla / oldSl1);
+                    }
                     effective["SLA"] = (newSl1 * count).ToString("0.###", CultureInfo.InvariantCulture);
                 }
 
-                bool recalculate = single || (values.TryGetValue("SL1", out string editedSl1) && !string.IsNullOrWhiteSpace(editedSl1)) ||
+                bool recalculate = (single && (singleQuantityChanged || Changed("DAI") || Changed("SHOW") || Changed("TYPE"))) ||
+                    (!single && values.TryGetValue("SL1", out string editedSl1) && !string.IsNullOrWhiteSpace(editedSl1)) ||
                     (values.TryGetValue("SLCK", out string editedCount) && !string.IsNullOrWhiteSpace(editedCount));
-                if (recalculate && effective.TryGetValue("SLA", out string totalText) &&
+                int effectiveType = effective.TryGetValue("TYPE", out string typeText) &&
+                    int.TryParse(typeText, NumberStyles.Integer, CultureInfo.InvariantCulture, out int parsedType) ? parsedType : 0;
+                bool specialType = effectiveType == 11 || effectiveType == 12 || effectiveType == 13 || effectiveType == 98;
+                if (Changed("TYPE") && effectiveType != 12 && effectiveType != 98)
+                    effective["TDT"] = "-";
+                if (recalculate && specialType && !RecalculateSpecialTotals(effective, effectiveType, roundingDigits))
+                    throw new InvalidOperationException("Không đọc được kích thước tiết diện để tính lại khối lượng.");
+                if (recalculate && !specialType && effective.TryGetValue("SLA", out string totalText) &&
                     effective.TryGetValue("DAI", out string lengthText) &&
                     StkAdjustForm.TryParseDecimal(totalText, out decimal total) &&
                     StkAdjustForm.TryParseDecimal(lengthText, out decimal length))
-                    effective["TCD"] = (length * total / 1000m).ToString("0.###", CultureInfo.InvariantCulture);
+                    effective["TCD"] = (length * total / 1000m).ToString("0.############################", CultureInfo.InvariantCulture);
 
                 if (!single && hasNumericBaseLabel && effective.ContainsKey("SH"))
                 {
@@ -215,8 +246,12 @@ internal static class StkAdjustFlow
                     effective["SH"] = (baseLabel + Math.Max(0, rank)).ToString("0.###", CultureInfo.CurrentCulture);
                 }
 
-                if (recalculate && TryCalculateMass(effective, roundingDigits, out string calculatedMass))
+                if (recalculate && !specialType)
+                {
+                    if (!TryCalculateMass(effective, roundingDigits, out string calculatedMass))
+                        throw new InvalidOperationException("Không xác định được khối lượng đơn vị để tính lại; các giá trị cũ được giữ nguyên.");
                     effective["TL"] = calculatedMass;
+                }
 
                 foreach (ObjectId attributeId in block.AttributeCollection)
                 {
@@ -229,6 +264,50 @@ internal static class StkAdjustFlow
             }
             transaction.Commit();
         }
+    }
+
+    // ASSUMPTION stk-lisp-adjust-special-totals: reuse the sampled import helpers for adjustment.
+    private static bool RecalculateSpecialTotals(Dictionary<string, string> values, int type, int roundingDigits)
+    {
+        if (type == 13)
+        {
+            values["TL"] = "-";
+            values["TCD"] = "-";
+            values["TDT"] = "-";
+            return true;
+        }
+        if (!values.TryGetValue("SHOW", out string show) ||
+            !values.TryGetValue("SLA", out string quantityText) ||
+            !values.TryGetValue("DAI", out string lengthText) ||
+            !StkAdjustForm.TryParseDecimal(quantityText, out decimal quantity) ||
+            !StkAdjustForm.TryParseDecimal(lengthText, out decimal length)) return false;
+
+        string prefix = type == 11 ? "H-" : type == 12 ? "-" : "S x t -";
+        if (!show.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return false;
+        string[] parts = show.Substring(prefix.Length).Split(new[] { 'x', 'X' });
+        int expected = type == 11 ? 4 : type == 12 ? 3 : 2;
+        if (parts.Length != expected) return false;
+        var size = new decimal[expected];
+        for (int i = 0; i < expected; i++)
+            if (!StkAdjustForm.TryParseDecimal(parts[i], out size[i])) return false;
+
+        decimal mass;
+        if (type == 11)
+        {
+            decimal section = 2m * size[1] * size[3] + (size[0] - 2m * size[3]) * size[2];
+            mass = section * 7850m / 1000000m * length / 1000m * quantity;
+            values["TCD"] = (length * quantity / 1000m).ToString("0.############################", CultureInfo.InvariantCulture);
+            values["TDT"] = "-";
+        }
+        else
+        {
+            decimal area = type == 12 ? size[0] * size[1] : size[0];
+            mass = size[0] * size[1] * (type == 12 ? size[2] : 1m) * 7850m / 1000000000m * quantity;
+            values["TCD"] = "-";
+            values["TDT"] = (area * quantity / 1000000m).ToString("0.############################", CultureInfo.InvariantCulture);
+        }
+        values["TL"] = StkRoundingSettings.Format(Math.Round(mass, roundingDigits, MidpointRounding.AwayFromZero), roundingDigits);
+        return true;
     }
 
     private static bool TryCalculateMass(IReadOnlyDictionary<string, string> values, int roundingDigits, out string mass)
@@ -281,12 +360,18 @@ internal static class StkAdjustFlow
             };
 
         private readonly bool _single;
+        private readonly bool _inserting;
         private int _typeCode;
         private bool _typeChanged;
         private readonly Wpf.Window _window;
         private readonly Ctl.Image _imgType;
         private readonly Ctl.ComboBox _show;
         private readonly Ctl.TextBox _mo;
+        private readonly Ctl.TextBox[] _sizes = new Ctl.TextBox[4];
+        private bool _sizesDirty;
+        private bool _loadingSizes;
+        private bool _moDirty;
+        private bool _loadingMo;
         private readonly Dictionary<string, Ctl.TextBox> _inputs =
             new Dictionary<string, Ctl.TextBox>(StringComparer.OrdinalIgnoreCase);
 
@@ -295,8 +380,22 @@ internal static class StkAdjustFlow
             get
             {
                 var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-                if (_single) result["SHOW"] = ComboText();
+                if (_single)
+                {
+                    string show = ComboText();
+                    if (_sizesDirty && SpecialSizeCount(_typeCode) > 0)
+                    {
+                        var dimensions = new decimal[4];
+                        for (int i = 0; i < SpecialSizeCount(_typeCode); i++)
+                            TryParseDecimal(_sizes[i].Text, out dimensions[i]);
+                        show = StkRowPlan.FormatStandardDesignation(_typeCode, dimensions[0], dimensions[1], dimensions[2], dimensions[3], 0m);
+                    }
+                    if (_typeCode == 99 && _moDirty && TryParseDecimal(_mo.Text, out decimal unitMass))
+                        show = "Mo-" + unitMass.ToString(CultureInfo.InvariantCulture);
+                    result["SHOW"] = show;
+                }
                 if (_typeChanged) result["TYPE"] = _typeCode.ToString(CultureInfo.InvariantCulture);
+                if (_inserting) result["SCALE"] = ((Ctl.TextBox)_window.FindName("txtScale")).Text;
                 foreach (var item in _inputs) result[item.Key] = item.Value.Text;
                 return result;
             }
@@ -305,6 +404,7 @@ internal static class StkAdjustFlow
         internal StkAdjustForm(IReadOnlyList<StkAdjustRow> rows, bool single)
         {
             _single = single;
+            _inserting = single && rows.Count == 1 && rows[0].Id.IsNull;
             _typeCode = ReadTypeCode(rows);
             _window = StkWpfDialogs.LoadWindow(single ? "StkAdjustSingle.xaml" : "StkAdjustMulti.xaml");
             StkWpfDialogs.AttachHeader(_window);
@@ -329,6 +429,13 @@ internal static class StkAdjustFlow
             _imgType.MouseLeftButtonUp += (sender, e) => ShowTypePicker();
             _show = (Ctl.ComboBox)_window.FindName("cmbShow");
             _mo = (Ctl.TextBox)_window.FindName("txtMo");
+            _mo.TextChanged += (sender, e) => { if (!_loadingMo && _typeCode == 99) _moDirty = true; };
+            ((Ctl.DockPanel)_window.FindName("scalePanel")).Visibility = _inserting ? Wpf.Visibility.Visible : Wpf.Visibility.Collapsed;
+            for (int i = 0; i < _sizes.Length; i++)
+            {
+                _sizes[i] = (Ctl.TextBox)_window.FindName("txtSize" + (i + 1));
+                _sizes[i].TextChanged += (sender, e) => { if (!_loadingSizes) _sizesDirty = true; };
+            }
             foreach (string tag in new[] { "SH", "SL1", "DAI" })
             {
                 _inputs[tag] = (Ctl.TextBox)_window.FindName("txt" + tag);
@@ -336,9 +443,10 @@ internal static class StkAdjustFlow
             }
 
             string showValue = GetCommonValue(rows, "SHOW");
-            _show.AddHandler(Ctl.TextBox.TextChangedEvent, new Ctl.TextChangedEventHandler((sender, e) => RefreshMassUnit()), true);
-            _show.SelectionChanged += (sender, e) => RefreshMassUnit();
+            _show.AddHandler(Ctl.TextBox.TextChangedEvent, new Ctl.TextChangedEventHandler((sender, e) => RefreshFromShow()), true);
+            _show.SelectionChanged += (sender, e) => RefreshFromShow();
             LoadShowOptions(_typeCode, showValue, preserveUnknown: true);
+            LoadSpecialSizes(showValue);
             RefreshMassUnit();
 
             ((Ctl.Button)_window.FindName("butOK")).Click += (sender, e) =>
@@ -377,11 +485,49 @@ internal static class StkAdjustFlow
         private void ApplyTypeSelection(int typeCode)
         {
             if (!PickerResourceNames.ContainsKey(typeCode)) return;
+            if (typeCode == _typeCode) return;
             _typeCode = typeCode;
             _typeChanged = true;
             _imgType.Source = LoadTypeBitmap(typeCode);
             LoadShowOptions(typeCode, ComboText());
+            LoadSpecialSizes(ComboText());
             RefreshMassUnit();
+        }
+
+        private static int SpecialSizeCount(int type)
+            => type == 11 ? 4 : type == 12 ? 3 : type == 13 ? 1 : type == 98 ? 2 : 0;
+
+        // ASSUMPTION stk-lisp-catalog-dimensions-display: catalog dimensions are read-only.
+        private static int DisplaySizeCount(int type)
+            => type == 1 || type == 3 || type == 5 || type == 6 || type == 10 ? 2 :
+               type == 2 || type == 7 ? 3 : type == 4 || type == 8 || type == 9 ? 4 : SpecialSizeCount(type);
+
+        private void LoadSpecialSizes(string show)
+        {
+            int count = DisplaySizeCount(_typeCode);
+            ((Ctl.StackPanel)_window.FindName("dimensionsPanel")).Visibility = count > 0 ? Wpf.Visibility.Visible : Wpf.Visibility.Collapsed;
+            string prefix = _typeCode == 1 || _typeCode == 2 ? "L-" :
+                _typeCode == 3 || _typeCode == 4 || _typeCode == 11 ? "H-" :
+                _typeCode == 5 || _typeCode == 6 || _typeCode == 8 ? "C-" :
+                _typeCode == 7 ? "Hộp-" : _typeCode == 9 ? "Z-" : _typeCode == 10 ? "Pile-" :
+                _typeCode == 12 ? "-" : _typeCode == 13 ? "Bolt M-" : "S x t -";
+            string[] parts = count > 0 && show.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)
+                ? show.Substring(prefix.Length).Split(new[] { 'x', 'X' }) : Array.Empty<string>();
+            _loadingSizes = true;
+            string[] labels = _typeCode == 11 ? new[] { "H", "B", "Tw", "Tf" } :
+                _typeCode == 12 ? new[] { "L1", "L2", "t", "S4" } :
+                _typeCode == 13 ? new[] { "Đường kính", "S2", "S3", "S4" } :
+                _typeCode == 98 ? new[] { "Diện tích", "t", "S3", "S4" } :
+                new[] { "S1", "S2", "S3", "S4" };
+            for (int i = 0; i < _sizes.Length; i++)
+            {
+                ((Ctl.DockPanel)_window.FindName("dimension" + (i + 1))).Visibility = i < count ? Wpf.Visibility.Visible : Wpf.Visibility.Collapsed;
+                ((Ctl.TextBlock)_window.FindName("lblSize" + (i + 1))).Text = labels[i];
+                _sizes[i].IsReadOnly = SpecialSizeCount(_typeCode) == 0;
+                _sizes[i].Text = i < parts.Length ? parts[i] : string.Empty;
+            }
+            _loadingSizes = false;
+            _sizesDirty = _typeChanged && SpecialSizeCount(_typeCode) > 0 && parts.Length != count;
         }
 
         private void LoadShowOptions(int typeCode, string preferred, bool preserveUnknown = false)
@@ -404,11 +550,50 @@ internal static class StkAdjustFlow
 
         private void RefreshMassUnit()
         {
-            if (_mo != null) _mo.Text = ResolveMo(ComboText(), _typeCode);
+            if (_mo == null) return;
+            _loadingMo = true;
+            _mo.IsEnabled = _typeCode == 99;
+            _mo.IsReadOnly = _typeCode != 99;
+            _mo.Text = ResolveMo(ComboText(), _typeCode);
+            _loadingMo = false;
+            _moDirty = false;
+        }
+
+        private void RefreshFromShow()
+        {
+            LoadSpecialSizes(ComboText());
+            RefreshMassUnit();
         }
 
         private bool ValidateInput()
         {
+            if (_inserting)
+            {
+                var scale = (Ctl.TextBox)_window.FindName("txtScale");
+                if (!TryParseDecimal(scale.Text, out decimal value) || value <= 0)
+                {
+                    StkWpfDialogs.ShowMessage(_window, "Tỉ lệ chèn phải là số dương hợp lệ.", "Lỗi:", true);
+                    scale.Focus();
+                    return false;
+                }
+            }
+            if (_single && _sizesDirty)
+            {
+                for (int i = 0; i < SpecialSizeCount(_typeCode); i++)
+                {
+                    if (TryParseDecimal(_sizes[i].Text, out decimal size) && size >= 0) continue;
+                    StkWpfDialogs.ShowMessage(_window, "S" + (i + 1) + " phải là số không âm hợp lệ.", "Lỗi:", true);
+                    _sizes[i].Focus();
+                    return false;
+                }
+            }
+            if (_single && _typeCode == 99 && (_moDirty || _typeChanged) &&
+                (!TryParseDecimal(_mo.Text, out decimal mass) || mass <= 0))
+            {
+                StkWpfDialogs.ShowMessage(_window, "mo phải là số dương hợp lệ.", "Lỗi:", true);
+                _mo.Focus();
+                return false;
+            }
             if (!_single && !string.IsNullOrWhiteSpace(_inputs["SH"].Text) &&
                 (!TryParseDecimal(_inputs["SH"].Text, out decimal sh) || sh < 1 || sh != decimal.Truncate(sh)))
             {
@@ -512,6 +697,12 @@ internal static class StkAdjustFlow
         internal static string ResolveMo(string show, int typeCode = 0)
         {
             if (string.IsNullOrWhiteSpace(show)) return string.Empty;
+            if (typeCode == 99 && show.Trim().StartsWith("Mo-", StringComparison.OrdinalIgnoreCase))
+            {
+                string value = show.Trim().Substring(3);
+                return decimal.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out decimal mo)
+                    ? mo.ToString(CultureInfo.InvariantCulture) : string.Empty;
+            }
             string path = StkRowPlan.CatalogPath.Replace("user_define.txt", "KCS Steel v2.txt");
             string normalized = show.Trim().ToUpperInvariant().Replace(" ", string.Empty);
             if (typeCode != 91 && System.IO.File.Exists(path))
@@ -555,13 +746,8 @@ internal static class StkAdjustFlow
         private static string BuildDesignation(string line)
         {
             int type = ReadJsonInt(line, "typeid");
-            double[] size = { ReadJsonDouble(line, "size1"), ReadJsonDouble(line, "size2"), ReadJsonDouble(line, "size3"), ReadJsonDouble(line, "size4") };
-            string prefix = type == 1 || type == 2 ? "L-" : type == 3 || type == 4 ? "H-" :
-                type == 5 || type == 6 || type == 8 ? "C-" : type == 7 ? "Hộp-" :
-                type == 9 ? "Z-" : type == 10 ? "Pile-" : string.Empty;
-            if (prefix.Length == 0) return string.Empty;
-            var values = size.Where(value => Math.Abs(value) > 0.000001).Select(value => value.ToString("0.###", CultureInfo.InvariantCulture));
-            return prefix + string.Join("x", values).ToUpperInvariant();
+            decimal[] size = { ReadJsonDecimal(line, "size1"), ReadJsonDecimal(line, "size2"), ReadJsonDecimal(line, "size3"), ReadJsonDecimal(line, "size4") };
+            return (StkRowPlan.FormatStandardDesignation(type, size[0], size[1], size[2], size[3], ReadJsonDecimal(line, "mo")) ?? string.Empty).ToUpperInvariant();
         }
 
         private static int ReadJsonInt(string line, string key)
@@ -569,9 +755,9 @@ internal static class StkAdjustFlow
             return int.TryParse(ReadJsonNumber(line, key), NumberStyles.Integer, CultureInfo.InvariantCulture, out int value) ? value : 0;
         }
 
-        private static double ReadJsonDouble(string line, string key)
+        private static decimal ReadJsonDecimal(string line, string key)
         {
-            return double.TryParse(ReadJsonNumber(line, key), NumberStyles.Float, CultureInfo.InvariantCulture, out double value) ? value : 0;
+            return decimal.TryParse(ReadJsonNumber(line, key), NumberStyles.Float, CultureInfo.InvariantCulture, out decimal value) ? value : 0;
         }
 
         private static string ReadJsonNumber(string line, string key)

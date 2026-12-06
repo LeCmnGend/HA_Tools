@@ -40,12 +40,15 @@ pub fn serialize(rows: &[CustomSection]) -> Result<String, String> {
         {
             return Err("Dữ liệu tùy chỉnh không hợp lệ".into());
         }
-        result.push_str(&format!(
-            "{}${}${:.2}\r\n",
-            row.id,
-            row.name.trim(),
-            row.mass
-        ));
+        // ASSUMPTION: Preserve more precise existing values instead of
+        // silently rounding them when another custom row is edited.
+        let rounded = format!("{:.2}", row.mass);
+        let mass = if rounded.parse::<f64>().ok() == Some(row.mass) {
+            rounded
+        } else {
+            row.mass.to_string()
+        };
+        result.push_str(&format!("{}${}${}\r\n", row.id, row.name.trim(), mass));
     }
     Ok(result)
 }
@@ -54,7 +57,22 @@ pub fn load(path: &Path) -> Result<(Vec<CustomSection>, Option<Vec<u8>>), String
     match std::fs::read(path) {
         Ok(bytes) => {
             let data = std::str::from_utf8(&bytes).map_err(|e| e.to_string())?;
-            Ok((parse(data), Some(bytes)))
+            let rows = parse(data);
+            let line_count = data
+                .trim_start_matches('\u{feff}')
+                .lines()
+                .filter(|line| !line.trim().is_empty())
+                .count();
+            if rows.len() != line_count
+                || data
+                    .trim_start_matches('\u{feff}')
+                    .lines()
+                    .filter(|line| !line.trim().is_empty())
+                    .any(|line| line.split('$').count() != 3)
+            {
+                return Err("Dữ liệu tùy chỉnh có dòng không hợp lệ; không thể lưu an toàn".into());
+            }
+            Ok((rows, Some(bytes)))
         }
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok((Vec::new(), None)),
         Err(e) => Err(e.to_string()),
@@ -74,6 +92,13 @@ pub fn save(
     };
     if actual.as_deref() != original {
         return Err("Dữ liệu tùy chỉnh đã thay đổi từ ứng dụng khác".into());
+    }
+    // ASSUMPTION: Do not rewrite an unchanged custom table, preserving its
+    // existing encoding, numeric spelling and whitespace exactly.
+    if let Some(bytes) = actual.as_ref() {
+        if std::str::from_utf8(bytes).is_ok_and(|data| parse(data) == rows) {
+            return Ok(bytes.clone());
+        }
     }
     let bytes = serialize(rows)?.into_bytes();
     let parent = path.parent().ok_or("Không xác định được thư mục")?;
@@ -98,5 +123,18 @@ mod tests {
         std::fs::write(&p, "changed").unwrap();
         assert!(save(&p, Some(&original), &rows).is_err());
         assert_eq!(std::fs::read_to_string(p).unwrap(), "changed");
+    }
+
+    #[test]
+    fn unchanged_table_retains_original_bytes_and_edited_mass_keeps_precision() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("user_define.txt");
+        let original = b"1$V60*5$4.5700\n2$D20$2.47\n";
+        std::fs::write(&path, original).unwrap();
+        let (mut rows, snapshot) = load(&path).unwrap();
+        assert_eq!(save(&path, snapshot.as_deref(), &rows).unwrap(), original);
+        rows[0].mass = 4.575;
+        let bytes = save(&path, snapshot.as_deref(), &rows).unwrap();
+        assert_eq!(parse(std::str::from_utf8(&bytes).unwrap()), rows);
     }
 }

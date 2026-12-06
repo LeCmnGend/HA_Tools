@@ -8,6 +8,14 @@ use ha_stk::{
 };
 use std::path::PathBuf;
 
+fn same_existing_path(a: &std::path::Path, b: &std::path::Path) -> bool {
+    a == b
+        || std::fs::canonicalize(a)
+            .ok()
+            .zip(std::fs::canonicalize(b).ok())
+            .is_some_and(|(a, b)| a == b)
+}
+
 struct App {
     doc: Document,
     path: Option<PathBuf>,
@@ -26,6 +34,7 @@ struct App {
     dirty: bool,
     insert_at: Option<usize>,
     show_picker: bool,
+    show_about: bool,
     icons: Vec<(i32, egui::TextureHandle)>,
     custom_rows: Vec<CustomSection>,
     custom_original: Option<Vec<u8>>,
@@ -37,6 +46,7 @@ struct App {
     custom_cursor: Option<usize>,
     custom_entry: Option<(Option<usize>, String, String)>,
     custom_pending_delete: Option<usize>,
+    custom_viewport_expanded: bool,
 }
 
 impl Default for App {
@@ -86,6 +96,7 @@ impl Default for App {
             dirty: false,
             insert_at: None,
             show_picker: false,
+            show_about: false,
             icons: Vec::new(),
             custom_rows,
             custom_original,
@@ -97,6 +108,7 @@ impl Default for App {
             custom_cursor: None,
             custom_entry: None,
             custom_pending_delete: None,
+            custom_viewport_expanded: false,
         }
     }
 }
@@ -125,13 +137,23 @@ fn designation(section: &Section) -> String {
 }
 
 fn action_button(text: &str) -> egui::Button<'_> {
-    egui::Button::new(egui::RichText::new(text).color(Color32::WHITE))
-        .fill(Color32::from_rgb(76, 175, 80))
-        .stroke(egui::Stroke::new(1.0, Color32::from_rgb(56, 142, 60)))
+    egui::Button::new(egui::RichText::new(text).color(Color32::BLACK))
+        .fill(Color32::WHITE)
+        .stroke(egui::Stroke::new(1.0, Color32::from_gray(210)))
         .corner_radius(0)
 }
 
 impl App {
+    fn custom_index_for_id(&self, id: &str) -> Option<usize> {
+        let mut matches = self
+            .custom_rows
+            .iter()
+            .enumerate()
+            .filter(|(_, row)| row.id.to_string() == id);
+        let first = matches.next()?.0;
+        matches.next().is_none().then_some(first)
+    }
+
     fn row_designation(&self, row: &Record) -> String {
         // ASSUMPTION: Preserve HA's Type 99 mass label until the protected original display is verified.
         if row.type_id == 99 {
@@ -139,10 +161,11 @@ impl App {
         }
         if row.type_id == 91 {
             return self
-                .custom_rows
-                .iter()
-                .find(|r| row.sizes[0].to_string() == r.id.to_string())
-                .map_or(String::new(), |r| r.name.clone());
+                .custom_index_for_id(&row.sizes[0].to_string())
+                .and_then(|i| self.custom_rows.get(i))
+                // ASSUMPTION: Keep the stored ID visible when its custom
+                // definition is missing; original fallback is not recovered.
+                .map_or_else(|| format!("STT {}", row.sizes[0]), |r| r.name.clone());
         }
         // ASSUMPTION: Preserve HA's exact four-size catalog match until original behavior is verified.
         if let Some(section) = self.catalog.iter().find(|s| {
@@ -222,7 +245,14 @@ impl App {
             self.path.clone()
         };
         if let Some(path) = target {
-            if self.path.as_ref() == Some(&path)
+            // Windows paths may identify the same file with different casing,
+            // relative components or a link. Apply the external-change guard
+            // to an existing alias as well as the literal path.
+            let same_file = self
+                .path
+                .as_ref()
+                .is_some_and(|current| same_existing_path(current, &path));
+            if same_file
                 && self
                     .loaded_bytes
                     .as_ref()
@@ -265,6 +295,14 @@ impl App {
             .add_filter(kind, &[extension])
             .save_file()
         {
+            if self
+                .path
+                .as_ref()
+                .is_some_and(|current| same_existing_path(current, &path))
+            {
+                self.error = "Không thể ghi dữ liệu xuất đè lên tệp STK đang mở.".into();
+                return;
+            }
             let contents = if csv {
                 document::export_csv(&self.doc.rows)
             } else {
@@ -321,29 +359,29 @@ impl App {
             self.length = row.length.to_string();
             self.mass = row.mass.to_string();
             self.sizes = row.sizes.clone().map(|d| d.to_string());
-            // ASSUMPTION: Retain the previous selection when a stored section has no match.
             if row.type_id == 91 {
-                if let Some(i) = self
-                    .custom_rows
-                    .iter()
-                    .position(|c| c.id.to_string() == row.sizes[0].to_string())
-                {
-                    self.custom_selected = i;
-                }
+                // Never substitute a previous custom section for an unmatched ID.
+                self.custom_selected = self
+                    .custom_index_for_id(&row.sizes[0].to_string())
+                    .unwrap_or(usize::MAX);
             }
             self.type_id = row.type_id;
-            if let Some(i) = self.catalog.iter().position(|s| {
-                s.typeid == row.type_id
-                    && [s.size1, s.size2, s.size3, s.size4]
-                        .iter()
-                        .zip(row.sizes.iter())
-                        .all(|(a, b)| {
-                            a.to_string()
-                                .parse::<Decimal>()
-                                .is_ok_and(|v| v.to_string() == b.to_string())
-                        })
-            }) {
-                self.section = i;
+            if (1..=10).contains(&row.type_id) {
+                self.section = self
+                    .catalog
+                    .iter()
+                    .position(|s| {
+                        s.typeid == row.type_id
+                            && [s.size1, s.size2, s.size3, s.size4]
+                                .iter()
+                                .zip(row.sizes.iter())
+                                .all(|(a, b)| {
+                                    a.to_string()
+                                        .parse::<Decimal>()
+                                        .is_ok_and(|v| v.to_string() == b.to_string())
+                                })
+                    })
+                    .unwrap_or(usize::MAX);
             }
         }
     }
@@ -356,7 +394,7 @@ impl App {
             coefficient: 0,
             scale: 0,
         };
-        self.doc.rows.push(Record {
+        let row = Record {
             kind: 1,
             label: self.group_name.trim().into(),
             type_id: 0,
@@ -364,47 +402,91 @@ impl App {
             mass: zero.clone(),
             sizes: [zero.clone(), zero.clone(), zero.clone(), zero],
             length: 0,
-        });
+        };
+        // ASSUMPTION: Preserve the hidden suffix during Power Insert and keep
+        // the newly added component visible; the original branch is unverified.
+        self.doc.insert_before_hidden(row, &mut self.insert_at);
         self.dirty = true;
     }
-    fn statistic(&self) -> Result<Record, String> {
+    fn statistic(&self, allow_stored: bool) -> Result<Record, String> {
         let dec = |v: f64| v.to_string().parse::<Decimal>().map_err(str::to_string);
+        // ASSUMPTION: Preserve the stored section and mass while editing an
+        // unmatched existing row; adding a new row still requires a selection.
+        let stored = self
+            .doc
+            .selected
+            .and_then(|i| self.doc.rows.get(i))
+            .filter(|r| r.kind == 2 && r.type_id == self.type_id);
         let (mass, sizes) = if (1..=10).contains(&self.type_id) {
             let section = self
                 .catalog
                 .get(self.section)
-                .filter(|s| s.typeid == self.type_id)
-                .ok_or("Chưa chọn tiết diện thép")?;
-            (
-                dec(section.mo)?,
-                [
-                    dec(section.size1)?,
-                    dec(section.size2)?,
-                    dec(section.size3)?,
-                    dec(section.size4)?,
-                ],
-            )
+                .filter(|s| s.typeid == self.type_id);
+            if let Some(section) = section {
+                if let Some(row) = stored.filter(|row| {
+                    [section.size1, section.size2, section.size3, section.size4]
+                        .iter()
+                        .zip(row.sizes.iter())
+                        .all(|(a, b)| dec(*a).is_ok_and(|v| v.to_string() == b.to_string()))
+                }) {
+                    (row.mass.clone(), row.sizes.clone())
+                } else {
+                    (
+                        dec(section.mo)?,
+                        [
+                            dec(section.size1)?,
+                            dec(section.size2)?,
+                            dec(section.size3)?,
+                            dec(section.size4)?,
+                        ],
+                    )
+                }
+            } else if let Some(row) = stored.filter(|_| allow_stored) {
+                (row.mass.clone(), row.sizes.clone())
+            } else {
+                return Err("Chưa chọn tiết diện thép".into());
+            }
         } else if self.type_id == 91 {
-            let row = self
-                .custom_rows
-                .get(self.custom_selected)
-                .ok_or("Chưa chọn dữ liệu tùy chỉnh")?;
-            let zero = Decimal {
-                coefficient: 0,
-                scale: 0,
-            };
-            (
-                dec(row.mass)?,
-                [
-                    Decimal {
-                        coefficient: row.id as i128,
+            if let Some(row) = self.custom_rows.get(self.custom_selected) {
+                let duplicate_id = self
+                    .custom_rows
+                    .iter()
+                    .filter(|candidate| candidate.id == row.id)
+                    .count()
+                    > 1;
+                if let Some(saved) = stored.filter(|saved| {
+                    (allow_stored || !duplicate_id)
+                        && saved.sizes[0].to_string() == row.id.to_string()
+                }) {
+                    (saved.mass.clone(), saved.sizes.clone())
+                } else {
+                    // ASSUMPTION: Duplicated IDs cannot identify a new custom
+                    // section reliably; keep existing records editable.
+                    if duplicate_id {
+                        return Err("Mã dữ liệu tùy chỉnh bị trùng trong user_define.txt.".into());
+                    }
+                    let zero = Decimal {
+                        coefficient: 0,
                         scale: 0,
-                    },
-                    zero.clone(),
-                    zero.clone(),
-                    zero,
-                ],
-            )
+                    };
+                    (
+                        dec(row.mass)?,
+                        [
+                            Decimal {
+                                coefficient: row.id as i128,
+                                scale: 0,
+                            },
+                            zero.clone(),
+                            zero.clone(),
+                            zero,
+                        ],
+                    )
+                }
+            } else if let Some(row) = stored.filter(|_| allow_stored) {
+                (row.mass.clone(), row.sizes.clone())
+            } else {
+                return Err("Chưa chọn dữ liệu tùy chỉnh".into());
+            }
         } else {
             // ASSUMPTION: Retain all four HA size values, including hidden values,
             // until original persistence is verified; do not silently discard them.
@@ -436,6 +518,19 @@ impl App {
 
 impl eframe::App for App {
     fn ui(&mut self, ui: &mut egui::Ui, _: &mut eframe::Frame) {
+        // ASSUMPTION: Egui dialogs share the main viewport. Expand it while the
+        // archive-sized custom-data dialog is open so its controls remain reachable.
+        let expand = self.custom_editor.is_some();
+        if expand != self.custom_viewport_expanded {
+            let size = if expand {
+                [590.0, 700.0]
+            } else {
+                [542.0, 603.0]
+            };
+            ui.ctx()
+                .send_viewport_cmd(egui::ViewportCommand::InnerSize(size.into()));
+            self.custom_viewport_expanded = expand;
+        }
         let title = self
             .path
             .as_ref()
@@ -444,7 +539,11 @@ impl eframe::App for App {
             .unwrap_or_else(|| "HA STK - Phần mềm thống kê thép hình".into());
         ui.ctx()
             .send_viewport_cmd(egui::ViewportCommand::Title(title));
-        if self.custom_editor.is_none() && !self.show_picker {
+        if self.custom_editor.is_none()
+            && !self.show_picker
+            && !self.show_about
+            && self.error.is_empty()
+        {
             let shortcut = |key, shift| {
                 ui.ctx()
                     .input(|i| i.modifiers.ctrl && i.modifiers.shift == shift && i.key_pressed(key))
@@ -508,7 +607,8 @@ impl eframe::App for App {
         }
         let error_was_open = !self.error.is_empty();
         let manager_was_open = self.custom_editor.is_some();
-        let modal_open = manager_was_open || self.show_picker || !self.error.is_empty();
+        let modal_open =
+            manager_was_open || self.show_picker || self.show_about || !self.error.is_empty();
         if ui.ctx().input(|i| i.viewport().close_requested())
             && (modal_open || !self.confirm_discard())
         {
@@ -548,11 +648,15 @@ impl eframe::App for App {
                         ui.close();
                     }
                     if ui.button("Tạo file Text dữ liệu").clicked() {
-                        self.export(false);
+                        // ASSUMPTION: The original action showed "Done"; retained
+                        // HA catalog generation is the closest recovered route.
+                        self.regenerate_catalog_text();
                         ui.close();
                     }
-                    if ui.button("Tạo danh mục thép").clicked() {
-                        self.regenerate_catalog_text();
+                    if ui.button("Xuất Text dữ liệu").clicked() {
+                        // Retain the additional HA document export without
+                        // presenting it as the recovered original command.
+                        self.export(false);
                         ui.close();
                     }
                     if ui.button("Exit").clicked() {
@@ -571,30 +675,46 @@ impl eframe::App for App {
                         self.custom_mass_edits = self
                             .custom_rows
                             .iter()
-                            .map(|row| format!("{:.2}", row.mass))
+                            .map(|row| row.mass.to_string())
                             .collect();
                         self.custom_cursor = (!self.custom_rows.is_empty()).then_some(0);
                         ui.close();
                     }
                     if ui.button("Copy cấu kiện").clicked() {
-                        let old_len = self.doc.rows.len();
-                        match self.doc.copy_component() {
-                            Ok(()) => {
-                                if let Some(index) = self.doc.selected {
-                                    if let Some(boundary) = &mut self.insert_at {
-                                        if index <= *boundary {
-                                            *boundary += self.doc.rows.len() - old_len;
+                        let overlaps_hidden = self.doc.selected_component().is_some_and(|start| {
+                            let end = self.doc.rows[start + 1..]
+                                .iter()
+                                .position(|row| row.kind == 1)
+                                .map_or(self.doc.rows.len(), |offset| start + 1 + offset);
+                            self.insert_at.is_some_and(|boundary| end > boundary)
+                        });
+                        if overlaps_hidden {
+                            self.error =
+                                "Tắt Power Insert trước khi sao chép cấu kiện có dòng đang ẩn."
+                                    .into();
+                        } else {
+                            let old_len = self.doc.rows.len();
+                            match self.doc.copy_component() {
+                                Ok(()) => {
+                                    if let Some(index) = self.doc.selected {
+                                        if let Some(boundary) = &mut self.insert_at {
+                                            if index <= *boundary {
+                                                *boundary += self.doc.rows.len() - old_len;
+                                            }
                                         }
+                                        self.selected(index);
                                     }
-                                    self.selected(index);
+                                    self.dirty = true;
                                 }
-                                self.dirty = true;
+                                Err(e) => self.error = e.into(),
                             }
-                            Err(e) => self.error = e.into(),
                         }
                         ui.close();
                     }
                 });
+                if ui.button("Giới thiệu").clicked() {
+                    self.show_about = true;
+                }
             });
         });
         egui::CentralPanel::default().show(ui, |ui| {
@@ -607,7 +727,7 @@ impl eframe::App for App {
                     ui.group(|ui| {
                         ui.set_min_height(126.0);
                         ui.spacing_mut().item_spacing.y = 3.0;
-                        ui.colored_label(Color32::from_rgb(56, 142, 60), "Cấu Kiện");
+                        ui.label("Cấu Kiện");
                         ui.label("Tên cấu kiện");
                         ui.add(
                             egui::TextEdit::singleline(&mut self.group_name).desired_width(157.0),
@@ -617,6 +737,7 @@ impl eframe::App for App {
                             ui.add_sized([80.0, 21.0], egui::Label::new("Số lượng"));
                             ui.add(
                                 egui::TextEdit::singleline(&mut self.group_count)
+                                    .horizontal_align(egui::Align::RIGHT)
                                     .desired_width(80.0),
                             );
                         });
@@ -640,6 +761,13 @@ impl eframe::App for App {
                             }
                             if ui.add_sized([47.0, 30.0], action_button("Del")).clicked() {
                                 if let Some(index) = self.doc.selected_component() {
+                                    let end = self.doc.rows[index + 1..]
+                                        .iter()
+                                        .position(|row| row.kind == 1)
+                                        .map_or(self.doc.rows.len(), |offset| index + 1 + offset);
+                                    if self.insert_at.is_some_and(|boundary| end > boundary) {
+                                        self.error = "Tắt Power Insert trước khi xóa cấu kiện có dòng đang ẩn.".into();
+                                    } else {
                                     let prompt = format!(
                                         "Bạn đã chọn xoá cấu kiện: '{}'?",
                                         self.doc.rows[index].label
@@ -665,6 +793,7 @@ impl eframe::App for App {
                                             Err(e) => self.error = e.into(),
                                         }
                                     }
+                                    }
                                 } else {
                                     self.error = "Chưa chọn cấu kiện.".into();
                                 }
@@ -674,7 +803,7 @@ impl eframe::App for App {
                     ui.add_space(8.0);
                     ui.group(|ui| {
                         ui.set_min_height(347.0);
-                        ui.colored_label(Color32::from_rgb(56, 142, 60), "Thống Kê");
+                        ui.label("Thống Kê");
                         if let Some((_, image)) =
                             self.icons.iter().find(|(id, _)| *id == self.type_id)
                         {
@@ -736,10 +865,8 @@ impl eframe::App for App {
                                     }
                                 });
                         } else if self.type_id == 99 {
-                            egui::ComboBox::from_id_salt("type-99-empty")
-                                .selected_text("")
-                                .width(157.0)
-                                .show_ui(ui, |_| {});
+                            // Original Type 99 screenshot shows no selector; retain its space.
+                            ui.add_space(22.0);
                         } else {
                             egui::ComboBox::from_id_salt("other-section")
                                 .selected_text(name)
@@ -767,7 +894,11 @@ impl eframe::App for App {
                         ui.horizontal(|ui| {
                             ui.spacing_mut().item_spacing.x = 1.0;
                             ui.add_sized([80.0, 21.0], egui::Label::new("Số lượng:"));
-                            ui.add(egui::TextEdit::singleline(&mut self.count).desired_width(50.0));
+                            ui.add(
+                                egui::TextEdit::singleline(&mut self.count)
+                                    .horizontal_align(egui::Align::RIGHT)
+                                    .desired_width(50.0),
+                            );
                         });
                         let size_count = match self.type_id {
                             11 => 4,
@@ -783,6 +914,7 @@ impl eframe::App for App {
                                 );
                                 ui.add(
                                     egui::TextEdit::singleline(&mut self.sizes[i])
+                                        .horizontal_align(egui::Align::RIGHT)
                                         .desired_width(80.0),
                                 );
                             });
@@ -791,14 +923,37 @@ impl eframe::App for App {
                         let mut display_mass = if (1..=10).contains(&self.type_id) {
                             self.catalog
                                 .get(self.section)
-                                .map_or(String::new(), |s| s.mo.to_string())
+                                .filter(|s| s.typeid == self.type_id)
+                                .map(|s| {
+                                    let saved = self.doc.selected.and_then(|i| self.doc.rows.get(i))
+                                        .filter(|r| r.kind == 2 && r.type_id == self.type_id)
+                                        .filter(|r| [s.size1, s.size2, s.size3, s.size4]
+                                            .iter().zip(r.sizes.iter()).all(|(size, value)|
+                                                size.to_string().parse::<Decimal>()
+                                                    .is_ok_and(|parsed| parsed.to_string() == value.to_string())));
+                                    saved.map_or_else(|| s.mo.to_string(), |r| r.mass.to_string())
+                                })
                         } else if self.type_id == 91 {
                             self.custom_rows
                                 .get(self.custom_selected)
-                                .map_or(String::new(), |s| s.mass.to_string())
+                                .map(|s| {
+                                    let saved = self.doc.selected.and_then(|i| self.doc.rows.get(i))
+                                        .filter(|r| r.kind == 2 && r.type_id == 91
+                                            && r.sizes[0].to_string() == s.id.to_string());
+                                    saved.map_or_else(|| s.mass.to_string(), |r| r.mass.to_string())
+                                })
                         } else {
-                            self.mass.clone()
-                        };
+                            Some(self.mass.clone())
+                        }
+                        .unwrap_or_else(|| {
+                            // ASSUMPTION: An unmatched existing record displays
+                            // its stored mass until the user selects a replacement.
+                            self.doc
+                                .selected
+                                .and_then(|i| self.doc.rows.get(i))
+                                .filter(|r| r.kind == 2 && r.type_id == self.type_id)
+                                .map_or(String::new(), |r| r.mass.to_string())
+                        });
                         ui.horizontal(|ui| {
                             ui.spacing_mut().item_spacing.x = 1.0;
                             ui.add_sized([80.0, 21.0], egui::Label::new("mo (kg/m) ...."));
@@ -806,12 +961,15 @@ impl eframe::App for App {
                                 ui.add_enabled(
                                     false,
                                     egui::TextEdit::singleline(&mut display_mass)
+                                        .horizontal_align(egui::Align::RIGHT)
                                         .desired_width(80.0),
                                 );
                             } else {
                                 // ASSUMPTION: Keep HA manual mass entry for noncatalog types until original behavior is verified.
                                 ui.add(
-                                    egui::TextEdit::singleline(&mut self.mass).desired_width(80.0),
+                                    egui::TextEdit::singleline(&mut self.mass)
+                                        .horizontal_align(egui::Align::RIGHT)
+                                        .desired_width(80.0),
                                 );
                             }
                         });
@@ -819,15 +977,23 @@ impl eframe::App for App {
                             ui.spacing_mut().item_spacing.x = 1.0;
                             ui.add_sized([80.0, 21.0], egui::Label::new("L ................"));
                             ui.add(
-                                egui::TextEdit::singleline(&mut self.length).desired_width(80.0),
+                                egui::TextEdit::singleline(&mut self.length)
+                                    .horizontal_align(egui::Align::RIGHT)
+                                    .desired_width(80.0),
                             );
                         });
                     });
                     ui.horizontal(|ui| {
                         if ui.add_sized([73.0, 84.0], action_button("Add")).clicked() {
-                            match self.statistic() {
+                            match self.statistic(false) {
                                 Ok(row) => {
                                     self.doc.insert_before_hidden(row, &mut self.insert_at);
+                                    // The inserted row can belong to a different
+                                    // component than the previously selected row.
+                                    if let Some(header) = self.doc.selected_component() {
+                                        self.group_name = self.doc.rows[header].label.clone();
+                                        self.group_count = self.doc.rows[header].quantity.to_string();
+                                    }
                                     if let Ok(n) = self.label.parse::<i32>() {
                                         self.label = n.saturating_add(1).to_string();
                                     }
@@ -851,14 +1017,18 @@ impl eframe::App for App {
                                             Err(_) => self.error = "Số lượng không hợp lệ".into(),
                                         }
                                     } else if self.doc.rows[i].kind == 2 {
-                                        match self.statistic() {
+                                        match self.statistic(true) {
                                             Ok(row) => {
                                                 self.doc.rows[i] = row;
                                                 self.dirty = true
                                             }
                                             Err(e) => self.error = e,
                                         }
+                                    } else {
+                                        self.error = "Loại dòng không được hỗ trợ.".into();
                                     }
+                                } else {
+                                    self.error = "Chưa chọn dòng.".into();
                                 }
                             }
                             if ui
@@ -880,6 +1050,8 @@ impl eframe::App for App {
                                         self.doc.selected = None;
                                     }
                                     self.dirty = true;
+                                } else {
+                                    self.error = "Chưa chọn dòng thống kê.".into();
                                 }
                             }
                         });
@@ -910,19 +1082,9 @@ impl eframe::App for App {
                                         );
                                         let painter = ui.painter();
                                         let component = row.kind == 1;
-                                        painter.rect_filled(
-                                            rect,
-                                            0,
-                                            if component {
-                                                Color32::from_rgb(56, 142, 60)
-                                            } else {
-                                                Color32::WHITE
-                                            },
-                                        );
-                                        let row_border = egui::Stroke::new(
-                                            1.0,
-                                            Color32::from_rgb(165, 214, 167),
-                                        );
+                                        painter.rect_filled(rect, 0, Color32::WHITE);
+                                        let row_border =
+                                            egui::Stroke::new(1.0, Color32::from_gray(190));
                                         painter.rect_stroke(
                                             rect,
                                             0,
@@ -930,7 +1092,7 @@ impl eframe::App for App {
                                             egui::StrokeKind::Inside,
                                         );
                                         let text_color = if component {
-                                            Color32::WHITE
+                                            Color32::BLUE
                                         } else {
                                             Color32::from_rgb(33, 33, 33)
                                         };
@@ -958,21 +1120,9 @@ impl eframe::App for App {
                                                 egui::pos2(rect.left() + right, rect.bottom()),
                                             );
                                             let clipped = painter.with_clip_rect(cell);
-                                            let right_aligned = component && left > 0.0;
                                             clipped.text(
-                                                egui::pos2(
-                                                    if right_aligned {
-                                                        cell.right() - 6.0
-                                                    } else {
-                                                        cell.left() + 4.0
-                                                    },
-                                                    cell.center().y,
-                                                ),
-                                                if right_aligned {
-                                                    egui::Align2::RIGHT_CENTER
-                                                } else {
-                                                    egui::Align2::LEFT_CENTER
-                                                },
+                                                egui::pos2(cell.left() + 4.0, cell.center().y),
+                                                egui::Align2::LEFT_CENTER,
                                                 text,
                                                 font.clone(),
                                                 text_color,
@@ -988,10 +1138,7 @@ impl eframe::App for App {
                                             painter.rect_stroke(
                                                 rect,
                                                 0,
-                                                egui::Stroke::new(
-                                                    3.0,
-                                                    Color32::from_rgb(139, 195, 74),
-                                                ),
+                                                egui::Stroke::new(3.0, Color32::RED),
                                                 egui::StrokeKind::Inside,
                                             );
                                         }
@@ -1009,11 +1156,21 @@ impl eframe::App for App {
                         if enabled {
                             self.insert_at = self.doc.selected;
                             if let Some(i) = self.insert_at {
-                                self.doc.selected = i.checked_sub(1);
+                                if let Some(previous) = i.checked_sub(1) {
+                                    self.selected(previous);
+                                } else {
+                                    self.doc.selected = None;
+                                }
+                            } else {
+                                self.error = "Chọn dòng trước khi bật Power Insert.".into();
                             }
                         } else {
                             self.insert_at = None;
-                            self.doc.selected = self.doc.rows.len().checked_sub(1);
+                            if let Some(last) = self.doc.rows.len().checked_sub(1) {
+                                self.selected(last);
+                            } else {
+                                self.doc.selected = None;
+                            }
                         }
                     }
                 });
@@ -1044,6 +1201,38 @@ impl eframe::App for App {
                     }
                 });
         }
+        if self.show_about {
+            // ASSUMPTION: Constructor coordinates are known, but the original
+            // runtime values and event handlers remain protected and unverified.
+            let mut close = false;
+            egui::Window::new("Giới thiệu")
+                .open(&mut self.show_about)
+                .default_size([401.0, 458.0])
+                .resizable(false)
+                .collapsible(false)
+                .show(ui.ctx(), |ui| {
+                    ui.group(|ui| {
+                        ui.set_min_size(egui::vec2(379.0, 405.0));
+                        ui.label("Phần mềm thống kê thép hình");
+                        ui.label("Phiên bản: ...");
+                        ui.hyperlink_to("https://ketcausoft.com", "https://ketcausoft.com");
+                        ui.separator();
+                        ui.label("Sản phẩm của: Công ty TNHH Kết Cấu WEFLY");
+                        ui.hyperlink_to("https://wefly-str.com", "https://wefly-str.com");
+                        ui.label("Tác giả: Hồ Việt Hùng");
+                        ui.separator();
+                        ui.label("Thời hạn sử dụng: ...");
+                        ui.with_layout(egui::Layout::bottom_up(egui::Align::RIGHT), |ui| {
+                            close = ui
+                                .add_sized([85.0, 34.0], egui::Button::new("Thoát"))
+                                .clicked();
+                        });
+                    });
+                });
+            if close {
+                self.show_about = false;
+            }
+        }
         if self.show_picker {
             let mut chosen = None;
             egui::Window::new("Chon loai thep")
@@ -1072,6 +1261,14 @@ impl eframe::App for App {
                                                     .fit_to_exact_size(egui::vec2(46.0, 46.0)),
                                             ),
                                         )
+                                        .clicked()
+                                    {
+                                        chosen = Some(id);
+                                    }
+                                } else if id != 0 {
+                                    // Keep every type selectable if its image asset is missing.
+                                    if ui
+                                        .add_sized([52.0, 52.0], egui::Button::new(id.to_string()))
                                         .clicked()
                                     {
                                         chosen = Some(id);
@@ -1106,78 +1303,82 @@ impl eframe::App for App {
             egui::Window::new("Dữ liệu tùy chỉnh")
                 .id(egui::Id::unique("stk-custom-data-list"))
                 .open(&mut list_open)
-                .default_size([546.0, 620.0])
+                .default_size([542.0, 603.0])
                 .resizable(false)
                 .collapsible(false)
                 .show(ui.ctx(), |ui| {
                     if custom_entry_open {
                         ui.disable();
                     }
-                    // Archive positions the grid 32 px from the left and 56 px from the top.
-                    ui.add_space(32.0);
+                    // The original constructor places the grid at (17, 19).
+                    ui.add_space(11.0);
                     ui.horizontal_top(|ui| {
-                        ui.add_space(24.0);
+                        ui.add_space(9.0);
                         egui::Frame::new()
                             .fill(Color32::from_gray(169))
                             .stroke(egui::Stroke::new(1.0, Color32::from_gray(128)))
                             .show(ui, |ui| {
-                                ui.set_width(411.0);
-                                ui.spacing_mut().item_spacing.y = 0.0;
-                                ui.horizontal(|ui| {
-                                    ui.spacing_mut().item_spacing.x = 0.0;
-                                    ui.add_sized([51.0, 24.0], egui::Label::new("STT"));
-                                    ui.add_sized([194.0, 24.0], egui::Label::new("Tên"));
-                                    ui.add_sized([106.0, 24.0], egui::Label::new("Mo (kG/m)"));
-                                });
-                                egui::ScrollArea::vertical()
-                                    .max_height(473.0)
-                                    .min_scrolled_height(473.0)
-                                    .show(ui, |ui| {
-                                        ui.vertical(|ui| {
-                                            ui.spacing_mut().item_spacing.y = 0.0;
-                                            for (i, row) in rows.iter_mut().enumerate() {
-                                                let selected = self.custom_cursor == Some(i);
-                                                ui.horizontal(|ui| {
-                                                    ui.spacing_mut().item_spacing.x = 0.0;
-                                                    let id = ui.add_sized(
-                                                        [51.0, 24.0],
-                                                        egui::Button::selectable(
-                                                            selected,
-                                                            row.id.to_string(),
-                                                        ),
-                                                    );
-                                                    let name = ui.add_sized(
-                                                        [194.0, 24.0],
-                                                        egui::TextEdit::singleline(&mut row.name),
-                                                    );
-                                                    let mass = ui.add_sized(
-                                                        [106.0, 24.0],
-                                                        egui::TextEdit::singleline(
-                                                            &mut self.custom_mass_edits[i],
-                                                        ),
-                                                    );
-                                                    if id.clicked()
-                                                        || name.gained_focus()
-                                                        || mass.gained_focus()
-                                                    {
-                                                        self.custom_cursor = Some(i);
-                                                    }
-                                                });
-                                            }
-                                        });
+                                ui.vertical(|ui| {
+                                    ui.set_width(413.0);
+                                    ui.spacing_mut().item_spacing.y = 0.0;
+                                    ui.horizontal(|ui| {
+                                        ui.spacing_mut().item_spacing.x = 0.0;
+                                        ui.add_sized([51.0, 24.0], egui::Label::new("STT"));
+                                        ui.add_sized([194.0, 24.0], egui::Label::new("Tên"));
+                                        ui.add_sized([106.0, 24.0], egui::Label::new("Mo (kG/m)"));
                                     });
+                                    egui::ScrollArea::vertical()
+                                        .max_height(486.0)
+                                        .min_scrolled_height(486.0)
+                                        .show(ui, |ui| {
+                                            ui.vertical(|ui| {
+                                                ui.spacing_mut().item_spacing.y = 0.0;
+                                                for (i, row) in rows.iter_mut().enumerate() {
+                                                    let selected = self.custom_cursor == Some(i);
+                                                    ui.horizontal(|ui| {
+                                                        ui.spacing_mut().item_spacing.x = 0.0;
+                                                        let id = ui.add_sized(
+                                                            [51.0, 24.0],
+                                                            egui::Button::selectable(
+                                                                selected,
+                                                                row.id.to_string(),
+                                                            ),
+                                                        );
+                                                        let name = ui.add_sized(
+                                                            [194.0, 24.0],
+                                                            egui::TextEdit::singleline(
+                                                                &mut row.name,
+                                                            ),
+                                                        );
+                                                        let mass = ui.add_sized(
+                                                            [106.0, 24.0],
+                                                            egui::TextEdit::singleline(
+                                                                &mut self.custom_mass_edits[i],
+                                                            ),
+                                                        );
+                                                        if id.clicked()
+                                                            || name.gained_focus()
+                                                            || mass.gained_focus()
+                                                        {
+                                                            self.custom_cursor = Some(i);
+                                                        }
+                                                    });
+                                                }
+                                            });
+                                        });
+                                });
                             });
                         ui.add_space(9.0);
                         ui.vertical(|ui| {
-                            ui.spacing_mut().item_spacing.y = 16.0;
+                            ui.spacing_mut().item_spacing.y = 4.0;
                             if ui
-                                .add_sized([85.0, 42.0], egui::Button::new("Thêm"))
+                                .add_sized([87.0, 47.0], egui::Button::new("Thêm"))
                                 .clicked()
                             {
                                 self.custom_entry = Some((None, String::new(), "0.00".into()));
                             }
                             if ui
-                                .add_sized([85.0, 42.0], egui::Button::new("Hiệu chỉnh"))
+                                .add_sized([87.0, 47.0], egui::Button::new("Hiệu chỉnh"))
                                 .clicked()
                             {
                                 if let Some(i) = self.custom_cursor.filter(|i| *i < rows.len()) {
@@ -1189,7 +1390,7 @@ impl eframe::App for App {
                                 }
                             }
                             if ui
-                                .add_sized([85.0, 42.0], egui::Button::new("Xóa"))
+                                .add_sized([87.0, 47.0], egui::Button::new("Xóa"))
                                 .clicked()
                             {
                                 if let Some(i) = self.custom_cursor.filter(|i| *i < rows.len()) {
@@ -1198,14 +1399,14 @@ impl eframe::App for App {
                             }
                         });
                     });
-                    ui.add_space(10.0);
+                    ui.add_space(14.0);
                     ui.horizontal_centered(|ui| {
-                        ui.add_space(((ui.available_width() - 178.0) / 2.0).max(0.0));
+                        ui.add_space(174.0);
                         accept = ui
-                            .add_sized([85.0, 44.0], egui::Button::new("Hoàn thành"))
+                            .add_sized([87.0, 49.0], egui::Button::new("Hoàn thành"))
                             .clicked();
                         cancel = ui
-                            .add_sized([85.0, 44.0], egui::Button::new("Hủy bỏ"))
+                            .add_sized([87.0, 49.0], egui::Button::new("Hủy bỏ"))
                             .clicked();
                     });
                     if manager_was_open && !custom_entry_open {
@@ -1217,6 +1418,9 @@ impl eframe::App for App {
                 self.custom_editor = None;
             } else if accept {
                 let selected_id = self.custom_preferred_id;
+                // Preserve identity across deletion and reordering; an absent
+                // saved ID must not silently select a different section.
+                let previous_id = self.custom_rows.get(self.custom_selected).map(|row| row.id);
                 let parsed_masses: Result<Vec<f64>, _> = self
                     .custom_mass_edits
                     .iter()
@@ -1239,8 +1443,12 @@ impl eframe::App for App {
                         self.custom_original = Some(bytes);
                         self.custom_rows = rows.clone();
                         self.custom_selected = selected_id
+                            .or(previous_id)
                             .and_then(|id| self.custom_rows.iter().position(|row| row.id == id))
                             .unwrap_or_else(|| {
+                                if previous_id.is_some() || self.custom_selected == usize::MAX {
+                                    return usize::MAX;
+                                }
                                 if self.custom_selected < self.custom_rows.len() {
                                     self.custom_selected
                                 } else {
@@ -1260,35 +1468,35 @@ impl eframe::App for App {
             egui::Window::new("Dữ liệu tùy chỉnh")
                 .id(egui::Id::unique("stk-custom-data-editor"))
                 .open(&mut editor_open)
-                .default_size([369.0, 230.0])
+                .default_size([376.0, 216.0])
                 .resizable(false)
                 .collapsible(false)
                 .show(ui.ctx(), |ui| {
                     if error_open {
                         ui.disable();
                     }
-                    ui.add_space(16.0);
+                    ui.add_space(2.0);
                     ui.group(|ui| {
-                        ui.set_min_width(333.0);
-                        ui.set_min_height(113.0);
+                        ui.set_min_width(339.0);
+                        ui.set_min_height(122.0);
                         ui.add_space(12.0);
                         ui.horizontal(|ui| {
                             ui.add_sized([75.0, 20.0], egui::Label::new("Tên"));
-                            ui.add(egui::TextEdit::singleline(name).desired_width(176.0));
+                            ui.add(egui::TextEdit::singleline(name).desired_width(178.0));
                         });
                         ui.horizontal(|ui| {
                             ui.add_sized([75.0, 20.0], egui::Label::new("Mo (kG/m)"));
-                            ui.add(egui::TextEdit::singleline(mass).desired_width(85.0));
+                            ui.add(egui::TextEdit::singleline(mass).desired_width(87.0));
                         });
                     });
                     ui.add_space(16.0);
                     ui.horizontal_centered(|ui| {
                         ui.add_space(((ui.available_width() - 178.0) / 2.0).max(0.0));
                         ok = ui
-                            .add_sized([85.0, 45.0], egui::Button::new("Hoàn thành"))
+                            .add_sized([87.0, 49.0], egui::Button::new("Hoàn thành"))
                             .clicked();
                         cancel = ui
-                            .add_sized([85.0, 45.0], egui::Button::new("Hủy bỏ"))
+                            .add_sized([87.0, 49.0], egui::Button::new("Hủy bỏ"))
                             .clicked();
                     });
                     if entry_was_open && !error_open {
@@ -1302,33 +1510,37 @@ impl eframe::App for App {
                 let mass_text = mass.trim().replace(',', ".");
                 match (name.trim().is_empty(), mass_text.parse::<f64>()) {
                     (false, Ok(m)) if m.is_finite() && !name.contains(['$', '\r', '\n']) => {
+                        let mut completed = true;
                         if let Some(rows) = &mut self.custom_editor {
                             if let Some(i) = *index {
                                 if let Some(row) = rows.get_mut(i) {
                                     row.name = name.trim().into();
                                     row.mass = m;
-                                    self.custom_mass_edits[i] = format!("{m:.2}");
+                                    self.custom_mass_edits[i] = m.to_string();
                                 }
                             } else {
-                                let id = rows
-                                    .iter()
-                                    .map(|r| r.id)
-                                    .max()
-                                    .unwrap_or(0)
-                                    .saturating_add(1);
-                                rows.push(CustomSection {
-                                    id,
-                                    name: name.trim().into(),
-                                    mass: m,
-                                });
-                                self.custom_mass_edits.push(format!("{m:.2}"));
-                                self.custom_cursor = Some(rows.len() - 1);
-                                if self.type_id == 91 {
-                                    self.custom_preferred_id = Some(id);
+                                let next_id =
+                                    rows.iter().map(|r| r.id).max().unwrap_or(0).checked_add(1);
+                                if let Some(id) = next_id {
+                                    rows.push(CustomSection {
+                                        id,
+                                        name: name.trim().into(),
+                                        mass: m,
+                                    });
+                                    self.custom_mass_edits.push(m.to_string());
+                                    self.custom_cursor = Some(rows.len() - 1);
+                                    if self.type_id == 91 {
+                                        self.custom_preferred_id = Some(id);
+                                    }
+                                } else {
+                                    self.error = "Không còn mã dữ liệu tùy chỉnh hợp lệ".into();
+                                    completed = false;
                                 }
                             }
                         }
-                        self.custom_entry = None;
+                        if completed {
+                            self.custom_entry = None;
+                        }
                     }
                     _ => self.error = "Tên hoặc Mo không hợp lệ".into(),
                 }
@@ -1374,7 +1586,6 @@ impl eframe::App for App {
                     if index < rows.len() && index < self.custom_mass_edits.len() {
                         if self.custom_preferred_id == Some(rows[index].id) {
                             self.custom_preferred_id = None;
-                            self.custom_selected = index;
                         }
                         rows.remove(index);
                         self.custom_mass_edits.remove(index);
@@ -1413,7 +1624,7 @@ fn main() -> eframe::Result {
         Box::new(|cc| {
             cc.egui_ctx.set_theme(egui::Theme::Light);
             let mut style = (*cc.egui_ctx.style_of(egui::Theme::Light)).clone();
-            style.visuals.panel_fill = Color32::WHITE;
+            style.visuals.panel_fill = Color32::from_gray(240);
             style.visuals.extreme_bg_color = Color32::WHITE;
             style.visuals.widgets.inactive.bg_stroke =
                 egui::Stroke::new(1.0, Color32::from_gray(130));
@@ -1459,7 +1670,7 @@ mod tests {
             count: "2".into(),
             ..Default::default()
         };
-        let row = app.statistic().unwrap();
+        let row = app.statistic(false).unwrap();
         assert_eq!(row.type_id, 99);
         assert_eq!(row.mass.to_string(), "1.85");
         assert_eq!(row.length, 200);
@@ -1476,7 +1687,7 @@ mod tests {
             name: "D20".into(),
             mass: 2.47,
         }];
-        let row = app.statistic().unwrap();
+        let row = app.statistic(false).unwrap();
         assert_eq!(row.sizes[0].coefficient, 7);
         assert_eq!(row.mass.to_string(), "2.47");
     }

@@ -119,14 +119,29 @@ internal static class StkRowPlan
 
                 // The group header quantity (SL) multiplies every row: SL 2 means two assemblies.
                 int groupQty = group.Header.Quantity;
-                int totalQty = detail.Quantity * groupQty;
+                long totalQty = (long)detail.Quantity * groupQty;
                 decimal tcd = (decimal)detail.LengthValue * totalQty / 1000m;
-                decimal tlPerAssembly = Math.Round(
-                    detail.MoValue * ((decimal)detail.LengthValue * detail.Quantity / 1000m),
-                    roundingDigits,
-                    MidpointRounding.AwayFromZero);
-                decimal tl = tlPerAssembly * groupQty;
-                sumTl += tl;
+                // ASSUMPTION stk-lisp-special-mass: extend sampled helper formulas using HA Config precision.
+                decimal? area = detail.ElementTypeCode == 12 ? detail.Length1 * detail.Length2 :
+                    detail.ElementTypeCode == 98 ? detail.Length1 : (decimal?)null;
+                decimal? tl;
+                if (detail.ElementTypeCode == 13) tl = null;
+                else if (detail.ElementTypeCode == 12 || detail.ElementTypeCode == 98)
+                    tl = Math.Round(detail.Length1 * detail.Length2 * (detail.ElementTypeCode == 12 ? detail.Length3 : 1m) * 7850m / 1000000000m * totalQty,
+                        roundingDigits, MidpointRounding.AwayFromZero);
+                else if (detail.ElementTypeCode == 11)
+                {
+                    decimal section = 2m * detail.Length2 * detail.Length4 + (detail.Length1 - 2m * detail.Length4) * detail.Length3;
+                    tl = Math.Round(section * 7850m / 1000000m * detail.LengthValue / 1000m * totalQty,
+                        roundingDigits, MidpointRounding.AwayFromZero);
+                }
+                else
+                {
+                    decimal tlPerAssembly = Math.Round(detail.MoValue * ((decimal)detail.LengthValue * detail.Quantity / 1000m),
+                        roundingDigits, MidpointRounding.AwayFromZero);
+                    tl = tlPerAssembly * groupQty;
+                }
+                if (tl.HasValue) sumTl += tl.Value;
 
                 blocks.Add(new BlockPlan
                 {
@@ -140,10 +155,10 @@ internal static class StkRowPlan
                         { "DAI", detail.LengthValue.ToString(CultureInfo.InvariantCulture) },
                         { "SL1", detail.Quantity.ToString(CultureInfo.InvariantCulture) },
                         { "SLA", totalQty.ToString(CultureInfo.InvariantCulture) },
-                        { "TL", StkRoundingSettings.Format(tl, roundingDigits) },
+                        { "TL", tl.HasValue ? StkRoundingSettings.Format(tl.Value, roundingDigits) : "-" },
                         { "TYPE", detail.ElementTypeCode.ToString(CultureInfo.InvariantCulture) },
-                        { "TCD", tcd.ToString("0.###", CultureInfo.InvariantCulture) },
-                        { "TDT", "-" }
+                        { "TCD", area.HasValue || detail.ElementTypeCode == 13 ? "-" : tcd.ToString("0.############################", CultureInfo.InvariantCulture) },
+                        { "TDT", area.HasValue ? (area.Value * totalQty / 1000000m).ToString("0.############################", CultureInfo.InvariantCulture) : "-" }
                     }
                 });
                 rowYs.Add(y);
@@ -187,46 +202,53 @@ internal static class StkRowPlan
     {
         error = null;
         show = null;
-        string l1 = F(r.Length1), l2 = F(r.Length2), l3 = F(r.Length3), l4 = F(r.Length4);
-
-        switch (r.ElementTypeCode)
+        if (r.ElementTypeCode != 91)
         {
-            case 1: show = "L-" + l1 + "x" + l2; return true;
-            case 3: show = "H-" + l1 + "x" + l2; return true;
-            case 4: show = "H-" + l1 + "x" + l2 + "x" + l3 + "x" + l4; return true;
-            case 8: show = "C-" + l1 + "x" + l2 + "x" + l3 + "x" + l4; return true;
-            // ASSUMPTION stk-lisp-standard-designation: reuse the archived HA STK designation fallback.
-            case 2:
-            case 5:
-            case 6:
-            case 7:
-            case 9:
-            case 10:
-                string prefix = r.ElementTypeCode == 2 ? "L" :
-                    r.ElementTypeCode == 5 || r.ElementTypeCode == 6 ? "C" :
-                    r.ElementTypeCode == 7 ? "Hộp" : r.ElementTypeCode == 9 ? "Z" : "Pile";
-                var sizes = new[] { r.Length1, r.Length2, r.Length3, r.Length4 }
-                    .Where(value => value != 0m).Select(F);
-                show = prefix + "-" + string.Join("x", sizes);
-                return true;
-            case 91:
-                int index = (int)decimal.Truncate(r.Length1);
-                CatalogEntry entry;
-                if (catalog != null && catalog.TryGetValue(index, out entry))
-                {
-                    show = entry.Name;
-                    return true;
-                }
-                error = $"Loại 91 dòng '{r.Label}': không có STT {index} trong {CatalogPath}.";
-                return false;
-            default:
-                error = $"Loại phần tử {r.ElementTypeCode} (dòng '{r.Label}') chưa có quy tắc; không vẽ.";
-                return false;
+            show = FormatStandardDesignation(r.ElementTypeCode, r.Length1, r.Length2, r.Length3, r.Length4, r.MoValue);
+            if (show != null) return true;
+            error = $"Loại phần tử {r.ElementTypeCode} (dòng '{r.Label}') chưa có quy tắc; không vẽ.";
+            return false;
+        }
+        if (r.Length1 < 1m || r.Length1 > int.MaxValue || decimal.Truncate(r.Length1) != r.Length1)
+        {
+            error = $"Loại 91 dòng '{r.Label}': STT dữ liệu tùy chỉnh không hợp lệ.";
+            return false;
+        }
+        int index = (int)r.Length1;
+        if (catalog != null && catalog.TryGetValue(index, out CatalogEntry entry))
+        {
+            show = entry.Name;
+            return true;
+        }
+        error = $"Loại 91 dòng '{r.Label}': không có STT {index} trong {CatalogPath}.";
+        return false;
+    }
+
+    // Sampled original formatter; decimal rendering and special-type drawing remain subject to verification.
+    internal static string FormatStandardDesignation(int type, decimal a, decimal b, decimal c, decimal d, decimal mo)
+    {
+        string first = F(a), second = F(b), third = F(c), fourth = F(d);
+        switch (type)
+        {
+            case 1: return "L-" + first + "x" + second;
+            case 2: return "L-" + first + "x" + second + "x" + third;
+            case 3: return "H-" + first + "x" + second;
+            case 4: case 11: return "H-" + first + "x" + second + "x" + third + "x" + fourth;
+            case 5: case 6: return "C-" + first + "x" + second;
+            case 7: return "Hộp-" + first + "x" + second + "x" + third;
+            case 8: return "C-" + first + "x" + second + "x" + third + "x" + fourth;
+            case 9: return "Z-" + first + "x" + second + "x" + third + "x" + fourth;
+            case 10: return "Pile-" + first + "x" + second;
+            case 12: return "-" + first + "x" + second + "x" + third;
+            case 13: return "Bolt M-" + first;
+            case 98: return "S x t -" + first + "x" + second;
+            case 99: return "Mo-" + F(mo);
+            default: return null;
         }
     }
 
     private static string F(decimal value)
-        => value.ToString("0.###", CultureInfo.InvariantCulture);
+        => value.ToString("0.############################", CultureInfo.InvariantCulture);
 
     // Writes attribute values into a freshly inserted block reference.
     internal static void FillAttributes(Transaction transaction, BlockReference reference, Dictionary<string, string> values)

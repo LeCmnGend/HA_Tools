@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T01:27:43+07:00",
-  "last_event_id": "stk-desktop-release-tests-20261207",
+  "created_at": "2026-12-07T01:54:12+07:00",
+  "last_event_id": "stk-lisp-net48-build-deploy-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -15,12 +15,12 @@
       "size": 686
     },
     "DECISIONS.md": {
-      "sha256": "0d22f8da75aa89b9df12f78a9fbebbc6b36db57fa5a47a7fd0293521734b6d16",
-      "size": 34620
+      "sha256": "43e1d231b295400013cd67a0eaa337e277fde177f7d365d3caf3dddd9b616075",
+      "size": 36985
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "c16f3849a7c9531ec739390bdc7e5d3cca6707424df1da97b32e46e5f4315f8e",
-      "size": 7408
+      "sha256": "8fa1eb475194fcf1751752061202586a92a13b11510cd8f10e73920d3cd2c97f",
+      "size": 7442
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "dac7aa49e22d74b429eb9f6f879fc24de8f22d7e27f0ce0d1d71fb8bc2ef9366",
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "311235400101780376c9451323d5e10a5d34dec046b9e2cfe49688a16ae8cfe4",
+      "sha256": "1937e27c9cf289d81305b8ca6b551a3532d197ac18168feb133be4a48af1ae08",
       "size": 438
     },
     "WORK_LOG.md": {
-      "sha256": "6b0f5df114d866de6619c300c3a0bab91fd486a6f2b824fa5abc84ba06678ded",
-      "size": 169759
+      "sha256": "35cde60d84e3effa6405c6994a1ef6c6355b873315fe1a6339ba79c514d3ad1d",
+      "size": 190316
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T01:27:43+07:00"
+  "state_updated_at": "2026-12-07T01:54:12+07:00"
 }

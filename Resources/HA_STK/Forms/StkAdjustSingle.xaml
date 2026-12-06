@@ -294,6 +294,8 @@
                 <RowDefinition Height="Auto" />
                 <RowDefinition Height="Auto" />
                 <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
               </Grid.RowDefinitions>
               <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
@@ -308,6 +310,15 @@
               <TextBox Name="txtMo" Grid.Row="3" Grid.Column="1" Margin="0,2" Width="80" HorizontalAlignment="Right" TextAlignment="Right" IsReadOnly="True" IsEnabled="False" />
               <Label Grid.Row="4" Grid.Column="0" Margin="0,2" VerticalAlignment="Center" Content="L" Foreground="#FF000000" />
               <TextBox Name="txtDAI" Grid.Row="4" Grid.Column="1" Margin="0,2" Width="80" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="3" />
+              <StackPanel Name="dimensionsPanel" Grid.Row="5" Grid.ColumnSpan="2" Visibility="Collapsed">
+                <DockPanel Name="dimension1"><TextBlock Name="lblSize1" Text="S1" /><TextBox Name="txtSize1" Width="80" HorizontalAlignment="Right" /></DockPanel>
+                <DockPanel Name="dimension2"><TextBlock Name="lblSize2" Text="S2" /><TextBox Name="txtSize2" Width="80" HorizontalAlignment="Right" /></DockPanel>
+                <DockPanel Name="dimension3"><TextBlock Name="lblSize3" Text="S3" /><TextBox Name="txtSize3" Width="80" HorizontalAlignment="Right" /></DockPanel>
+                <DockPanel Name="dimension4"><TextBlock Name="lblSize4" Text="S4" /><TextBox Name="txtSize4" Width="80" HorizontalAlignment="Right" /></DockPanel>
+              </StackPanel>
+              <DockPanel Name="scalePanel" Grid.Row="6" Grid.ColumnSpan="2" Visibility="Collapsed">
+                <TextBlock Text="Tỉ lệ chèn" /><TextBox Name="txtScale" Width="80" HorizontalAlignment="Right" Text="1" />
+              </DockPanel>
             </Grid>
           </Grid>
         </Border>

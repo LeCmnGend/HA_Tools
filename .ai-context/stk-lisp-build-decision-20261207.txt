@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk-lisp-build-authorized: Build HA_STK_lisp and fix compilation errors; follow the existing successful-build deploy, commit and push rules. | user (English translation): "Build and fix any compilation errors." | verbatim source: .ai-context/stk-lisp-build-user-20261207.txt | why: user explicitly authorized the current build.

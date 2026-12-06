@@ -16,8 +16,8 @@ public sealed class HaStkCommands
     public void Stk1() => StartStk1Flow();
 
     [CommandMethod("Import_STK1")]
-    // ASSUMPTION stk-lisp-import-routing: shared file-picker flow is retained pending original import-path recovery.
-    public void ImportStk() => StartStk1Flow();
+    // ASSUMPTION stk-lisp-import-routing: keep the HA file-picker fallback if the default export is missing.
+    public void ImportStk() => StartStk1Flow(@"C:\Ketcausoft\Com\STK Export.stk");
 
     [CommandMethod("Import_STK_v21")]
     public void ImportStkV2() => StartStk1Flow();
@@ -66,20 +66,25 @@ public sealed class HaStkCommands
     }
 
     [CommandMethod("TongHopThepstk2old1", CommandFlags.UsePickSet)]
-    [CommandMethod("TST21", CommandFlags.UsePickSet)]
     public void SteelSummaryOld()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        if (document != null) StkShapeSummary.Run(document, true);
+    }
+
+    [CommandMethod("TongHopThepstk21", CommandFlags.UsePickSet)]
+    public void SteelSummaryV2()
     {
         Document document = Application.DocumentManager.MdiActiveDocument;
         if (document != null) StkShapeSummary.Run(document);
     }
 
-    [CommandMethod("TongHopThepstk21", CommandFlags.UsePickSet)]
+    // Preserve the user-facing shorthand behavior while mapping the long names to their original output routes.
+    [CommandMethod("TST21", CommandFlags.UsePickSet)]
+    public void SteelSummaryTableAlias() => SteelSummaryV2();
+
     [CommandMethod("TST31", CommandFlags.UsePickSet)]
-    public void SteelSummaryV2()
-    {
-        Document document = Application.DocumentManager.MdiActiveDocument;
-        if (document != null) StkShapeSummary.Run(document, true);
-    }
+    public void SteelSummaryLineAlias() => SteelSummaryOld();
 
     private static void Placeholder(string command)
     {
@@ -87,7 +92,7 @@ public sealed class HaStkCommands
         editor?.WriteMessage($"\nHA_STK: {command} handler is not implemented yet.");
     }
 
-    private static void StartStk1Flow()
+    private static void StartStk1Flow(string defaultPath = null)
     {
         Document document = Application.DocumentManager.MdiActiveDocument;
         Editor editor = document?.Editor;
@@ -101,12 +106,17 @@ public sealed class HaStkCommands
             Multiselect = false
         })
         {
-            if (dialog.ShowDialog() != WinFormsDialogResult.OK || string.IsNullOrWhiteSpace(dialog.FileName)) return;
+            string selectedPath = defaultPath;
+            if (string.IsNullOrWhiteSpace(selectedPath) || !System.IO.File.Exists(selectedPath))
+            {
+                if (dialog.ShowDialog() != WinFormsDialogResult.OK || string.IsNullOrWhiteSpace(dialog.FileName)) return;
+                selectedPath = dialog.FileName;
+            }
 
             StkFileReadResult read;
             try
             {
-                read = StkFileReader.Read(dialog.FileName);
+                read = StkFileReader.Read(selectedPath);
             }
             catch (System.Exception ex)
             {
@@ -124,7 +134,14 @@ public sealed class HaStkCommands
             int roundingDigits;
             try { roundingDigits = StkRoundingSettings.Load().Statistics; }
             catch (System.Exception ex) { editor.WriteMessage("\nHA_STK: không đọc được cấu hình làm tròn: " + ex.Message); return; }
-            if (!StkRowPlan.Build(read, point.Value, roundingDigits, out blockPlan, out textPlan, out planError))
+            bool planReady;
+            try { planReady = StkRowPlan.Build(read, point.Value, roundingDigits, out blockPlan, out textPlan, out planError); }
+            catch (System.Exception ex)
+            {
+                editor.WriteMessage("\nHA_STK STK1: không thể lập bảng thống kê: " + ex.Message);
+                return;
+            }
+            if (!planReady)
             {
                 editor.WriteMessage($"\nHA_STK STK1: {planError}");
                 return;

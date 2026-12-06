@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.Text;
 
@@ -76,7 +77,16 @@ internal static class StkFileReader
 {
     private const int RecordSize = 146;
     private const int NameSize = 50;
-    private static readonly Encoding Ansi = Encoding.GetEncoding(1258);
+    private static readonly Encoding Ansi = CreateAnsiEncoding();
+
+    private static Encoding CreateAnsiEncoding()
+    {
+#if NET10_0_OR_GREATER
+        // ASSUMPTION stk-lisp-cp1258-provider: do not depend on host registration.
+        Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
+#endif
+        return Encoding.GetEncoding(1258);
+    }
 
     public static StkFileReadResult Read(string path)
     {

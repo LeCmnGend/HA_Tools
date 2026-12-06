@@ -56,7 +56,8 @@ internal static class StkSummaryFlow
                     if (tl == null) throw new InvalidOperationException("Block STK thiếu thuộc tính TL.");
                     if (textHeight <= 0 && tl.Height > 0) textHeight = tl.Height;
                     decimal mass = 0;
-                    if (!summary && !decimal.TryParse(tl.TextString, NumberStyles.Float, CultureInfo.CurrentCulture, out mass) &&
+                    // ASSUMPTION stk-lisp-summary-dash-mass: a dash contributes no known mass.
+                    if (!summary && tl.TextString.Trim() != "-" && !decimal.TryParse(tl.TextString, NumberStyles.Float, CultureInfo.CurrentCulture, out mass) &&
                         !decimal.TryParse(tl.TextString, NumberStyles.Float, CultureInfo.InvariantCulture, out mass))
                         throw new InvalidOperationException("Giá trị TL của block STK_UNIT không hợp lệ.");
                     items.Add(new Item { X = block.Position.X, Y = block.Position.Y, Summary = summary, Attribute = tl.ObjectId, Mass = mass });
@@ -127,7 +128,8 @@ internal static class StkSummaryFlow
                 {
                     var attribute = tr.GetObject(attributeId, OpenMode.ForRead) as AttributeReference;
                     if (attribute == null || !attribute.Tag.Equals("TL", StringComparison.OrdinalIgnoreCase)) continue;
-                    if (!decimal.TryParse(attribute.TextString, NumberStyles.Float, CultureInfo.CurrentCulture, out decimal mass) &&
+                    decimal mass = 0m;
+                    if (attribute.TextString.Trim() != "-" && !decimal.TryParse(attribute.TextString, NumberStyles.Float, CultureInfo.CurrentCulture, out mass) &&
                         !decimal.TryParse(attribute.TextString, NumberStyles.Float, CultureInfo.InvariantCulture, out mass))
                         throw new InvalidOperationException("Giá trị TL của block STK_UNIT không hợp lệ.");
                     sum += mass;

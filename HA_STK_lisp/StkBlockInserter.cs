@@ -31,13 +31,28 @@ internal static class StkBlockInserter
             return false;
         }
 
+        using (Transaction transaction = targetDatabase.TransactionManager.StartTransaction())
+        {
+            var targetBlocks = (BlockTable)transaction.GetObject(targetDatabase.BlockTableId, OpenMode.ForRead);
+            if (TryResolve(targetBlocks, blockName, out ObjectId existingId))
+            {
+                var record = (BlockTableRecord)transaction.GetObject(existingId, OpenMode.ForRead);
+                var tags = new List<string>();
+                foreach (ObjectId entityId in record)
+                    if (transaction.GetObject(entityId, OpenMode.ForRead) is AttributeDefinition definition)
+                        tags.Add(definition.Tag);
+                attributeTags = tags.ToArray();
+                transaction.Commit();
+                return true;
+            }
+        }
+
         if (string.IsNullOrWhiteSpace(styleDrawingPath) || !File.Exists(styleDrawingPath))
         {
             error = $"Style drawing is not present: {styleDrawingPath}";
             return false;
         }
 
-        bool targetAlreadyHasBlock = HasDefinition(targetDatabase, blockName);
         using (var styleDatabase = new Database(false, true))
         {
             styleDatabase.ReadDwgFile(
@@ -71,17 +86,14 @@ internal static class StkBlockInserter
                 attributeTags = tags.ToArray();
             }
 
-            if (!targetAlreadyHasBlock)
-            {
-                var sourceIds = new ObjectIdCollection { sourceBlockId };
-                styleDatabase.WblockCloneObjects(
-                    sourceIds,
-                    targetDatabase.BlockTableId,
-                    new IdMapping(),
-                    DuplicateRecordCloning.Ignore,
-                    false);
-                imported = true;
-            }
+            var sourceIds = new ObjectIdCollection { sourceBlockId };
+            styleDatabase.WblockCloneObjects(
+                sourceIds,
+                targetDatabase.BlockTableId,
+                new IdMapping(),
+                DuplicateRecordCloning.Ignore,
+                false);
+            imported = true;
         }
 
         if (HasDefinition(targetDatabase, blockName))
