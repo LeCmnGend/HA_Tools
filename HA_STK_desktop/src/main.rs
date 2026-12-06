@@ -34,7 +34,6 @@ struct App {
     dirty: bool,
     insert_at: Option<usize>,
     show_picker: bool,
-    show_about: bool,
     icons: Vec<(i32, egui::TextureHandle)>,
     custom_rows: Vec<CustomSection>,
     custom_original: Option<Vec<u8>>,
@@ -96,7 +95,6 @@ impl Default for App {
             dirty: false,
             insert_at: None,
             show_picker: false,
-            show_about: false,
             icons: Vec::new(),
             custom_rows,
             custom_original,
@@ -141,6 +139,35 @@ fn action_button(text: &str) -> egui::Button<'_> {
         .fill(Color32::WHITE)
         .stroke(egui::Stroke::new(1.0, Color32::from_gray(210)))
         .corner_radius(0)
+}
+
+fn statistic_button(ui: &mut egui::Ui, size: [f32; 2], text: &str) -> egui::Response {
+    ui.scope(|ui| {
+        // ASSUMPTION: Use Windows-style hover and pressed colors until the
+        // original button states can be observed directly.
+        let widgets = &mut ui.visuals_mut().widgets;
+        for visual in [
+            &mut widgets.inactive,
+            &mut widgets.hovered,
+            &mut widgets.active,
+        ] {
+            visual.corner_radius = egui::CornerRadius::same(3);
+        }
+        widgets.inactive.bg_fill = Color32::WHITE;
+        widgets.inactive.weak_bg_fill = Color32::WHITE;
+        widgets.inactive.bg_stroke = egui::Stroke::new(1.0, Color32::from_gray(210));
+        widgets.hovered.bg_fill = Color32::from_rgb(229, 241, 251);
+        widgets.hovered.weak_bg_fill = widgets.hovered.bg_fill;
+        widgets.hovered.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(0, 120, 215));
+        widgets.active.bg_fill = Color32::from_rgb(204, 228, 247);
+        widgets.active.weak_bg_fill = widgets.active.bg_fill;
+        widgets.active.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(0, 84, 153));
+        ui.add_sized(
+            size,
+            egui::Button::new(egui::RichText::new(text).color(Color32::BLACK)),
+        )
+    })
+    .inner
 }
 
 impl App {
@@ -525,7 +552,7 @@ impl eframe::App for App {
             let size = if expand {
                 [590.0, 700.0]
             } else {
-                [542.0, 603.0]
+                [542.0, 683.0]
             };
             ui.ctx()
                 .send_viewport_cmd(egui::ViewportCommand::InnerSize(size.into()));
@@ -539,11 +566,7 @@ impl eframe::App for App {
             .unwrap_or_else(|| "HA STK - Phần mềm thống kê thép hình".into());
         ui.ctx()
             .send_viewport_cmd(egui::ViewportCommand::Title(title));
-        if self.custom_editor.is_none()
-            && !self.show_picker
-            && !self.show_about
-            && self.error.is_empty()
-        {
+        if self.custom_editor.is_none() && !self.show_picker && self.error.is_empty() {
             let shortcut = |key, shift| {
                 ui.ctx()
                     .input(|i| i.modifiers.ctrl && i.modifiers.shift == shift && i.key_pressed(key))
@@ -607,8 +630,7 @@ impl eframe::App for App {
         }
         let error_was_open = !self.error.is_empty();
         let manager_was_open = self.custom_editor.is_some();
-        let modal_open =
-            manager_was_open || self.show_picker || self.show_about || !self.error.is_empty();
+        let modal_open = manager_was_open || self.show_picker || !self.error.is_empty();
         if ui.ctx().input(|i| i.viewport().close_requested())
             && (modal_open || !self.confirm_discard())
         {
@@ -712,9 +734,6 @@ impl eframe::App for App {
                         ui.close();
                     }
                 });
-                if ui.button("Giới thiệu").clicked() {
-                    self.show_about = true;
-                }
             });
         });
         egui::CentralPanel::default().show(ui, |ui| {
@@ -984,7 +1003,7 @@ impl eframe::App for App {
                         });
                     });
                     ui.horizontal(|ui| {
-                        if ui.add_sized([73.0, 84.0], action_button("Add")).clicked() {
+                        if statistic_button(ui, [73.0, 84.0], "Add").clicked() {
                             match self.statistic(false) {
                                 Ok(row) => {
                                     self.doc.insert_before_hidden(row, &mut self.insert_at);
@@ -1003,9 +1022,7 @@ impl eframe::App for App {
                             }
                         }
                         ui.vertical(|ui| {
-                            if ui
-                                .add_sized([80.0, 40.0], action_button("Modify"))
-                                .clicked()
+                            if statistic_button(ui, [80.0, 40.0], "Modify").clicked()
                             {
                                 if let Some(i) = self.doc.selected {
                                     if self.doc.rows[i].kind == 1 {
@@ -1031,9 +1048,7 @@ impl eframe::App for App {
                                     self.error = "Chưa chọn dòng.".into();
                                 }
                             }
-                            if ui
-                                .add_sized([80.0, 40.0], action_button("Delete"))
-                                .clicked()
+                            if statistic_button(ui, [80.0, 40.0], "Delete").clicked()
                             {
                                 if let Some(i) =
                                     self.doc.selected.filter(|i| self.doc.rows[*i].kind == 2)
@@ -1200,38 +1215,6 @@ impl eframe::App for App {
                         self.error.clear();
                     }
                 });
-        }
-        if self.show_about {
-            // ASSUMPTION: Constructor coordinates are known, but the original
-            // runtime values and event handlers remain protected and unverified.
-            let mut close = false;
-            egui::Window::new("Giới thiệu")
-                .open(&mut self.show_about)
-                .default_size([401.0, 458.0])
-                .resizable(false)
-                .collapsible(false)
-                .show(ui.ctx(), |ui| {
-                    ui.group(|ui| {
-                        ui.set_min_size(egui::vec2(379.0, 405.0));
-                        ui.label("Phần mềm thống kê thép hình");
-                        ui.label("Phiên bản: ...");
-                        ui.hyperlink_to("https://ketcausoft.com", "https://ketcausoft.com");
-                        ui.separator();
-                        ui.label("Sản phẩm của: Công ty TNHH Kết Cấu WEFLY");
-                        ui.hyperlink_to("https://wefly-str.com", "https://wefly-str.com");
-                        ui.label("Tác giả: Hồ Việt Hùng");
-                        ui.separator();
-                        ui.label("Thời hạn sử dụng: ...");
-                        ui.with_layout(egui::Layout::bottom_up(egui::Align::RIGHT), |ui| {
-                            close = ui
-                                .add_sized([85.0, 34.0], egui::Button::new("Thoát"))
-                                .clicked();
-                        });
-                    });
-                });
-            if close {
-                self.show_about = false;
-            }
         }
         if self.show_picker {
             let mut chosen = None;
@@ -1606,7 +1589,7 @@ fn main() -> eframe::Result {
         .ok()
         .map(|i| i.to_rgba8());
     let mut viewport = egui::ViewportBuilder::default()
-        .with_inner_size([542.0, 603.0])
+        .with_inner_size([542.0, 683.0])
         .with_resizable(false);
     if let Some(icon) = icon {
         viewport = viewport.with_icon(egui::IconData {
