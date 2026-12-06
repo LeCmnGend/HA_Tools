@@ -1,0 +1,1 @@
+các logic nào chưa chứng minh được là lệch thì vẫn phải để đấy và ghi rõ assumtion, không được xoá đi lại thành code thiếu

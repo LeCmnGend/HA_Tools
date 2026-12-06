@@ -285,7 +285,7 @@
               <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
             <Border Grid.Column="0" Margin="0,0,10,0" VerticalAlignment="Top" BorderBrush="#FF000000" BorderThickness="1" Background="#FFFFFFFF">
-              <Image Name="imgType" Width="64" Height="64" Stretch="Uniform" Cursor="Hand" ToolTip="Chọn loại thép" />
+              <Image Name="imgType" Width="52" Height="52" Stretch="Uniform" Cursor="Hand" ToolTip="Chọn loại thép" />
             </Border>
             <Grid Grid.Column="1">
               <Grid.RowDefinitions>
@@ -301,13 +301,13 @@
               </Grid.ColumnDefinitions>
               <ComboBox Name="cmbShow" Grid.Row="0" Grid.ColumnSpan="2" Margin="0,0,0,6" IsEditable="True" TabIndex="0" />
               <Label Grid.Row="1" Grid.Column="0" Margin="0,2" VerticalAlignment="Center" Content="Số hiệu" Foreground="#FF000000" />
-              <TextBox Name="txtSH" Grid.Row="1" Grid.Column="1" Margin="0,2" Width="100" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="1" />
+              <TextBox Name="txtSH" Grid.Row="1" Grid.Column="1" Margin="0,2" Width="50" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="1" />
               <Label Grid.Row="2" Grid.Column="0" Margin="0,2" VerticalAlignment="Center" Content="Số lượng" Foreground="#FF000000" />
-              <TextBox Name="txtSL1" Grid.Row="2" Grid.Column="1" Margin="0,2" Width="100" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="2" />
+              <TextBox Name="txtSL1" Grid.Row="2" Grid.Column="1" Margin="0,2" Width="50" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="2" />
               <Label Grid.Row="3" Grid.Column="0" Margin="0,2" VerticalAlignment="Center" Content="mo (kg/m)" Foreground="#FF000000" />
-              <TextBox Name="txtMo" Grid.Row="3" Grid.Column="1" Margin="0,2" Width="100" HorizontalAlignment="Right" TextAlignment="Right" IsReadOnly="True" IsEnabled="False" />
+              <TextBox Name="txtMo" Grid.Row="3" Grid.Column="1" Margin="0,2" Width="80" HorizontalAlignment="Right" TextAlignment="Right" IsReadOnly="True" IsEnabled="False" />
               <Label Grid.Row="4" Grid.Column="0" Margin="0,2" VerticalAlignment="Center" Content="L" Foreground="#FF000000" />
-              <TextBox Name="txtDAI" Grid.Row="4" Grid.Column="1" Margin="0,2" Width="100" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="3" />
+              <TextBox Name="txtDAI" Grid.Row="4" Grid.Column="1" Margin="0,2" Width="80" HorizontalAlignment="Right" TextAlignment="Right" TabIndex="3" />
             </Grid>
           </Grid>
         </Border>

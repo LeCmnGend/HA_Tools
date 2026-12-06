@@ -10,9 +10,10 @@ using Autodesk.AutoCAD.Geometry;
 namespace HA_STK;
 
 // Initial reconstruction from the supplied TST2 example; validate against the original.
+// ASSUMPTION stk-lisp-shape-summary: sorting, stock length and TST31 aggregation remain unverified.
 internal static class StkShapeSummary
 {
-    private sealed class Totals { internal decimal Mass, Length, Area; internal bool HasArea; internal int Type; }
+    private sealed class Totals { internal decimal Mass, Length, Area; internal bool HasArea, HasLength; internal int Type; internal string Name; }
 
     internal static void Run(Document document, bool byLine = false)
     {
@@ -42,19 +43,25 @@ internal static class StkShapeSummary
                         if (a != null) fields[a.Tag.Trim()] = a.TextString.Trim();
                     }
                     if (!fields.TryGetValue("SHOW", out string name) || string.IsNullOrWhiteSpace(name) ||
-                        !TryNumber(fields, "TL", out decimal mass) || !TryNumber(fields, "TCD", out decimal length))
+                        !TryNumber(fields, "TL", out decimal mass) || !fields.TryGetValue("TCD", out string lengthText))
+                        throw new InvalidOperationException("Block thiếu loại thép hoặc có TL/TCD không hợp lệ.");
+                    // ASSUMPTION stk-lisp-summary-dash-length: a dash means no available length.
+                    bool hasLength = TryNumber(fields, "TCD", out decimal length);
+                    if (!hasLength && lengthText.Trim() != "-")
                         throw new InvalidOperationException("Block thiếu loại thép hoặc có TL/TCD không hợp lệ.");
                     if (!fields.TryGetValue("TYPE", out string typeText) || !int.TryParse(typeText, NumberStyles.Integer, CultureInfo.InvariantCulture, out int type))
                         throw new InvalidOperationException("Block thiếu mã TYPE hợp lệ; không thể sắp xếp loại thép.");
-                    if (!groups.TryGetValue(name, out Totals total)) { groups.Add(name, total = new Totals { Type = type }); order.Add(name); }
-                    else if (total.Type != type) throw new InvalidOperationException("Cùng tên thép có nhiều mã TYPE; không thể sắp xếp.");
-                    total.Mass += mass; total.Length += length;
+                    // ASSUMPTION stk-lisp-summary-type-key: keep same-name sections of different types separate.
+                    string key = type.ToString(CultureInfo.InvariantCulture) + "\0" + name;
+                    if (!groups.TryGetValue(key, out Totals total)) { groups.Add(key, total = new Totals { Type = type, Name = name }); order.Add(key); }
+                    total.Mass += mass;
+                    if (hasLength) { total.Length += length; total.HasLength = true; }
                     if (TryNumber(fields, "TDT", out decimal area)) { total.Area += area; total.HasArea = true; }
                 }
                 tr.Commit();
             }
             if (groups.Count == 0) { editor.WriteMessage("\nHA_STK: không có block STK_UNIT trong lựa chọn."); return; }
-            var point = editor.GetPoint("\nChọn điểm chèn bảng tổng hợp: ");
+            var point = editor.GetPoint("\nChọn điểm chèn kết quả: ");
             if (point.Status != PromptStatus.OK) return;
             if (byLine)
             {
@@ -97,10 +104,10 @@ internal static class StkShapeSummary
                 string[] headers = { "LOẠI THÉP", "DIỆN TÍCH (m2)", "KHỐI LƯỢNG (KG)", "CHIỀU DÀI (m)", "SỐ LƯỢNG", "SỐ CÂY" };
                 for (int c = 0; c < headers.Length; c++) TextAt((boundaries[c] + boundaries[c + 1]) / 2, 17, headers[c], 2.5, false, 256);
                 decimal massSum = 0; int row = 0;
-                foreach (string name in order.OrderBy(name => groups[name].Type).ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
+                foreach (string key in order.OrderBy(key => groups[key].Type).ThenBy(key => groups[key].Name, StringComparer.OrdinalIgnoreCase))
                 {
-                    Totals t = groups[name]; massSum += t.Mass;
-                    string[] cells = { name, t.HasArea ? t.Area.ToString("0.###", CultureInfo.InvariantCulture) : "-", StkRoundingSettings.Format(t.Mass, roundingDigits), t.Length.ToString("0.###", CultureInfo.InvariantCulture), "-", Math.Ceiling(t.Length / 6m).ToString(CultureInfo.InvariantCulture) };
+                    Totals t = groups[key]; massSum += t.Mass;
+                    string[] cells = { t.Name, t.HasArea ? t.Area.ToString("0.###", CultureInfo.InvariantCulture) : "-", StkRoundingSettings.Format(t.Mass, roundingDigits), t.HasLength ? t.Length.ToString("0.###", CultureInfo.InvariantCulture) : "-", "-", t.HasLength ? Math.Ceiling(t.Length / 6m).ToString(CultureInfo.InvariantCulture) : "-" };
                     for (int c = 0; c < cells.Length; c++) TextAt((boundaries[c] + boundaries[c + 1]) / 2, 25.5 + 7 * row, cells[c], 2.5, false, 256);
                     row++;
                 }
@@ -142,11 +149,11 @@ internal static class StkShapeSummary
             decimal sum = groups.Values.Sum(t => t.Mass);
             Write(0, "TỔNG HỢP KHỐI LƯỢNG (KG): " + StkRoundingSettings.Format(sum, roundingDigits));
             int row = 1;
-            foreach (string name in order.OrderBy(name => groups[name].Type).ThenBy(name => name, StringComparer.OrdinalIgnoreCase))
+            foreach (string key in order.OrderBy(key => groups[key].Type).ThenBy(key => groups[key].Name, StringComparer.OrdinalIgnoreCase))
             {
-                Totals t = groups[name];
-                Write(row++, "TỔNG CHIỀU DÀI " + name + " (m): " + t.Length.ToString("0.###", CultureInfo.InvariantCulture) +
-                    ";   TỔNG KHỐI LƯỢNG " + name + " (KG): " + StkRoundingSettings.Format(t.Mass, roundingDigits));
+                Totals t = groups[key];
+                Write(row++, "TỔNG CHIỀU DÀI " + t.Name + " (m): " + (t.HasLength ? t.Length.ToString("0.###", CultureInfo.InvariantCulture) : "-") +
+                    ";   TỔNG KHỐI LƯỢNG " + t.Name + " (KG): " + StkRoundingSettings.Format(t.Mass, roundingDigits));
             }
             tr.Commit();
         }

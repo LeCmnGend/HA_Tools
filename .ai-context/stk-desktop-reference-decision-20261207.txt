@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk-desktop-legacy-reference: Use the older KCS STK application as the HA STK desktop UI reference; do not use STK 2026 for this comparison. | user (English translation): "Old STK, not STK 2026." | verbatim source: .ai-context/stk-desktop-reference-user-20261207.txt | why: user explicitly corrected the reference application.

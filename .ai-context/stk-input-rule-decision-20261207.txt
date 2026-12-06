@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk-adjust-minimum-one: In STK Lisp multi-adjust, SH, SL1 and SLCK accept integers greater than or equal to one when supplied. | user (English translation): "These fields require integers >=1, why does entering 1 produce an error?" | verbatim source: .ai-context/stk-input-rule-user-20261207.txt | why: user corrected the previous greater-than-one rule.

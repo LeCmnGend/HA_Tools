@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T01:01:49+07:00",
-  "last_event_id": "stk-desktop-release-deploy-20261207",
+  "created_at": "2026-12-07T01:27:43+07:00",
+  "last_event_id": "stk-desktop-release-tests-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -15,12 +15,12 @@
       "size": 686
     },
     "DECISIONS.md": {
-      "sha256": "8f90047bb1a2e60eeab7f15a60aa6bc4a84433afdb1a9f6a4e8c64d271e9427c",
-      "size": 32421
+      "sha256": "0d22f8da75aa89b9df12f78a9fbebbc6b36db57fa5a47a7fd0293521734b6d16",
+      "size": 34620
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "f36367ae08998cf39e9ed5340d60bd2ce4b9345654131f5009cdfa471e001892",
-      "size": 7465
+      "sha256": "c16f3849a7c9531ec739390bdc7e5d3cca6707424df1da97b32e46e5f4315f8e",
+      "size": 7408
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "dac7aa49e22d74b429eb9f6f879fc24de8f22d7e27f0ce0d1d71fb8bc2ef9366",
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "aae2308f7ff0c1803042686e16c0fbe3343dac8e3de88255eb57188d3b40f7b8",
+      "sha256": "311235400101780376c9451323d5e10a5d34dec046b9e2cfe49688a16ae8cfe4",
       "size": 438
     },
     "WORK_LOG.md": {
-      "sha256": "29f771d584b3071f634f9925674332f97a41ea500bb6350e5bae747cf2f994a1",
-      "size": 152519
+      "sha256": "6b0f5df114d866de6619c300c3a0bab91fd486a6f2b824fa5abc84ba06678ded",
+      "size": 169759
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T01:01:49+07:00"
+  "state_updated_at": "2026-12-07T01:27:43+07:00"
 }

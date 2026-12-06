@@ -10,6 +10,7 @@ namespace HA_STK;
 
 internal static class StkSummaryFlow
 {
+    // ASSUMPTION stk-lisp-summary-grouping: spatial grouping requires comparison against original TST.
     private sealed class Item
     {
         internal double X, Y;
@@ -32,6 +33,7 @@ internal static class StkSummaryFlow
         try
         {
             int roundingDigits = StkRoundingSettings.Load().Statistics;
+            if (InsertWhenNoSummarySelected(document, selected.Value, roundingDigits)) return;
             var items = new List<Item>();
             double textHeight = 0;
             using (document.LockDocument())
@@ -98,5 +100,67 @@ internal static class StkSummaryFlow
             }
         }
         catch (Exception ex) { editor.WriteMessage("\nHA_STK: chưa cập nhật tổng: " + ex.Message); }
+    }
+
+    // ASSUMPTION stk-lisp-summary-insert: retain existing update flow and add a single selected-row total.
+    private static bool InsertWhenNoSummarySelected(Document document, SelectionSet selected, int digits)
+    {
+        decimal sum = 0m;
+        int count = 0;
+        bool hasSummary = false;
+        using (var tr = document.Database.TransactionManager.StartTransaction())
+        {
+            foreach (ObjectId id in selected.GetObjectIds())
+            {
+                var block = tr.GetObject(id, OpenMode.ForRead) as BlockReference;
+                if (block == null) continue;
+                var definition = tr.GetObject(block.BlockTableRecord, OpenMode.ForRead) as BlockTableRecord;
+                if (definition == null) continue;
+                if (definition.Name.Equals(StkBlockNames.SharedStatisticsThickness, StringComparison.OrdinalIgnoreCase))
+                {
+                    hasSummary = true;
+                    break;
+                }
+                if (!definition.Name.Equals(StkBlockNames.SharedStatisticsUnit, StringComparison.OrdinalIgnoreCase)) continue;
+                bool found = false;
+                foreach (ObjectId attributeId in block.AttributeCollection)
+                {
+                    var attribute = tr.GetObject(attributeId, OpenMode.ForRead) as AttributeReference;
+                    if (attribute == null || !attribute.Tag.Equals("TL", StringComparison.OrdinalIgnoreCase)) continue;
+                    if (!decimal.TryParse(attribute.TextString, NumberStyles.Float, CultureInfo.CurrentCulture, out decimal mass) &&
+                        !decimal.TryParse(attribute.TextString, NumberStyles.Float, CultureInfo.InvariantCulture, out mass))
+                        throw new InvalidOperationException("Giá trị TL của block STK_UNIT không hợp lệ.");
+                    sum += mass;
+                    found = true;
+                    break;
+                }
+                if (!found) throw new InvalidOperationException("Block STK thiếu thuộc tính TL.");
+                count++;
+            }
+        }
+        if (hasSummary || count == 0) return false;
+        PromptPointResult point = document.Editor.GetPoint("\nChọn điểm chèn kết quả: ");
+        if (point.Status != PromptStatus.OK) return true;
+        using (document.LockDocument())
+        {
+            if (!StkBlockInserter.EnsureDefinitionFromStyleDrawing(document.Database,
+                StkBlockNames.SharedStyleDrawingPath, StkBlockNames.SharedStatisticsThickness,
+                out _, out _, out string error)) throw new InvalidOperationException(error);
+            using (var tr = document.Database.TransactionManager.StartTransaction())
+            {
+                var blocks = (BlockTable)tr.GetObject(document.Database.BlockTableId, OpenMode.ForRead);
+                var space = (BlockTableRecord)tr.GetObject(document.Database.CurrentSpaceId, OpenMode.ForWrite);
+                if (!StkBlockInserter.TryInsertNamed(tr, blocks, space, StkBlockNames.SharedStatisticsThickness,
+                    point.Value, StkScale.InitialInsertionScale, out BlockReference block))
+                    throw new InvalidOperationException("Không tìm thấy block STK_THKL.");
+                StkRowPlan.FillAttributes(tr, block, new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+                {
+                    ["TYPE"] = "", ["TL"] = "TỔNG KHỐI LƯỢNG (kG): " + StkRoundingSettings.Format(sum, digits)
+                });
+                tr.Commit();
+            }
+        }
+        document.Editor.WriteMessage($"\nHA_STK: đã chèn tổng của {count} block STK_UNIT.");
+        return true;
     }
 }

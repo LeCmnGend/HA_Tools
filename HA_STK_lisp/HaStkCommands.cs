@@ -16,6 +16,7 @@ public sealed class HaStkCommands
     public void Stk1() => StartStk1Flow();
 
     [CommandMethod("Import_STK1")]
+    // ASSUMPTION stk-lisp-import-routing: shared file-picker flow is retained pending original import-path recovery.
     public void ImportStk() => StartStk1Flow();
 
     [CommandMethod("Import_STK_v21")]
@@ -50,7 +51,11 @@ public sealed class HaStkCommands
     }
 
     [CommandMethod("chenthongkestk1")]
-    public void InsertStatistics() => Placeholder("chenthongkestk1");
+    public void InsertStatistics()
+    {
+        Document document = Application.DocumentManager.MdiActiveDocument;
+        if (document != null) StkAdjustFlow.InsertSingle(document);
+    }
 
     [CommandMethod("TongHopThepstk1", CommandFlags.UsePickSet)]
     [CommandMethod("TST1", CommandFlags.UsePickSet)]
@@ -110,7 +115,7 @@ public sealed class HaStkCommands
             }
 
             decimal scale = StkScale.InitialInsertionScale;
-            PromptPointResult point = editor.GetPoint("\nSelect insertion point: ");
+            PromptPointResult point = editor.GetPoint("\nChọn điểm chèn: ");
             if (point.Status != PromptStatus.OK) return;
 
             List<StkRowPlan.BlockPlan> blockPlan;

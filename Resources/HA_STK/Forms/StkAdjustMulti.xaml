@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="Hiệu chỉnh nhiều" Width="300" Height="Auto" AllowsTransparency="True" Background="#00FFFFFF" WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize" SizeToContent="Height">
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" Title="Hiệu chỉnh nhiều" Width="276" Height="Auto" AllowsTransparency="True" Background="#00FFFFFF" WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize" SizeToContent="Height">
     <FrameworkElement.Resources>
     <ResourceDictionary>
         <SolidColorBrush x:Key="KCS_LightPrimaryColor" Color="#C8E6C9" />
@@ -171,7 +171,6 @@
         <Grid.RowDefinitions>
           <RowDefinition Height="26" />
           <RowDefinition Height="Auto" />
-          <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
         <Border Name="titleBar" Background="{StaticResource KCS_DarkPrimaryColor}" CornerRadius="3,3,0,0">
           <Grid HorizontalAlignment="Stretch">
@@ -186,36 +185,36 @@
             </StackPanel>
           </Grid>
         </Border>
-        <Border Grid.Row="1" Padding="10">
-          <Grid>
+        <Grid Grid.Row="1" Margin="12,0,6,7" Height="136">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="116" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="80" />
+          </Grid.ColumnDefinitions>
+          <GroupBox Grid.Column="0">
+          <Grid Margin="8,12,8,0" VerticalAlignment="Top">
             <Grid.RowDefinitions>
-              <RowDefinition Height="Auto" />
-              <RowDefinition Height="Auto" />
-              <RowDefinition Height="Auto" />
-              <RowDefinition Height="Auto" />
+              <RowDefinition Height="27" />
+              <RowDefinition Height="27" />
+              <RowDefinition Height="27" />
             </Grid.RowDefinitions>
             <Grid.ColumnDefinitions>
               <ColumnDefinition Width="Auto" />
               <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
-            <Label Grid.Row="0" Grid.Column="0" Margin="0,4" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Số hiệu (SH)" Foreground="#FF000000" />
-            <TextBox Name="txtSH" Grid.Row="0" Grid.Column="1" Margin="0,4" Width="100" TextAlignment="Right" TabIndex="0" />
-            <Label Grid.Row="1" Grid.Column="0" Margin="0,4" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Số lượng 1 (SL1)" Foreground="#FF000000" />
-            <TextBox Name="txtSL1" Grid.Row="1" Grid.Column="1" Margin="0,4" Width="100" TextAlignment="Right" TabIndex="1" />
-            <Label Grid.Row="2" Grid.Column="0" Margin="0,4" HorizontalAlignment="Left" VerticalAlignment="Center" Content="Số lượng cấu kiện (SLCK)" Foreground="#FF000000" />
-            <TextBox Name="txtSLCK" Grid.Row="2" Grid.Column="1" Margin="0,4" Width="100" TextAlignment="Right" TabIndex="2" />
-            <TextBlock Grid.Row="3" Grid.ColumnSpan="2" Margin="0,8,0,0" FontSize="11" Foreground="#FF555555" Text="Để trống ô nào thì giữ nguyên giá trị hiện có của các block đã chọn." TextWrapping="Wrap" />
+            <Label Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Content="SH" Foreground="#FF000000" />
+            <TextBox Name="txtSH" Grid.Row="0" Grid.Column="1" Width="48" Margin="0,2" TextAlignment="Right" TabIndex="0" />
+            <Label Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Content="SL1" Foreground="#FF000000" />
+            <TextBox Name="txtSL1" Grid.Row="1" Grid.Column="1" Width="48" Margin="0,2" TextAlignment="Right" TabIndex="1" />
+            <Label Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Content="SLCK" Foreground="#FF000000" />
+            <TextBox Name="txtSLCK" Grid.Row="2" Grid.Column="1" Width="48" Margin="0,2" TextAlignment="Right" TabIndex="2" />
           </Grid>
-        </Border>
-        <Grid Grid.Row="2" Margin="10,0,10,10">
-          <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="*" />
-            <ColumnDefinition Width="*" />
-            <ColumnDefinition Width="*" />
-          </Grid.ColumnDefinitions>
-          <Button Name="butOK" Grid.Column="0" Height="36" Margin="0,0,4,0" Padding="5" Content="Chấp nhận" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" />
-          <Button Name="butNew" Grid.Column="1" Height="36" Margin="2,0,2,0" Padding="5" Content="Huỷ nhập" Style="{StaticResource KCS_GrayButton}" />
-          <Button Name="butCancel" Grid.Column="2" Height="36" Margin="4,0,0,0" Padding="5" Content="Thoát" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
+          </GroupBox>
+          <StackPanel Grid.Column="2" Margin="0,17,0,0" VerticalAlignment="Top">
+            <Button Name="butOK" Height="31" Margin="0,0,0,5" Padding="5" Content="Chấp nhận" IsDefault="True" Style="{StaticResource KCS_SuccessButton}" />
+            <Button Name="butNew" Height="31" Margin="0,0,0,5" Padding="5" Content="Huỷ nhập" Style="{StaticResource KCS_GrayButton}" />
+            <Button Name="butCancel" Height="31" Margin="0" Padding="5" Content="Thoát" IsCancel="True" Style="{StaticResource KCS_DangerButton}" />
+          </StackPanel>
         </Grid>
       </Grid>
     </Border>

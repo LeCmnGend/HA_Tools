@@ -18,6 +18,7 @@ namespace HA_STK;
 //  - "(SL: n)" text: X +12, Y +0.135 from the label, height 2.5, n = header quantity.
 // Attribute values are the verified rules in
 // .ai-context/stk-sample-sss-vs-drawing1.md section 6 and 7.
+// ASSUMPTION stk-lisp-row-layout: fitted label placement and sample-derived rules may not generalize.
 internal static class StkRowPlan
 {
     internal const string CatalogPath = @"C:\HA_TOOL\HA_STK\Assets\user_define.txt";
@@ -194,6 +195,20 @@ internal static class StkRowPlan
             case 3: show = "H-" + l1 + "x" + l2; return true;
             case 4: show = "H-" + l1 + "x" + l2 + "x" + l3 + "x" + l4; return true;
             case 8: show = "C-" + l1 + "x" + l2 + "x" + l3 + "x" + l4; return true;
+            // ASSUMPTION stk-lisp-standard-designation: reuse the archived HA STK designation fallback.
+            case 2:
+            case 5:
+            case 6:
+            case 7:
+            case 9:
+            case 10:
+                string prefix = r.ElementTypeCode == 2 ? "L" :
+                    r.ElementTypeCode == 5 || r.ElementTypeCode == 6 ? "C" :
+                    r.ElementTypeCode == 7 ? "Hộp" : r.ElementTypeCode == 9 ? "Z" : "Pile";
+                var sizes = new[] { r.Length1, r.Length2, r.Length3, r.Length4 }
+                    .Where(value => value != 0m).Select(F);
+                show = prefix + "-" + string.Join("x", sizes);
+                return true;
             case 91:
                 int index = (int)decimal.Truncate(r.Length1);
                 CatalogEntry entry;
