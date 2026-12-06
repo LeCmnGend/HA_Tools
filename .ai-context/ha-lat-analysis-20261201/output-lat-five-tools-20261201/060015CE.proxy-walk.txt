@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: beq@110=F[ldloc 1 switch T605,364,461,603,655,300,168,380,151,275,695,134,395,478,204,229,546,640,423 ldloc 1 ldc.i4 25] ; beq@124=F[ldc.i4 25 beq T622 ldloc 1 ldc.i4 1006]
-     calls: proxy:Autodesk.AutoCAD.ApplicationServices.Core.Application (asm a > proxy:Autodesk.AutoCAD.ApplicationServices.DocumentCollection (asm > proxy:Autodesk.AutoCAD.ApplicationServices.Document (asm accoremgd > clsFunc.Get_Window > molFunc.Return_ObjectArray_from_SelectionSet_Text > molFunc.Delete_Objects > oMu6jVbdhHEH79DDhU.iX38Xvt6D > proxy:Autodesk.AutoCAD.EditorInput.Editor (asm accoremgd).WriteMes
-dispatcher 20 states 19 explored nodes 181
-states reached [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 13, 14, 16, 18]
-states NOT reached [9, 12, 15, 17]
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1

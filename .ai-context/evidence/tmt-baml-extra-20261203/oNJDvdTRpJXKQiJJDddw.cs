@@ -1,1 +1,0 @@
-internal delegate string oNJDvdTRpJXKQiJJDddw();

@@ -1,9 +1,0 @@
-﻿2026-12-01T04:47:27.3382183Z output-created
-2026-12-01T04:47:28.5885969Z assembly-loaded
-2026-12-01T04:47:28.5966886Z before-type-init
-2026-12-01T04:47:29.3982055Z after-type-init
-2026-12-01T04:47:29.4298476Z before-instance-constructor KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO
-2026-12-01T04:47:29.4338951Z after-instance-constructor
-2026-12-01T04:47:29.4538084Z before-instance-method
-2026-12-01T04:47:29.6581671Z after-instance-method
-2026-12-01T04:47:29.6948189Z after-initial-snapshot

@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: beq@46=T[ldloc 1 switch T161,70,133 ldloc 1 ldc.i4 9] ; brtrue@117=T[stloc.s 2 ldc.i4 0 ldsfld 0400816B ldfld 0400812E] ; brtrue@193=F[callvirt 0A000503 ldc.i4 8 ldsfld 0400816B ldfld 04008129]
-     calls: vmGeneralInfo.get_ListB > 2B0000F0 > cSTR_ConfigB.get_ID > cSTR_ConfigB.get_B > cSTR_ConfigB.get_SL > vmGeneralInfo.get_ListB > 0A000503
-dispatcher 20 states 3 explored nodes 64
-states reached [0, 1, 2]
-states NOT reached []
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1

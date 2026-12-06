@@ -1,8 +1,0 @@
-{
-  "source": "HA_TTHT/MainWindow.xaml.cs",
-  "method": "static numeric parser audit",
-  "observation": "Catalog numeric input accepted invariant decimal points only, while story input already accepted current and invariant culture.",
-  "change": "Catalog numeric parsing now accepts current-culture decimals first, then invariant decimals, with finite-value validation.",
-  "conclusion": "Vietnamese comma-decimal edits such as 1,3 are accepted without changing shipped dot-decimal files.",
-  "runtime_or_build": false
-}

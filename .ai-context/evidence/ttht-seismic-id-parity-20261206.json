@@ -1,9 +1,0 @@
-{
-  "source": [".ai-context/evidence/tmt-baml-extra-20261203/TMT_2023/mol_SYS_Var.cs", ".ai-context/evidence/tmt-baml-extra-20261203/TMT_2023/frmMain.xaml.cs", "HA_TTHT/MainWindow.xaml.cs"],
-  "method": "static enum and SaveData source comparison",
-  "original": {"enum": ["C1=0", "C2=1", "C3-a=2", "C3-b=3"], "save": "saveData.IdHSTamQTDongDat = DcMain.IndHSTamQTDongDat", "load": "DcMain.IndHSTamQTDongDat = saveData.IdHSTamQTDongDat", "default": 0},
-  "old_ttht_behavior": "converted the zero-based value to one-based on save and subtracted one on load",
-  "change": "TTHT now stores, loads, and defaults IdHSTamQTDongDat as the zero-based enum value.",
-  "conclusion": "Seismic class SaveData parity is closed without changing the four displayed factor values.",
-  "runtime_or_build": false
-}

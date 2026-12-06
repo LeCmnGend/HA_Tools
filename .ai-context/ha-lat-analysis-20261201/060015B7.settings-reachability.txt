@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: beq@654=F[ldloc 8 switch T733,836,821,795,678 ldloc 8 ldc.i4 12] ; beq@668=F[ldc.i4 12 beq T757 ldloc 8 ldc.i4 992] ; brfalse@848=F[br T620 leave ldloc.s 1 isinst] ; brtrue@868=F[brfalse T983 ldc.i4 0 ldsfld 0400816B ldfld 040081A2] ; brfalse@966=F[call 060130E1 ldc.i4 7 ldsfld 0400816B ldfld 04008142] ; brtrue@2017=F[ldc.i4 14 br T20 ldloc.s 0 ldsfld 0400075F] ; brfalse@2069=F[dup stsfld 0400075F call 2B0000ED ldsfld 04000760] ; brfalse@2133=F[stloc.s 0 ldc.i4 1 ldsfld 0400816B ldfld 04008163] ; brfalse@1636=F[stloc.s 9 ldc.i4 4 br T12 ldloc.s 24]
-     calls: e5nroFRNBIgM1IBP0BV.TbI3vXBX4T > OKO18rriqHUjIQy0Rua.TbI3vXBX4T > Bo6A9q3h4P9TiVjV3bU.TbI3vXBX4T > iIEUZe3kik9PGlLus90.TbI3vXBX4T > 2B0000ED > 2B0000EE > 2B0000EF > 0A000510 > cSTR_ConfigH.get_ID > 0A000510 > cSTR_ConfigH.get_ID
-dispatcher 20 states 22 explored nodes 554
-states reached [0, 1, 2, 3, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
-states NOT reached [8, 10]
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1
