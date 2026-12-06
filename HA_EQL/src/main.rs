@@ -1546,13 +1546,15 @@ fn main() -> eframe::Result {
 #[cfg(test)]
 mod tests {
     use super::*;
+    fn evidence_path(relative: &str) -> PathBuf {
+        PathBuf::from(r"F:\hackathon-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence")
+            .join(relative)
+    }
     #[test]
     fn original_eql26_spectrum_matches_observed_values() {
         let mut app = App::default();
-        app.load(PathBuf::from(
-            "../.ai-context/evidence/kcs-eql-new-20261128.eql26",
-        ))
-        .unwrap();
+        app.load(evidence_path("kcs-eql-new-20261128.eql26"))
+            .unwrap();
         app.calculate().unwrap();
         assert_eq!(app.results.len(), 101);
         let expected_values = [
@@ -1574,10 +1576,8 @@ mod tests {
         let dir = tempfile::tempdir().unwrap();
         let target = dir.path().join("roundtrip.eql26");
         let mut app = App::default();
-        app.load(PathBuf::from(
-            "../.ai-context/evidence/kcs-eql-new-20261128.eql26",
-        ))
-        .unwrap();
+        app.load(evidence_path("kcs-eql-new-20261128.eql26"))
+            .unwrap();
         app.tables
             .as_mut()
             .unwrap()
@@ -1597,7 +1597,7 @@ mod tests {
     }
     #[test]
     fn real_and_normalized_acceleration_load_equivalently() {
-        let input = PathBuf::from("../.ai-context/evidence/kcs-eql-new-20261128.eql26");
+        let input = evidence_path("kcs-eql-new-20261128.eql26");
         let mut base = App::default();
         base.load(input).unwrap();
         let directory = tempfile::tempdir().unwrap();
@@ -1624,8 +1624,7 @@ mod tests {
         app.export_spectrum(&path).unwrap();
         let output_txt = fs::read_to_string(dir.path().join("report Pho.txt")).unwrap();
         let original_txt =
-            fs::read_to_string("../.ai-context/evidence/kcs-eql-export/10 04 Dong Dat Pho.txt")
-                .unwrap();
+            fs::read_to_string(evidence_path("kcs-eql-export/10 04 Dong Dat Pho.txt")).unwrap();
         assert_eq!(
             output_txt.lines().collect::<Vec<_>>(),
             original_txt.lines().collect::<Vec<_>>()

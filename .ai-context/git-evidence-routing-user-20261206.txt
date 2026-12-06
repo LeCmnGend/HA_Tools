@@ -1,0 +1,1 @@
+protocol tổng của dự án git (có 1 dự án không git song song), thêm vào protocol tổng git là các eviden lưu sang F:\hackathon-kcs\\.ai-context, các tool chung lưu sang D:\Dropbox\00.AI\Scripts output\scripts\utilities để cho đỡ nặg git

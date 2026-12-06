@@ -1,8 +1,0 @@
-DLL SHA256: 712912670DA35926048D2F4246398F44DD9C94B0D802B309147B27D6419086B6
-Rows: 6
-Call culture: en-US
-after_iX38Xvt6D(35008) returned: latxoatext 
-after_iX38Xvt6D(35034) returned: latdoiberongb 
-after_iX38Xvt6D(35066) returned: latdoichieudailadd 
-after_iX38Xvt6D(35108) returned: latdoigocanfa 
-after_iX38Xvt6D(35140) returned: KCS_ThongKeLanhTo 

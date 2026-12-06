@@ -238,21 +238,16 @@ public partial class MainWindow : Window
         {
             case "Add":
             {
-                var name = PromptForListName("Thêm sàn", "Tên sàn", "");
-                if (name is null)
-                {
-                    return;
-                }
-
                 var data = new JsonObject
                 {
-                    ["Name"] = name,
+                    ["Name"] = "",
                     ["ListVatLieuCauTao"] = new JsonArray()
                 };
+                if (!ShowConstructionEditor("", data, isWall: false)) return;
                 _slabRows.Add(new SlabRow(data));
                 SlabListBox.SelectedIndex = _slabRows.Count - 1;
                 MarkProjectModified();
-                SetStatus($"Đã thêm sàn: {name}");
+                SetStatus($"Đã thêm sàn: {ReadString(data, "Name")}");
                 break;
             }
             case "Copy":
@@ -268,17 +263,11 @@ public partial class MainWindow : Window
             case "Edit":
                 if (selected is not null)
                 {
-                    var name = PromptForListName("Sửa tên sàn", "Tên sàn", selected.Name);
-                    if (name is null)
-                    {
-                        return;
-                    }
-
-                    selected.Data["Name"] = name;
+                    if (!ShowConstructionEditor(selected.Name, selected.Data, isWall: false)) return;
                     _slabRows[selectedIndex] = new SlabRow(selected.Data);
                     SlabListBox.SelectedIndex = selectedIndex;
                     MarkProjectModified();
-                    SetStatus($"Đã sửa tên sàn: {name}");
+                    SetStatus($"Đã sửa sàn: {ReadString(selected.Data, "Name")}");
                 }
                 break;
             case "Delete":
@@ -320,21 +309,16 @@ public partial class MainWindow : Window
         {
             case "Add":
             {
-                var name = PromptForListName("Thêm tường", "Tên tường", "");
-                if (name is null)
-                {
-                    return;
-                }
-
                 var data = new JsonObject
                 {
-                    ["Name"] = name,
+                    ["Name"] = "",
                     ["ListVatLieuCauTao"] = new JsonArray()
                 };
+                if (!ShowConstructionEditor("", data, isWall: true)) return;
                 _wallRows.Add(new WallRow(data));
                 WallListBox.SelectedIndex = _wallRows.Count - 1;
                 MarkProjectModified();
-                SetStatus($"Đã thêm tường: {name}");
+                SetStatus($"Đã thêm tường: {ReadString(data, "Name")}");
                 break;
             }
             case "Copy":
@@ -350,17 +334,11 @@ public partial class MainWindow : Window
             case "Edit":
                 if (selected is not null)
                 {
-                    var name = PromptForListName("Sửa tên tường", "Tên tường", selected.Name);
-                    if (name is null)
-                    {
-                        return;
-                    }
-
-                    selected.Data["Name"] = name;
+                    if (!ShowConstructionEditor(selected.Name, selected.Data, isWall: true)) return;
                     _wallRows[selectedIndex] = new WallRow(selected.Data);
                     WallListBox.SelectedIndex = selectedIndex;
                     MarkProjectModified();
-                    SetStatus($"Đã sửa tên tường: {name}");
+                    SetStatus($"Đã sửa tường: {ReadString(selected.Data, "Name")}");
                 }
                 break;
             case "Delete":
@@ -431,7 +409,7 @@ public partial class MainWindow : Window
         ShowConstructionEditor(itemName, data, isWall);
     }
 
-    private void ShowConstructionEditor(string itemName, JsonObject data, bool isWall)
+    private bool ShowConstructionEditor(string itemName, JsonObject data, bool isWall)
     {
         var materials = data["ListVatLieuCauTao"] as JsonArray ?? new JsonArray();
         var rows = new ObservableCollection<MaterialLayerRow>(
@@ -478,8 +456,8 @@ public partial class MainWindow : Window
         var remove = ConstructionIcon("cancel-48.png", "Xóa", 6);
         var up = ConstructionIcon("scroll-up-48.png", "Di chuyển lên", 6);
         var down = ConstructionIcon("scroll-down-48.png", "Di chuyển xuống", 6);
-        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(18, 0, 6, 0) };
-        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        var save = new Button { Content = "OK", IsDefault = true, Width = 65, Margin = new Thickness(10) };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, Width = 65, Margin = new Thickness(10) };
         var dialog = new Window
         {
             Title = "Hiệu chỉnh cấu tạo sàn",
@@ -536,7 +514,7 @@ public partial class MainWindow : Window
         };
 
         var nameRow = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
-        nameRow.Children.Add(new TextBlock { Text = "Tên loại", Margin = new Thickness(15, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center });
+        nameRow.Children.Add(new TextBlock { Text = isWall ? "Tên loại tường" : "Tên loại sàn", Margin = new Thickness(15, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center });
         nameRow.Children.Add(nameInput);
         var toolbar = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
         toolbar.Children.Add(add);
@@ -548,14 +526,15 @@ public partial class MainWindow : Window
         buttons.Children.Add(save);
         buttons.Children.Add(cancel);
         var content = new Grid { Margin = new Thickness(0) };
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
         content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
         content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(40) });
         content.RowDefinitions.Add(new RowDefinition());
         content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(52) });
-        Grid.SetRow(nameRow, 0);
-        Grid.SetRow(toolbar, 1);
-        Grid.SetRow(grid, 2);
-        Grid.SetRow(buttons, 3);
+        Grid.SetRow(nameRow, 1);
+        Grid.SetRow(toolbar, 2);
+        Grid.SetRow(grid, 3);
+        Grid.SetRow(buttons, 4);
         content.Children.Add(nameRow);
         content.Children.Add(toolbar);
         content.Children.Add(grid);
@@ -567,7 +546,9 @@ public partial class MainWindow : Window
             MarkProjectModified();
             var savedName = ReadString(data, "Name");
             SetStatus($"Đã lưu cấu tạo {savedName}.");
+            return true;
         }
+        return false;
     }
 
     private JsonObject? PromptConstructionLayer(bool isWall)
@@ -580,6 +561,10 @@ public partial class MainWindow : Window
             Margin = new Thickness(2, 2, 15, 2)
         };
         var thickness = new TextBox { Margin = new Thickness(2, 2, 15, 2) };
+        void UpdateThicknessVisibility() => thickness.Visibility =
+            material.SelectedItem is MaterialOption selected && selected.Unit == "kN/m²" ? Visibility.Collapsed : Visibility.Visible;
+        material.SelectionChanged += (_, _) => UpdateThicknessVisibility();
+        UpdateThicknessVisibility();
         var result = (JsonObject?)null;
         var dialog = new Window
         {
@@ -610,7 +595,7 @@ public partial class MainWindow : Window
         form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
         form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(42) });
         AddFormRow(form, 0, "Vật liệu", material);
-        AddFormRow(form, 1, "Chiều dày", thickness);
+        AddFormRow(form, 1, "Chiều dày (mm)", thickness);
         var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Children = { ok, cancel } };
         Grid.SetRow(buttons, 2); Grid.SetColumn(buttons, 1); form.Children.Add(buttons);
         dialog.Content = form;
@@ -671,13 +656,13 @@ public partial class MainWindow : Window
 
     private MaterialLayerRow? PromptMaterialEdit(MaterialLayerRow current)
     {
-        var name = new TextBox { Text = current.Name, Margin = new Thickness(0, 4, 0, 8) };
-        var weight = new TextBox { Text = current.Weight.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(0, 4, 0, 8) };
-        var unit = new TextBox { Text = current.Unit, Margin = new Thickness(0, 4, 0, 8) };
-        var reliability = new TextBox { Text = current.Reliability.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(0, 4, 0, 14) };
+        var name = new TextBox { Text = current.Name, Margin = new Thickness(2, 2, 15, 2) };
+        var weight = new TextBox { Text = current.Weight.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(2, 2, 15, 2) };
+        var unit = new ComboBox { ItemsSource = new[] { "kN/m³", "kN/m²" }, Text = current.Unit, IsEditable = false, Margin = new Thickness(2, 2, 15, 2) };
+        var reliability = new TextBox { Text = current.Reliability.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(2, 2, 15, 2) };
         var dialog = new Window { Title = "Sửa vật liệu", Owner = this, Width = 350, Height = 250, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterScreen, ShowInTaskbar = false };
-        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(0, 0, 8, 0) };
-        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        var save = new Button { Content = "Lưu", IsDefault = true, Width = 65, Margin = new Thickness(10) };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, Width = 65, Margin = new Thickness(10) };
         save.Click += (_, _) =>
         {
             if (string.IsNullOrWhiteSpace(name.Text) || !TryParseCatalogNumber(weight.Text, out _) || !TryParseCatalogNumber(reliability.Text, out _))
@@ -687,15 +672,20 @@ public partial class MainWindow : Window
             }
             dialog.DialogResult = true;
         };
-        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center };
         buttons.Children.Add(save);
         buttons.Children.Add(cancel);
-        var panel = new StackPanel { Margin = new Thickness(14) };
-        panel.Children.Add(new TextBlock { Text = "Tên vật liệu" }); panel.Children.Add(name);
-        panel.Children.Add(new TextBlock { Text = "Trọng lượng" }); panel.Children.Add(weight);
-        panel.Children.Add(new TextBlock { Text = "Đơn vị" }); panel.Children.Add(unit);
-        panel.Children.Add(new TextBlock { Text = "Hệ số tin cậy" }); panel.Children.Add(reliability);
-        panel.Children.Add(buttons);
+        var panel = new Grid();
+        panel.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(130) });
+        panel.ColumnDefinitions.Add(new ColumnDefinition());
+        panel.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
+        for (var i = 0; i < 4; i++) panel.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
+        panel.RowDefinitions.Add(new RowDefinition());
+        AddFormRow(panel, 1, "Tên vật liệu", name);
+        AddFormRow(panel, 2, "Trọng lượng riêng", weight);
+        AddFormRow(panel, 3, "Đơn vị", unit);
+        AddFormRow(panel, 4, "Hệ số độ tin cậy", reliability);
+        Grid.SetRow(buttons, 5); Grid.SetColumnSpan(buttons, 2); panel.Children.Add(buttons);
         dialog.Content = panel;
         if (dialog.ShowDialog() != true || !TryParseCatalogNumber(weight.Text, out var savedWeight) || !TryParseCatalogNumber(reliability.Text, out var savedReliability))
         {
@@ -825,12 +815,12 @@ public partial class MainWindow : Window
         var heightInput = new TextBox
         {
             Text = current?.Height.ToString(CultureInfo.CurrentCulture) ?? "",
-            Margin = new Thickness(0, 5, 0, 10)
+            Margin = new Thickness(2, 2, 15, 2)
         };
         var openingInput = new TextBox
         {
             Text = current?.HSLoMoCua.ToString(CultureInfo.CurrentCulture) ?? "",
-            Margin = new Thickness(0, 5, 0, 14)
+            Margin = new Thickness(2, 2, 15, 2)
         };
         var dialog = new Window
         {
@@ -842,9 +832,9 @@ public partial class MainWindow : Window
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
         };
-        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
-        var save = new Button { Content = "Lưu", IsDefault = true, MinWidth = 76, Margin = new Thickness(0, 0, 8, 0) };
-        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 76 };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center };
+        var save = new Button { Content = "OK", IsDefault = true, Width = 65, Margin = new Thickness(10) };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, Width = 65, Margin = new Thickness(10) };
         save.Click += (_, _) =>
         {
             if (!TryParseStoryNumber(heightInput.Text, out var height) ||
@@ -858,12 +848,16 @@ public partial class MainWindow : Window
         };
         buttons.Children.Add(save);
         buttons.Children.Add(cancel);
-        var content = new StackPanel { Margin = new Thickness(14) };
-        content.Children.Add(new TextBlock { Text = "Chiều cao tầng (mm)" });
-        content.Children.Add(heightInput);
-        content.Children.Add(new TextBlock { Text = "Hệ số lỗ mở" });
-        content.Children.Add(openingInput);
-        content.Children.Add(buttons);
+        var content = new Grid();
+        content.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(150) });
+        content.ColumnDefinitions.Add(new ColumnDefinition());
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
+        content.RowDefinitions.Add(new RowDefinition());
+        AddFormRow(content, 1, "Chiều cao tầng (mm)", heightInput);
+        AddFormRow(content, 2, "Hệ số lỗ mở cửa", openingInput);
+        Grid.SetRow(buttons, 3); Grid.SetColumnSpan(buttons, 2); content.Children.Add(buttons);
         dialog.Content = content;
         heightInput.Focus();
 
@@ -913,16 +907,17 @@ public partial class MainWindow : Window
         {
             case "Add":
             {
-                var load = SelectLiveLoadFromCatalog();
-                if (load is null)
+                var loads = SelectLiveLoadFromCatalog();
+                if (loads.Count == 0)
                 {
                     return;
                 }
 
-                _liveLoadRows.Add(load);
+                foreach (var load in loads)
+                    if (!_liveLoadRows.Any(existing => SameLiveLoad(existing, load))) _liveLoadRows.Add(load);
                 TemporaryLoadsGrid.SelectedIndex = _liveLoadRows.Count - 1;
                 MarkProjectModified();
-                SetStatus($"Đã thêm hoạt tải: {load.TenKhuVuc}");
+                SetStatus($"Đã thêm {loads.Count} hoạt tải.");
                 break;
             }
             case "Delete":
@@ -953,16 +948,19 @@ public partial class MainWindow : Window
         }
     }
 
-    private LiveLoadRow? SelectLiveLoadFromCatalog()
+    private List<LiveLoadRow> SelectLiveLoadFromCatalog(bool selectForProject = true)
     {
         LoadLiveLoadCatalog();
         if (_liveLoadCatalog.Count == 0)
         {
             MessageBox.Show(this, "Không tìm thấy danh mục hoạt tải trong Assets.", "Thêm hoạt tải", MessageBoxButton.OK, MessageBoxImage.Warning);
-            return null;
+            return [];
         }
 
-        var list = new DataGrid { AutoGenerateColumns = false, IsReadOnly = true, CanUserAddRows = false, HeadersVisibility = DataGridHeadersVisibility.All, RowHeaderWidth = 0, RowHeight = 30, ColumnHeaderHeight = 30, GridLinesVisibility = DataGridGridLinesVisibility.None, Background = Brushes.White, BorderThickness = new Thickness(0), ItemsSource = _liveLoadCatalog, SelectionMode = DataGridSelectionMode.Single, MinWidth = 1040, MinHeight = 350, Margin = new Thickness(5) };
+        var rows = new ObservableCollection<LiveLoadRow>(_liveLoadCatalog);
+        var catalogChanged = false;
+        var view = CollectionViewSource.GetDefaultView(rows);
+        var list = new DataGrid { AutoGenerateColumns = false, IsReadOnly = true, CanUserAddRows = false, HeadersVisibility = DataGridHeadersVisibility.Column, RowHeaderWidth = 0, RowHeight = 30, ColumnHeaderHeight = 30, GridLinesVisibility = DataGridGridLinesVisibility.None, Background = Brushes.White, BorderThickness = new Thickness(0), ItemsSource = view, SelectionMode = DataGridSelectionMode.Extended, SelectionUnit = DataGridSelectionUnit.FullRow, Margin = new Thickness(5) };
         list.Columns.Add(new DataGridTextColumn { Header = "Khu vực", Binding = new Binding(nameof(LiveLoadRow.TenKhuVuc)), Width = new DataGridLength(6, DataGridLengthUnitType.Star) });
         list.Columns.Add(new DataGridTextColumn { Header = "Phân loại", Binding = new Binding(nameof(LiveLoadRow.PhanLoai)), Width = new DataGridLength(4, DataGridLengthUnitType.Star) });
         list.Columns.Add(new DataGridTextColumn { Header = "qₖ,ₜ (kN/m²)", Binding = new Binding(nameof(LiveLoadRow.TaiPhanBoTieuChuan)), Width = new DataGridLength(2, DataGridLengthUnitType.Star) });
@@ -971,35 +969,104 @@ public partial class MainWindow : Window
         list.Columns.Add(new DataGridTextColumn { Header = "qᵈ,ₜ (kN/m²)", Binding = new Binding(nameof(LiveLoadRow.TaiPhanBoTinhToan)), Width = new DataGridLength(2, DataGridLengthUnitType.Star) });
         var dialog = new Window
         {
-            Title = "Chọn hoạt tải",
+            Title = "Thiết lập tải trọng",
             Owner = this,
-            Width = 1100,
+            Width = 960,
             Height = 500,
             ResizeMode = ResizeMode.CanResize,
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
         };
-        var add = new Button { Content = "Thêm", IsDefault = true, MinWidth = 80, Margin = new Thickness(0, 0, 8, 0) };
-        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 80 };
+        Button Icon(string file, string tooltip, double left) => new()
+        {
+            Width = 25, Height = 25, Margin = new Thickness(left, 0, 0, 0),
+            BorderThickness = new Thickness(0), ToolTip = tooltip,
+            Background = new ImageBrush(new System.Windows.Media.Imaging.BitmapImage(new Uri(Path.Combine(AssetsRoot, "icons", file), UriKind.Absolute)))
+        };
+        var add = Icon("add-48.png", "Thêm", 10);
+        var remove = Icon("cancel-48.png", "Xóa", 6);
+        var edit = Icon("edit-96.png", "Chỉnh sửa", 6);
+        var library = Icon("library-96.png", "Thư viện", 6);
+        var toolbar = new StackPanel { Orientation = Orientation.Horizontal };
+        toolbar.Children.Add(add); toolbar.Children.Add(remove); toolbar.Children.Add(edit); toolbar.Children.Add(library);
+
+        var categoriesPath = Path.Combine(AssetsRoot, "Categories.txt");
+        var categories = File.Exists(categoriesPath) ? File.ReadAllLines(categoriesPath).Where(x => !string.IsNullOrWhiteSpace(x)).ToArray() : [];
+        var filter = new ComboBox { Width = 300, Margin = new Thickness(2), ItemsSource = categories };
+        var filterPanel = new StackPanel { Orientation = Orientation.Horizontal };
+        filterPanel.Children.Add(new TextBlock { Text = "Lọc theo khu vực", Margin = new Thickness(15, 0, 15, 0), VerticalAlignment = VerticalAlignment.Center });
+        filterPanel.Children.Add(filter);
+        filter.SelectionChanged += (_, _) =>
+        {
+            var category = filter.SelectedItem as string;
+            var code = category is not null && category.StartsWith("Khu vực ", StringComparison.OrdinalIgnoreCase) && category.Length > 8 ? category.Substring(8, 1) : null;
+            view.Filter = item => code is null || item is LiveLoadRow row && row.KyHieuKhuVuc.StartsWith(code, StringComparison.OrdinalIgnoreCase);
+        };
+        if (categories.Length > 0) filter.SelectedIndex = categories.Length - 1;
+
         add.Click += (_, _) =>
         {
-            if (list.SelectedItem is LiveLoadRow)
+            var blank = new LiveLoadRow(new JsonObject { ["ID"] = 0, ["KyHieuKhuVuc"] = "", ["TenKhuVuc"] = "", ["PhanLoai"] = "", ["TaiPhanBoTieuChuan"] = 0, ["HSDoTinCay"] = 1, ["PhanDaiHan"] = 0, ["TaiPhanBoTinhToan"] = 0 });
+            if (PromptLiveLoadEdit(blank) is { } created) { rows.Add(created); catalogChanged = true; }
+        };
+        edit.Click += (_, _) =>
+        {
+            if (list.SelectedItem is not LiveLoadRow item) return;
+            if (_defaultLiveLoadCatalog.Any(original => SameLiveLoad(original, item)))
             {
-                dialog.DialogResult = true;
+                MessageBox.Show(dialog, "Hoạt tải gốc không thể chỉnh sửa.", "Thiết lập tải trọng", MessageBoxButton.OK, MessageBoxImage.Information);
+                return;
+            }
+            if (PromptLiveLoadEdit(item) is { } edited) { rows[rows.IndexOf(item)] = edited; catalogChanged = true; }
+        };
+        remove.Click += (_, _) =>
+        {
+            foreach (var item in list.SelectedItems.Cast<LiveLoadRow>().ToList())
+            {
+                if (_defaultLiveLoadCatalog.Any(original => SameLiveLoad(original, item)))
+                {
+                    MessageBox.Show(dialog, "Hoạt tải gốc không thể xóa.", "Thiết lập tải trọng", MessageBoxButton.OK, MessageBoxImage.Information);
+                    continue;
+                }
+                rows.Remove(item); catalogChanged = true;
             }
         };
-        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 10, 0, 0) };
-        buttons.Children.Add(add);
-        buttons.Children.Add(cancel);
-        var content = new DockPanel { Margin = new Thickness(12) };
-        DockPanel.SetDock(buttons, Dock.Bottom);
-        content.Children.Add(buttons);
-        content.Children.Add(list);
+        library.Click += (_, _) =>
+        {
+            foreach (var item in SelectLiveLoadLibrary())
+                if (!rows.Any(existing => SameLiveLoad(existing, item))) { rows.Add(item); catalogChanged = true; }
+        };
+        var ok = new Button { Content = "OK", Width = 65, Height = 28, IsDefault = true, HorizontalAlignment = HorizontalAlignment.Center, FontWeight = FontWeights.DemiBold };
+        ok.Click += (_, _) =>
+        {
+            if (selectForProject && list.SelectedItems.Count == 0) return;
+            if (catalogChanged)
+            {
+                try
+                {
+                    var custom = rows.Where(item => !_defaultLiveLoadCatalog.Any(original => SameLiveLoad(original, item)));
+                    File.WriteAllLines(Path.Combine(AssetsRoot, "Live Load Custom.lld"), custom.Select((item, index) => new LiveLoadEditorRow(item).ToLine(index + 1)), new UTF8Encoding(false));
+                }
+                catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+                {
+                    MessageBox.Show(dialog, $"Không lưu được danh mục hoạt tải.\n{ex.Message}", "Thiết lập tải trọng", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+            }
+            dialog.DialogResult = true;
+        };
+        var content = new Grid();
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(40) });
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
+        content.RowDefinitions.Add(new RowDefinition());
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(52) });
+        Grid.SetRow(filterPanel, 1); Grid.SetRow(list, 2); Grid.SetRow(ok, 3);
+        content.Children.Add(toolbar); content.Children.Add(filterPanel); content.Children.Add(list); content.Children.Add(ok);
         dialog.Content = content;
 
-        return dialog.ShowDialog() == true && list.SelectedItem is LiveLoadRow selected
-            ? new LiveLoadRow((JsonObject)selected.Data.DeepClone())
-            : null;
+        return dialog.ShowDialog() == true
+            ? list.SelectedItems.Cast<LiveLoadRow>().Select(item => new LiveLoadRow((JsonObject)item.Data.DeepClone())).ToList()
+            : [];
     }
 
     private LiveLoadRow? PromptLiveLoadEdit(LiveLoadRow current)
@@ -1010,6 +1077,15 @@ public partial class MainWindow : Window
         var standard = new TextBox { Text = current.TaiPhanBoTieuChuan.ToString("G", CultureInfo.CurrentCulture), Margin = new Thickness(0, 2, 15, 2) };
         var reliability = new TextBox { Text = current.HSDoTinCay.ToString("G", CultureInfo.CurrentCulture), Margin = new Thickness(0, 2, 15, 2) };
         var longTerm = new TextBox { Text = current.PhanDaiHan.ToString("G", CultureInfo.CurrentCulture), Margin = new Thickness(0, 2, 15, 2) };
+        var calculated = new TextBlock { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(10, 0, 0, 0) };
+        void UpdateCalculated()
+        {
+            calculated.Text = TryParseCatalogNumber(standard.Text, out var s) && TryParseCatalogNumber(reliability.Text, out var r)
+                ? (s * r).ToString("G", CultureInfo.CurrentCulture) : "";
+        }
+        standard.TextChanged += (_, _) => UpdateCalculated();
+        reliability.TextChanged += (_, _) => UpdateCalculated();
+        UpdateCalculated();
         var result = (LiveLoadRow?)null;
         var dialog = new Window { Title = "Hiệu chỉnh hoạt tải", Owner = this, Width = 400, Height = 350, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterScreen, ShowInTaskbar = false };
         var save = new Button { Content = "OK", IsDefault = true, Width = 65, Margin = new Thickness(10, 0, 6, 0) };
@@ -1032,22 +1108,24 @@ public partial class MainWindow : Window
             result = new LiveLoadRow(edited);
             dialog.DialogResult = true;
         };
-        var form = new Grid { Margin = new Thickness(15) };
+        var form = new Grid();
         form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(150) });
         form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
         var fields = new (string Label, UIElement Control)[]
         {
-            ("Khu vực", category), ("Tên khu vực", area), ("Phân loại", kind),
-            ("Tải tiêu chuẩn", standard), ("Hệ số độ tin cậy", reliability), ("Phần dài hạn", longTerm)
+            ("Ký hiệu", category), ("Khu vực", area), ("Phân loại", kind),
+            ("Tải tiêu chuẩn (kN/m²)", standard), ("Hệ số độ tin cậy γf", reliability),
+            ("Hệ số giảm hoạt tải ψ", longTerm), ("Tải tính toán (kN/m²)", calculated)
         };
+        form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
         for (var i = 0; i < fields.Length; i++)
         {
             form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
-            AddFormRow(form, i, fields[i].Label, fields[i].Control);
+            AddFormRow(form, i + 1, fields[i].Label, fields[i].Control);
         }
-        form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(42) });
-        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Children = { save, cancel } };
-        Grid.SetRow(buttons, fields.Length); Grid.SetColumn(buttons, 1); form.Children.Add(buttons);
+        form.RowDefinitions.Add(new RowDefinition());
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, Children = { save, cancel } };
+        Grid.SetRow(buttons, fields.Length + 1); Grid.SetColumnSpan(buttons, 2); form.Children.Add(buttons);
         dialog.Content = form;
         dialog.ShowDialog();
         return result;
@@ -1123,11 +1201,11 @@ public partial class MainWindow : Window
     {
         var regular = new RadioButton { Content = "Tải trọng thường xuyên", GroupName = "ConvertedLoadType", Margin = new Thickness(0, 0, 18, 0) };
         var temporary = new RadioButton { Content = "Tải trọng tạm thời", GroupName = "ConvertedLoadType" };
-        var loadName = new ComboBox { MinWidth = 360, Height = 28, DisplayMemberPath = nameof(ConvertedLoadChoice.Name) };
+        var loadName = new ComboBox { Margin = new Thickness(15, 2, 15, 2), DisplayMemberPath = nameof(ConvertedLoadChoice.Name) };
         var width = new RadioButton { Content = "Bề rộng (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(0, 0, 18, 0) };
         var height = new RadioButton { Content = "Chiều cao (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(0, 0, 18, 0) };
         var area = new RadioButton { Content = "Diện tích (m²)", GroupName = "ConvertedLoadKind" };
-        var factor = new TextBox { Text = existing is null ? "2" : ReadDouble(existing, "GiaTriQuyDoi").ToString("0.##", CultureInfo.CurrentCulture), MinWidth = 360, Height = 28 };
+        var factor = new TextBox { Text = existing is null ? "2" : ReadDouble(existing, "GiaTriQuyDoi").ToString("0.##", CultureInfo.CurrentCulture), Margin = new Thickness(15, 2, 15, 2) };
         var result = (JsonObject?)null;
 
         var existingGroup = existing is null ? "" : ReadString(existing, "NhomTaiTrong");
@@ -1196,20 +1274,22 @@ public partial class MainWindow : Window
             dialog.DialogResult = true;
         };
 
-        var form = new Grid { Margin = new Thickness(16) };
-        form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(105) });
+        var form = new Grid();
+        form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(100) });
         form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
-        for (var i = 0; i < 5; i++)
+        form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
+        for (var i = 0; i < 4; i++)
         {
-            form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(42) });
+            form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
         }
-        AddFormRow(form, 0, "Loại tải trọng", new StackPanel { Orientation = Orientation.Horizontal, Children = { regular, temporary } });
-        AddFormRow(form, 1, "Tên tải trọng", loadName);
-        AddFormRow(form, 2, "Dạng quy đổi", new StackPanel { Orientation = Orientation.Horizontal, Children = { width, height, area } });
-        AddFormRow(form, 3, "Giá trị quy đổi", factor);
-        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Children = { save, cancel } };
-        Grid.SetColumn(buttons, 1);
-        Grid.SetRow(buttons, 4);
+        form.RowDefinitions.Add(new RowDefinition());
+        AddFormRow(form, 1, "Loại tải trọng", new StackPanel { Orientation = Orientation.Horizontal, Children = { regular, temporary } });
+        AddFormRow(form, 2, "Tên tải trọng", loadName);
+        AddFormRow(form, 3, "Dạng quy đổi", new StackPanel { Orientation = Orientation.Horizontal, Children = { width, height, area } });
+        AddFormRow(form, 4, "Giá trị quy đổi", factor);
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, Children = { save, cancel } };
+        Grid.SetColumnSpan(buttons, 2);
+        Grid.SetRow(buttons, 5);
         form.Children.Add(buttons);
         dialog.Content = form;
         dialog.ShowDialog();
@@ -2906,25 +2986,8 @@ public partial class MainWindow : Window
 
     private void EditLiveLoadCatalog()
     {
+        SelectLiveLoadFromCatalog(selectForProject: false);
         LoadLiveLoadCatalog();
-        var rows = new ObservableCollection<LiveLoadEditorRow>(_customLiveLoadCatalog.Select(x => new LiveLoadEditorRow(x)));
-        var dialog = CreateCatalogEditor("Thiết lập hoạt tải", rows,
-            [("Ký hiệu", nameof(LiveLoadEditorRow.Code)), ("Tên khu vực", nameof(LiveLoadEditorRow.Area)), ("Phân loại", nameof(LiveLoadEditorRow.Category)), ("Tải tiêu chuẩn", nameof(LiveLoadEditorRow.Standard)), ("Hệ số tin cậy", nameof(LiveLoadEditorRow.Reliability)), ("Phần dài hạn", nameof(LiveLoadEditorRow.LongTerm)), ("Tải tính toán", nameof(LiveLoadEditorRow.Calculated))],
-            () => rows.Add(new LiveLoadEditorRow()),
-            () => { foreach (var item in SelectLiveLoadLibrary()) if (!rows.Any(x => x.Id == item.ID && x.Code == item.KyHieuKhuVuc && x.Area == item.TenKhuVuc && x.Category == item.PhanLoai)) rows.Add(new LiveLoadEditorRow(item)); });
-        if (dialog.ShowDialog() != true) return;
-        if (rows.Any(x => string.IsNullOrWhiteSpace(x.Code) || string.IsNullOrWhiteSpace(x.Area) || string.IsNullOrWhiteSpace(x.Category) || !TryParseCatalogNumber(x.Standard, out _) || !TryParseCatalogNumber(x.Reliability, out _) || !TryParseCatalogNumber(x.LongTerm, out _) || !TryParseCatalogNumber(x.Calculated, out _)))
-        {
-            MessageBox.Show(this, "Kiểm tra thông tin và các giá trị số trong danh mục hoạt tải.", "Thiết lập hoạt tải", MessageBoxButton.OK, MessageBoxImage.Warning);
-            return;
-        }
-        try
-        {
-            File.WriteAllLines(Path.Combine(AssetsRoot, "Live Load Custom.lld"), rows.Select((x, i) => x.ToLine(i + 1)), new UTF8Encoding(false));
-            LoadLiveLoadCatalog();
-            SetStatus("Đã lưu danh mục hoạt tải trong Assets.");
-        }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { MessageBox.Show(this, $"Không lưu được danh mục hoạt tải.\n{ex.Message}", "Thiết lập hoạt tải", MessageBoxButton.OK, MessageBoxImage.Error); }
     }
 
     private Window CreateCatalogEditor<T>(string title, ObservableCollection<T> rows, (string Header, string Property)[] columns, Action addRow, Action? addFromLibrary = null)
@@ -2956,8 +3019,8 @@ public partial class MainWindow : Window
         return dialog;
     }
 
-    private List<MaterialOption> SelectMaterialLibrary() => SelectCatalogRows("Thư viện vật liệu", _defaultMaterialCatalog, nameof(MaterialOption.Name));
-    private List<LiveLoadRow> SelectLiveLoadLibrary() => SelectCatalogRows("Thư viện hoạt tải", _defaultLiveLoadCatalog, nameof(LiveLoadRow.DisplayText));
+    private List<MaterialOption> SelectMaterialLibrary() => SelectCatalogRows("Thư viện vật liệu mặc định", _defaultMaterialCatalog, nameof(MaterialOption.Name));
+    private List<LiveLoadRow> SelectLiveLoadLibrary() => SelectCatalogRows("Thư viện tải trọng", _defaultLiveLoadCatalog, nameof(LiveLoadRow.DisplayText));
 
     private List<T> SelectCatalogRows<T>(string title, IReadOnlyList<T> options, string displayMemberPath)
     {

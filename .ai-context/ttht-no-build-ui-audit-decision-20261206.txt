@@ -1,0 +1,1 @@
+! DECISION 2026-12-06 ttht-ui-audit-no-build: Do not build TTHT during the current window parity work. | user (English translation): "Do not build yet." | verbatim source: .ai-context/ttht-no-build-ui-audit-user-20261206.txt | why: user declined the build for this task.

@@ -1,8 +1,0 @@
-{
-  "artifact": "D:\\HA_TOOLS\\HA_TTHT\\References\\HandyControl.dll",
-  "sha256": "e87b93db305d6a6612d69d67caf2849c9e35b69a3e511f05ace9a3db8cf39dd4",
-  "assembly": "HandyControl 3.4.0.0",
-  "target_framework": ".NETFramework,Version=v4.8",
-  "coverage": "complete",
-  "runtime_or_build": false
-}

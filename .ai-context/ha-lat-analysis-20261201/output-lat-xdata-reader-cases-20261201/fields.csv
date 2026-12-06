@@ -1,6 +1,0 @@
-﻿"stage","token","name","declaring_type","field_type","is_static","read_status","value","err"
-"after_init","04000722","Label","KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO","System.String","False","NO_INSTANCE","null",""
-"after_0x06001595(instance-string64=NF4xNzAwXjIwMF4yMjBeNTAwXjQ1XiszMDBeMTc1MF4yMTBeMl4xMl40)","04000722","Label","KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO","System.String","False","NO_INSTANCE","null",""
-"after_0x06001595(instance-string64=MV4xMjAw)","04000722","Label","KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO","System.String","False","NO_INSTANCE","null",""
-"after_0x06001595(instance-string64=YmFkXm9vcHNeLTJeMTEwXjBeMF4wXjBeMF4wXjBeMA==)","04000722","Label","KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO","System.String","False","NO_INSTANCE","null",""
-"after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEyMDBeMTQwXjFeOF4zXmV4dHJh)","04000722","Label","KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO","System.String","False","NO_INSTANCE","null",""

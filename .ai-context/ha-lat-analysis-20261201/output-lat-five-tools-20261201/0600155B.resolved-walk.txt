@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: beq@50=T[ldloc 5 switch T174,120,119,209 ldloc 5 ldc.i4 10] ; brtrue@369=F[ldc.i4 1001 beq T269 br T401 ldloc.s 11] ; brtrue@962=F[br T273 leave ldloc.s 3 isinst] ; brtrue@1250=F[nop leave nop ldloc.s 14]
-     calls: DvIS383jk4YXVO3b3U1.TbI3vXBX4T > Qjt1KfuWSZ00rIbLYaO.TbI3vXBX4T > RcOdGdukhXkgVx61YjT.TbI3vXBX4T > XI4txOuXg9FW0vhjjxU.TbI3vXBX4T > krK11iujBjj9Vhmju1J.TbI3vXBX4T > wW63d43l1RTYr1YBIL0.TbI3vXBX4T > Bo6A9q3h4P9TiVjV3bU.TbI3vXBX4T > tNnCLmwoftJPNgKCNcH.TbI3vXBX4T
-dispatcher 20 states 4 explored nodes 299
-states reached [0, 1, 2, 3]
-states NOT reached []
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1
