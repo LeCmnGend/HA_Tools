@@ -4,7 +4,7 @@ authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_
 active_task: CTK desktop asset parity
 status: PASS
 next_step: none
-updated_at: 2026-12-07T01:54:12+07:00
+updated_at: 2026-12-07T01:55:23+07:00
 updated_by: codex
 NOW: HA TTHT Release has been built, deployed, and opened for user testing on CCU12.
 DECISIONS: Remove KSM; label bounded inferences. User authorized the current build and launch.

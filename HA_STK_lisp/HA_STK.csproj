@@ -39,10 +39,13 @@
     <Reference Include="PresentationFramework" />
     <Reference Include="WindowsBase" />
   </ItemGroup>
-  <ItemGroup Condition="'$(TargetFramework)' != 'net48'">
+  <ItemGroup Condition="'$(TargetFramework)' != 'net48' and Exists('C:\Program Files\Autodesk\AutoCAD 2027\acmgd.dll')">
     <Reference Include="AcMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acmgd.dll</HintPath><Private>False</Private></Reference>
     <Reference Include="AcDbMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\acdbmgd.dll</HintPath><Private>False</Private></Reference>
     <Reference Include="AcCoreMgd"><HintPath>C:\Program Files\Autodesk\AutoCAD 2027\accoremgd.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows' and !Exists('C:\Program Files\Autodesk\AutoCAD 2027\acmgd.dll')">
+    <PackageReference Include="AutoCAD.NET" Version="26.0.0" ExcludeAssets="runtime" PrivateAssets="all" />
   </ItemGroup>
   <!-- Deploy only to the fixed C:\HA_TOOL\HA_STK_LISP folder. Nothing is written next to the repo,
        so build outputs never land in the D:\HA_TOOLS root.
