@@ -234,7 +234,6 @@
         <Button Style="{StaticResource ToolbarButton}" ToolTip="Export PDF" Click="Pdf_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/pdf-48.png" Stretch="Uniform" /></Button>
         <Separator Margin="6,0,0,0" />
     <Button Style="{StaticResource ToolbarButton}" ToolTip="Tổng hợp tải trọng tường" Click="WallLoadSummary_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/list.png" Stretch="Uniform" /></Button>
-        <Button Width="50" Height="25" Margin="6,0,0,0" Background="#FAEBD7" BorderThickness="0" Content="KSM" IsEnabled="False" ToolTip="Kết nối KSM (placeholder)" />
       </StackPanel>
     </Border>
 

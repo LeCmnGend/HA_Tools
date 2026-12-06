@@ -1,0 +1,1 @@
+! DECISION 2026-12-06 ha-ttht-omit-ksm: Remove KSM from HA TTHT. | user: "ttht bỏ ksm đi user choice" | why: user chose to omit KSM.

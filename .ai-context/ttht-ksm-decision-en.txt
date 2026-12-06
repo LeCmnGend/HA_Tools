@@ -1,0 +1,1 @@
+! DECISION 2026-12-06 ha-ttht-omit-ksm: Remove KSM from HA TTHT. | user (English translation): "Remove KSM from TTHT; user choice." | why: user chose to omit KSM; verbatim request is preserved in .ai-context/ttht-ksm-decision.txt.
