@@ -1,0 +1,796 @@
+{
+  "source_sha256": "712912670da35926048d2f4246398f44dd9c94b0d802b309147b27d6419086b6",
+  "entries": [
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "KETCAUSOFT_copy",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\KETCAUSOFT_copy.png",
+      "sha256": "45162c39e492d2ea9c4e7f30db336c5f7b14dd66f1918b1ca21250a095696de8"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "LOGO_RCS_PNG",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\LOGO_RCS_PNG.png",
+      "sha256": "f51bf59ecf2f11eb6d9a68869731a4a9845b495286ecf19791bfe8c09edb8ffe"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_1_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_1_Small.png",
+      "sha256": "a1382ebd077a4faf2b2869839a5b1b90e59f8dca21f748eb18bda414b1cb9eb8"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_4",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_4.png",
+      "sha256": "8dbb83a3c856570ca8236b32aa8d2c1335de1fe2349900bfd736b91706d6e9d4"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_1",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_1.png",
+      "sha256": "2fab825d18627a20e33fe98a2f42a57ed849fe4aaa0a18114c4d99d43d1cd92b"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_2",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_2.png",
+      "sha256": "76fee2024d2c89eacf073dfae238a91a0c241f2cd51de7964781d4cf7cb3c14d"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_3",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_3.png",
+      "sha256": "539fbb7391055a451f1431aa653fc6ebdfa817f6d99ad64bd646df5e0736bda4"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Mu_Loai_2_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Mu_Loai_2_Small.png",
+      "sha256": "94697441f055a57c8e771f8746b65555ba870b66e3ad23f457fb20d6efce41f5"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Convert_ThepMoc",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Convert_ThepMoc.png",
+      "sha256": "1c87f2f949d1c8bbfe58fe83fd88545a5422e73f753e5e93e878a2d1efae61eb"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "But_Open_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\But_Open_Small.png",
+      "sha256": "d99fdaf316dd9633d6fadbc0c88cba8118c59699a4d4935a23355b30fa6ba9dc"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Moc_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Moc_Small.png",
+      "sha256": "d41af993206ee7d2fb86ff046e89bb60499be5253e245ed4d50f9f0e0485f070"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "But_Run",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\But_Run.png",
+      "sha256": "4564b021e2aedce6e9fff09552e369aed7f98cf8f9ea0dd3a546ae741275abca"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "But_New",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\But_New.png",
+      "sha256": "2962cc05525ed6cc07cfe49c39673dd72058cb858a8246edbfb7b933cd48d837"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Create_Notes",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Create_Notes.png",
+      "sha256": "dc51ecbb31f9ef4ded8401b74229916ef09dead1b3ef61b4b05e42398c27d348"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Set_Fi",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Set_Fi.png",
+      "sha256": "52d5515636e6880feca0ce11f11c009b0e4423fe626f934259a781a3283c806e"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Convert_ThepThang",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Convert_ThepThang.png",
+      "sha256": "10e3379425b43c9d1a4416380ea6b8e0f007e872c613429d98e82c421e26c5ca"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "cancel_19_16",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\cancel_19_16.png",
+      "sha256": "0c0400547164173d62930c5686c6c89488fc6f273c077a7c754e6878368ee9cb"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Select_Beam",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Select_Beam.png",
+      "sha256": "dfde9c1a128ff7247295b18089ce6d0d76ae69d4cb9c4c1a0c6372ac57ff9a93"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Accept_16",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Accept_16.png",
+      "sha256": "d1fe951d9685412ca39d34351248d8484b8d428a167240bfa57dc3c64de19885"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Mu_Loai_2",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Mu_Loai_2.png",
+      "sha256": "7c05a2339fbb0d5e52a023196946dd6b1554c94977f52ca0faa65a87a8131e39"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Mu_Loai_3",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Mu_Loai_3.png",
+      "sha256": "30bfafd7964f239517a8760b17f3ee575cc68e47ffba7035bea819596a019544"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Mu_Loai_1",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Mu_Loai_1.png",
+      "sha256": "5df5248a41f39965715002b46ce51b0b8745f265671bcdc3f99222a1da56550b"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Thang_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Thang_Small.png",
+      "sha256": "d8e83a4e8731b193b469eab8acfd30a59b46a72c142c33c75ae5d30f85706377"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_2_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_2_Small.png",
+      "sha256": "b13591bdc803e0dc003bdfb169b28e093242d04311e7c25e70210d2ecd581ac5"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Table___Copy",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Table___Copy.png",
+      "sha256": "a0199ebcda014c21ac9bea8edf3110682325dd16fa68e12a18ab60d917f5bced"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Thang",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Thang.png",
+      "sha256": "e56978bae876037149e5427a365ca97e28ca95a1b1010f34007469b7bd93b2d9"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Moc",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Moc.png",
+      "sha256": "8a14778b68faa75608ba48ec801def152cbf72a6cffbabc1401a5e35eed5c231"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_2_Lop",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_2_Lop.png",
+      "sha256": "46804f6726ff48d3b96b1cbb4dd9b4138d92d6b7f5a294b6a0532168c3b6aa74"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Mu_Loai_3_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Mu_Loai_3_Small.png",
+      "sha256": "6c7448feeb23c74aab96233a7600749d60fb926ab8ea576ca2284fbf85371f07"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "But_Save",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\But_Save.png",
+      "sha256": "67263cdd60025b1c0270b0387988bfc17c0e7055a602f109bc5727c13f79824d"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Help_and_Support",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Help_and_Support.png",
+      "sha256": "a6fa9ad0948c4e32e4fa480ea35a305783e3219d906842ae0134d3ce1939a0dc"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Create_Notes_2",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Create_Notes_2.png",
+      "sha256": "52c84b7d7b4146ddad91b44503d834ddb38b9b0b4bd0a88f614a520c11c0932d"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "weflylogo_180_R",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\weflylogo_180_R.png",
+      "sha256": "ba9fa736462698c5681f778387fbad30d98919a5bc45e8cf2146050c2206fc44"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Mu",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Mu.png",
+      "sha256": "a8100733c930549386b6e39e50a4f35640ea42e1d7d4182bb24927a93856c023"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_4_small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_4_small.png",
+      "sha256": "09f01a6dc71fdfe299d5ca6949465ad944a6616dd54d974647db28556d016979"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Create_KhoangRai",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Create_KhoangRai.png",
+      "sha256": "693c6c49624710ce823d4481ddb9cdafb1e28045ba5c8eaa6d2acf0f5f53920e"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_2_Lop_small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_2_Lop_small.png",
+      "sha256": "d0afb1c9088149ec3292b11311d81011a6427b45e9feba488a0c046f185cb1cf"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Mu_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Mu_Small.png",
+      "sha256": "65ded3259453c3e8318bb78a85df966ac0928959ad0d437f19580c0f96fefe6e"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "monitor",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\monitor.png",
+      "sha256": "9c70b5d0c249f0865a4dd594541882483cc8b0b4766344877820585bde6c2a8a"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Duoi_Thang_Loai_3_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Duoi_Thang_Loai_3_Small.png",
+      "sha256": "bb97a6f566a24d6c11d35560275a970b1b836fb621502d78d36f3c45734e6a94"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Set_L1_L3",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Set_L1_L3.png",
+      "sha256": "8b1118b0cabeeab1d23f99cb9b4ec2e4e8bd1e6a1d53d0c494acfa6a775d91dd"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "KCS_Logo_20201001",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\KCS_Logo_20201001.png",
+      "sha256": "0540c0a9c5bfb3358eb3ac508ea3e2ce7456111aaab40fca2dfd973b9331af1f"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "But_Save_as",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\But_Save_as.png",
+      "sha256": "78ef60ce068cbe55f4112afb285ebe794626bf9f0001f7763f7b0c79b3fd6e4f"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "favicon",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\favicon.png",
+      "sha256": "35835b852757f17703dc19f4058e704889e32d8e7795c40e0eee307652fc814c"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "kcslogo_99",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\kcslogo_99.png",
+      "sha256": "a5527331d181329306e04d0668bf3e1d1468f5698577a0e59e6d642d1b3e55fc"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Thep_Tren_Mu_Loai_1_Small",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Thep_Tren_Mu_Loai_1_Small.png",
+      "sha256": "88650a81e714929ccef4facf334a133a21095a2fb31d54fc163a8e802c37a17b"
+    },
+    {
+      "resource": "Reinforced_Concrete_Slab.Resources.resources",
+      "name": "Convert_ThepMu",
+      "status": "extracted",
+      "path": "Reinforced_Concrete_Slab_Resources_resources\\Convert_ThepMu.png",
+      "sha256": "9fd87053b2dfb9279193c527149b96d4e349f4520de1e75b804e8043a4c6451b"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "CanhLeKhoangRai",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\CanhLeKhoangRai.png",
+      "sha256": "a8c57fcfbf708bc6f27f06f1785927bfa6eb1bc59dd54c9abb673db531f4cabf"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "NeoNoiThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\NeoNoiThep.png",
+      "sha256": "0fb99708416d811515c5e19f39db48daeb97e6c97de62798fb646d599dd418a2"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "Convert90",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\Convert90.png",
+      "sha256": "c6cda84d5c850815e68e8173807e9acfbdd031f7123d973eea59562098a2363b"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "listThep26",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\listThep26.png",
+      "sha256": "299cefe67fb826f6955f227ae96a393729bc3f9079a669592f0c4578865327d0"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "VeThepGia",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\VeThepGia.png",
+      "sha256": "fc376e7737435c85e2bafecd4588f6d228330250ae741191d45ca8f8d25ba5ab"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ChonThep26",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ChonThep26.png",
+      "sha256": "28d633ae8b111dc74b96520b4e11ec824611f9581862e9f2fb50493a075d7af4"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "MatCat",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\MatCat.png",
+      "sha256": "19ea984e43884a2176e5af580305d08487e7d273797c0eb42bd6c3c08c564606"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "snap_16",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\snap_16.png",
+      "sha256": "2559eb66f9c445685bb5610a12545d0848b39f883b9af52b49d83664faf00e0f"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "CanhLe",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\CanhLe.png",
+      "sha256": "475f9277ab921ec4205b0ba0c9da7d44ec232ebfe40c9c77868fde5e84bd456a"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "Setting",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\Setting.png",
+      "sha256": "d54b3720e7a6ee5d27497bb1acdff4f785ca485b43eccfe14577ebdc1a658275"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ListThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ListThep.png",
+      "sha256": "c592f98eceaceb21abc8198d509684d0cb4553f5b7333f7818dc8d7d6b55e67d"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H13_11",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H13_11.png",
+      "sha256": "5d4048e26a536f54389894e6eddc5f3ed056840dbfcbb764eb96d8acf59f8fa4"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "TagThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\TagThep.png",
+      "sha256": "36b0a15921c19ff347e446af0a95fc18253bf5b85f51befc4ffc49b01d844b1c"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "copylink24",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\copylink24.png",
+      "sha256": "b0892e1f3a4582ea961036def5b4b611d02498c3a858bfcfb4b9c07791725a97"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "top_full_bot_full_1_3",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\top_full_bot_full_1_3.png",
+      "sha256": "5e209d9760de30fee077f9a7bbfdbc13238f6b194a20c95c47ebdd4561b75dd0"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "_1Dong",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\_1Dong.png",
+      "sha256": "6bca2bface9fc4a12ee046b1c17d5a8fab91c082a93dbdc88a0feda6655e6b0a"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "_2Dong",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\_2Dong.png",
+      "sha256": "ff80b352493445857a79b84d4d1988627ddd19df086705425b6e6fbe859cb542"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "setting20",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\setting20.png",
+      "sha256": "3f23acacc7d88f97e49c9433ea408f31c2f69b35889252ac0497f08b8120bfac"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ThongKe",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ThongKe.png",
+      "sha256": "ebe8d017c6494a12e7f02de26ec47ef0a67e03371d3752372b448cefc4b41cee"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "icons8_restart_15",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\icons8_restart_15.png",
+      "sha256": "1d8127f98e1bf8def543c18e21eb2f0cf146dd1f27e54143b0b0f1d18474d1f6"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "KH__Thep_Ke",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\KH__Thep_Ke.png",
+      "sha256": "72f61546266c3eafb361aa1137fcdd3bc9425f028018f6f6d5f5785da3d8d2a5"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ChonTag",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ChonTag.png",
+      "sha256": "3cde8d882a1365ba9d65e4e83db12cde6b84adea5000bce5d7673255cd11e952"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "DimThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\DimThep.png",
+      "sha256": "b465bb8b64ea801d76f3f6d78d6ac71326eeb126fce4136316bca1a4a028e672"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "CutFree",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\CutFree.png",
+      "sha256": "dd2d7e4503445fc59852436cf892aa271b2bb909ae6a973af58889ba9c04c1e0"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "CutThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\CutThep.png",
+      "sha256": "43cf1295bf50e51ecc97789791fe34a9502e6d5e9e391574a8c49c76c0d4b6ad"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H9",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H9.png",
+      "sha256": "40262956630b62ea7202f61bddd381fa95b5608bbf295d3fd4fd4b6e7b18091d"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H8",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H8.png",
+      "sha256": "2ae603e14f8acf122e92f9c8e4ef170af59314341624afedba3b43d94f93b524"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H5",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H5.png",
+      "sha256": "60b5864a470346a87119ab1e655ed0760bf624813d5fed59be007770bf82a663"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H4",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H4.png",
+      "sha256": "a7af8974f15f3009aee2d3297fc7a3ad117abe48a08c48ef491d99c6ee868900"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H7",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H7.png",
+      "sha256": "5e352e342f3e09c82f66c9b4bb6375fee8c29752381d1819fab657b3050bb358"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H6",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H6.png",
+      "sha256": "afbb057a08190cf6a1b47ca12658705d4e91c83912cd423711806291cc880206"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H1",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H1.png",
+      "sha256": "6b7e964e3cbc9ee122ca70eba02ec35ee4fc6f62a44653f25b008be9f8888a1b"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H3",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H3.png",
+      "sha256": "085f0c1fb9d82ab7c5ebd153cf1b27d4acfaf36af9d65a568867221ea5172c19"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H2",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H2.png",
+      "sha256": "1b49bc2941faebba777293fe5a1130d8deb5c30e3f83ace77b19ec4cff693dd3"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ConvertThang",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ConvertThang.png",
+      "sha256": "59e90870915b2ab8a66a7450530e2883cb107e532e05719aa04d69b3703f81e5"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ThemMocThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ThemMocThep.png",
+      "sha256": "0f0af9d1f4bb4dcb3c7389543e3179b63b8573544dfa5b6714a94b85c251b9aa"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "tag26",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\tag26.png",
+      "sha256": "4fb536bbd16ba2bc2d4fc705a14548ffea3361d847559679479fa898391b7490"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H10",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H10.png",
+      "sha256": "4bfdddfe63dd79c6f795f68d2cd3c883f89160154caa6fac2ace8d164ce0fe1e"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H11",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H11.png",
+      "sha256": "abed8a8cb79fb929cb8bab2107948aab0346d8b61a91e1ccfd51c7be401bcbbe"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H12",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H12.png",
+      "sha256": "84843624cad617bfdbb6f239ef5b99e66e9b6b11ccbe5e7610b2139100a5d572"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H13",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H13.png",
+      "sha256": "91971d2da41bce464070da4ce69ef95bd766c1251f27331888bbbecf3a0bde14"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H13_1",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H13_1.png",
+      "sha256": "5d4048e26a536f54389894e6eddc5f3ed056840dbfcbb764eb96d8acf59f8fa4"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H13_2",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H13_2.png",
+      "sha256": "7d76d196ff204bacb5ff626c92f83bb0273051e7f609a60f5c6086254669bf63"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H13_3",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H13_3.png",
+      "sha256": "4c19d198b206a047acffa99fbb059450301b0a0bc8ee81d0897107fd5daf87d0"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "update26",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\update26.png",
+      "sha256": "431506b679d13c54fb0c3cd068936bef06943410070860812b37f9609d116bbd"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ToiUu",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ToiUu.png",
+      "sha256": "4fe56101b8a012fc42b830cfb556c775637e637ec007610648f05af38d6a9a1f"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "DoiL1L3",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\DoiL1L3.png",
+      "sha256": "ac144607562246da94de03b56efc21048701f265b24ebf4f0566f1d3277d7bd3"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "DoiTyLe",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\DoiTyLe.png",
+      "sha256": "d9bdd302926b3ef6cfb15e5bd32e71a48da2aee949192e5835c3ad82e76a0dee"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "icon_nhanthep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\icon_nhanthep.png",
+      "sha256": "b91f9bf23835c2f60b52b600ea5fe0eeff7ad9bcf812f58aed62f97e05fdf5f1"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "topbot_01L",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\topbot_01L.png",
+      "sha256": "e2cb169289077c1131d9d805010b83cb1548c3683c9c168ab2cfdcb0c2ecb055"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "top_full_1_3_bot_full",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\top_full_1_3_bot_full.png",
+      "sha256": "208f686d3e60b31f90fdf4151af49bf28dc3f90ad86f983df65d6e62bab1e42a"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "Convert180",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\Convert180.png",
+      "sha256": "53da36e0a7a24d54e4679a6e3b1eb84836bb90f9a0f72e2c2a241d16f1efeeae"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ThongKeThep26",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ThongKeThep26.png",
+      "sha256": "1b15fa1619bd4cf4d4a69484c410335360c79958493572cdbd5e4d314a67062e"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ThepChanCho",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ThepChanCho.png",
+      "sha256": "e5729492a02aea87b3bd70488392eb3effc55ffd6c64253acc287eb5febb9621"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "DanhSoThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\DanhSoThep.png",
+      "sha256": "99418b5b8160e39e9dd8e5187ec713210b9bf6cc19e3e3c653ca5a5f462cf050"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "VeKhoangRai",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\VeKhoangRai.png",
+      "sha256": "baede4ee543fc1363a0fa2374c924625d31dedd99912d9f8f41f1619d2879336"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "connect_25",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\connect_25.png",
+      "sha256": "4e80fd2188c6cf4a34f8f0d4d57a6882645a092c24e63ee260806d74e365c576"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "NeoNoiThepDamMong",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\NeoNoiThepDamMong.png",
+      "sha256": "530cdb12b861ac82c5663be97169171eced994a6851fc5a7ff0dd9c513ec3645"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ChonThep",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ChonThep.png",
+      "sha256": "911dae5308804dc90028d6f2af35d591a5272206bdf240a013dbf6518543835c"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "topbot_full",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\topbot_full.png",
+      "sha256": "ae744c9b3f87fbd4d13d25aafa554b74dfe6f54bf5b29f3b960c38fda84bed6c"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "paste_24",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\paste_24.png",
+      "sha256": "f2553d31435dc97525d4e982d9b4e0b9d3b2d680d411ef9bcf0f9b97e41bb610"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "topbot_full_1_3",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\topbot_full_1_3.png",
+      "sha256": "806a466116b980fbf365477498c65ef19c86353e7995256fc789b2da7953e3e4"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "topbot_full_1_4",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\topbot_full_1_4.png",
+      "sha256": "fb740bce31f6aa9d3658b9ed048ce9e71ed1bf665886199668353edc668b5d78"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "ChonTag26",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\ChonTag26.png",
+      "sha256": "f82336b690719ef5748c3ca093bbd3efdddfd15776f74fc9f12d86103362a69f"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H132",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H132.png",
+      "sha256": "c092d204d2fd148b1903b80f213bb0b8bc8d86f2b331c45712130ab1cfca5dfb"
+    },
+    {
+      "resource": "kcs_rcs_wpf.Resources.resources",
+      "name": "H131",
+      "status": "extracted",
+      "path": "kcs_rcs_wpf_Resources_resources\\H131.png",
+      "sha256": "91971d2da41bce464070da4ce69ef95bd766c1251f27331888bbbecf3a0bde14"
+    }
+  ]
+}

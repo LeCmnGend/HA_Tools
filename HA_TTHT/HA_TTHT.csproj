@@ -30,6 +30,7 @@
     <Compile Include="AssetItem.cs" />
     <Compile Include="Compat\IsExternalInit.cs" />
     <Compile Include="MainWindow.xaml.cs" />
+    <Compile Include="LoadCaseDialogs.cs" />
     <ApplicationDefinition Include="..\Resources\HA_TTHT\Forms\App.xaml" Link="App.xaml" />
     <Page Include="..\Resources\HA_TTHT\Forms\MainWindow.xaml" Link="MainWindow.xaml" />
     <Content Include="..\Resources\HA_TTHT\Assets\**\*" Link="Assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />

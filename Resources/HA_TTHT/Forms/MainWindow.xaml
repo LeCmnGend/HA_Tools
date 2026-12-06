@@ -211,6 +211,7 @@
       <MenuItem Style="{StaticResource RootMenuItem}" Header="Công cụ">
         <MenuItem Header="Thiết lập vật liệu" Click="MaterialSettings_Click" />
         <MenuItem Header="Thiết lập tải trọng tạm thời" Click="LiveLoadSettings_Click" />
+        <MenuItem Header="Thiết lập nhóm tải trọng" Click="LoadCaseManager_Click" />
         <MenuItem Header="Nhập danh mục vật liệu" Click="ImportMaterials_Click" />
         <MenuItem Header="Xuất danh mục vật liệu" Click="ExportMaterials_Click" />
         <Separator />
@@ -234,7 +235,6 @@
         <Button Style="{StaticResource ToolbarButton}" ToolTip="Export PDF" Click="Pdf_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/pdf-48.png" Stretch="Uniform" /></Button>
         <Separator Margin="6,0,0,0" />
     <Button Style="{StaticResource ToolbarButton}" ToolTip="Tổng hợp tải trọng tường" Click="WallLoadSummary_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/list.png" Stretch="Uniform" /></Button>
-        <Button Width="50" Height="25" Margin="6,0,0,0" Background="#FAEBD7" BorderThickness="0" Content="KSM" IsEnabled="False" ToolTip="Kết nối KSM (placeholder)" />
       </StackPanel>
     </Border>
 
@@ -258,6 +258,7 @@
                   <ComboBox Grid.Row="1" Grid.Column="1" x:Name="DistrictComboBox" Margin="2,2,40,2" Style="{StaticResource LocationComboBox}" DisplayMemberPath="Name" SelectedIndex="0" SelectionChanged="DistrictComboBox_SelectionChanged" />
                   <TextBlock Grid.Row="2" Grid.Column="0" Text="Khu vực" Style="{StaticResource FieldLabel}" />
                   <ComboBox Grid.Row="2" Grid.Column="1" x:Name="KhuVucComboBox" Margin="2,2,40,2" Style="{StaticResource LocationComboBox}" DisplayMemberPath="." SelectionChanged="KhuVucComboBox_SelectionChanged" />
+                  <TextBlock Grid.Row="2" Grid.Column="1" x:Name="AllAreasText" Margin="10,0,0,0" VerticalAlignment="Center" Foreground="#FF000000" Text="Tất cả các khu vực" Visibility="Collapsed" />
                   <Grid Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="2">
                     <Grid.ColumnDefinitions><ColumnDefinition Width="140" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
                     <TextBlock Grid.Column="0" Text="Vùng gió" Style="{StaticResource FieldLabel}" />

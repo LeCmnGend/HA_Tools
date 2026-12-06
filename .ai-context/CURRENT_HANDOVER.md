@@ -1,6 +1,6 @@
 # Current AI handover
-NOW: HA TTHT static parity sweep is complete. The Excel template structure is closed statically; source fixes and evidence are local on branch CCU12; no build or runtime was performed.
-DECISIONS: Preserve original UI behavior, protect shipped default material data, keep KSM disabled without verified protocol, and do not build without explicit user authorization.
-DONE: Location BOM parsing, district index/order, material default-plus-custom layering, config fallback, Excel converted-load identity fallback, asset/dependency checks, and tMemory state alignment.
-BLOCKERS: KSM transport is known as loopback TCP port KSG=20091 with line-oriented JSON. Framing values are delegate fields initialized by an obfuscated 1,700-byte routine; host expression, delimiter, and payload schema remain unresolved. Seismic factor parity is closed statically: FieldRVA decodes C1/C2/C3-a/C3-b as 0.8/1.0/1.2/1.4 and TTHT maps all four directly. Runtime/build acceptance, Excel COM verification, and a real .tmt2023 fixture are unavailable. Local changes remain uncommitted.
-NEXT: Await explicit build/runtime authority, a .tmt2023 fixture, KSM protocol evidence, or a commit/push instruction.
+NOW: HA TTHT Release has been built, deployed, and opened for user testing on CCU12.
+DECISIONS: Remove KSM; label bounded inferences. User authorized the current build and launch.
+DONE: Release build succeeded with zero warnings and errors; deployed executable SHA-256 matches the build. Process opened and reported a responsive main window.
+BLOCKERS: Original load-case entry wiring, storage path, exact QC grouping key and sort, visual parity, Excel COM, and save/open runtime parity remain unverified. Older HA files that stored district IDs may be ambiguous.
+NEXT: Await user testing; address observed issues and continue original-behavior audit as requested.

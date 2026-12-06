@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-06T22:30:39+07:00",
-  "last_event_id": "ccu12-evidence-removal-verified-20261206",
+  "created_at": "2026-12-06T22:55:26+07:00",
+  "last_event_id": "ttht-build-deploy-launch-20261206",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -11,32 +11,32 @@
       "size": 749
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "c3ac8107a615f858fe7a24746676123fcdca48e964a24c061e45ee46dbc81131",
-      "size": 1203
+      "sha256": "852d5fbf55530681c32f04ad11c5a2a3855d22e7380860f3f3d691b5676d9261",
+      "size": 686
     },
     "DECISIONS.md": {
-      "sha256": "8eb82e6412c227c2b013eb1a31a8fcf4fe560e78f1970daf5c061fbdea519567",
-      "size": 31040
+      "sha256": "8f90047bb1a2e60eeab7f15a60aa6bc4a84433afdb1a9f6a4e8c64d271e9427c",
+      "size": 32421
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "713ac2692de65f5532647c861a3287fbb37afe4a802889b32ffe6c60806cd061",
-      "size": 7472
+      "sha256": "d5d4d9a13ca99510ecf2b0899910571bc71ebe7fb72b1e739f26eadc36cce16e",
+      "size": 7465
     },
     "OPEN_PROBLEMS.md": {
-      "sha256": "9085a374ce36a0bb88d737fc851bccee4ee7b8912a996c1f681ea0bbb36e978a",
-      "size": 1631
+      "sha256": "dac7aa49e22d74b429eb9f6f879fc24de8f22d7e27f0ce0d1d71fb8bc2ef9366",
+      "size": 2204
     },
     "PROTOCOL.md": {
       "sha256": "c2d19f1a8b234cf0326a0816646f2c7545b506f7d8db04cf83fc14af8c954895",
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "7e71e784c9ac7680ec4cba72bed0cabb4b646b65cb944901a2b3c7650e31d7b6",
+      "sha256": "a25ebbc8638f746f8b4d084d998081070ab27573f12092429399bc073b904a0e",
       "size": 438
     },
     "WORK_LOG.md": {
-      "sha256": "0539cb2c979d38a5890d8b2764cf6f772da8e6056b03d4aa7c2d0f9fbe1b0d13",
-      "size": 140731
+      "sha256": "2b526870c244f8d15c473da0cb77ef1171df01f577dde3373f9f695ddc3e528e",
+      "size": 152044
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-06T22:30:38+07:00"
+  "state_updated_at": "2026-12-06T22:55:26+07:00"
 }
