@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-06T22:55:26+07:00",
-  "last_event_id": "ttht-build-deploy-launch-20261206",
+  "created_at": "2026-12-07T01:01:49+07:00",
+  "last_event_id": "stk-desktop-release-deploy-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -19,7 +19,7 @@
       "size": 32421
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "d5d4d9a13ca99510ecf2b0899910571bc71ebe7fb72b1e739f26eadc36cce16e",
+      "sha256": "f36367ae08998cf39e9ed5340d60bd2ce4b9345654131f5009cdfa471e001892",
       "size": 7465
     },
     "OPEN_PROBLEMS.md": {
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "a25ebbc8638f746f8b4d084d998081070ab27573f12092429399bc073b904a0e",
+      "sha256": "aae2308f7ff0c1803042686e16c0fbe3343dac8e3de88255eb57188d3b40f7b8",
       "size": 438
     },
     "WORK_LOG.md": {
-      "sha256": "2b526870c244f8d15c473da0cb77ef1171df01f577dde3373f9f695ddc3e528e",
-      "size": 152044
+      "sha256": "29f771d584b3071f634f9925674332f97a41ea500bb6350e5bae747cf2f994a1",
+      "size": 152519
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-06T22:55:26+07:00"
+  "state_updated_at": "2026-12-07T01:01:49+07:00"
 }
