@@ -606,3 +606,4 @@
 - Exit confirmation uses native WPF MessageBox to avoid blank HandyControl rendering. [event:ha-ttht-ui-parity-20261207]
 - Standard and isolated UIReview3 builds pass with 0 warnings and 0 errors; UIReview3 process remains open. [event:ha-ttht-ui-parity-20261207-r2]
 - Standard and isolated UIReview4 builds pass with 0 warnings and 0 errors; UIReview4 opens successfully. [event:ha-ttht-earthquake-factor-20261207]
+- TTHT removes the unwanted KSM button and makes the ComboBox toggle overlay transparent; the factor field is excluded from keyboard tab navigation. [event:ttht-ui-deploy-20261207-v2]

@@ -1,13 +1,13 @@
 {
-  "active_task": "TTHT earthquake factor visual parity",
+  "active_task": "TTHT UI parity",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Fixed disabled earthquake factor ComboBox visibility",
-  "next_step": "Commit and push the focused visibility fix",
+  "last_completed_item": "Built and deployed UI fix; executable hashes match",
+  "next_step": "Verify visual behavior against original in a desktop session",
   "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-12-07T22:21:59+07:00",
+  "updated_at": "2026-12-07T22:23:35+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

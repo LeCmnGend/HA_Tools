@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T22:21:59+07:00",
-  "last_event_id": "ha-ttht-earthquake-factor-20261207",
+  "created_at": "2026-12-07T22:23:35+07:00",
+  "last_event_id": "ttht-ui-deploy-20261207-v2",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -19,8 +19,8 @@
       "size": 40933
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "148b4ef1bd2592fd4849a7c18c2e08ef73baaf5125d29df33218d6dc09650885",
-      "size": 7559
+      "sha256": "0f232c43f53246bfe6f688c7b3b0799183b6290c2a70a3f0594dac44dffdaf16",
+      "size": 7555
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "1c50bb04da9e324d452b2c51de4ab9b3f0ad0438065b9773ccce9a92fa8d1f23",
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "20f62c6f50fae7b09d36086e0040cb3ab1035a7771be58228b70480ac9ae46dc",
-      "size": 486
+      "sha256": "098790bdc88c43dcb237c5d8a1d28cf9ce7b8713547fd82d37329063435d922c",
+      "size": 480
     },
     "WORK_LOG.md": {
-      "sha256": "3a877d17419c7ec5a477243be622bcc4eaa7f4c089eb6811f2dea1b945b83ae8",
-      "size": 238754
+      "sha256": "e30d86f277703fca70f70112c3b05d3508b7cc88d538d3cd851adda29c37f2c6",
+      "size": 238938
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T22:21:59+07:00"
+  "state_updated_at": "2026-12-07T22:23:35+07:00"
 }

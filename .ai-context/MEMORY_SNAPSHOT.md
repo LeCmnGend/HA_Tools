@@ -1,10 +1,10 @@
 # tMemory 3.3.0.0 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: TTHT earthquake factor visual parity
+active_task: TTHT UI parity
 status: PARTIAL
-next_step: Commit and push the focused visibility fix
-updated_at: 2026-12-07T22:21:59+07:00
+next_step: Verify visual behavior against original in a desktop session
+updated_at: 2026-12-07T22:23:35+07:00
 updated_by: codex
 NOW: HA TTHT source audit continues; no build or deploy in current pass.
 DECISIONS: Remove KSM; require evidence before closing unknown behavior.

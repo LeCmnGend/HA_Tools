@@ -192,7 +192,11 @@
                   <Path Data="M 0 0 L 4 4 L 8 0" Stroke="#AAB4C0" StrokeThickness="1.2" Fill="Transparent" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,10,0" />
                 </Grid>
               </Border>
-              <ToggleButton x:Name="DropDownButton" Background="Transparent" BorderThickness="0" Focusable="False" ClickMode="Press" IsChecked="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}" />
+              <ToggleButton x:Name="DropDownButton" Background="Transparent" BorderThickness="0" Focusable="False" ClickMode="Press" IsChecked="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}">
+                <ToggleButton.Template>
+                  <ControlTemplate TargetType="ToggleButton"><Border Background="Transparent" /></ControlTemplate>
+                </ToggleButton.Template>
+              </ToggleButton>
               <Popup x:Name="PART_Popup" AllowsTransparency="True" Focusable="False" IsOpen="{TemplateBinding IsDropDownOpen}" Placement="Bottom" PopupAnimation="Slide">
                 <Grid MinWidth="{Binding ActualWidth, RelativeSource={RelativeSource TemplatedParent}}" MaxHeight="320">
                   <Border Background="#FFFFFF" BorderBrush="#DDE3EA" BorderThickness="1" CornerRadius="5">
@@ -336,15 +340,6 @@
         <Button Style="{StaticResource ToolbarButton}" ToolTip="Xuất PDF" Click="Pdf_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/pdf-48.png" Stretch="Uniform" /></Button>
         <Separator Margin="6,0,0,0" />
         <Button Style="{StaticResource ToolbarButton}" ToolTip="Thống kê tải trọng tường" Click="WallLoadSummary_Click"><Image Source="pack://siteoforigin:,,,/Assets/icons/list.png" Stretch="Uniform" /></Button>
-        <Button Width="48" Height="26" Margin="8,0,0,0" Padding="4,0" Background="#F8E8D6" BorderBrush="#F8E8D6" Foreground="#334155" Content="KSM">
-          <Button.Template>
-            <ControlTemplate TargetType="Button">
-              <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1" CornerRadius="5" Padding="{TemplateBinding Padding}">
-                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
-              </Border>
-            </ControlTemplate>
-          </Button.Template>
-        </Button>
       </StackPanel>
     </Border>
 
@@ -402,7 +397,7 @@
                   <Grid.ColumnDefinitions><ColumnDefinition Width="260" /><ColumnDefinition Width="100" /><ColumnDefinition Width="100" /></Grid.ColumnDefinitions>
                   <TextBlock Grid.Column="0" Text="Hệ số tầm quan trọng (Động đất)" Style="{StaticResource FieldLabel}" Margin="2" VerticalAlignment="Center" />
                   <ComboBox Grid.Column="1" x:Name="ImportanceClassComboBox" Style="{StaticResource TmtComboBox}" ItemsSource="{StaticResource ImportanceClasses}" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" SelectionChanged="ImportanceClassComboBox_SelectionChanged" />
-                  <ComboBox Grid.Column="2" x:Name="ImportanceFactorComboBox" Style="{StaticResource TmtComboBox}" ItemsSource="{StaticResource ImportanceFactors}" Foreground="#AAB4C0" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" IsHitTestVisible="False" />
+                  <ComboBox Grid.Column="2" x:Name="ImportanceFactorComboBox" Style="{StaticResource TmtComboBox}" ItemsSource="{StaticResource ImportanceFactors}" Foreground="#AAB4C0" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" IsHitTestVisible="False" IsTabStop="False" />
                 </Grid>
               </Border>
               <Border Grid.Column="1" Style="{StaticResource SectionHeader}" Height="25" Margin="5,0,0,0"><TextBlock Text="Loại nền đất" Style="{StaticResource SectionTitle}" /></Border>
