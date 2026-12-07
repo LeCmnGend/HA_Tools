@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "69b435e38c52201af767c6562adb8002a694e70b0e4f0b0690a883ac66acf797",
+    "MEMORY_SNAPSHOT.md": "cd18fcdaf54d5dfb638175f0b42b4bce7dc0c518d09dd1331c13e55d38e81b41",
+    "STATE.json": "503502d76c74a2a09192eaf0c78a66995f5d47b2afd458f2dcd23cbb00b14764",
+    "WORK_LOG.md": "992851b83988af759a448f60dfd51618e3ce02479893890bd6073b93afb0c65b"
+  },
+  "approval_reason": "Read-only UI Automation snapshot of running test build",
+  "before": {
+    "CHECKPOINT.json": "ecf7b177d32fdd37b030d1ca5e10c5617d7909360f2010ded38e9844bc9b844b",
+    "MEMORY_SNAPSHOT.md": "62b56c471dae9bcdb05db0556ec477c847d342a548943193fbb9926185864e3b",
+    "STATE.json": "09a9fd34278e8479c925def25fe8ff71c55d0b8299d24593408c71a4bd7bee2f",
+    "WORK_LOG.md": "d7d982cd636b5784e6edea0bf49e43440870cbdb1e4db56b8da5dc7e4e9bb1f9"
+  },
+  "created_at": "2026-12-07T17:03:28+07:00",
+  "event_id": "ttht-live-layer-grid-observation-20261207",
+  "finished_at": "2026-12-07T17:03:28+07:00",
+  "status": "COMMITTED",
+  "token": "64bf01d5efe744b683b161ff4cfb29a6"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "49391f8140edbdb3dfab80440a9447411a5f0a8e033770d9bca0a6be873c2abe",
+    "MEMORY_SNAPSHOT.md": "64bc2a1116b2359f793298387bfa98a693a1ad2ac4b3817cf140667e019183b9",
+    "STATE.json": "35a85c204e1f92c6d02bf8104b79894f4eb53e3039f1c6b686c2e1d93baa119d",
+    "WORK_LOG.md": "f4f3869158e69fcb0d5f148d31831256f57d75132984c40971e5edae2d622220"
+  },
+  "approval_reason": "Compared text and headers in recovered original and current XAML",
+  "before": {
+    "CHECKPOINT.json": "88f7c9455f45e6f06e768b25ec7105e73ae8726a9de1a95caf4c8fabe2dd36a5",
+    "MEMORY_SNAPSHOT.md": "b220c3cf9872bb1b41c22ea022c6a9d0058ef3bd0a7e46af885a4364e0e37203",
+    "STATE.json": "67afb3a978ff992134427977b98aac2258d6a88ff81f439358a2df8a292a5dd7",
+    "WORK_LOG.md": "4ae245ae98b067acdf2ea4b1bba20d8a9fb8300f66775c981500b7bc85995220"
+  },
+  "created_at": "2026-12-07T17:03:55+07:00",
+  "event_id": "ttht-main-static-label-audit-20261207",
+  "finished_at": "2026-12-07T17:03:55+07:00",
+  "status": "COMMITTED",
+  "token": "06c39d4dc83f4083bbc55c7aaa7f495d"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "88f7c9455f45e6f06e768b25ec7105e73ae8726a9de1a95caf4c8fabe2dd36a5",
+    "MEMORY_SNAPSHOT.md": "b220c3cf9872bb1b41c22ea022c6a9d0058ef3bd0a7e46af885a4364e0e37203",
+    "STATE.json": "67afb3a978ff992134427977b98aac2258d6a88ff81f439358a2df8a292a5dd7",
+    "WORK_LOG.md": "4ae245ae98b067acdf2ea4b1bba20d8a9fb8300f66775c981500b7bc85995220"
+  },
+  "approval_reason": "Enumerated hash-matched recovered TMT XAML surfaces",
+  "before": {
+    "CHECKPOINT.json": "69b435e38c52201af767c6562adb8002a694e70b0e4f0b0690a883ac66acf797",
+    "MEMORY_SNAPSHOT.md": "cd18fcdaf54d5dfb638175f0b42b4bce7dc0c518d09dd1331c13e55d38e81b41",
+    "STATE.json": "503502d76c74a2a09192eaf0c78a66995f5d47b2afd458f2dcd23cbb00b14764",
+    "WORK_LOG.md": "992851b83988af759a448f60dfd51618e3ce02479893890bd6073b93afb0c65b"
+  },
+  "created_at": "2026-12-07T17:03:46+07:00",
+  "event_id": "ttht-ui-surface-inventory-20261207",
+  "finished_at": "2026-12-07T17:03:46+07:00",
+  "status": "COMMITTED",
+  "token": "cba7ad5634a64f8db2ff437818d51869"
+}

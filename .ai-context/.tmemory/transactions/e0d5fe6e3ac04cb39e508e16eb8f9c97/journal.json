@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8fbfdf23f8bb16680bbdd76ea74d3a40d54fb0357683c03202b3ca76ad63b7eb",
+    "MEMORY_SNAPSHOT.md": "026e4f529e602d562cba2ceeb3846b2c8597c5033e4a907064fc3b45bff43657",
+    "STATE.json": "8b6f4a691ea49dede7a19e933ad2212bdd72df055acfee83194cfc578c42e574",
+    "WORK_LOG.md": "cb7ab15d03b20c3dcad6c9608d5d74d0dbcd871302c5ee6782fcafafa0e05d36"
+  },
+  "approval_reason": "Audited shipped QC grouping and verified syntax",
+  "before": {
+    "CHECKPOINT.json": "2dcda38065fcaec8e18ae6f0427e0a4874455f86f2bf7fa3921b58d3dcdcedfc",
+    "MEMORY_SNAPSHOT.md": "63cc83dd4619df0c33b0387388504474d9cc95e20db175caf1f389cdb5fee7f8",
+    "STATE.json": "e7f3d00a237fd30a1bfeaac8afc0bd2fb13fe2530645d968469de545b2101ed7",
+    "WORK_LOG.md": "5ff4a1b0584e4a5beb64eaf632aae7a997e7d0c8fd138a6e1179d178b4c4827f"
+  },
+  "created_at": "2026-12-07T17:02:17+07:00",
+  "event_id": "ttht-qc-variant-velocity-20261207",
+  "finished_at": "2026-12-07T17:02:17+07:00",
+  "status": "COMMITTED",
+  "token": "e0d5fe6e3ac04cb39e508e16eb8f9c97"
+}

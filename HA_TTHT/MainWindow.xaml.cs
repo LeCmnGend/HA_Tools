@@ -444,16 +444,20 @@ public partial class MainWindow : Window
             IsReadOnly = true,
             SelectionUnit = DataGridSelectionUnit.FullRow,
             Margin = new Thickness(5),
-            Background = Brushes.White,
+            Background = new SolidColorBrush(Color.FromRgb(238, 238, 238)),
             BorderThickness = new Thickness(0),
             GridLinesVisibility = DataGridGridLinesVisibility.None,
             RowHeaderWidth = 60,
             HeadersVisibility = DataGridHeadersVisibility.All,
-            RowHeight = 30,
-            ColumnHeaderHeight = 30,
+            RowHeight = 26,
+            ColumnHeaderHeight = 36,
+            AlternationCount = 2,
             ItemsSource = rows
         };
         ApplyDialogGridStyle(grid);
+        grid.ColumnHeaderStyle = (Style)Application.Current.FindResource("TmtConstructionHeader");
+        grid.RowStyle = (Style)Application.Current.FindResource("TmtConstructionRow");
+        grid.RowHeaderStyle = (Style)Application.Current.FindResource("TmtConstructionRowHeader");
         grid.LoadingRow += (_, e) => e.Row.Header = (e.Row.GetIndex() + 1).ToString(CultureInfo.CurrentCulture);
         grid.Columns.Add(new DataGridTextColumn { Header = "Loại vật liệu", Binding = new Binding(nameof(MaterialLayerRow.Name)), Width = 200 });
         grid.Columns.Add(new DataGridTextColumn { Header = "Trọng lượng đơn vị", Binding = new Binding(nameof(MaterialLayerRow.Weight)), Width = 120 });
@@ -479,14 +483,14 @@ public partial class MainWindow : Window
         var remove = ConstructionIcon("cancel-48.png", "Xóa", 6);
         var up = ConstructionIcon("scroll-up-48.png", "Di chuyển lên", 6);
         var down = ConstructionIcon("scroll-down-48.png", "Di chuyển xuống", 6);
-        var save = new Button { Content = "OK", IsDefault = true, Width = 65, Margin = new Thickness(10) };
-        var cancel = new Button { Content = "Thoát", IsCancel = true, Width = 65, Margin = new Thickness(10) };
+        var save = new Button { Content = "OK", IsDefault = true, Margin = new Thickness(10), Style = (Style)Application.Current.FindResource("TmtConstructionButton"), Background = new SolidColorBrush(Color.FromRgb(50, 108, 243)), Foreground = Brushes.White };
+        var cancel = new Button { Content = "Thoát", IsCancel = true, Margin = new Thickness(10), Style = (Style)Application.Current.FindResource("TmtConstructionButton") };
         var dialog = new Window
         {
-            Title = "Hiệu chỉnh cấu tạo sàn",
+            Title = isWall ? "Hiệu chỉnh cấu tạo sàn" : "Hiệu chỉnh các lớp cấu tạo sàn",
             Owner = this,
             Width = isWall ? 630 : 900,
-            Height = 400,
+            Height = isWall ? 400 : 448,
             ResizeMode = ResizeMode.NoResize,
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
@@ -530,7 +534,7 @@ public partial class MainWindow : Window
         };
         up.Click += (_, _) => MoveMaterialRow(rows, grid, -1);
         down.Click += (_, _) => MoveMaterialRow(rows, grid, 1);
-        var nameInput = new TextBox { Text = itemName, Width = 300, Margin = new Thickness(20, 2, 2, 2), VerticalContentAlignment = VerticalAlignment.Center };
+        var nameInput = new TextBox { Text = itemName, Width = 300, Height = 28, Margin = new Thickness(20, 2, 2, 2), VerticalContentAlignment = VerticalAlignment.Center, BorderBrush = new SolidColorBrush(Color.FromRgb(220, 220, 220)) };
         save.Click += (_, _) =>
         {
             var editedName = nameInput.Text.Trim();
@@ -568,14 +572,41 @@ public partial class MainWindow : Window
         content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
         content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(40) });
         content.RowDefinitions.Add(new RowDefinition());
+        if (!isWall) content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(48) });
         content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(52) });
         Grid.SetRow(nameRow, 1);
         Grid.SetRow(toolbar, 2);
-        Grid.SetRow(grid, 3);
-        Grid.SetRow(buttons, 4);
+        var gridFrame = new Border { Background = new SolidColorBrush(Color.FromRgb(238, 238, 238)), BorderBrush = new SolidColorBrush(Color.FromRgb(220, 220, 220)), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(4), Margin = new Thickness(5, 0, 5, 0), Child = grid };
+        Grid.SetRow(gridFrame, 3);
+        Grid.SetRow(buttons, isWall ? 4 : 5);
         content.Children.Add(nameRow);
         content.Children.Add(toolbar);
-        content.Children.Add(grid);
+        content.Children.Add(gridFrame);
+        if (!isWall)
+        {
+            var totalLabel = new TextBlock { Text = "Tổng tải trọng", FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(12, 0, 0, 0) };
+            var standardTotal = new TextBlock { VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(8, 0, 8, 0) };
+            var designTotal = new TextBlock { VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(8, 0, 8, 0) };
+            var totals = new Grid();
+            totals.ColumnDefinitions.Add(new ColumnDefinition());
+            totals.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(220) });
+            totals.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(220) });
+            Grid.SetColumn(standardTotal, 1);
+            Grid.SetColumn(designTotal, 2);
+            totals.Children.Add(totalLabel);
+            totals.Children.Add(standardTotal);
+            totals.Children.Add(designTotal);
+            void RefreshTotals()
+            {
+                standardTotal.Text = $"Tiêu chuẩn: {rows.Sum(row => row.StandardLoad):N2} kN/m²";
+                designTotal.Text = $"Tính toán: {rows.Sum(row => row.CalculatedLoad):N2} kN/m²";
+            }
+            rows.CollectionChanged += (_, _) => RefreshTotals();
+            RefreshTotals();
+            var totalFrame = new Border { Margin = new Thickness(5, 6, 5, 2), Padding = new Thickness(2), Background = Brushes.White, BorderBrush = new SolidColorBrush(Color.FromRgb(220, 220, 220)), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(4), Child = totals };
+            Grid.SetRow(totalFrame, 4);
+            content.Children.Add(totalFrame);
+        }
         content.Children.Add(buttons);
         dialog.Content = content;
 
@@ -1510,7 +1541,7 @@ public partial class MainWindow : Window
         WindPressureValue.Text = variant?.WindPressure ?? "—";
         WindVelocityValue.Text = variant is null ? "—" :
             variant.HasExplicitWindVelocity ? variant.WindVelocity :
-            GetWindDefaults(variant.WindZone, district?.Id).Velocity;
+            GetWindDefaults(variant.WindZone, variant.Id).Velocity;
     }
 
     private void RefreshKhuVucOptions(DistrictOption? district, string? selected)
