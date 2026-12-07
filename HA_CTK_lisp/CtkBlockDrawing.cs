@@ -25,8 +25,18 @@ namespace HA_CTK
             // Draw_TK_Unit 06000D07 coverage:
             // -1/0 = supplied xData block, 1..65 = TK_(type+1),
             // 66 = mass-only branch, 67 = dedicated TK_67 writer.
-            string configPath = @"C:\HA_TOOL\HA_CONFIG\HA_Config.txt";
-            string path = @"C:\HA_TOOL\HA_CONFIG\HA_STYLE.dwg";
+            string[] roots = { @"C:\HA_TOOL\HA_CONFIG", @"C:\HA TOOLS\HA_CONFIG", @"F:\HA TOOLS\HA_CONFIG" };
+            string configPath = null;
+            string path = null;
+            foreach (string root in roots)
+            {
+                string candidateConfig = Path.Combine(root, "HA_Config.txt");
+                string candidateStyle = Path.Combine(root, "HA_STYLE.dwg");
+                if (configPath == null && File.Exists(candidateConfig)) configPath = candidateConfig;
+                if (path == null && File.Exists(candidateStyle)) path = candidateStyle;
+            }
+            if (configPath == null) configPath = Path.Combine(roots[0], "HA_Config.txt");
+            if (path == null) path = Path.Combine(roots[0], "HA_STYLE.dwg");
             var settings = HaCtkSettings.Load(configPath);
             // Import_CTK and CTK_MainFunc assign SYS_TK_Scale_Factor = 1 before drawing.
             settings.Scale = 1;
