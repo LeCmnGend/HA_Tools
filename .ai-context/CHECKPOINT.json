@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T18:04:31+07:00",
-  "last_event_id": "ha-eql-build-deploy-20261207",
+  "created_at": "2026-12-07T18:05:27+07:00",
+  "last_event_id": "ttht-window-close-dirty-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -19,8 +19,8 @@
       "size": 39921
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "8034a483dd65b82bf85df4d40385240bc0f889fd7ccbe445ce756aab284b58e9",
-      "size": 7533
+      "sha256": "7938f63c79510224044035281a9785be6c9c083f213b1f25e93eb5e0a0114b2a",
+      "size": 7485
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "dac7aa49e22d74b429eb9f6f879fc24de8f22d7e27f0ce0d1d71fb8bc2ef9366",
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "c5963835ee35f9c1ca023262666140cf557fb3ec5a2295dd589f68bbf4fd7860",
-      "size": 434
+      "sha256": "4f3b18ddc285cd7a331b4ffc0e40f84c7fb3385e941490fa6f4bcb2c9e6f20ca",
+      "size": 560
     },
     "WORK_LOG.md": {
-      "sha256": "dc263c5416d5ef050d70ecb22ccaf5f52d1f07e38f7a2f96558e30c4f1bfc951",
-      "size": 223603
+      "sha256": "39ab1aa1431bb543f7f4bf4e5fd0908e75b9c029a23cb6364174e7ad54d15e32",
+      "size": 224107
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T18:04:31+07:00"
+  "state_updated_at": "2026-12-07T18:05:27+07:00"
 }

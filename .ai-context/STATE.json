@@ -1,13 +1,13 @@
 {
-  "active_task": "HA EQL release build and deployment",
+  "active_task": "Continue auditing remaining TMT flows without building.",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Built, deployed, and opened HA EQL",
-  "next_step": "User testing",
-  "open_problem_count": 0,
+  "last_completed_item": "Window-close and menu-exit dirty-state handling now share the same save guard.",
+  "next_step": "Continue checking remaining report and UI flows against original evidence.",
+  "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PASS",
-  "updated_at": "2026-12-07T18:04:31+07:00",
+  "updated_at": "2026-12-07T18:05:27+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

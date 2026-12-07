@@ -154,7 +154,10 @@ public partial class MainWindow
     private static Button LoadCaseButton(string text, bool isDefault = false, bool isCancel = false) => new()
     {
         Content = text, Width = 65, Height = 28, Margin = new Thickness(10), Padding = new Thickness(0),
-        IsDefault = isDefault, IsCancel = isCancel, FontWeight = FontWeights.DemiBold
+        IsDefault = isDefault, IsCancel = isCancel, FontWeight = FontWeights.DemiBold,
+        Style = (Style)Application.Current.FindResource("TmtConstructionButton"),
+        Background = isDefault ? new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(50, 108, 243)) : System.Windows.Media.Brushes.White,
+        Foreground = isDefault ? System.Windows.Media.Brushes.White : new System.Windows.Media.SolidColorBrush(System.Windows.Media.Color.FromRgb(50, 108, 243))
     };
 
     private int? SelectLoadGroupType(Window owner)

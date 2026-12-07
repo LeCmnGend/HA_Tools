@@ -11,7 +11,8 @@
         WindowStartupLocation="CenterScreen"
         ResizeMode="CanResize"
         WindowStyle="SingleBorderWindow"
-        Background="White">
+        Background="White"
+        Closing="MainWindow_Closing">
   <Window.Resources>
     <SolidColorBrush x:Key="TmtGreen" Color="#18A05F" />
     <SolidColorBrush x:Key="TmtGreenDark" Color="#11874F" />
