@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f4c15bc894574fdf652a7d2cafb8a9db5aafcc8394ff7ce4e49f2b9a0ece784f",
+    "MEMORY_SNAPSHOT.md": "ec5a98ced04470d0c55817538405fb200fcc05b9b9f095eeb79fc0ca6081ba8f",
+    "STATE.json": "71b54b8b9900d2520721c3532b96031cb12bc94b39a94d9277cafafd14a105ec",
+    "WORK_LOG.md": "8c8ed071d14c16e88ef0fee5a67f30a51b5cabad18d1b076ac25daaeeb9bdcc9"
+  },
+  "approval_reason": "Completed another static REA pass over remaining TMT dialog BAML and added evidence-backed UI mappings",
+  "before": {
+    "CHECKPOINT.json": "6bdd0e2f77b1ae2971393c75d3fc60b3e41009f3e47535500b2edd57e243c984",
+    "MEMORY_SNAPSHOT.md": "ded52bbe8065fe8f0f4185bb32e09ef3a867f37d2e416cacab0468a771162a0e",
+    "STATE.json": "0bff4d4fef499ac4d94760dc8004ef2d3fb05d0a5ade05e35edfdbb0157f54d2",
+    "WORK_LOG.md": "4f069796f516df0cbd0c2cf4fb0907d42ebdbadb2d21e721137355884e6467f2"
+  },
+  "created_at": "2026-12-03T00:05:06+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203b",
+  "finished_at": "2026-12-03T00:05:06+07:00",
+  "status": "COMMITTED",
+  "token": "abc11a7240684d27be8727e1b1f0ff7b"
+}

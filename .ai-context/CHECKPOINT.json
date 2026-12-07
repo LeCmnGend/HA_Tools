@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-04T01:32:38+07:00",
-  "last_event_id": "ha-style-config-path-20261204",
+  "created_at": "2026-12-04T07:24:21+07:00",
+  "last_event_id": "baseline-reviewed",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -15,8 +15,8 @@
       "size": 1203
     },
     "DECISIONS.md": {
-      "sha256": "8eb82e6412c227c2b013eb1a31a8fcf4fe560e78f1970daf5c061fbdea519567",
-      "size": 31040
+      "sha256": "2b720d8deda719169d460c80bbde3681a700294ca10618ce596b5790b0753373",
+      "size": 32010
     },
     "MEMORY_SNAPSHOT.md": {
       "sha256": "2cb5931953de42302bf50612c0a818b152f661e5e813ebb0a58ef9e736ef75be",
@@ -27,8 +27,8 @@
       "size": 1631
     },
     "PROTOCOL.md": {
-      "sha256": "8f211b70ea3bee5cca930b9140a68eed731a96f2ff58bfa5b5afe37b6583289d",
-      "size": 9981
+      "sha256": "c50312175695354d16c04aa38ec05f4cd26de09e280cfdcfe49f50e73a31605b",
+      "size": 10007
     },
     "STATE.json": {
       "sha256": "4e1bd35943e5bc43b25bec7091644bf4bcee94f7a666ba15e237320b72b322aa",

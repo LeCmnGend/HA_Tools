@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "335492902dedbcaff960c3ad6d48d099284cbd89feeb1b925c906ab6184307d8",
+    "MEMORY_SNAPSHOT.md": "0832904ef8ccf2a466fe06e641123e55dfefe19718b89473688c6404d70767a9",
+    "STATE.json": "2213eb2ae88a096d18c99ac3c23305c55c297d5922ef760315c1354088af3893",
+    "WORK_LOG.md": "4ed320e493057d58f85f9ee685981d383c9ee0a2367913a461bf57860b8c53b0"
+  },
+  "approval_reason": "Requested build succeeded and deployed bytes match",
+  "before": {
+    "CHECKPOINT.json": "847a0adde962f28a309493826e8436124a48bfc7275e14291079aa6178cdbd96",
+    "MEMORY_SNAPSHOT.md": "2254ea14b844ce3af64f58d415d68fafcd11e6224ba7ec837a20c45397b3e5b7",
+    "STATE.json": "4905bf178698eed480b9e40550bcf41db8226d05686c37be68878f18db60b63a",
+    "WORK_LOG.md": "05a2c6c2fd53fa778d1e11a520dbfb9a365eeb4653125cba8f65622655546a72"
+  },
+  "created_at": "2026-12-01T10:58:57+07:00",
+  "event_id": "ha-lat-build-20261201",
+  "finished_at": "2026-12-01T10:58:57+07:00",
+  "status": "COMMITTED",
+  "token": "4a42a5a4d39a439d8bfee2db7c50603e"
+}

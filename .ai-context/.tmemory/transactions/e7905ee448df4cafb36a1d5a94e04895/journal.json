@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f1977e5e8d92790d4b93998609745803b85b366834a05426d121625d3815485f",
+    "MEMORY_SNAPSHOT.md": "d6b1e90344e3dcf695dab25e692585a835f0fb55883f8d1fddf3f7ce6a94e2f1",
+    "STATE.json": "f2388b22bce2699137d0a1b2c098a97b17d4147f5f1f722c5e9f87e229c734e6",
+    "WORK_LOG.md": "c1fb41590af4fe58c64c4019a80cb872354f3df3e5595193906326dbb6a84fdc"
+  },
+  "approval_reason": "Built release and passed five tests; deployment awaits closure of current unsaved window",
+  "before": {
+    "CHECKPOINT.json": "9af69167230a64b74df2c7c55764ee3e13c9ada36d79b1b8d02f4081c68a560a",
+    "MEMORY_SNAPSHOT.md": "adcd1b7823a8d5988be33a8ba6c232efff963326268544eee063fd7830d2a57e",
+    "STATE.json": "4993ffadacdc56233cbc2f50fccb2462577c5365f16b65d057eba089e94659bf",
+    "WORK_LOG.md": "7fae41192ba33cecb25bbd572efc7d65c7c2fbe096eb9d2c9904ea513820056b"
+  },
+  "created_at": "2026-11-30T10:34:33+07:00",
+  "event_id": "ha-eql-title-drag-20261130",
+  "finished_at": "2026-11-30T10:34:33+07:00",
+  "status": "COMMITTED",
+  "token": "e7905ee448df4cafb36a1d5a94e04895"
+}

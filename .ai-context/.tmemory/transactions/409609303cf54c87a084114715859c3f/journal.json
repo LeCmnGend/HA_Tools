@@ -1,0 +1,21 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "c4d7532b252297d112648683cd77a0b05e3477b7385f661bc8abb5a850544c09",
+    "MEMORY_SNAPSHOT.md": "17f77cabfca24132e8ab04595f654ff10de91c11236d07ce8ff3748b2556f44d",
+    "STATE.json": "f85fa805b9f886e82e2bdbf873ac6470a3bc3eda01e2db95b6ef883399a1e995",
+    "WORK_LOG.md": "53fe775c49b077bba609ea1296f076c2b4a48a20d82e518ad63b11cb62a40f5a"
+  },
+  "approval_reason": "Align HA_TTHT temporary-load DataGrid layout",
+  "before": {
+    "CHECKPOINT.json": "4312208e3338801371b41375ecf9ca25694e895fec50f5b09198573789cf314c",
+    "MEMORY_SNAPSHOT.md": "af3e85425a74846241f8e131e1e9d3f2507ef362c0736d6872a80619dfc32cc3",
+    "STATE.json": "b07f284557f5a6dff641bc208474ccb47b21c2c9151cc8e1b92cedb2cd669c03",
+    "WORK_LOG.md": "0f3e1b4e1a8d0033c713e92b6f2f039e5a980de6142f2a603b8b1da516d4a797"
+  },
+  "created_at": "2026-12-03T10:29:19+07:00",
+  "event_id": "ttht-temp-load-grid-layout-20261203",
+  "finished_at": "2026-12-03T10:29:19+07:00",
+  "status": "COMMITTED",
+  "token": "409609303cf54c87a084114715859c3f"
+}

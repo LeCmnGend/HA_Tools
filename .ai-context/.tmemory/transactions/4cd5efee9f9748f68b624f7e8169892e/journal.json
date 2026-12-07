@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "975bd93473445eb7553d836ad0cb442b83c73523a92b3995e18e0568b2871680",
+    "MEMORY_SNAPSHOT.md": "bf8679d0760c919f87e5b7ee31cff6bb42f2f301f5c28397d88ea119224daa84",
+    "STATE.json": "9410993ce733756c0ece1a89c557801eea83fa2b7a7637b42c9c6f5dab633991",
+    "WORK_LOG.md": "f5a2e7dd85ef8380df51831336d6732d0a4f6d2dde238f9568e395c572cfb988"
+  },
+  "approval_reason": "Verified XAML and extracted window method evidence",
+  "before": {
+    "CHECKPOINT.json": "c89a05107ed0fd15059ac0885a9d49dc1fa0a686bcd62319d98290ebc30da1a9",
+    "MEMORY_SNAPSHOT.md": "51d56555720bb15ce64616f43a259854043c64cbed8bf9526a3e352cd46fae5e",
+    "STATE.json": "99702dcdb47eb34d4cdb0d103047489c0fb0a23136e83e734e18377cb6be8437",
+    "WORK_LOG.md": "50362e4b0a3ba465ff9f0b1e562dc5bb35898959217bc504b49ac7e90312831f"
+  },
+  "created_at": "2026-12-01T10:08:43+07:00",
+  "event_id": "lat-main-window-20261201",
+  "finished_at": "2026-12-01T10:08:43+07:00",
+  "status": "COMMITTED",
+  "token": "4cd5efee9f9748f68b624f7e8169892e"
+}

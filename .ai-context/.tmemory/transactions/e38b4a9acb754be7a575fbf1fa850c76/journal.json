@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "76dc2f0cb0c01a125e7cbf2cd8ec9c838b200649326955e5c65c438d319bbf80",
+    "MEMORY_SNAPSHOT.md": "e85ef292245aa365d712fc20d750cb9a95cbb10ed68f963be2e8842d3ef09b0b",
+    "STATE.json": "b014306bd8078a8941ee171a307df6c08a53c6e668952d0f55bb12ec4f4f4df4",
+    "WORK_LOG.md": "cc0ff4b114dc4f46bb38652e7daefaedcbe3acf980bb3316defbd279c9efe03d"
+  },
+  "approval_reason": "Compared archived XAML group boxes and result grids with Rust source",
+  "before": {
+    "CHECKPOINT.json": "87dd8f690de0d277b3166b9856b14b7721aa864691a03d921befbcfdfe5cb7fa",
+    "MEMORY_SNAPSHOT.md": "a1a17e06b78684114b137a7a3e465483fe1673161fb1b9f1b8b21896cc8ac2dc",
+    "STATE.json": "670c04a2c7658b6fc1fafb2c3575700564baccfe0bd1fba653689d41fb7d3f38",
+    "WORK_LOG.md": "5aaace2de79233b422718c41795b1f290302f92c2a675772c8f2040da9f75d28"
+  },
+  "created_at": "2026-11-30T10:43:44+07:00",
+  "event_id": "ha-eql-groupbox-parity-20261130",
+  "finished_at": "2026-11-30T10:43:44+07:00",
+  "status": "COMMITTED",
+  "token": "e38b4a9acb754be7a575fbf1fa850c76"
+}

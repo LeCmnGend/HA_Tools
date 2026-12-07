@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3318f4975b271412e149ba4e8ef650ece4e57164b3e5a805ef010e704117adc7",
+    "MEMORY_SNAPSHOT.md": "80e0cec886d87d74e26abded4ef300ab8fbb540570d35e8a180ff41a894c684e",
+    "STATE.json": "821ff95b745bc7dd99854032556608c5005ff2e5fdc91f0bdc16760be6b2855b",
+    "WORK_LOG.md": "19bbb35e6a360b03976961cc1131b0157f292ba178806805bdbfca0eb3d4de77"
+  },
+  "approval_reason": "Evidence-backed CTK source correction",
+  "before": {
+    "CHECKPOINT.json": "70c8516cc4289a2013eda3c4d4847cd79d4359f1fc2473962da309f0d0766984",
+    "MEMORY_SNAPSHOT.md": "b7d103a23dfea54ae7293d4edb9de822bfdbf4d402cbf5d32b53c8fcc63fa475",
+    "STATE.json": "cb39da74267f465a929846f193518ae103b5df037b8a8a4359f2d4cf65cd0dd5",
+    "WORK_LOG.md": "f5808c33a652f37cb0d19e2035dc354e8c9b8bf64f61575a8f71ec4c8a2b94e7"
+  },
+  "created_at": "2026-12-03T00:03:14+07:00",
+  "event_id": "ha-ctk-format-parity-20261203",
+  "finished_at": "2026-12-03T00:03:14+07:00",
+  "status": "COMMITTED",
+  "token": "3df5087698654aa7aca7749fa6d8128a"
+}

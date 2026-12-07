@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d723ad20644ee8f9626791a71b3628a3078f2bf344ce1fd65556de0b33428e4c",
+    "MEMORY_SNAPSHOT.md": "5a9e168edc87a9d91c5333e35fb9bd3ccca9c9f8ef8df1bf2aa3fc210c717623",
+    "STATE.json": "42a64ab36560e31fc6c7adf9dddd67855f655f332090b43c9f81f3b022ca8058",
+    "WORK_LOG.md": "7e2d453695fcfd8317683404d526e525d1d4b0e6a7a9ec27c68c5956f4823add"
+  },
+  "approval_reason": "Static frmMain XAML menu and tooltip parity update",
+  "before": {
+    "CHECKPOINT.json": "b284e29fc48915c115e3ea7de61216ec7ad9196b029ef5c759eee9ad96f7f232",
+    "MEMORY_SNAPSHOT.md": "cd04f10dee7e0b5654b3f911aa62d618316e242c6523eee7ccb6d54743f262be",
+    "STATE.json": "83ba867d20b76501fba0e60d3dc6533e18852fe2028083c655bdc5328d32a461",
+    "WORK_LOG.md": "8e55e70e19cd6a86a396dbbc2b3f7f06200aa4358d40c51bd0c709d1488f35ce"
+  },
+  "created_at": "2026-12-03T18:26:30+07:00",
+  "event_id": "ctk-ui-main-menu-contracts-20261203-r12",
+  "finished_at": "2026-12-03T18:26:30+07:00",
+  "status": "COMMITTED",
+  "token": "a0f708b2ec1042a9b7473b5b9e8c62e3"
+}

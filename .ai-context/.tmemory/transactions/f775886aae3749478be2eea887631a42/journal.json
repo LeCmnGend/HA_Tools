@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b284e29fc48915c115e3ea7de61216ec7ad9196b029ef5c759eee9ad96f7f232",
+    "MEMORY_SNAPSHOT.md": "cd04f10dee7e0b5654b3f911aa62d618316e242c6523eee7ccb6d54743f262be",
+    "STATE.json": "83ba867d20b76501fba0e60d3dc6533e18852fe2028083c655bdc5328d32a461",
+    "WORK_LOG.md": "8e55e70e19cd6a86a396dbbc2b3f7f06200aa4358d40c51bd0c709d1488f35ce"
+  },
+  "approval_reason": "Static REA field and event sweep of all remaining common WPF dialogs",
+  "before": {
+    "CHECKPOINT.json": "77eecaf158a801fa063e75af85d896629b560664fcb025a8ec2a06c8478c4931",
+    "MEMORY_SNAPSHOT.md": "7abedde470f643e45ce7e5018e8ccf0e0fbc59e292ec94de8161fefbb3405c1f",
+    "STATE.json": "f0131952c8969fd51620ab63cc80be1ce5f012326eecc78c94cefec854b017f6",
+    "WORK_LOG.md": "f4f4cb92ab7a2f949b0a73a7cd10d03389cceeead7615fbde6297c3b5b66f9f8"
+  },
+  "created_at": "2026-12-03T18:25:28+07:00",
+  "event_id": "ctk-ui-common-wpf-fields-20261203-r11",
+  "finished_at": "2026-12-03T18:25:28+07:00",
+  "status": "COMMITTED",
+  "token": "f775886aae3749478be2eea887631a42"
+}

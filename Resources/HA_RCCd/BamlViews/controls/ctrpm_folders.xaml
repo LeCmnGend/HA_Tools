@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UserControl x:Class="kcs_project_manager.ctrPM_Folders" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_project_manager" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_FormTemplete.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_ButtonStyle.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_BorderStyle.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_Effect.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_ScrollBarStyle.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/Local_ListItemStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Border Background="{StaticResource KCS_LightPrimaryColor}" Style="{StaticResource KCS_Border_Card}">
+    <Grid>
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="auto" />
+        <ColumnDefinition />
+      </Grid.ColumnDefinitions>
+      <Image Height="20" Margin="0,3,5,0" VerticalAlignment="Top" Source="/RCCd 2019;component/Assets/Images/Button/white/folder_gray.png" />
+      <Expander Grid.Column="1" Margin="0" HorizontalAlignment="Stretch" VerticalAlignment="Top" Header="Các thư mục dự án" IsExpanded="False">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="auto" />
+          </Grid.RowDefinitions>
+          <ListView Name="lstFolderList" MaxHeight="200" Margin="0,10" Background="#00FFFFFF" BorderThickness="0" ItemContainerStyle="{StaticResource KCS_Folder_ItemStyle}" ScrollViewer.CanContentScroll="True" VirtualizingPanel.CacheLength="2" VirtualizingPanel.CacheLengthUnit="Page" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.IsVirtualizingWhenGrouping="True" VirtualizingPanel.ScrollUnit="Pixel" VirtualizingPanel.VirtualizationMode="Recycling">
+            <ItemsControl.ItemsPanel>
+              <ItemsPanelTemplate>
+                <VirtualizingStackPanel />
+              </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <!--Unknown connection ID: 1-->
+          </ListView>
+          <Button Grid.Row="1" Grid.ColumnSpan="2" HorizontalAlignment="Left" Content="Chuyển thành nhóm dự án" Style="{StaticResource KCS_SuccessButton}">
+            <!--Unknown connection ID: 2-->
+          </Button>
+        </Grid>
+      </Expander>
+    </Grid>
+  </Border>
+</UserControl>

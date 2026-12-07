@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2efad03b0ed59240d8e806dddb3f37d30b14ee04941e1f19ce6598b6b9c5ed93",
+    "MEMORY_SNAPSHOT.md": "0762a53737cce735e35885a126a1097c9eaf309691c2b3e7e06a7283626b5dca",
+    "STATE.json": "5fe6e487c7495ef95860dd3554eb2cc711dca402ecde761ee36d2d911d86ca25",
+    "WORK_LOG.md": "2815802fdfd3d7aa87e797686b3a4f3c4de10dedb4634b3cdec461a0d6533fad"
+  },
+  "approval_reason": "Static REA follow-up traced the visible KSM placeholder to its original obfuscated handler",
+  "before": {
+    "CHECKPOINT.json": "0ec3e6ca3ffde4048d68ce1ae4550f8ce74c335599719d27a2ec8a6faf6ac8bf",
+    "MEMORY_SNAPSHOT.md": "e060fadf8da208895425e5db1fcc2597297c24711f2ad8613368dac0895a689b",
+    "STATE.json": "24256d3b8921128a0d9a40de6b1592865b51234f27c83609d2e236004c751661",
+    "WORK_LOG.md": "eb672f8b4070a0ef21160ff55b7d835ec8157ef1b49c0a03e156a250dc5cab0f"
+  },
+  "created_at": "2026-12-03T00:14:41+07:00",
+  "event_id": "tmt-placeholder-closure-20261203",
+  "finished_at": "2026-12-03T00:14:41+07:00",
+  "status": "COMMITTED",
+  "token": "c203d8ed0f1e41c6956a5875d8283475"
+}

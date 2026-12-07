@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1bd1d84b63819ee183d3aa5cadca539a4a76e5c7d9c8e9218322f1f8cb4731bf",
+    "MEMORY_SNAPSHOT.md": "48c3496fa296f00f9229f9c9c0d6f9d015fd86df470c802c16607ef175cc7a60",
+    "STATE.json": "9a70a4c08ede39e38f40f28cddcf2a8ca706250e5edee94d96c1e4bb7d3e5693",
+    "WORK_LOG.md": "088580954eb7a6c4a1e595b63f7cb83fd802cea1c35ca4ba554cf8ec09338a5c"
+  },
+  "approval_reason": "cad-source-cross-check",
+  "before": {
+    "CHECKPOINT.json": "1c6aad529ccc7275aeaeede389b6655a47280c6b5074358e5c297e7bb28d6762",
+    "MEMORY_SNAPSHOT.md": "08456f918b37ebd4716ce901403a6bc18c371beccc2f3f6e4effa56670207973",
+    "STATE.json": "c77ffb94c9ea7fd6a6ff8b128807b0cdd11f7f1073658e438a388ef52366969d",
+    "WORK_LOG.md": "8dc981571cd73e2b54a1c216e81336b17a6ec6adf80d9fbce1d9139c3e57bc0c"
+  },
+  "created_at": "2026-12-03T15:30:56+07:00",
+  "event_id": "ha-ctk-cot-parity-20261203",
+  "finished_at": "2026-12-03T15:30:56+07:00",
+  "status": "COMMITTED",
+  "token": "d696156ce3e64e94b7e779603edbe65c"
+}

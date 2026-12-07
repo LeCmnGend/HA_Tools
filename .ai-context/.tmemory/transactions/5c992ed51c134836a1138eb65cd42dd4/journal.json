@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "541ef9362bf7d7416e8eab47c6de8bfd6630a090b3542e6f3ecd2bf963e75400",
+    "MEMORY_SNAPSHOT.md": "0f4dfb5ba0896be742ac69a5466880d3b9c3d73a24fb038bbedffa109b186df8",
+    "STATE.json": "b69e9be8db5a23c112391ba56dc5b8f7322db6e94c17c35255b083a794a604c7",
+    "WORK_LOG.md": "a8c6647af44bcca6488075b4a1a2820988961ade6c7577a893cbaff386518213"
+  },
+  "approval_reason": "Static REA further narrowed the KSM payload builders without resolving their wire schema",
+  "before": {
+    "CHECKPOINT.json": "272e70cf06faa2a78956db4726d930e6ce6b9be11c83d278cf3939e65448270d",
+    "MEMORY_SNAPSHOT.md": "b22286dd300242726b05ec419aa5a4d7a66b181f4277e6d96cca593e906d0e23",
+    "STATE.json": "8317f187d472d11a89e89eb2f70e2eb9a89206371494c951e3b2f16bc6c2b6c7",
+    "WORK_LOG.md": "b0e69d6e726186a6351190f47555cdf03169093c79e0c4c80158708b308c73d7"
+  },
+  "created_at": "2026-12-03T00:15:58+07:00",
+  "event_id": "tmt-placeholder-closure-20261204b",
+  "finished_at": "2026-12-03T00:15:58+07:00",
+  "status": "COMMITTED",
+  "token": "5c992ed51c134836a1138eb65cd42dd4"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "1c6aad529ccc7275aeaeede389b6655a47280c6b5074358e5c297e7bb28d6762",
+    "DECISIONS.md": "bd4f66127b3e0ec7100f247797077ab5533de0e705c7371fee0515af8a6711cf",
+    "MEMORY_SNAPSHOT.md": "08456f918b37ebd4716ce901403a6bc18c371beccc2f3f6e4effa56670207973",
+    "STATE.json": "c77ffb94c9ea7fd6a6ff8b128807b0cdd11f7f1073658e438a388ef52366969d",
+    "WORK_LOG.md": "8dc981571cd73e2b54a1c216e81336b17a6ec6adf80d9fbce1d9139c3e57bc0c"
+  },
+  "approval_reason": "User rule: unsaved-data prompt only for named projects",
+  "before": {
+    "CHECKPOINT.json": "c4d7532b252297d112648683cd77a0b05e3477b7385f661bc8abb5a850544c09",
+    "DECISIONS.md": "1b20d0159abd1c22ea7eac85d750acb65c3dfb3a9ba4f9611e688fbcf8d7362c",
+    "MEMORY_SNAPSHOT.md": "17f77cabfca24132e8ab04595f654ff10de91c11236d07ce8ff3748b2556f44d",
+    "STATE.json": "f85fa805b9f886e82e2bdbf873ac6470a3bc3eda01e2db95b6ef883399a1e995",
+    "WORK_LOG.md": "53fe775c49b077bba609ea1296f076c2b4a48a20d82e518ad63b11cb62a40f5a"
+  },
+  "created_at": "2026-12-03T10:29:57+07:00",
+  "event_id": "ttht-unsaved-prompt-named-only-20261203",
+  "finished_at": "2026-12-03T10:29:57+07:00",
+  "status": "COMMITTED",
+  "token": "45e9cf1558e0434eaa65f84d24e0242a"
+}

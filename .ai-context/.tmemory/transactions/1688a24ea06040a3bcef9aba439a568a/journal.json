@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3edb36df4d24e04bad462eca46ed4c1e522c83cb1d8b3090ea221d16c7d88867",
+    "MEMORY_SNAPSHOT.md": "3296282eac59903499922b008c197e31c017ad9586d53ef0a1edcdd2f888495d",
+    "STATE.json": "206c4717b3710250c3e45fda94a73bbf5960c9aaea497d3dd9c248fa32a39c8e",
+    "WORK_LOG.md": "85943d89536096653b329a463b5a3a8bc34d0ddb779068d4f2731e15a88c115f"
+  },
+  "approval_reason": "Inspected recovered IL and original config rows; added source-only read-only dialog",
+  "before": {
+    "CHECKPOINT.json": "99a29731110bd1610bcdd4599433b13c6cbfdccdbdc7ba2e1d49d882b0c78e40",
+    "MEMORY_SNAPSHOT.md": "14440c25103fd0a81e9cf5564246b0083380f465222b67bab19625dd42df031e",
+    "STATE.json": "1797dff24062fe5cb33f806fccf49754162507c6df53f8e05d189bab232ae9d3",
+    "WORK_LOG.md": "e2fa13275c3abe91ad9a3431e76dc7e94e5c51ab92cae85977fa3f7a969696ec"
+  },
+  "created_at": "2026-12-01T11:23:19+07:00",
+  "event_id": "ha-lat-defaults-readonly-20261201",
+  "finished_at": "2026-12-01T11:23:19+07:00",
+  "status": "COMMITTED",
+  "token": "1688a24ea06040a3bcef9aba439a568a"
+}

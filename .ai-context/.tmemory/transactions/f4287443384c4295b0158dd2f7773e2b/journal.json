@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "89f7681fbe5428f0159d5b1d2e5d512c495a6824878d2d68cd6af62e350b7416",
+    "MEMORY_SNAPSHOT.md": "7be454a0ea0bf8b3e645284cb2e1b3e7cba89305f486a258ce48195dc6a7e2a1",
+    "STATE.json": "89417993b79b1a9f585a7760b1351c0ff9d9e9e3712b93483a8f62064f1ac04e",
+    "WORK_LOG.md": "49d53aa86c9ba83637e232472447e8fb3b524d72009eb00a5c81c9b31a0811fa"
+  },
+  "approval_reason": "Correct blocker diagnosis after inspecting project assets and stale build artifacts.",
+  "before": {
+    "CHECKPOINT.json": "494cb94ed87239c3ce643594efdad145bb0643f4f6798d1e580e939a81b1904c",
+    "MEMORY_SNAPSHOT.md": "2b86b7f9359de7f153a8933794a930c7b41dc5a1003a884ce3f17bb35126783f",
+    "STATE.json": "066c7c930100aaf2a9d067e68c9c09b641fa5592a21dc055ab6464db9f61eeba",
+    "WORK_LOG.md": "18b2e5e5f5a0f28ff3560a0129f8a508ea891995387d29e36003eff935547e5e"
+  },
+  "created_at": "2026-12-03T00:28:15+07:00",
+  "event_id": "tmt-blockers-20261205b",
+  "finished_at": "2026-12-03T00:28:15+07:00",
+  "status": "COMMITTED",
+  "token": "f4287443384c4295b0158dd2f7773e2b"
+}

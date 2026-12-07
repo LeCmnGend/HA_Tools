@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UserControl x:Class="kcs_common_wpf.ctrTextblock" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:local="clr-namespace:kcs_common_wpf" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_Colors.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_TextblockStyle.xaml" />
+        <ResourceDictionary Source="/RCCd 2019;component/Themes/KCS_TextboxStyle.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Border Padding="5,0">
+    <Grid>
+      <TextBlock Name="lblTextShow" VerticalAlignment="Center" Style="{StaticResource KCS_TextblockHover}" Text="1200" IsEnabled="{Binding ElementName=Me, Path=IsEnabled}">
+        <!--Unknown connection ID: 2-->
+      </TextBlock>
+      <TextBox Name="txtInput" VerticalAlignment="Center" Text="1000" TextAlignment="Left" Visibility="Hidden">
+        <!--Unknown connection ID: 3-->
+      </TextBox>
+    </Grid>
+  </Border>
+  <!--Unknown connection ID: 1-->
+</UserControl>

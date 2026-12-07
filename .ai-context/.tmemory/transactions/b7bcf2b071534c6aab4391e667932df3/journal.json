@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "55c4a8f70f4aa7bb506a0ce0d0b6a7264731d1ac53aa35bfda627ef58466c2ba",
+    "DECISIONS.md": "c267bb32c5eaff90ee609f76646ad77d19e715a4614614036b74876fbff42245",
+    "MEMORY_SNAPSHOT.md": "6515035580d727c5ad4119de0664b2ad009f1cf9372c947705a3fd2c8727b0c5",
+    "STATE.json": "5f766cfcf4da07e3c81d748987d20bf65788b026e49d1e106e99a838e5c803c8",
+    "WORK_LOG.md": "c52485f0b98269e041643dafa2a41137f0d9c6f50449efcf71fab7634f2fef0c"
+  },
+  "approval_reason": "User selected separate Lisp deployment folder",
+  "before": {
+    "CHECKPOINT.json": "9bad83c27dc3713f776a73618195ff95c89cf11dc11bab7c514341ebac98e001",
+    "DECISIONS.md": "5b1dec382e7cdb42c6e643fc0d2a37623f727e21f9ed804163d2c2382436be57",
+    "MEMORY_SNAPSHOT.md": "51e802eadb5aa8540e8b5fa0570c864bdc3c93cf2ed76a2d0175e58e3eea8732",
+    "STATE.json": "8c5e5da05bd54846e145ed50e2b4c49ec987acdcea9d319b6bb60b3176fa5626",
+    "WORK_LOG.md": "099329ed827dc50d91548b6c4105ddfb7a532402128476dbeee25a293609b03b"
+  },
+  "created_at": "2026-12-01T16:22:22+07:00",
+  "event_id": "ctk-lisp-target-decision-20261201",
+  "finished_at": "2026-12-01T16:22:22+07:00",
+  "status": "COMMITTED",
+  "token": "b7bcf2b071534c6aab4391e667932df3"
+}

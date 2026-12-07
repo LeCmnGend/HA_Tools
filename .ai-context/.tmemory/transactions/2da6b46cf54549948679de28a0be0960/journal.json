@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "410f5c13090d38411b768ff17cb12b71316c0985ccd63ad8c469eba98ab7e5f6",
+    "MEMORY_SNAPSHOT.md": "3fb490cd93680d59ffc89263bb070b25c7bba34127699c95058695382d63fd3e",
+    "STATE.json": "098284dad57fb728f744ade4e42ca651a869aed4392021eabc1d795141de8d58",
+    "WORK_LOG.md": "9a84a66ebc82751bbea735c23ae6a36bf45e8b8aa864fba7663be7adc1bcc74e"
+  },
+  "approval_reason": "Renamed the TTHT UI dictionary report to an evidence name after consolidating its mappings into the shared DENOISECALLS.md; updated the local checkpoint manifest.",
+  "before": {
+    "CHECKPOINT.json": "06978a346667c562c0486fb2c03c6f38a46e310b6d6da9bb6b25c301e9fb1762",
+    "MEMORY_SNAPSHOT.md": "9470b065326ac82e22c724dd943a269b42d4065ff02e3f2338d96974cdf6e788",
+    "STATE.json": "96c503304d73e801154543ddbb97741e2e0edbe5d66de0d5b7bfb73bf8f76dc0",
+    "WORK_LOG.md": "6176f9a68709f035a09e0558b2860fad2d6f177d536e81dad8e39d58d81863e4"
+  },
+  "created_at": "2026-12-03T09:31:03+07:00",
+  "event_id": "ttht-evidence-dictionary-rename-20261207",
+  "finished_at": "2026-12-03T09:31:03+07:00",
+  "status": "COMMITTED",
+  "token": "2da6b46cf54549948679de28a0be0960"
+}

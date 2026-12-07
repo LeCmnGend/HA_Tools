@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a9d930c5e9a26749e7b226ebdd4cb387ba120a9947019423eefe56d6d34907b8",
+    "MEMORY_SNAPSHOT.md": "b08896984187be9a9954c8ecaf4c455bc23306b08d83b34ca0045ac8eea61aa9",
+    "STATE.json": "9a8e1e78780a7e3a1ead7681aea6ce59b7c94280a185e22960e4a35df88c02d5",
+    "WORK_LOG.md": "d2328a24692e77ac22bbc75f41fce5b2cfe8353e096a7f36f408f3967c9bd60f"
+  },
+  "approval_reason": "Verified settings evidence and dictionary checks",
+  "before": {
+    "CHECKPOINT.json": "f94ecab31dd9d468651572ab39505297a2cedc1d8f941cffa6e98111c3575fef",
+    "MEMORY_SNAPSHOT.md": "e0ad138243043d0ad7a316499b3d20bb5a6acb581a660a1674710344bece63a2",
+    "STATE.json": "fb5bf96d97e9a7dfe50d1f31311f8d657f9158f31a2206ae02ee686296ffa1e3",
+    "WORK_LOG.md": "b6f08a30fd996260656dd2fb4008eda5fbfec2a7df27bb7a95626ddccb966959"
+  },
+  "created_at": "2026-12-01T10:20:06+07:00",
+  "event_id": "lat-config-flow-20261201",
+  "finished_at": "2026-12-01T10:20:06+07:00",
+  "status": "COMMITTED",
+  "token": "66f8b8a22a67431581e7c954b258664b"
+}

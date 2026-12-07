@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f6a07bd881cc6216614552e1f04474939c8e1facf9538c067fd2cd76b9e7c148",
+    "DECISIONS.md": "21be7cb1478d25e79907a5b11c61b8056aa7b91d1317285c258196bb44f6ab26",
+    "MEMORY_SNAPSHOT.md": "6c442e02e4e63d9842b24ae1debed550cd71ece8f1706f19f5bd427253ddcd42",
+    "STATE.json": "84cbc00f74d63a6bc05d72f49310f0555b116cfb901f516164b25d81e909089a",
+    "WORK_LOG.md": "51ab2e44f057d157bdb2034b31db5a46a64050f0dcf6e7096052ebd7fe795b63"
+  },
+  "approval_reason": "User explicitly chose to omit the original help flow",
+  "before": {
+    "CHECKPOINT.json": "7f4cea419b8c12fb228d5ca4719c89d43c06ed85b31407b6e2b9ac6b9286cc30",
+    "DECISIONS.md": "913f90a60528fc349e5fb391770acb1218b511aba2b9bab57987e2fde28c56bd",
+    "MEMORY_SNAPSHOT.md": "00a18fbf7c21010872954110efa5e911dea8bb1e93353bda69108570ee4cc6d9",
+    "STATE.json": "b031d8714f8efb762bf65507749e31c76d50358792ef3199c321c4460e5dcd78",
+    "WORK_LOG.md": "ab5da3d0d8ba3802d0ca93d4b45fb779f6ef456b38332da52e6cb4905efceeb4"
+  },
+  "created_at": "2026-12-01T10:25:25+07:00",
+  "event_id": "ha-lat-omit-help-20261201",
+  "finished_at": "2026-12-01T10:25:25+07:00",
+  "status": "COMMITTED",
+  "token": "b892866561d94a44aaa6a907f249b28f"
+}

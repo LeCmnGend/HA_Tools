@@ -1,0 +1,1 @@
+- 2026-12-03 | codex | CTK and RCC Lisp Release deployment | IN_PROGRESS | did: checked build copy targets and identified AutoCAD PID 3676 before deployment | ev: project files and Windows process inventory | risk: live Drawing1 had been unsaved; user explicitly authorized forced CAD shutdown | next: stop the verified PID, build and verify deployed files.

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5c60e048a8ff3da27e63b876f6bdafffc3a579a402bdb5a57b6fcc4eaa4c3aaa",
+    "MEMORY_SNAPSHOT.md": "8841c3b5669a9073dee4c4f5578515bff7cdb6bb90d343ce49e8acf50a87b096",
+    "STATE.json": "00a1f274f1cf059e5d978232e050086cd4679ed78f9523b18698278d52f1e5f2",
+    "WORK_LOG.md": "81a6707eeed1eecc046304500260c3fa42e38f81ce801cb3bbd79968aa5f7441"
+  },
+  "approval_reason": "Record REA static closure of load-case dialog placeholders without building.",
+  "before": {
+    "CHECKPOINT.json": "72bae640256e33d3a2ddf481bd2f124799f5be1ff16e27d6c5c026d1e19bf06f",
+    "MEMORY_SNAPSHOT.md": "0e3248524f987126d5e942784dbc12d8adeea1bfe6099ab6e317ef82ac7b87e1",
+    "STATE.json": "6357802796dd05caa3c6d96323fcf49daeba7cb1d71c52cdc2299877bde670ae",
+    "WORK_LOG.md": "9858dfcd5e4d7cb6ac1f9f17cbb8bd090122b992adb4766a8247a5def1087059"
+  },
+  "created_at": "2026-12-03T00:22:47+07:00",
+  "event_id": "tmt-placeholder-closure-20261204f",
+  "finished_at": "2026-12-03T00:22:48+07:00",
+  "status": "COMMITTED",
+  "token": "7202254401e14d7ea59985abc4db91cd"
+}

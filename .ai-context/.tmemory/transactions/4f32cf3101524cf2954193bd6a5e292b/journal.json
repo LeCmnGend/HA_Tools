@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f2c6d501bb4547bf7c00f2455b82ad908d7dadaab5f81c08c0d80103c2ead5c0",
+    "MEMORY_SNAPSHOT.md": "ce9201732fbab50ab4075258327b01169c9c1db155b6012c5c98f3bf4fb470bd",
+    "STATE.json": "62974e4689ea655ca2a3ca606d7394e8437327f1d06d7fa0014743b7a204c506",
+    "WORK_LOG.md": "b8d6e650ee221d8c9eed6979006786930795097876a28fe139f8a9f4d7e6f869"
+  },
+  "approval_reason": "authorized-deploy",
+  "before": {
+    "CHECKPOINT.json": "1bd1d84b63819ee183d3aa5cadca539a4a76e5c7d9c8e9218322f1f8cb4731bf",
+    "MEMORY_SNAPSHOT.md": "48c3496fa296f00f9229f9c9c0d6f9d015fd86df470c802c16607ef175cc7a60",
+    "STATE.json": "9a70a4c08ede39e38f40f28cddcf2a8ca706250e5edee94d96c1e4bb7d3e5693",
+    "WORK_LOG.md": "088580954eb7a6c4a1e595b63f7cb83fd802cea1c35ca4ba554cf8ec09338a5c"
+  },
+  "created_at": "2026-12-03T15:35:44+07:00",
+  "event_id": "ctk-rcc-deploy-start-20261203",
+  "finished_at": "2026-12-03T15:35:44+07:00",
+  "status": "COMMITTED",
+  "token": "4f32cf3101524cf2954193bd6a5e292b"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4fe01578fbb38cce4570086c446625a1648a3357f6c0fd47e7e1d53539060919",
+    "MEMORY_SNAPSHOT.md": "7142c44aa6e9402563b933c133e86349b25cd53b198b8496e9b43e35f1c93daf",
+    "STATE.json": "d5a5395bf60b8ca0657cf36f6c126d2ae02ad40fd6bdf6bedd87fbff7b6f95ef",
+    "WORK_LOG.md": "adf4357fd052bee1eb1cb4e5de63c8abe7fbf28a7c6a5512a2477bdb39254ec6"
+  },
+  "approval_reason": "Extracted protected IL and verified command strings in isolated Sandbox",
+  "before": {
+    "CHECKPOINT.json": "123aab32465681b0e665ae9dc9d2717d050d73dda8a159f7cfc7dddb4832595b",
+    "MEMORY_SNAPSHOT.md": "98bc8787409117fb82b7a7ed1e85791b80580d98f16e8a511c2b840161523b8d",
+    "STATE.json": "364e967bac1ab03217b67ddec9762519499991bcb514ffd4150729571f0e7901",
+    "WORK_LOG.md": "a809fb10a68ab56f61ea0e39b91d75b450480a80626f11d515d6e7626e4dac49"
+  },
+  "created_at": "2026-12-01T11:36:48+07:00",
+  "event_id": "ha-lat-five-tools-20261201",
+  "finished_at": "2026-12-01T11:36:48+07:00",
+  "status": "COMMITTED",
+  "token": "d8a68a7db7eb4d0b915350734699b726"
+}

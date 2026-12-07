@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c89a05107ed0fd15059ac0885a9d49dc1fa0a686bcd62319d98290ebc30da1a9",
+    "MEMORY_SNAPSHOT.md": "51d56555720bb15ce64616f43a259854043c64cbed8bf9526a3e352cd46fae5e",
+    "STATE.json": "99702dcdb47eb34d4cdb0d103047489c0fb0a23136e83e734e18377cb6be8437",
+    "WORK_LOG.md": "50362e4b0a3ba465ff9f0b1e562dc5bb35898959217bc504b49ac7e90312831f"
+  },
+  "approval_reason": "Verified extraction and static call evidence",
+  "before": {
+    "CHECKPOINT.json": "09425bb013b9ab3d98d7ab35656a2d527594bea0f425fb1236a40034a53436d1",
+    "MEMORY_SNAPSHOT.md": "d937cccf0228c6386cd3d37ec5fdc89df3777acd4f4d85b0eb066e3dbcc9be8d",
+    "STATE.json": "0789f236ecfb7fc7716d851317fce2a65db77679f94a7607135996de11ef771c",
+    "WORK_LOG.md": "5692847493d3ebfae05075267f45e0999e11d3925f565f2685c51a62370c2255"
+  },
+  "created_at": "2026-12-01T10:06:41+07:00",
+  "event_id": "lat-decode-20261201",
+  "finished_at": "2026-12-01T10:06:42+07:00",
+  "status": "COMMITTED",
+  "token": "e13864d874814ee5b0dd614b3bbfef90"
+}

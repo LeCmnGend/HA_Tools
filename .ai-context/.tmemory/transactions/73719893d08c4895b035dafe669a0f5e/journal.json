@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "847a0adde962f28a309493826e8436124a48bfc7275e14291079aa6178cdbd96",
+    "MEMORY_SNAPSHOT.md": "2254ea14b844ce3af64f58d415d68fafcd11e6224ba7ec837a20c45397b3e5b7",
+    "STATE.json": "4905bf178698eed480b9e40550bcf41db8226d05686c37be68878f18db60b63a",
+    "WORK_LOG.md": "05a2c6c2fd53fa778d1e11a520dbfb9a365eeb4653125cba8f65622655546a72"
+  },
+  "approval_reason": "Static source parse and original type-flow evidence",
+  "before": {
+    "CHECKPOINT.json": "f6a07bd881cc6216614552e1f04474939c8e1facf9538c067fd2cd76b9e7c148",
+    "MEMORY_SNAPSHOT.md": "6c442e02e4e63d9842b24ae1debed550cd71ece8f1706f19f5bd427253ddcd42",
+    "STATE.json": "84cbc00f74d63a6bc05d72f49310f0555b116cfb901f516164b25d81e909089a",
+    "WORK_LOG.md": "51ab2e44f057d157bdb2034b31db5a46a64050f0dcf6e7096052ebd7fe795b63"
+  },
+  "created_at": "2026-12-01T10:38:46+07:00",
+  "event_id": "lat-type-main-source-20261201",
+  "finished_at": "2026-12-01T10:38:46+07:00",
+  "status": "COMMITTED",
+  "token": "73719893d08c4895b035dafe669a0f5e"
+}

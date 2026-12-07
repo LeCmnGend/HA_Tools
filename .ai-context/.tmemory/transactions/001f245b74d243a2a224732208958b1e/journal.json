@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7f4cea419b8c12fb228d5ca4719c89d43c06ed85b31407b6e2b9ac6b9286cc30",
+    "MEMORY_SNAPSHOT.md": "00a18fbf7c21010872954110efa5e911dea8bb1e93353bda69108570ee4cc6d9",
+    "STATE.json": "b031d8714f8efb762bf65507749e31c76d50358792ef3199c321c4460e5dcd78",
+    "WORK_LOG.md": "ab5da3d0d8ba3802d0ca93d4b45fb779f6ef456b38332da52e6cb4905efceeb4"
+  },
+  "approval_reason": "Verified help-handler evidence and sandbox cleanup",
+  "before": {
+    "CHECKPOINT.json": "1c52f819f99e8f583bf4219b8825ef38169929698fd6eccfd27486448995be6d",
+    "MEMORY_SNAPSHOT.md": "0f5be14f459d56e60275c7d63c76b09f714131169019d5ad0148c3fafe4257f4",
+    "STATE.json": "05d43c50fb66bb06850afe5552beec308dd358543a7e00cb84962dbcf6d171ad",
+    "WORK_LOG.md": "617c996e2ea7565fb923a8030a501ae4cf9487f2586139188646e2f8bedc45e3"
+  },
+  "created_at": "2026-12-01T10:25:14+07:00",
+  "event_id": "lat-help-flow-20261201",
+  "finished_at": "2026-12-01T10:25:14+07:00",
+  "status": "COMMITTED",
+  "token": "001f245b74d243a2a224732208958b1e"
+}

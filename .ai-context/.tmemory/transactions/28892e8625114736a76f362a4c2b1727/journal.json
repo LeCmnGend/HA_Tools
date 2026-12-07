@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c141c89e9b5db7e18bc01dfe5abd6a1de97c94a1e0e465a9779d34238dfcb529",
+    "MEMORY_SNAPSHOT.md": "52a1efe9a42c2e03779f41e0f8f93f5ec20f5b973426745ec9ea321c985fb694",
+    "STATE.json": "0748c0e0e8d315a38700e2a6e8f2f236b566e8d1ab61e8e8698e1edd7cd9713c",
+    "WORK_LOG.md": "a441afb654059575f3f24ba3db88dd81d9e9a3e46c6a0c15d0d68be43f8b2304"
+  },
+  "approval_reason": "Static REA confirmed KSM delimiter values are hidden behind an obfuscated string resolver",
+  "before": {
+    "CHECKPOINT.json": "3912f625af316d7367246e40f6de46b68444779a15fe5ae4e99a7f3f4f6cc7ad",
+    "MEMORY_SNAPSHOT.md": "9059d683b2a3cd92df256d018c890d35e60c1d8cfe1a622cdae09d4e8c931f94",
+    "STATE.json": "eb818451c7a7b983bb236e7ade5e7a6aec9bbaba224be8c9e0b2ba3c92df7dad",
+    "WORK_LOG.md": "141c94f0da21ea040fc86fba20e75f33b657c34a339027db47b3679aedc6958f"
+  },
+  "created_at": "2026-12-03T00:17:26+07:00",
+  "event_id": "tmt-placeholder-closure-20261204d",
+  "finished_at": "2026-12-03T00:17:26+07:00",
+  "status": "COMMITTED",
+  "token": "28892e8625114736a76f362a4c2b1727"
+}

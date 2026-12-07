@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "99a29731110bd1610bcdd4599433b13c6cbfdccdbdc7ba2e1d49d882b0c78e40",
+    "MEMORY_SNAPSHOT.md": "14440c25103fd0a81e9cf5564246b0083380f465222b67bab19625dd42df031e",
+    "STATE.json": "1797dff24062fe5cb33f806fccf49754162507c6df53f8e05d189bab232ae9d3",
+    "WORK_LOG.md": "e2fa13275c3abe91ad9a3431e76dc7e94e5c51ab92cae85977fa3f7a969696ec"
+  },
+  "approval_reason": "Compared original and adapted XAML and copied DSG icon library with matching hash",
+  "before": {
+    "CHECKPOINT.json": "832ec141b93db6483d03dc7ae082ffe7fe8ec17c1003abd3afd32b99b92d0a2f",
+    "MEMORY_SNAPSHOT.md": "316127e98f8337da140836446659c21d75fcc71920f0ea4200d7e72912feb653",
+    "STATE.json": "921c876a251b6e83163fd2e294f049ba6f41df9d966f0f859b2312f91919549b",
+    "WORK_LOG.md": "b8a6bf7e0199be278c2e1eec0bf2e78d48eb87dd81783fd19f9c09e4315c36e8"
+  },
+  "created_at": "2026-12-01T11:22:32+07:00",
+  "event_id": "ha-lat-restore-dsg-icon-20261201",
+  "finished_at": "2026-12-01T11:22:32+07:00",
+  "status": "COMMITTED",
+  "token": "6b922a65106d4f679c528ef61cc982e0"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "96dadf7eeaf07b3c1fb822ed15674fa44f163b1badc9efbc62280f24e995175b",
+    "MEMORY_SNAPSHOT.md": "079ade8d24c9a44dd4b02a589506f8a9c6596947226a40cfa94094f11ace49e2",
+    "STATE.json": "e336a15667e58b452cc82d04722b42777fdc9d299c9110574a2e83b75fed8107",
+    "WORK_LOG.md": "25d544fa103cdd37840ab66bb1e9305286108fe9974e14e30704e9720a6ecd9e"
+  },
+  "approval_reason": "CTK TKM and CTM dialogs matched to original DSG forms",
+  "before": {
+    "CHECKPOINT.json": "cf6896992c2a64cd76f65626226286836f22e12e9f8c97f9bea01f8e1cb07eed",
+    "MEMORY_SNAPSHOT.md": "fe71caaa3ed559a0dbd4858084ada7c490a403afb61325ea213658295caf52b1",
+    "STATE.json": "cdf7c1e56a6345b684355f0db31c4edd0d686e076f74152e0b9396db7e0ecead",
+    "WORK_LOG.md": "62b3a135753c5da018e6d2d1f64b4b7bdfa13192667ad5358068cd3a585326d9"
+  },
+  "created_at": "2026-12-02T11:20:20+07:00",
+  "event_id": "ha-ctk-tkm-ctm-original-ui-20261202",
+  "finished_at": "2026-12-02T11:20:20+07:00",
+  "status": "COMMITTED",
+  "token": "cc3539cfec44452fbd0f8433746e6e0c"
+}

@@ -63,8 +63,13 @@
     ((and (boundp 'ha-lat-loaded) ha-lat-loaded) nil)
     (T (command-s "_.NETLOAD" dll) (setq ha-lat-loaded T)))
   (princ))
-(defun c:at1 () (command-s "HA_LAT_AT1") (princ))
-(defun c:atk1 () (command-s "HA_LAT_ATK1") (princ))
+;; LAT comparison aliases: every public alias carries the version suffix 1.
+;; Keep the historical short names for existing CUIX/macros.
+(defun c:latat1 () (command-s "HA_LAT_AT1") (princ))
+(defun c:latatk1 () (command-s "HA_LAT_ATK1") (princ))
+(defun c:latdraw1 () (command-s "HA_LAT_DRAW1") (princ))
+(defun c:at1 () (c:latat1) (princ))
+(defun c:atk1 () (c:latatk1) (princ))
 
 ;; RCC aliases load the managed assembly directly, independently of HA_RCC_LISP.lsp.
 (defun HA_RCC_NETLOAD (/ ver dll result)

@@ -1,0 +1,21 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "3c9906580dce20984a1eb4709ac0853a5e0c3280cd680ffbfdee877651ebb9dc",
+    "MEMORY_SNAPSHOT.md": "d0e466c30db6a4fce81931491fa20fc5612adfc736bd1620ba70b7173e77d810",
+    "STATE.json": "c83d53e883232809cc856d3097e0028abc68dd1359f5f1af35956b73f90b3091",
+    "WORK_LOG.md": "69eaca0b396ba9a15ccabd333ff0683a53c627a92a504b1a930006cbd7602246"
+  },
+  "approval_reason": "Shared README for RE tools outside repo, so other clients can use them",
+  "before": {
+    "CHECKPOINT.json": "26a45f1650d1f1f7c2bca5a1b526ac0bf9575dff63fbd6dbcfed93cb7be9ab5f",
+    "MEMORY_SNAPSHOT.md": "fa6d45e4c3e111f1f1c7b52347b23890e20ebe93e81a4a3c8efd7054cef861eb",
+    "STATE.json": "dd03c4bf06ebff2a45c5b4d9b5296268e08e500dfb1a012e19016a4d09ddb1af",
+    "WORK_LOG.md": "013fbe05874e8819f55aa596efcd7344eae04f89b73f82b7728603c1a459b9aa"
+  },
+  "created_at": "2026-12-02T12:31:31+07:00",
+  "event_id": "re-tools-readme-20261202",
+  "finished_at": "2026-12-02T12:31:31+07:00",
+  "status": "COMMITTED",
+  "token": "870d87c1f3bc432a8c560fc13edc1509"
+}

@@ -1,0 +1,394 @@
+﻿{
+    "Assembly":  "C:\\Ketcausoft\\RCCd\\RCCd 2019.exe",
+    "AssemblySha256":  "61E41DDDF0ECE5DF891A99E8A7C675EA7100EDE2FB9486DCEB22B1BE93993277",
+    "Decompiler":  "ilspycmd: 11.2.0.10050\r\nICSharpCode.Decompiler: 11.2.0.10050",
+    "ReferenceDirectory":  "C:\\Ketcausoft\\RCCd",
+    "Count":  77,
+    "Resources":  [
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vlogin_kcs.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vlogin_kcs.xaml",
+                          "Sha256":  "F3D6447CACB6465F6ABA2BBEB6F8028F3DA9A7840D8ABE8E98BFC424E16CCDA2"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_checkboxstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_checkboxstyle.xaml",
+                          "Sha256":  "C4E7BEB887C084D625A56C3C7DA49FEEFE293EAA2A0F917491F7C54F482B88FC"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/local_listitemstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\local_listitemstyle.xaml",
+                          "Sha256":  "1088C4D25054646AB3A075505111143F8EA0263156917EE95D439D8B23490CED"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_buttonradiostyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_buttonradiostyle.xaml",
+                          "Sha256":  "2044F27ACB3812488D35E700C298E7DE05FC5993EE8ACDE723727877A9AA0A7B"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vpm_setting.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vpm_setting.xaml",
+                          "Sha256":  "42830D3C81431DC408755E21ACE3C7D0736E03297F3849B75068CEBF7E689DD6"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrrebarblock.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrrebarblock.xaml",
+                          "Sha256":  "B178A99940810E1B6C5C375F7C85A5936C11CE399C4B86891B5DA57603F7F783"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselect_checklist.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselect_checklist.xaml",
+                          "Sha256":  "7E2D2159EDA1A551365E685AE39C3381A0740A9CAEDF991B5FBBAB3E68A9E726"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/form_template_empty.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\form_template_empty.xaml",
+                          "Sha256":  "5EF97CB25B164B49949536232385ACFE252B7AAC2DE85B46B950A7A3F6C75969"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_formloginstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_formloginstyle.xaml",
+                          "Sha256":  "EA48623A5E2E4504095FDFF004303FE709AAC814A2D47E0657AF6447B4305BB9"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vsignin_kcs.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vsignin_kcs.xaml",
+                          "Sha256":  "6AEDAB4ABC4FF4EAB21A69E88381C0685141A56CF82DCA0649F55999107DF974"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/grid_editor/vgrid_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\grid_editor\\vgrid_editor.xaml",
+                          "Sha256":  "A2DB7FB884CCE8EF2B440E46722AF65B0980B4DE61301AD743C01E8D54A2B233"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vmessagebox.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vmessagebox.xaml",
+                          "Sha256":  "0C759FD2C91819B8764FADC32817B9912D9A62FB1526FF03BC4ABD30233E601B"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontentunit_button.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontentunit_button.xaml",
+                          "Sha256":  "4A8BD7764019BD10864AB9028993C4E97C3663A486B4641A933092230BB4635D"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrcanvas.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrcanvas.xaml",
+                          "Sha256":  "152E469C3AA77E876CAEC75F9E2D16852B670FE875DBAAF26C9D306BBD1B6168"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vproject_manager.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vproject_manager.xaml",
+                          "Sha256":  "842B05F2C21A1C92254D815D8EA34F2B156971385B304AE11044704A7D05517F"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vlogin_kcm.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vlogin_kcm.xaml",
+                          "Sha256":  "4994481ED6C7169B90C211092391D7776B1D3ED99B68A2D69A24158F17A3BF86"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/mat%20manager/vmat_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\mat%20manager\\vmat_editor.xaml",
+                          "Sha256":  "D55AF2E341416EFCC6638D15F0F2E0869FA191C40EB6DDADACDBE7352388CAF9"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrtextblock.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrtextblock.xaml",
+                          "Sha256":  "66494C5D020B3D9843A11EB2B9FB290D0148A9A812FCF4BD955FA1D65ED54F35"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vinputbox.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vinputbox.xaml",
+                          "Sha256":  "DBAF7896DE19152A0E0326214247F9CD12AF6A44A199EE94AEEEF72961FAF869"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vshow_image.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vshow_image.xaml",
+                          "Sha256":  "275BBE0E007A942FB677739D0914798F1153D79F390F93452945B5A93D365FB3"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/story_editor/vstory_editor_v2.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\story_editor\\vstory_editor_v2.xaml",
+                          "Sha256":  "9A972D20A98724278BAB3E28582FEE0999B15D3CE362F1DB1E0375F16A3F68CB"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_listitemstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_listitemstyle.xaml",
+                          "Sha256":  "3813D1AFF43967AE6A74A5B8F1AE661FCB61D382C8367F17120DDB29D9101B10"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_textboxstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_textboxstyle.xaml",
+                          "Sha256":  "B5E7E334E7A4510117F2F82C89785D55CBCA19A88877DCEA1A4884FA3C6C5E6F"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/views/vlink_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\views\\vlink_editor.xaml",
+                          "Sha256":  "AE244BB019A22FAE138A7BD750AD8258373712F51C8D8B86B1B7B58A16E7D9BE"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/form_templete.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\form_templete.xaml",
+                          "Sha256":  "A91A82316DB97BF13B634F23B832A1683D9C004AA91B41A4028CABCA35E87065"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselectcombo.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselectcombo.xaml",
+                          "Sha256":  "A3D62D32A14A1197758081EE540C1FC69F7D0E5D55234CE6EAA7352275405169"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrpm_folders.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrpm_folders.xaml",
+                          "Sha256":  "AF02303DE88D09826CD6254457CEAC312A75B2F6F5EF64B615DE6597B8B7C811"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/views/vimage_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\views\\vimage_editor.xaml",
+                          "Sha256":  "A942789EB2FE422CF399B2F870D86192FD51DE5AD87CB7F48CD94A320143B550"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vpm_project_add.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vpm_project_add.xaml",
+                          "Sha256":  "18AC685F24B80FC5D07162C1645D02DC4485FF038B372BD143A1393623178766"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrpm_listitem_templetefolder.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrpm_listitem_templetefolder.xaml",
+                          "Sha256":  "34CBE49D85DC4D105454768FB5314616464B5D3EBABF539BFACBD6E1DABE45E6"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/story%20manager/vstory_manager.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\story%20manager\\vstory_manager.xaml",
+                          "Sha256":  "45D7B732BF17EFD45017E3DE368F189168A0513BCC9829DA1123A1CC705C5A8B"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/views/vheader_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\views\\vheader_editor.xaml",
+                          "Sha256":  "C48365468FEA21E50021D7E5E8344F59DE208CB359A98F2293C5FF31318B7F89"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vreset_password.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vreset_password.xaml",
+                          "Sha256":  "1935D996A48BD223EB858625B1439FFC988524CEC98A76FC2B58DDDFA81E8A6C"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontentunit_text_v2.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontentunit_text_v2.xaml",
+                          "Sha256":  "E06DF9A7405DCB44DD4E8504D9296BCBE1837915BD9FDE115C5697DAB0E3D965"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/story%20manager/vstory_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\story%20manager\\vstory_editor.xaml",
+                          "Sha256":  "8130AF9A67CD328FD6B424C24641FD0123BDBE0B6E1488F7E6BE1542DCBA34CD"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vnotification.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vnotification.xaml",
+                          "Sha256":  "E02118DFFBA85E2F4CBDA2CAAFC4A947893E55128E700E5FC0D39FDDF7064D88"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/generic.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\generic.xaml",
+                          "Sha256":  "48E66A2105CE488F11C7F174D6142FD594F63159F48B90DD38D34553D9911966"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_colors.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_colors.xaml",
+                          "Sha256":  "41D6D046724D142858B805EDDC3813B243963D85F288E06FDA9D5BE8F44727AB"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_menuitemstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_menuitemstyle.xaml",
+                          "Sha256":  "6298C687F924BFAAA8136FE6A7DCD5B1F37315247F55586772A0791B790E3491"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vabout.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vabout.xaml",
+                          "Sha256":  "FEACF6904EF7DDF2217B4CBF8F7B1415828967B00DECE2C7A0D12F3B015C92AA"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vpm_templetesetting.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vpm_templetesetting.xaml",
+                          "Sha256":  "5F74F756DF28A9BAD426A9472DC8C1DC5D98B74ECF1D8AB9EFF1F49B9032312C"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselect_user.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselect_user.xaml",
+                          "Sha256":  "9F70BEF399B8AACD10AA93B8B2E8CB3F197759D190567092FC2D732FF1AAA54E"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/views/vtext_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\views\\vtext_editor.xaml",
+                          "Sha256":  "303FFDD7F85688348E6A458A881A187F42BFEC81C2B002DD7936B310FE0AFC63"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_tooltipstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_tooltipstyle.xaml",
+                          "Sha256":  "E202BC045309857206740619636937F070E986E7329A86DC2A7F56587AA5DB74"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselect_version.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselect_version.xaml",
+                          "Sha256":  "4B82FF0B1CEB92598D6AF99F29D2C8AA06E9E2F29087FF71BC81E00180681466"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vsetlisencemode.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vsetlisencemode.xaml",
+                          "Sha256":  "105456336FC88B33F7A0F2C869C8B19F55FAB4D1A8B74F5CB0034A703AB1B755"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_effect.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_effect.xaml",
+                          "Sha256":  "D8D5C1AF467A951AFF67243A839936698BCD8DD183CE4F3B3EC3FCF778913F4B"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrpm_projectgroup.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrpm_projectgroup.xaml",
+                          "Sha256":  "8A2F1D03628B9422652B013A69185BDDD265026C7F81637A747E06C7C4879AF2"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrcanvas_v2.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrcanvas_v2.xaml",
+                          "Sha256":  "89523DE5A00F9BAAD61ED26C2F657D806B753BDF8102E4153D1254444EAC7D52"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vsignin.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vsignin.xaml",
+                          "Sha256":  "38ED482DDF81B3129B72822173F0A53F0065DC9827785A6D4DF8A8867496CBE8"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrdrawingvisual.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrdrawingvisual.xaml",
+                          "Sha256":  "0F1E816D1087D95098F53F73397BF6FA6DDBA6EB7F296670BCC557FA13ABEEB4"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontentunit_youtube.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontentunit_youtube.xaml",
+                          "Sha256":  "783EAB0A05B20032035619FCB5097A3081EA69F998CFB1FC2C5C4D7B91A5FCEF"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_labelstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_labelstyle.xaml",
+                          "Sha256":  "1A99427C48572C0723C8108F6C45CDE81270606F90B5AEA31F59DE0B815FFD13"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontentunit_text.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontentunit_text.xaml",
+                          "Sha256":  "F52F7A12FD67DDD6F944E93EBDA46AA3BACF838B5F420CA87224B65235CA1185"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vlogin_lisence.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vlogin_lisence.xaml",
+                          "Sha256":  "4052563675A7043E3B6B39A679125A834D8454CF4DD25829DD6AEC3ED44B6936"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vcheckotpforsignin.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vcheckotpforsignin.xaml",
+                          "Sha256":  "C88E660C64D50B0786BE82653B5F65DBA625BF5EE8BCC568F30F1070D9B7B94A"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_textblockstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_textblockstyle.xaml",
+                          "Sha256":  "5184544C52F1FC76D40528FC043FA41417375E54F5AB0F6C00FDD870A048C76F"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vpm_project_setprojectgroup.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vpm_project_setprojectgroup.xaml",
+                          "Sha256":  "F3D58602420C09712EA9337F780263F750C5BB1D645583BFE1F27F8535737D6A"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrtagcontrol.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrtagcontrol.xaml",
+                          "Sha256":  "5BD2D1CAC07677CB647503DC5F1F1F33A9C796E8EC5CCBA94FA40E3C55009F63"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrsearchbox.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrsearchbox.xaml",
+                          "Sha256":  "21134374DD675B32CCC8CE0E36733B46E8BDD2BBCA1E8ABA28019F8E03553D92"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_datagridstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_datagridstyle.xaml",
+                          "Sha256":  "AF121308E38624CD394AAB1AB2ADF33B6F98039B5106ED1A44825F83DAB2B4BD"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/mat%20manager/vmat_manager.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\mat%20manager\\vmat_manager.xaml",
+                          "Sha256":  "AF70E3246BB79078451E091FBC392048EC2472416ED37C66FD476CFBD710412F"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontentunit_header.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontentunit_header.xaml",
+                          "Sha256":  "7B0654EE11575AB0C365BC6133F36E53647127C090BB4FFCFB676F3AE85E3F69"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_buttonstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_buttonstyle.xaml",
+                          "Sha256":  "769F0D1968D7BFAB52453A05A264E43F8A4FA06CAFC829350770DDFFA1C4204E"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselect_date.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselect_date.xaml",
+                          "Sha256":  "6474BB45C14B9BBD359F61D6D2E38019745299EB9325622519930682485666F1"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/controls/ctrpm_unit_folderbutton.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\controls\\ctrpm_unit_folderbutton.xaml",
+                          "Sha256":  "12B27A4F03DDBFF59D204546D36019D797249E90A932EA0AE5A9E1358679FF44"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontent_commandbar.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontent_commandbar.xaml",
+                          "Sha256":  "B2EAA0D2837C2A2173482FEF030AD4968D21F87B8DA337045DE969F475360712"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselect_checklist_wsearch.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselect_checklist_wsearch.xaml",
+                          "Sha256":  "5F754A7EB29FFADCE1A0588A00706AA97FF4878056B248A8E41761F6E373B0B7"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/toastcontrol/ctrtoastcontrol.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\toastcontrol\\ctrtoastcontrol.xaml",
+                          "Sha256":  "4CF8773E223868CFCD097CCCE6BB5F454A9014B56ACCBA5F0A54C113F4C18BCD"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/controls/ctrcontentunit_image.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\controls\\ctrcontentunit_image.xaml",
+                          "Sha256":  "2041261ADF03D614BC06AD3C57F2395E3EE0F3BDFAE307BEAC9FAA8657FF8350"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_scrollbarstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_scrollbarstyle.xaml",
+                          "Sha256":  "B1E7E790A401D8C2EFC6C376D3C4DBBDB07304B304D7E8F487AC825F708C6450"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_formtemplete.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_formtemplete.xaml",
+                          "Sha256":  "0536F2097BEA930DC49E8375A2A57B6E9E6B74B0A3E9F737B6CF3486C996EBDC"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vselect_rebar.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vselect_rebar.xaml",
+                          "Sha256":  "31BA731AE349248A8F0A86A84009DD7B20624CE647A4D92A56A7D53E1B1B9886"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/local_progressbarstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\local_progressbarstyle.xaml",
+                          "Sha256":  "4BBD2DB1C02D790EDAAEA06E341886F5D757E391F7549E4B91D569CD97C8E1BB"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/themes/kcs_borderstyle.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\themes\\kcs_borderstyle.xaml",
+                          "Sha256":  "26F872E19F9D8894A2004F6C2AF07563AFE0BF17421B2B2217D202E2CCC0136F"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/func/editor/vcontent_editor.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\func\\editor\\vcontent_editor.xaml",
+                          "Sha256":  "C59025D65A9814992DE79648914B2E13FA2D98B199BEAE3509DAD7D596E8BEC9"
+                      },
+                      {
+                          "Resource":  "RCCd 2019.g.resources/views/vprogressbar.baml",
+                          "Output":  "D:\\hackaton-kcs\\HA_RCCd\\.ai-context\\rccd-ui-baml-20261203\\views\\vprogressbar.xaml",
+                          "Sha256":  "E43098E3AEBB5B981020BCBAC76A8932E930F47AC86EB1AD3B0B701B73CF145C"
+                      }
+                  ]
+}

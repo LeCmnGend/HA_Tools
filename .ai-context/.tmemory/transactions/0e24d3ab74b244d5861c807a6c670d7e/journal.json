@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "718f4fc348d5b2b7b08a4f92f01f01af637e8086f6b68d74b65552f9d7151e3f",
+    "MEMORY_SNAPSHOT.md": "98901ee199a0d2948c0ae313751f58c33eac92670a5992f21778ebe36c630c7b",
+    "STATE.json": "4d434d605ea9f9556b2ef220bfcb868817cca3e1464932a8fc05b62a739cd388",
+    "WORK_LOG.md": "32d5bc8e818f91039d1d192c9ef76c366eacbdfb23cccf09f385e1a453f818b8"
+  },
+  "approval_reason": "Static WinForms resource audit completed for the TMT artifact",
+  "before": {
+    "CHECKPOINT.json": "22e9c2cdd58c11174df66aa9f6b0b4638e5eb09094abdae87330c13a0f952b41",
+    "MEMORY_SNAPSHOT.md": "7181c175231a0a6639da936f87119bc6cc063c1e1fee5e52ffa85cfc2cbb59f2",
+    "STATE.json": "6831c3152831b0d35e0222d89a3aa25bed0c080e6be68fb1792de45dd8ca76b3",
+    "WORK_LOG.md": "fb950324708c0e9c555e4d29a299985f1c39f540bfd19e3dd335b8c2644f835b"
+  },
+  "created_at": "2026-12-03T00:12:36+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203i",
+  "finished_at": "2026-12-03T00:12:36+07:00",
+  "status": "COMMITTED",
+  "token": "0e24d3ab74b244d5861c807a6c670d7e"
+}

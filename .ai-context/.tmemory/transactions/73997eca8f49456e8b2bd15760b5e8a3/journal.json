@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5d1a6d463ef8fddc3e416b2f3fd5e8d229803a83bfc8474434761987d83a27de",
+    "MEMORY_SNAPSHOT.md": "4c45cb46740d137081562da51748e89410c9c12194c46093043867a64ad5ec05",
+    "STATE.json": "8f36a1379eccfefdce1cb9d0019259ac356d1a3426bc9503f56a633a013be443",
+    "WORK_LOG.md": "2f14efbeda9f08e83c70e07a2eb1c0dc0d6359a65b43ce377a907892db7700d9"
+  },
+  "approval_reason": "Checked original metadata, guarded symbolic trace and isolated decoded strings",
+  "before": {
+    "CHECKPOINT.json": "dff7ee05f2c37d072d58d53d4743652e8a2f122bf152bd072eb47419ead13946",
+    "MEMORY_SNAPSHOT.md": "fed1cb3a2bc6f94da4135935864fc10d0209b9ee353c5e3fc61c54e72bd66e97",
+    "STATE.json": "547dd5b62ba09101a7369bdea5e708ad939452cf7c6f0e363de679fd332c797f",
+    "WORK_LOG.md": "80e21cd6034832eeeb81456efd45cf9cf115d1f59d9d67cf9dd746db689b94f2"
+  },
+  "created_at": "2026-12-01T11:44:55+07:00",
+  "event_id": "lat-xdata-fields-20261201",
+  "finished_at": "2026-12-01T11:44:55+07:00",
+  "status": "COMMITTED",
+  "token": "73997eca8f49456e8b2bd15760b5e8a3"
+}

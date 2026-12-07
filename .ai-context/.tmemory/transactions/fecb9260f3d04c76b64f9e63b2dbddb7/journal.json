@@ -1,0 +1,23 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "df9b61d0eca14a91580b4a30208ba49dbe01a953835a7fd1cae17727601ecad3",
+    "DECISIONS.md": "2b96ebe9c7912781faea98e8a8f91f4945d45f9160b46333b0ca88a394422561",
+    "MEMORY_SNAPSHOT.md": "41458f0d7844ed210d8cd33baec416919862dd144e501c03d8fed6fc72025523",
+    "STATE.json": "a822faeb7d17c4d1a3697bab86d24ae65cc20afb0e213ab72dec667485b9b62d",
+    "WORK_LOG.md": "d05fb14f4c75ddf001ac4a31f76d5abccb3a6c2d2152f7b1772ef0b88e242547"
+  },
+  "approval_reason": "User required CTK TKM and CTM to match the original DSG forms",
+  "before": {
+    "CHECKPOINT.json": "96dadf7eeaf07b3c1fb822ed15674fa44f163b1badc9efbc62280f24e995175b",
+    "DECISIONS.md": "c267bb32c5eaff90ee609f76646ad77d19e715a4614614036b74876fbff42245",
+    "MEMORY_SNAPSHOT.md": "079ade8d24c9a44dd4b02a589506f8a9c6596947226a40cfa94094f11ace49e2",
+    "STATE.json": "e336a15667e58b452cc82d04722b42777fdc9d299c9110574a2e83b75fed8107",
+    "WORK_LOG.md": "25d544fa103cdd37840ab66bb1e9305286108fe9974e14e30704e9720a6ecd9e"
+  },
+  "created_at": "2026-12-02T11:20:26+07:00",
+  "event_id": "ha-ctk-tkm-ctm-original-reference-20261202",
+  "finished_at": "2026-12-02T11:20:26+07:00",
+  "status": "COMMITTED",
+  "token": "fecb9260f3d04c76b64f9e63b2dbddb7"
+}

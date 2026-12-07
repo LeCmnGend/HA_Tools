@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "dff7ee05f2c37d072d58d53d4743652e8a2f122bf152bd072eb47419ead13946",
+    "MEMORY_SNAPSHOT.md": "fed1cb3a2bc6f94da4135935864fc10d0209b9ee353c5e3fc61c54e72bd66e97",
+    "STATE.json": "547dd5b62ba09101a7369bdea5e708ad939452cf7c6f0e363de679fd332c797f",
+    "WORK_LOG.md": "80e21cd6034832eeeb81456efd45cf9cf115d1f59d9d67cf9dd746db689b94f2"
+  },
+  "approval_reason": "Extracted same-hash IL and decoded three drawing command strings",
+  "before": {
+    "CHECKPOINT.json": "3ca74ba5194ee75900a1018e6bd6955e4430ab2f8669a57fb53430b30b393b33",
+    "MEMORY_SNAPSHOT.md": "42d3af71b2aea13f9fd6c8f4c1057162d9da76296e57462c96041d83788f24be",
+    "STATE.json": "932819c17dd72f576ffd3bc44dce2836568c33a1d40ac4ff7fb5cfd006a2b276",
+    "WORK_LOG.md": "c4babd4ce2a0a2bc67cb6fb952e97e341e691887f384cb588e903bb594610c1f"
+  },
+  "created_at": "2026-12-01T11:40:10+07:00",
+  "event_id": "lat-draw-dispatch-20261201",
+  "finished_at": "2026-12-01T11:40:10+07:00",
+  "status": "COMMITTED",
+  "token": "d6bfbfe9de834f6bb9d6ffd547e5b9eb"
+}

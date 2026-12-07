@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cc35690b5782e8300735b5f1611fef9739eb9fd7e3d1760a91451c1de0eb624e",
+    "DECISIONS.md": "b31da76eb5aae30371d99238497092e40b0b66485857fa469b080ed82c432216",
+    "MEMORY_SNAPSHOT.md": "add4a0214d048453ccec8c1ab248af544beb8f54d0548ced5d9becce530c19cf",
+    "STATE.json": "8d3cd46cbf71177e092a1dfe25507bf5c8f0d7a2b8ca82904894bdb7548491e8",
+    "WORK_LOG.md": "61cedc49ad757891f685b19bca64d0ec18e826ca98eab8622d5b2d1ad59d619e"
+  },
+  "approval_reason": "Verified deployed hashes, original process exit and new AutoCAD document identity",
+  "before": {
+    "CHECKPOINT.json": "335492902dedbcaff960c3ad6d48d099284cbd89feeb1b925c906ab6184307d8",
+    "DECISIONS.md": "21be7cb1478d25e79907a5b11c61b8056aa7b91d1317285c258196bb44f6ab26",
+    "MEMORY_SNAPSHOT.md": "0832904ef8ccf2a466fe06e641123e55dfefe19718b89473688c6404d70767a9",
+    "STATE.json": "2213eb2ae88a096d18c99ac3c23305c55c297d5922ef760315c1354088af3893",
+    "WORK_LOG.md": "4ed320e493057d58f85f9ee685981d383c9ee0a2367913a461bf57860b8c53b0"
+  },
+  "created_at": "2026-12-01T11:00:27+07:00",
+  "event_id": "ha-lat-restart-cad-20261201",
+  "finished_at": "2026-12-01T11:00:27+07:00",
+  "status": "COMMITTED",
+  "token": "3ba202dec33e4253a5925757c1540df9"
+}

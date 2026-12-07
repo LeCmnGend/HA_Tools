@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f94ecab31dd9d468651572ab39505297a2cedc1d8f941cffa6e98111c3575fef",
+    "DECISIONS.md": "913f90a60528fc349e5fb391770acb1218b511aba2b9bab57987e2fde28c56bd",
+    "MEMORY_SNAPSHOT.md": "e0ad138243043d0ad7a316499b3d20bb5a6acb581a660a1674710344bece63a2",
+    "STATE.json": "fb5bf96d97e9a7dfe50d1f31311f8d657f9158f31a2206ae02ee686296ffa1e3",
+    "WORK_LOG.md": "b6f08a30fd996260656dd2fb4008eda5fbfec2a7df27bb7a95626ddccb966959"
+  },
+  "approval_reason": "Original resources copied and hashes verified; project links added without building",
+  "before": {
+    "CHECKPOINT.json": "975bd93473445eb7553d836ad0cb442b83c73523a92b3995e18e0568b2871680",
+    "DECISIONS.md": "56b91cabbd1619a8dff251a9e7673957fc1363365bfbb38b01251e3997b742de",
+    "MEMORY_SNAPSHOT.md": "bf8679d0760c919f87e5b7ee31cff6bb42f2f301f5c28397d88ea119224daa84",
+    "STATE.json": "9410993ce733756c0ece1a89c557801eea83fa2b7a7637b42c9c6f5dab633991",
+    "WORK_LOG.md": "f5a2e7dd85ef8380df51831336d6732d0a4f6d2dde238f9568e395c572cfb988"
+  },
+  "created_at": "2026-12-01T10:10:57+07:00",
+  "event_id": "ha-lat-resources-20261201",
+  "finished_at": "2026-12-01T10:10:57+07:00",
+  "status": "COMMITTED",
+  "token": "9314c9e59094430abefc46a1dc320685"
+}

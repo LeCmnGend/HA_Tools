@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cbac107261aa515a3c071dd3fc3b5b98a19e31c1cc41bda69b1770574bf1a59a",
+    "MEMORY_SNAPSHOT.md": "a0beff06ca9f97dd8a7056d58471a0865bb30f9613174b7d44b71f05da0be140",
+    "STATE.json": "42c03df763453cf5dee82013ddaf58d58b906b9c4feb29cdd894d380cd00d4b5",
+    "WORK_LOG.md": "3325f7aa81812e8b100aec11d68858e89ee6f723be623008e3d94044d40ea706"
+  },
+  "approval_reason": "Original TMT BAML and embedded PNGs inspected; release build and startup verified",
+  "before": {
+    "CHECKPOINT.json": "d6b4d874ea9f120237a9a4eeb02c4c91f40f5da534e506b2334718849c6eab31",
+    "MEMORY_SNAPSHOT.md": "55107a638c8f4e4d46bc1de6f815a942d93454ccafcb26439ca2edda94cf16f8",
+    "STATE.json": "d25a3a0ff36f3a91680c52ddf54ce8e75a7f0ca948a690e6f4c52323d53af02d",
+    "WORK_LOG.md": "10c95def2e2222a77e84e85c90c3bc8dba450b86129befed465aa8c495fd18a4"
+  },
+  "created_at": "2026-11-30T09:50:28+07:00",
+  "event_id": "ha-ttht-original-icons-20261130",
+  "finished_at": "2026-11-30T09:50:28+07:00",
+  "status": "COMMITTED",
+  "token": "fa1dd0d4a9ec4ca2a92df0685f0dd4ef"
+}

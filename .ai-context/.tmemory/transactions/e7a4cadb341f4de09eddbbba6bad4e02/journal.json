@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7f371fadaf93ca68a8b4767d6bf29252cb08e7f76eab9500523babeb8c7943d3",
+    "DECISIONS.md": "bf15cf5f6624683d8bfabbfdbc6013cfae41ddb52ed41069450d396d7d21357b",
+    "MEMORY_SNAPSHOT.md": "7c3e8b269c72645a6d5717d9c4d3c84929c2e7784742e432b742b7891afe54ef",
+    "STATE.json": "faf7a08f043409ac77a17c8ea20ce57493a997b79c871a0b5fa22d6fa923b4ab",
+    "WORK_LOG.md": "ac5f347592974ce84f8944cd90ec09e1a2faaf5c37b80626fdb86fc1c86529ec"
+  },
+  "approval_reason": "Verified 13 C-only files, corrected the destination per the user's instruction, and verified all symlink targets and content.",
+  "before": {
+    "CHECKPOINT.json": "60c29abc97bd5e7add1eb0e173f216e923ed96f5b1800b729722c47c86f5ab82",
+    "DECISIONS.md": "bd4f66127b3e0ec7100f247797077ab5533de0e705c7371fee0515af8a6711cf",
+    "MEMORY_SNAPSHOT.md": "e95715a376339df05a65c84e74ad54a2a0afeff7de69e508593795d99a9a0122",
+    "STATE.json": "392af32ec577be958d3d2b7ecbb8b5f93a6db266d6dae882ac7dd317d043fd29",
+    "WORK_LOG.md": "515640c10bef0a277befd06ed99d0281a365e658e5f4513042ffd05da189f1ff"
+  },
+  "created_at": "2026-12-04T01:07:22+07:00",
+  "event_id": "ha-config-resource-links-20261204",
+  "finished_at": "2026-12-04T01:07:22+07:00",
+  "status": "COMMITTED",
+  "token": "e7a4cadb341f4de09eddbbba6bad4e02"
+}

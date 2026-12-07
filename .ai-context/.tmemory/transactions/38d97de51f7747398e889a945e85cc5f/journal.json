@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "05cf12dd60e154e27ba86a8bad58bcc3863dc1983c493b8fecccd25e1db34d14",
+    "MEMORY_SNAPSHOT.md": "414e0393dbc31d5cf1b19416d20c358ab125630ad85652d3e413fa76f5fac052",
+    "STATE.json": "fad2ce3af6613afbd5e746aba695fd3ef2d3dee4ca064614fc1e0572771d17cd",
+    "WORK_LOG.md": "fa2e923fbf6fa8756c48e2e82fdf496fbdb47b914d185f200d8fe924871104c5"
+  },
+  "approval_reason": "Static PE resource and managed metadata verification",
+  "before": {
+    "CHECKPOINT.json": "5e76bde4da0c00804fe5d8423388e02129f2b597f25e1959eb5d67e00c363df1",
+    "MEMORY_SNAPSHOT.md": "e1ad6797c8082f773a60990ac29a0fad3e54d086bfd5344d7279f3cd1e7296a1",
+    "STATE.json": "97ddd8cc0419bb6029993ed511c14712250d90c764114197c7ebd8a2a37189bb",
+    "WORK_LOG.md": "e720ceb875ee13139a6a2ed88b7d41355cc6f98c3f8a843f635ddf35306ceaa2"
+  },
+  "created_at": "2026-12-03T18:15:04+07:00",
+  "event_id": "ctk-ui-resource-sweep-20261203-r6",
+  "finished_at": "2026-12-03T18:15:04+07:00",
+  "status": "COMMITTED",
+  "token": "38d97de51f7747398e889a945e85cc5f"
+}

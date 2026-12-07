@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0998b058577ee1bf5b8ea3c627367a1df86cf67404eeacf0e8565b13939b2688",
+    "MEMORY_SNAPSHOT.md": "df438de56f8775555f32b489063619cfda0d1bbc5080475c727e5b7f73dff047",
+    "STATE.json": "10b05a58159a9241d9efc23edbff80fa3ef816f0a6c330c69410acdcf50ba5bd",
+    "WORK_LOG.md": "80b5196586a0999606cc9a28239c6fa9d109d87a2d6010f78ddab4667133f905"
+  },
+  "approval_reason": "Static REA geometry audit found additional original window properties",
+  "before": {
+    "CHECKPOINT.json": "43b44a038e19150af1cbadb9b2228c05868f36fa4a85f0decc157a66c2939931",
+    "MEMORY_SNAPSHOT.md": "5d6244becc8eabe6af99a3236b193f9e9611f7b673ab9d7cfaa95a4c6be3a713",
+    "STATE.json": "d0f8fbdb21ba12405d218b63034145cf5d618971c58069ea1980a78e13bbafab",
+    "WORK_LOG.md": "343bb8e89604c9fe62f6c15bd866ff12cfed68839fdbbd010a700554e47e2eff"
+  },
+  "created_at": "2026-12-03T00:08:21+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203d",
+  "finished_at": "2026-12-03T00:08:21+07:00",
+  "status": "COMMITTED",
+  "token": "80663c23016043ef9375ba7d369274c7"
+}

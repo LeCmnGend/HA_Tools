@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "07e013cc532f8356fe07d2b1819ad92a4abb43172e2e3b4f1127115f76403ae3",
+    "MEMORY_SNAPSHOT.md": "e4d8077d1fb231f29bb44aa004542700f857a86efa4810e8656ab029ee49130a",
+    "STATE.json": "9dc42cd6522335098a4b274035739e59b589e80da707ea4eba8a59f915711f0d",
+    "WORK_LOG.md": "b7227c07ca6f660cb5cea593296fdb0f41c312484dca48afc12ccdb1398f221e"
+  },
+  "approval_reason": "Verified CUIX integrity, matching deployed hash and live AutoCAD menu macro read-back",
+  "before": {
+    "CHECKPOINT.json": "cc35690b5782e8300735b5f1611fef9739eb9fd7e3d1760a91451c1de0eb624e",
+    "MEMORY_SNAPSHOT.md": "add4a0214d048453ccec8c1ab248af544beb8f54d0548ced5d9becce530c19cf",
+    "STATE.json": "8d3cd46cbf71177e092a1dfe25507bf5c8f0d7a2b8ca82904894bdb7548491e8",
+    "WORK_LOG.md": "61cedc49ad757891f685b19bca64d0ec18e826ca98eab8622d5b2d1ad59d619e"
+  },
+  "created_at": "2026-12-01T11:03:49+07:00",
+  "event_id": "ha-lat-cuix-20261201",
+  "finished_at": "2026-12-01T11:03:50+07:00",
+  "status": "COMMITTED",
+  "token": "3e73db06f7d543cf902d8269df2003d1"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1c52f819f99e8f583bf4219b8825ef38169929698fd6eccfd27486448995be6d",
+    "MEMORY_SNAPSHOT.md": "0f5be14f459d56e60275c7d63c76b09f714131169019d5ad0148c3fafe4257f4",
+    "STATE.json": "05d43c50fb66bb06850afe5552beec308dd358543a7e00cb84962dbcf6d171ad",
+    "WORK_LOG.md": "617c996e2ea7565fb923a8030a501ae4cf9487f2586139188646e2f8bedc45e3"
+  },
+  "approval_reason": "Settings field metadata and synthetic serializer evidence verified",
+  "before": {
+    "CHECKPOINT.json": "a9d930c5e9a26749e7b226ebdd4cb387ba120a9947019423eefe56d6d34907b8",
+    "MEMORY_SNAPSHOT.md": "b08896984187be9a9954c8ecaf4c455bc23306b08d83b34ca0045ac8eea61aa9",
+    "STATE.json": "9a8e1e78780a7e3a1ead7681aea6ce59b7c94280a185e22960e4a35df88c02d5",
+    "WORK_LOG.md": "d2328a24692e77ac22bbc75f41fce5b2cfe8353e096a7f36f408f3967c9bd60f"
+  },
+  "created_at": "2026-12-01T10:22:51+07:00",
+  "event_id": "lat-settings-serializer-20261201",
+  "finished_at": "2026-12-01T10:22:51+07:00",
+  "status": "COMMITTED",
+  "token": "75171b1049fc44739be24e23952fea58"
+}

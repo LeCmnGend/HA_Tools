@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "43b44a038e19150af1cbadb9b2228c05868f36fa4a85f0decc157a66c2939931",
+    "MEMORY_SNAPSHOT.md": "5d6244becc8eabe6af99a3236b193f9e9611f7b673ab9d7cfaa95a4c6be3a713",
+    "STATE.json": "d0f8fbdb21ba12405d218b63034145cf5d618971c58069ea1980a78e13bbafab",
+    "WORK_LOG.md": "343bb8e89604c9fe62f6c15bd866ff12cfed68839fdbbd010a700554e47e2eff"
+  },
+  "approval_reason": "Static UI parity refinement for export options and remaining dialog shells",
+  "before": {
+    "CHECKPOINT.json": "501039790ae2cf16b06a9f4883cfe9fe65abc88406c59f47ed43b7264b5c3a4a",
+    "MEMORY_SNAPSHOT.md": "12157f32818586268c1d8da34c88a9588f5ec609d0208be45a20b640f06dc228",
+    "STATE.json": "529d740fdbb60d76d8829db167d4a7436bc103ee3c98964cbf4fa0b31da7884f",
+    "WORK_LOG.md": "88b7c6dcb143634ea1a0a9ec1c777f8cf89562ab18a96c43539538d951bba217"
+  },
+  "created_at": "2026-12-03T00:06:30+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203c",
+  "finished_at": "2026-12-03T00:06:30+07:00",
+  "status": "COMMITTED",
+  "token": "dc2402781e364beeacd3ab3f6afcb58f"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "a2f19faf7d526ed6be02379586a5496598819ca2440f7fec4893d35f895f9bce",
+    "DECISIONS.md": "b7ed5fba8a634db2b0d9bc249adfece88704c89c255658491cae9463c8deaa74",
+    "MEMORY_SNAPSHOT.md": "7b1fd2210aa1d15556908293d71f120cbcf088206da7d65338483dec8201a310",
+    "STATE.json": "8682842be7983203a1d679f482dc54e69ea65e654a6e8ddc62b83e6a2ccceee9",
+    "WORK_LOG.md": "18d3218d74a5b18606cc90135fb3098327dca1b7297a65f1d2e11694c5de0f27"
+  },
+  "approval_reason": "STK UI audit reference corrected by user to kcs dsg.dll; findings recorded, no code changed",
+  "before": {
+    "CHECKPOINT.json": "e30a39ddb157a05e4b681ea30b827f8586bf72ffe496d9abd666c54edf668f47",
+    "DECISIONS.md": "2b96ebe9c7912781faea98e8a8f91f4945d45f9160b46333b0ca88a394422561",
+    "MEMORY_SNAPSHOT.md": "be8c355796d0a4386dd13032530de0f83511f8ede9c6f008e5c5fbb99fe7fbe9",
+    "STATE.json": "6931a75501e946627435b10cc94cb7e1582158f7705ebbd20e20f80a73a4db4d",
+    "WORK_LOG.md": "e85ab4a3d3f6c544f657d716610eb5c32f35caaa86df8f82b7ad1e4e9f7660b8"
+  },
+  "created_at": "2026-12-02T12:13:06+07:00",
+  "event_id": "ha-stk-ui-audit-dsg-reference-20261202",
+  "finished_at": "2026-12-02T12:13:06+07:00",
+  "status": "COMMITTED",
+  "token": "1fc6f41c66cd4ec3a983a23007096b58"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8c1a622682b6a67c8f47ec93d488a5d8a354853eeae632815eb0a091915a36a3",
+    "DECISIONS.md": "dea6166a585a95f362a5503dd301cca00056b3afea1ba007f96f93dc6a416559",
+    "MEMORY_SNAPSHOT.md": "ddca6a71de79067d1f9654a3cdf3f811c49ffdecb18104544842c849aaf32a53",
+    "STATE.json": "7261f6bba41048097653cd58ec40159087f97d93cb8f1ced3c4bf792f7b483ec",
+    "WORK_LOG.md": "bdfc22355243dfcc7f8aec8d45f8426ca2d6c819f32b18f27e21edf128a169ea"
+  },
+  "approval_reason": "Original XAML and decompiled handlers reviewed; static diff and XML checks passed; no build requested",
+  "before": {
+    "CHECKPOINT.json": "ee85c8e11ab449d1ea6605ab0af8be8f75322017c14cc4d39d3a1bd5fb98a286",
+    "DECISIONS.md": "86bad62a73a179fe23b6b13bf4c5770c303198ed8a2d03af784658d7faf2eaeb",
+    "MEMORY_SNAPSHOT.md": "d00d62ce3c1ac489eed29712d8c356243111a5121c88de353e4e4dfd18ce33d5",
+    "STATE.json": "dfb205acb44e0783e6874bae52fe8ec516f857990144585e6f5360d68f9197cf",
+    "WORK_LOG.md": "a335fd17d8f6a878a85b3e0129421382c54ba560714b4f4b92a1b0ca83c65438"
+  },
+  "created_at": "2026-11-30T10:00:52+07:00",
+  "event_id": "ha-ttht-material-rea-source-20261130",
+  "finished_at": "2026-11-30T10:00:52+07:00",
+  "status": "COMMITTED",
+  "token": "798ff6e5b1e44af9ab3ada49e176db73"
+}

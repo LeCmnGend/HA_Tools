@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "72bae640256e33d3a2ddf481bd2f124799f5be1ff16e27d6c5c026d1e19bf06f",
+    "MEMORY_SNAPSHOT.md": "0e3248524f987126d5e942784dbc12d8adeea1bfe6099ab6e317ef82ac7b87e1",
+    "STATE.json": "6357802796dd05caa3c6d96323fcf49daeba7cb1d71c52cdc2299877bde670ae",
+    "WORK_LOG.md": "9858dfcd5e4d7cb6ac1f9f17cbb8bd090122b992adb4766a8247a5def1087059"
+  },
+  "approval_reason": "Record static KSM resolver follow-up and placeholder boundary without building.",
+  "before": {
+    "CHECKPOINT.json": "c141c89e9b5db7e18bc01dfe5abd6a1de97c94a1e0e465a9779d34238dfcb529",
+    "MEMORY_SNAPSHOT.md": "52a1efe9a42c2e03779f41e0f8f93f5ec20f5b973426745ec9ea321c985fb694",
+    "STATE.json": "0748c0e0e8d315a38700e2a6e8f2f236b566e8d1ab61e8e8698e1edd7cd9713c",
+    "WORK_LOG.md": "a441afb654059575f3f24ba3db88dd81d9e9a3e46c6a0c15d0d68be43f8b2304"
+  },
+  "created_at": "2026-12-03T00:20:22+07:00",
+  "event_id": "tmt-placeholder-closure-20261204e",
+  "finished_at": "2026-12-03T00:20:22+07:00",
+  "status": "COMMITTED",
+  "token": "428124b33ed24684ba8c2046e5a24038"
+}

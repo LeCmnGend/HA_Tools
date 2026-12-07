@@ -1,0 +1,23 @@
+{
+  "actor": "claude",
+  "after": {
+    "CHECKPOINT.json": "4312208e3338801371b41375ecf9ca25694e895fec50f5b09198573789cf314c",
+    "DECISIONS.md": "1b20d0159abd1c22ea7eac85d750acb65c3dfb3a9ba4f9611e688fbcf8d7362c",
+    "MEMORY_SNAPSHOT.md": "af3e85425a74846241f8e131e1e9d3f2507ef362c0736d6872a80619dfc32cc3",
+    "STATE.json": "b07f284557f5a6dff641bc208474ccb47b21c2c9151cc8e1b92cedb2cd669c03",
+    "WORK_LOG.md": "0f3e1b4e1a8d0033c713e92b6f2f039e5a980de6142f2a603b8b1da516d4a797"
+  },
+  "approval_reason": "User confirmed HA_TTHT deploy folder",
+  "before": {
+    "CHECKPOINT.json": "9bfe70ae45b76fd339e18f7116baeee034232992e304b0368ca296183749af5e",
+    "DECISIONS.md": "c4d083e68c97144917ecf0d0329473b8f929632564fc18ed94de5fff24fc13d4",
+    "MEMORY_SNAPSHOT.md": "f5ede1dfe6bffa6adc40a88e3c25372e2fbdb13d201659c2dded27a74082ca04",
+    "STATE.json": "104bca04ae96deb23949a934324bbf54f69342cee60bed743dd7b1692c5c7282",
+    "WORK_LOG.md": "4b6946e4d81498b4e2bfe721150137c5642ff3d87649d5a251bc015bf18fe0de"
+  },
+  "created_at": "2026-12-03T10:25:22+07:00",
+  "event_id": "ttht-deploy-target-20261203",
+  "finished_at": "2026-12-03T10:25:22+07:00",
+  "status": "COMMITTED",
+  "token": "9fa6f2f1292d48bc9bbb25c56a3c9309"
+}

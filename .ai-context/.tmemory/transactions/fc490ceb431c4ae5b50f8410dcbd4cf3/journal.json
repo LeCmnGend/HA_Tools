@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d943520ac95570d3fe29fd9520997b83db1369e539047c5e857cbaea9a08297f",
+    "MEMORY_SNAPSHOT.md": "aa56d1d43dcf13b146e65d255a4ad9145f35057a666866f8bf064b4937d90303",
+    "STATE.json": "fb7b414e5837cbcdf10c6f18aa03d4f8f2ff7bc81fee10203311f7d33c6aaa87",
+    "WORK_LOG.md": "fa605284e836d9de4fcfc2760e58ff6bca9a485e95a50ec363c2310b4a83477f"
+  },
+  "approval_reason": "Record cross-machine config path portability blocker found by static comparison.",
+  "before": {
+    "CHECKPOINT.json": "03758688b6fce81b24686637b0895a1e13c14f01c464e04e937bb4f3514b26a9",
+    "MEMORY_SNAPSHOT.md": "a343651946ca217b33940a86577538510d85a419473d92b305b99fdca83217e5",
+    "STATE.json": "04a897be9b98305c3415413f91e0bfe6573ae537769cac4d17095b6d42ab98e7",
+    "WORK_LOG.md": "e8ff5dcee524f83d8ae9d02f39cf1e51a82b7e5592967db95bb6c1ec5ecb2ff2"
+  },
+  "created_at": "2026-12-03T00:29:45+07:00",
+  "event_id": "tmt-blockers-20261205d",
+  "finished_at": "2026-12-03T00:29:45+07:00",
+  "status": "COMMITTED",
+  "token": "fc490ceb431c4ae5b50f8410dcbd4cf3"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6bdd0e2f77b1ae2971393c75d3fc60b3e41009f3e47535500b2edd57e243c984",
+    "CURRENT_HANDOVER.md": "8c7c74ebe71caa3ea5e4b99906aae38eb52f321d2c38b25c06ec13c0876a354f",
+    "MEMORY_SNAPSHOT.md": "ded52bbe8065fe8f0f4185bb32e09ef3a867f37d2e416cacab0468a771162a0e",
+    "STATE.json": "0bff4d4fef499ac4d94760dc8004ef2d3fb05d0a5ade05e35edfdbb0157f54d2",
+    "WORK_LOG.md": "4f069796f516df0cbd0c2cf4fb0907d42ebdbadb2d21e721137355884e6467f2"
+  },
+  "approval_reason": "Refresh handover after verified CTK correction",
+  "before": {
+    "CHECKPOINT.json": "3318f4975b271412e149ba4e8ef650ece4e57164b3e5a805ef010e704117adc7",
+    "CURRENT_HANDOVER.md": "11c95d5ce89fd6649d091f9b249a6ac9e39cc5083cf35c1f3c9fe1cf7cb30eb9",
+    "MEMORY_SNAPSHOT.md": "80e0cec886d87d74e26abded4ef300ab8fbb540570d35e8a180ff41a894c684e",
+    "STATE.json": "821ff95b745bc7dd99854032556608c5005ff2e5fdc91f0bdc16760be6b2855b",
+    "WORK_LOG.md": "19bbb35e6a360b03976961cc1131b0157f292ba178806805bdbfca0eb3d4de77"
+  },
+  "created_at": "2026-12-03T00:04:20+07:00",
+  "event_id": "ha-ctk-handover-refresh-20261203",
+  "finished_at": "2026-12-03T00:04:20+07:00",
+  "status": "COMMITTED",
+  "token": "49fc78cc959a4870b25fa8c93e87c769"
+}

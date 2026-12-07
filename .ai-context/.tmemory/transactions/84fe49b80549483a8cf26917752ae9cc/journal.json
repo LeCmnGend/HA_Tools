@@ -1,0 +1,23 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "ac5a244fa15b17ca28ff400d0cb4eb111316b375f3e8736b4562c1538ac6d2ae",
+    "DECISIONS.md": "c4d083e68c97144917ecf0d0329473b8f929632564fc18ed94de5fff24fc13d4",
+    "MEMORY_SNAPSHOT.md": "e705b41dabb3903176598ab6f09439e629f0fcc4f03f15b77e5a253b9b124f21",
+    "STATE.json": "0a3d39c4b332bb1ed52366e1437974d5f12b4ae126149e411ba04ebf0d7c74e6",
+    "WORK_LOG.md": "e7efe460e5945e20fbc32e65fae7a5e066746bc49eabf456ac20e410afbd827b"
+  },
+  "approval_reason": "User approved porting HA STK dialogs to WPF with DSG look and STK labels; built and deployed both targets",
+  "before": {
+    "CHECKPOINT.json": "a2f19faf7d526ed6be02379586a5496598819ca2440f7fec4893d35f895f9bce",
+    "DECISIONS.md": "b7ed5fba8a634db2b0d9bc249adfece88704c89c255658491cae9463c8deaa74",
+    "MEMORY_SNAPSHOT.md": "7b1fd2210aa1d15556908293d71f120cbcf088206da7d65338483dec8201a310",
+    "STATE.json": "8682842be7983203a1d679f482dc54e69ea65e654a6e8ddc62b83e6a2ccceee9",
+    "WORK_LOG.md": "18d3218d74a5b18606cc90135fb3098327dca1b7297a65f1d2e11694c5de0f27"
+  },
+  "created_at": "2026-12-02T12:21:11+07:00",
+  "event_id": "ha-stk-ui-port-dsg-look-20261202",
+  "finished_at": "2026-12-02T12:21:11+07:00",
+  "status": "COMMITTED",
+  "token": "84fe49b80549483a8cf26917752ae9cc"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2b87f1e118ab0beeaa8046e86c7a7a83d7eae2bd23429fc6b9438f460334113d",
+    "CURRENT_HANDOVER.md": "11c95d5ce89fd6649d091f9b249a6ac9e39cc5083cf35c1f3c9fe1cf7cb30eb9",
+    "MEMORY_SNAPSHOT.md": "0eca82f86e9188d4072b8abb83856a145455694a25ccce8e93def2a5e2ff001a",
+    "STATE.json": "2b5815d8f2c005b1b0e74c20256ee44a4bfb3f72684df3296576e2217265c01a",
+    "WORK_LOG.md": "3f1f60668e44e07f7a3e29ab710eea4525f0996436af303cdb38bc869ea6225c"
+  },
+  "approval_reason": "Reviewed both Git versions and checked record retention",
+  "before": {
+    "CHECKPOINT.json": "0bcb5ac9528c9571e4c9e9ec0b580173f4d08e74e140df15908ebfa43c4c6b2c",
+    "CURRENT_HANDOVER.md": "1d25203850baee82f476ac7ef170be2fa90d27e8e06d013578d7ac7484ce0500",
+    "MEMORY_SNAPSHOT.md": "e0206b06d6ec1f166e83990e9a995244234513d4d8fd06b0113e74a59d9cd349",
+    "STATE.json": "69b33a8eabcd1c015cca77e6cc4efd2a75458b9e94b87c3260d496d7262571e4",
+    "WORK_LOG.md": "d3019c4d57f8b4962d84da376537f04bbff573b01e5623eef88e6f110cbcc515"
+  },
+  "created_at": "2026-12-01T14:25:02+07:00",
+  "event_id": "merge-main-memory-20261201",
+  "finished_at": "2026-12-01T14:25:02+07:00",
+  "status": "COMMITTED",
+  "token": "daa145612fe24ba2838cb4576f09ccf2"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "26a45f1650d1f1f7c2bca5a1b526ac0bf9575dff63fbd6dbcfed93cb7be9ab5f",
+    "MEMORY_SNAPSHOT.md": "fa6d45e4c3e111f1f1c7b52347b23890e20ebe93e81a4a3c8efd7054cef861eb",
+    "STATE.json": "dd03c4bf06ebff2a45c5b4d9b5296268e08e500dfb1a012e19016a4d09ddb1af",
+    "WORK_LOG.md": "013fbe05874e8819f55aa596efcd7344eae04f89b73f82b7728603c1a459b9aa"
+  },
+  "approval_reason": "User chose dnSpyEx as the decompiler",
+  "before": {
+    "CHECKPOINT.json": "fd8e5a324fc59bc4731c20d7a2212c2aa8a8898c4cb4cb667f353ad95549e657",
+    "MEMORY_SNAPSHOT.md": "de41f54216a0d4371b68c8242e3898209940fb50886740e97ffeed59c33fd0ca",
+    "STATE.json": "dd2c0ab397ef2f2a6300191e8f9f68063c470ac7f460961fac3a7bec1cbb6e85",
+    "WORK_LOG.md": "5ba6f177e6cc47d933a2d0da6efd97f30d8364d995286a46853ab8864e2ccc27"
+  },
+  "created_at": "2026-12-02T12:30:36+07:00",
+  "event_id": "dnspyex-6-6-0-install-20261202",
+  "finished_at": "2026-12-02T12:30:36+07:00",
+  "status": "COMMITTED",
+  "token": "955bf39ca794439094f7001a1d59c1d9"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "53a6fe43f5f3db15a151b9b5f6fde1eafddb298473f9173b8eb799f2863b48c9",
+    "MEMORY_SNAPSHOT.md": "1e54f2cab0e73c4cd0d078408642097ca186708dc46fea8d01bfb4348a209769",
+    "STATE.json": "72ecde6e108f3ea05a208fc767f510547025b7626523bd2cd26843a8ed1d5751",
+    "WORK_LOG.md": "ebc59346ee6d5141f0e04eb1fb5cd72fd88cb100221016a1593dff7a4bffc7fb"
+  },
+  "approval_reason": "Static REA inventory found additional TMT load-case BAML and WinForms scope",
+  "before": {
+    "CHECKPOINT.json": "0998b058577ee1bf5b8ea3c627367a1df86cf67404eeacf0e8565b13939b2688",
+    "MEMORY_SNAPSHOT.md": "df438de56f8775555f32b489063619cfda0d1bbc5080475c727e5b7f73dff047",
+    "STATE.json": "10b05a58159a9241d9efc23edbff80fa3ef816f0a6c330c69410acdcf50ba5bd",
+    "WORK_LOG.md": "80b5196586a0999606cc9a28239c6fa9d109d87a2d6010f78ddab4667133f905"
+  },
+  "created_at": "2026-12-03T00:09:43+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203e",
+  "finished_at": "2026-12-03T00:09:43+07:00",
+  "status": "COMMITTED",
+  "token": "9f638c7fa44f4e7f8681f92c03a4d53b"
+}

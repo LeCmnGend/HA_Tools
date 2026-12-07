@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "06e6b0b7fe36cf807144f41194889f971769968ee50bb943e9806bc693f0d62f",
+    "MEMORY_SNAPSHOT.md": "a8dd7c066c0fd8d045e8bf55adaa03cc36af2064a17b86ac13eb2edaf17d8aeb",
+    "STATE.json": "2dea6e8f78a09c12f9c7cce5ba292aaf7a5675570146b5347a4731faaaacdb80",
+    "WORK_LOG.md": "2cc69ef2ec31f43e393f289249697436614416b63a631e1655a05c930a3759f2"
+  },
+  "approval_reason": "Preserve unresolved sandbox state",
+  "before": {
+    "CHECKPOINT.json": "a8745d2e40069060e03f42300ee878e4935beb83ffabf5ed1397ce9aac842ccf",
+    "MEMORY_SNAPSHOT.md": "b02ddd50c3277aa01bef388366c171be0473b40ee5948f21c119bf45b037ec5c",
+    "STATE.json": "0328a4b1990315de57f85ba7d9378591738ab21aaee3ad6de5380c172a249e87",
+    "WORK_LOG.md": "1bad976b151ed345a1c740dad0310037412489b8b70621f82a7b49d2fc57ca79"
+  },
+  "created_at": "2026-12-01T11:54:10+07:00",
+  "event_id": "lat-xdata-sandbox-ownership-20261201",
+  "finished_at": "2026-12-01T11:54:10+07:00",
+  "status": "COMMITTED",
+  "token": "0593edbfd5e940bc9c9c846be37f048d"
+}

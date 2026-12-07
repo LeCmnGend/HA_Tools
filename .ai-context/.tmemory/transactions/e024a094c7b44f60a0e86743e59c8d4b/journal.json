@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "123aab32465681b0e665ae9dc9d2717d050d73dda8a159f7cfc7dddb4832595b",
+    "MEMORY_SNAPSHOT.md": "98bc8787409117fb82b7a7ed1e85791b80580d98f16e8a511c2b840161523b8d",
+    "STATE.json": "364e967bac1ab03217b67ddec9762519499991bcb514ffd4150729571f0e7901",
+    "WORK_LOG.md": "a809fb10a68ab56f61ea0e39b91d75b450480a80626f11d515d6e7626e4dac49"
+  },
+  "approval_reason": "Verified original assembly SHA and resolved all listed tokens against dnfile metadata",
+  "before": {
+    "CHECKPOINT.json": "a9891fd20571acd2e6aa416b84def7b588322ed703f87dbc3b20ca27a896ff5c",
+    "MEMORY_SNAPSHOT.md": "0c69306e3a6375eee1f1e5628184866b69df59ac4b84b3bbf985088086ca59b8",
+    "STATE.json": "152ec82da329683ec2459d5d94711a5b0ad0be7125034048ae57a36d8506aa8d",
+    "WORK_LOG.md": "df57273c754782f41bab516066a94e09c2f192faa0c6ecc07de0108a46311331"
+  },
+  "created_at": "2026-12-01T11:30:41+07:00",
+  "event_id": "lat-delete-call-identities-20261201",
+  "finished_at": "2026-12-01T11:30:41+07:00",
+  "status": "COMMITTED",
+  "token": "e024a094c7b44f60a0e86743e59c8d4b"
+}

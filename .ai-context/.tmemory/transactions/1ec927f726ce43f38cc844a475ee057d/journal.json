@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4f8048fc4f263832ddc99556f8bd3e468069c15b2a2ecf346c215852ec0c29d1",
+    "MEMORY_SNAPSHOT.md": "5590de75ecd4d56a3b48aca9485f75f9c0da8a1a7150174b7e0395730960e616",
+    "STATE.json": "5a076ed93a24b98402267b7f310c629e6c3435db14f5b70e3969d8be4fa25439",
+    "WORK_LOG.md": "b199460f4c7e1d627b81960642f0979c86ee02cc538db80240b07fc7e8d94a28"
+  },
+  "approval_reason": "User reported COMMAND error; source, build and deployment checked",
+  "before": {
+    "CHECKPOINT.json": "780ebfeaac10523529060676c7286aa001ec7b5d2c939149a785b3a37da86e44",
+    "MEMORY_SNAPSHOT.md": "b7428b22e310de106c3431a6d943cb81e979a02ba95c54eb03dd7f07d8c05483",
+    "STATE.json": "ee7a3a0b4a09b1f0a54fe08d34faf64ac0ce692091c7bc9e0df0b3e40f1cfc26",
+    "WORK_LOG.md": "54fd93dd6251f07b469bd192c755327bbfd3ae89912f76c389e66477bb48a34f"
+  },
+  "created_at": "2026-12-01T11:17:26+07:00",
+  "event_id": "ha-lat-command-loader-correction-20261201",
+  "finished_at": "2026-12-01T11:17:26+07:00",
+  "status": "COMMITTED",
+  "token": "1ec927f726ce43f38cc844a475ee057d"
+}

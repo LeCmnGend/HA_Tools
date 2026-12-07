@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "494cb94ed87239c3ce643594efdad145bb0643f4f6798d1e580e939a81b1904c",
+    "MEMORY_SNAPSHOT.md": "2b86b7f9359de7f153a8933794a930c7b41dc5a1003a884ce3f17bb35126783f",
+    "STATE.json": "066c7c930100aaf2a9d067e68c9c09b641fa5592a21dc055ab6464db9f61eeba",
+    "WORK_LOG.md": "18b2e5e5f5a0f28ff3560a0129f8a508ea891995387d29e36003eff935547e5e"
+  },
+  "approval_reason": "Record remaining TTHT environment and protocol blockers after static diagnosis.",
+  "before": {
+    "CHECKPOINT.json": "4970968e595c1048366fb92671f5d1a97cb709f427f59cfc6576bffd3d7fcade",
+    "MEMORY_SNAPSHOT.md": "95276d35bd7fc58f6803a38d900791ae24477eb05dc598fc69a38a4c3bcaefe7",
+    "STATE.json": "0fcf74433ab8d9d9f775ac7fb3e8e7335a6951b3dbd171b7085ecaa333ce1cc1",
+    "WORK_LOG.md": "1fdada387aadfcb6dfbc54b287f5abcd19585c680beef0c2c9e5b310d5fdfb9e"
+  },
+  "created_at": "2026-12-03T00:27:35+07:00",
+  "event_id": "tmt-blockers-20261205",
+  "finished_at": "2026-12-03T00:27:35+07:00",
+  "status": "COMMITTED",
+  "token": "1f8032284df6426db4f2814ca070f414"
+}

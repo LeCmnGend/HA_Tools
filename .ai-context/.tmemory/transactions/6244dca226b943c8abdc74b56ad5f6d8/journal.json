@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "832ec141b93db6483d03dc7ae082ffe7fe8ec17c1003abd3afd32b99b92d0a2f",
+    "MEMORY_SNAPSHOT.md": "316127e98f8337da140836446659c21d75fcc71920f0ea4200d7e72912feb653",
+    "STATE.json": "921c876a251b6e83163fd2e294f049ba6f41df9d966f0f859b2312f91919549b",
+    "WORK_LOG.md": "b8a6bf7e0199be278c2e1eec0bf2e78d48eb87dd81783fd19f9c09e4315c36e8"
+  },
+  "approval_reason": "Reviewed original XAML and source changes; parsed adapted XML",
+  "before": {
+    "CHECKPOINT.json": "4f8048fc4f263832ddc99556f8bd3e468069c15b2a2ecf346c215852ec0c29d1",
+    "MEMORY_SNAPSHOT.md": "5590de75ecd4d56a3b48aca9485f75f9c0da8a1a7150174b7e0395730960e616",
+    "STATE.json": "5a076ed93a24b98402267b7f310c629e6c3435db14f5b70e3969d8be4fa25439",
+    "WORK_LOG.md": "b199460f4c7e1d627b81960642f0979c86ee02cc538db80240b07fc7e8d94a28"
+  },
+  "created_at": "2026-12-01T11:20:20+07:00",
+  "event_id": "ha-lat-original-xaml-ui-20261201",
+  "finished_at": "2026-12-01T11:20:20+07:00",
+  "status": "COMMITTED",
+  "token": "6244dca226b943c8abdc74b56ad5f6d8"
+}

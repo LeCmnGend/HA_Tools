@@ -159,19 +159,8 @@ namespace HA_CTK
 
         private static void FinishComponent(Transaction tr, BlockTableRecord space, Database db, BlockTable blocks, Point3d origin, double top, ref double bottom, string name, int count, HaCtkSettings settings, double[] masses, bool[] unknownMass, SortedDictionary<int, double?> diameterMasses)
         {
-            // The RCC bridge currently supplies the verified component header before
-            // its detail rows are connected.  DSG Draw_TK_Unit returns in this state,
-            // but the original Add_CK_Name is still reached for a real detail group.
-            // Reserve one table row here so the verified column/story name is visible
-            // without fabricating a steel detail block.
-            if (bottom == top)
-            {
-                bottom -= 9 * settings.Scale;
-                AddStatisticsSeparator(tr, space, db, origin, bottom, settings);
-                AddComponentLabels(tr, space, db, origin, top, bottom, name, count, settings);
-                Array.Clear(masses, 0, masses.Length); Array.Clear(unknownMass, 0, unknownMass.Length); diameterMasses.Clear();
-                return;
-            }
+            // Draw_TK_Unit does not emit an empty component.
+            if (bottom == top) return;
             if (settings.ComponentSummary)
             {
                 bottom -= 9 * settings.Scale;
@@ -224,7 +213,7 @@ namespace HA_CTK
                     reference.TextString = unknownMass[index]
                         ? "?"
                         : Math.Round(Convert.ToDecimal(masses[index]), settings.SummaryRoundingDigits)
-                            .ToString("F" + settings.SummaryRoundingDigits, CultureInfo.CurrentCulture);
+                            .ToString("G29", CultureInfo.CurrentCulture);
                 block.AttributeCollection.AppendAttribute(reference);
                 tr.AddNewlyCreatedDBObject(reference, true);
             }
@@ -275,16 +264,6 @@ namespace HA_CTK
                 massTexts.Add(settings.DiameterSymbol + entry.Key.ToString(CultureInfo.CurrentCulture) + ": " + mass);
             }
             return massTexts;
-        }
-
-        private static void AddStatisticsSeparator(Transaction tr, BlockTableRecord space, Database db, Point3d origin, double bottom, HaCtkSettings settings)
-        {
-            var line = new Line(new Point3d(origin.X, origin.Y + bottom, 0),
-                new Point3d(origin.X + 189 * settings.Scale, origin.Y + bottom, 0));
-            line.SetDatabaseDefaults(db);
-            line.Layer = settings.StatisticsLayer;
-            space.AppendEntity(line);
-            tr.AddNewlyCreatedDBObject(line, true);
         }
 
         private static void AddComponentLabels(Transaction tr, BlockTableRecord space, Database db, Point3d origin, double top, double bottom, string name, int count, HaCtkSettings settings)

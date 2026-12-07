@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "501039790ae2cf16b06a9f4883cfe9fe65abc88406c59f47ed43b7264b5c3a4a",
+    "MEMORY_SNAPSHOT.md": "12157f32818586268c1d8da34c88a9588f5ec609d0208be45a20b640f06dc228",
+    "STATE.json": "529d740fdbb60d76d8829db167d4a7436bc103ee3c98964cbf4fa0b31da7884f",
+    "WORK_LOG.md": "88b7c6dcb143634ea1a0a9ec1c777f8cf89562ab18a96c43539538d951bba217"
+  },
+  "approval_reason": "Static CTK parity audit",
+  "before": {
+    "CHECKPOINT.json": "f4c15bc894574fdf652a7d2cafb8a9db5aafcc8394ff7ce4e49f2b9a0ece784f",
+    "MEMORY_SNAPSHOT.md": "ec5a98ced04470d0c55817538405fb200fcc05b9b9f095eeb79fc0ca6081ba8f",
+    "STATE.json": "71b54b8b9900d2520721c3532b96031cb12bc94b39a94d9277cafafd14a105ec",
+    "WORK_LOG.md": "8c8ed071d14c16e88ef0fee5a67f30a51b5cabad18d1b076ac25daaeeb9bdcc9"
+  },
+  "created_at": "2026-12-03T00:05:34+07:00",
+  "event_id": "ha-ctk-xuatexcel-open-20261203",
+  "finished_at": "2026-12-03T00:05:34+07:00",
+  "status": "COMMITTED",
+  "token": "3180dc1cc79d4adc97a00477b3a20541"
+}

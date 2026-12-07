@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9bad83c27dc3713f776a73618195ff95c89cf11dc11bab7c514341ebac98e001",
+    "MEMORY_SNAPSHOT.md": "51e802eadb5aa8540e8b5fa0570c864bdc3c93cf2ed76a2d0175e58e3eea8732",
+    "STATE.json": "8c5e5da05bd54846e145ed50e2b4c49ec987acdcea9d319b6bb60b3176fa5626",
+    "WORK_LOG.md": "099329ed827dc50d91548b6c4105ddfb7a532402128476dbeee25a293609b03b"
+  },
+  "approval_reason": "User requested deployment and cross-client handover; hashes verified",
+  "before": {
+    "CHECKPOINT.json": "2b87f1e118ab0beeaa8046e86c7a7a83d7eae2bd23429fc6b9438f460334113d",
+    "MEMORY_SNAPSHOT.md": "0eca82f86e9188d4072b8abb83856a145455694a25ccce8e93def2a5e2ff001a",
+    "STATE.json": "2b5815d8f2c005b1b0e74c20256ee44a4bfb3f72684df3296576e2217265c01a",
+    "WORK_LOG.md": "3f1f60668e44e07f7a3e29ab710eea4525f0996436af303cdb38bc869ea6225c"
+  },
+  "created_at": "2026-12-01T15:56:18+07:00",
+  "event_id": "ha-lat-ctk-build-deploy-20261201",
+  "finished_at": "2026-12-01T15:56:18+07:00",
+  "status": "COMMITTED",
+  "token": "79c1d9d5dac647a4ba4b4a0962114dee"
+}

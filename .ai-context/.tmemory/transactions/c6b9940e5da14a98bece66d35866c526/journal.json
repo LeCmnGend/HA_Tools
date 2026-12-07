@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6d0b844880bf75b7ee12d53a184f7cfc276e539429e706fce654eafff300b9e3",
+    "MEMORY_SNAPSHOT.md": "e48e4f3189df8a01817a11c77813891c86c810ccc85c89564d5017db6621de8f",
+    "STATE.json": "8d8a4828a8b12195d52f999d2628ed45c3144386d4da1d92a93d1daf24fc5a9f",
+    "WORK_LOG.md": "95ca84f4ae35258976fdd936cebcf50c875c5a6edf39ed5e03004530c8e17e76"
+  },
+  "approval_reason": "Static shell audit compared the original frmMain BAML and corrected a remaining TTHT label",
+  "before": {
+    "CHECKPOINT.json": "53a6fe43f5f3db15a151b9b5f6fde1eafddb298473f9173b8eb799f2863b48c9",
+    "MEMORY_SNAPSHOT.md": "1e54f2cab0e73c4cd0d078408642097ca186708dc46fea8d01bfb4348a209769",
+    "STATE.json": "72ecde6e108f3ea05a208fc767f510547025b7626523bd2cd26843a8ed1d5751",
+    "WORK_LOG.md": "ebc59346ee6d5141f0e04eb1fb5cd72fd88cb100221016a1593dff7a4bffc7fb"
+  },
+  "created_at": "2026-12-03T00:10:43+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203f",
+  "finished_at": "2026-12-03T00:10:43+07:00",
+  "status": "COMMITTED",
+  "token": "c6b9940e5da14a98bece66d35866c526"
+}

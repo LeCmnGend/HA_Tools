@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0b1cae8fc6a9db4a3c24c24bfd966a83d4a7f3681132fa9109dc4b496773ce38",
+    "MEMORY_SNAPSHOT.md": "e3fe87636452ff6cb95c7fb138a54639de68e407d5bbc6c9ee22761da471afcf",
+    "STATE.json": "238df671ee610dbe7a8e5e2698649234925a24cc0853b635a2d613483d7f14e5",
+    "WORK_LOG.md": "8967bf322d8a933473cf12290ca8e4192ad721ba942505b625d88a5c29bf71b1"
+  },
+  "approval_reason": "Static frmMain resource audit corrected remaining menu and toolbar asset mismatches",
+  "before": {
+    "CHECKPOINT.json": "6d0b844880bf75b7ee12d53a184f7cfc276e539429e706fce654eafff300b9e3",
+    "MEMORY_SNAPSHOT.md": "e48e4f3189df8a01817a11c77813891c86c810ccc85c89564d5017db6621de8f",
+    "STATE.json": "8d8a4828a8b12195d52f999d2628ed45c3144386d4da1d92a93d1daf24fc5a9f",
+    "WORK_LOG.md": "95ca84f4ae35258976fdd936cebcf50c875c5a6edf39ed5e03004530c8e17e76"
+  },
+  "created_at": "2026-12-03T00:11:32+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261203g",
+  "finished_at": "2026-12-03T00:11:32+07:00",
+  "status": "COMMITTED",
+  "token": "0d14af8d7734454891373e16af8531fc"
+}

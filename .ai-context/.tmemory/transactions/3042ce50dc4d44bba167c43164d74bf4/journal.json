@@ -1,0 +1,21 @@
+{
+  "actor": "c",
+  "after": {
+    "CHECKPOINT.json": "e30a39ddb157a05e4b681ea30b827f8586bf72ffe496d9abd666c54edf668f47",
+    "MEMORY_SNAPSHOT.md": "be8c355796d0a4386dd13032530de0f83511f8ede9c6f008e5c5fbb99fe7fbe9",
+    "STATE.json": "6931a75501e946627435b10cc94cb7e1582158f7705ebbd20e20f80a73a4db4d",
+    "WORK_LOG.md": "e85ab4a3d3f6c544f657d716610eb5c32f35caaa86df8f82b7ad1e4e9f7660b8"
+  },
+  "approval_reason": "CTK main Thong ke form matched to original DSG ctk_net.vMain",
+  "before": {
+    "CHECKPOINT.json": "df9b61d0eca14a91580b4a30208ba49dbe01a953835a7fd1cae17727601ecad3",
+    "MEMORY_SNAPSHOT.md": "41458f0d7844ed210d8cd33baec416919862dd144e501c03d8fed6fc72025523",
+    "STATE.json": "a822faeb7d17c4d1a3697bab86d24ae65cc20afb0e213ab72dec667485b9b62d",
+    "WORK_LOG.md": "d05fb14f4c75ddf001ac4a31f76d5abccb3a6c2d2152f7b1772ef0b88e242547"
+  },
+  "created_at": "2026-12-02T11:32:57+07:00",
+  "event_id": "ha-ctk-main-form-original-20261202",
+  "finished_at": "2026-12-02T11:32:57+07:00",
+  "status": "COMMITTED",
+  "token": "3042ce50dc4d44bba167c43164d74bf4"
+}

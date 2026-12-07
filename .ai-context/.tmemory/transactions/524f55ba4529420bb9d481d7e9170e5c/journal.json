@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4970968e595c1048366fb92671f5d1a97cb709f427f59cfc6576bffd3d7fcade",
+    "MEMORY_SNAPSHOT.md": "95276d35bd7fc58f6803a38d900791ae24477eb05dc598fc69a38a4c3bcaefe7",
+    "STATE.json": "0fcf74433ab8d9d9f775ac7fb3e8e7335a6951b3dbd171b7085ecaa333ce1cc1",
+    "WORK_LOG.md": "1fdada387aadfcb6dfbc54b287f5abcd19585c680beef0c2c9e5b310d5fdfb9e"
+  },
+  "approval_reason": "Record final REA resolver capture and KSM boundary without building.",
+  "before": {
+    "CHECKPOINT.json": "44287e8f236881e6e9846e20bf54920f8388cd7affbbd9ca1704189aada1667e",
+    "MEMORY_SNAPSHOT.md": "9c9629d03fcd85507a9a9f7d87d0e8c9b55351450d619466b308a5b14c223eeb",
+    "STATE.json": "7916fa3c65b57411e64ca0ca60d794dd82f66f741c4b60b8ce4217cdb1771f76",
+    "WORK_LOG.md": "e00d2925135dbb6babaf22505e4be02ab3b9e07cdd1b36c6500628ec8e1c9440"
+  },
+  "created_at": "2026-12-03T00:24:17+07:00",
+  "event_id": "tmt-placeholder-closure-20261204h",
+  "finished_at": "2026-12-03T00:24:17+07:00",
+  "status": "COMMITTED",
+  "token": "524f55ba4529420bb9d481d7e9170e5c"
+}

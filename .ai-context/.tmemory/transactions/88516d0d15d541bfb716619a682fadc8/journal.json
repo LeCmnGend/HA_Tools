@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e8cda9c2c97ce29e42cf280c12474d1af335b11e0fc35125a9f8e962c6a4ad52",
+    "MEMORY_SNAPSHOT.md": "196e9bd08d32c6440e0df2f3cf910cee144029e9358805e0ba02b7449d7a8819",
+    "STATE.json": "831ffd53ab334fde4792c79fa2828886bf68e27196ce406348244d261e5ffa31",
+    "WORK_LOG.md": "72f42f32f766fc2b8edcabc7a8a9ba905b75e4386e17a48b215802854a243e16"
+  },
+  "approval_reason": "Release build and deployed files verified by SHA-256",
+  "before": {
+    "CHECKPOINT.json": "9143ce5cde256312f1c78dead83ee8d850fe523618907c4d49fa1a58a30432a3",
+    "MEMORY_SNAPSHOT.md": "933d6beb92849164776d56c867ad5b663cc27e2469ace0b90c12778650e50c0a",
+    "STATE.json": "4bf0b522dc9fc6a4be6c1135900d9271ed9f6dcf84cfa2f1cd37579485ba311d",
+    "WORK_LOG.md": "5b928d7292ed282eaa0e28cf488449c0d2f729cbc5741425b6295213c01764b5"
+  },
+  "created_at": "2026-12-01T10:00:30+07:00",
+  "event_id": "ha-lat-placeholder-20261201",
+  "finished_at": "2026-12-01T10:00:30+07:00",
+  "status": "COMMITTED",
+  "token": "88516d0d15d541bfb716619a682fadc8"
+}

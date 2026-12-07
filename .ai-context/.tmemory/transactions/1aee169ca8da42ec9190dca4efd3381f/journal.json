@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "09425bb013b9ab3d98d7ab35656a2d527594bea0f425fb1236a40034a53436d1",
+    "DECISIONS.md": "56b91cabbd1619a8dff251a9e7673957fc1363365bfbb38b01251e3997b742de",
+    "MEMORY_SNAPSHOT.md": "d937cccf0228c6386cd3d37ec5fdc89df3777acd4f4d85b0eb066e3dbcc9be8d",
+    "STATE.json": "0789f236ecfb7fc7716d851317fce2a65db77679f94a7607135996de11ef771c",
+    "WORK_LOG.md": "5692847493d3ebfae05075267f45e0999e11d3925f565f2685c51a62370c2255"
+  },
+  "approval_reason": "User prohibited builds during LAT source investigation",
+  "before": {
+    "CHECKPOINT.json": "e8cda9c2c97ce29e42cf280c12474d1af335b11e0fc35125a9f8e962c6a4ad52",
+    "DECISIONS.md": "517869046f8a4b3fb93ee22e43e4cb3fde7e9c11c02ad396312801a129343851",
+    "MEMORY_SNAPSHOT.md": "196e9bd08d32c6440e0df2f3cf910cee144029e9358805e0ba02b7449d7a8819",
+    "STATE.json": "831ffd53ab334fde4792c79fa2828886bf68e27196ce406348244d261e5ffa31",
+    "WORK_LOG.md": "72f42f32f766fc2b8edcabc7a8a9ba905b75e4386e17a48b215802854a243e16"
+  },
+  "created_at": "2026-12-01T10:02:37+07:00",
+  "event_id": "ha-lat-no-build-20261201",
+  "finished_at": "2026-12-01T10:02:37+07:00",
+  "status": "COMMITTED",
+  "token": "1aee169ca8da42ec9190dca4efd3381f"
+}

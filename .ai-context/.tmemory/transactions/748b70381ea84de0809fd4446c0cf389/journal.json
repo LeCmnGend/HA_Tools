@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9769e02ce966f5b85af2198ec1619db61cae7bf8d4ae8faf99009800f5e3a512",
+    "MEMORY_SNAPSHOT.md": "6848cf9fd98c78871a37a0c0566b1e1e94dfbc41ed0cdbd74545a54f5f6637f9",
+    "STATE.json": "41ac61fbdc8db901c63b2e2e0e9514d2ba0cdbc4d2a32a7ef74d14b2aaa7707a",
+    "WORK_LOG.md": "c186d2d31269ccf15747eb053945cefe54aed8b26444d80e77a583e9596dce61"
+  },
+  "approval_reason": "Static REA mapping of remaining CTK dialog and main-form connectors",
+  "before": {
+    "CHECKPOINT.json": "9c35ffa51d5e3bce51346a910cab66c042fd276bb9fb237c9a4710d4ba4ceb57",
+    "MEMORY_SNAPSHOT.md": "ea3f2f19bbd446d5788c3c743380d803857571c824fb3b9ce179532b0db5bc45",
+    "STATE.json": "4440986e3dd0a865e95218c446c0fdfb6ecebdd9260c9b19306ccc97b6c5059c",
+    "WORK_LOG.md": "4cd816f101050e3ef679db159d5c8dd5bfd8e2ef259d1021d2f536e8b9400594"
+  },
+  "created_at": "2026-12-03T18:20:54+07:00",
+  "event_id": "ctk-ui-event-field-contracts-20261203-r8",
+  "finished_at": "2026-12-03T18:20:54+07:00",
+  "status": "COMMITTED",
+  "token": "748b70381ea84de0809fd4446c0cf389"
+}

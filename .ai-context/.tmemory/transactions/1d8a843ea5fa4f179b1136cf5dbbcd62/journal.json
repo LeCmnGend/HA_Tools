@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9844fe5cd79d223b96b32e85c35cd60d3721fcceec354eb747b432624c209442",
+    "MEMORY_SNAPSHOT.md": "9eb1b64e3726169b99051b64725ae2d9b7d3ebb9374dd8f7790f21591fda7cb3",
+    "STATE.json": "d104f744f5f5bdb4ef52479342aba34307dd5da740493c7e58741e8523c9ddc7",
+    "WORK_LOG.md": "b1bd60c52b13de19b2dea677414b0185efea29d12bcf039f4562c23558a3c431"
+  },
+  "approval_reason": "Compared source fields and original worklog sample to supplied image",
+  "before": {
+    "CHECKPOINT.json": "3edb36df4d24e04bad462eca46ed4c1e522c83cb1d8b3090ea221d16c7d88867",
+    "MEMORY_SNAPSHOT.md": "3296282eac59903499922b008c197e31c017ad9586d53ef0a1edcdd2f888495d",
+    "STATE.json": "206c4717b3710250c3e45fda94a73bbf5960c9aaea497d3dd9c248fa32a39c8e",
+    "WORK_LOG.md": "85943d89536096653b329a463b5a3a8bc34d0ddb779068d4f2731e15a88c115f"
+  },
+  "created_at": "2026-12-01T11:25:06+07:00",
+  "event_id": "ha-lat-display-original-values-20261201",
+  "finished_at": "2026-12-01T11:25:06+07:00",
+  "status": "COMMITTED",
+  "token": "1d8a843ea5fa4f179b1136cf5dbbcd62"
+}

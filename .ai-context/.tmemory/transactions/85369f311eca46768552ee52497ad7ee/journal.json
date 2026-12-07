@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b1b79879c3d4fbdb65973db93a91f17a8768795f6890cf2c59e331ca0efdaaa7",
+    "MEMORY_SNAPSHOT.md": "7aad185cfc933d055ef8d20877256895f19a9cd7b4137b7c5a9045be569f17be",
+    "STATE.json": "cfda584cd6e5480daa5e4c3c519f5b9ea55965b7d4539f7cea7ca22cc934750d",
+    "WORK_LOG.md": "46d3ebd316f2a8e60161b3e7df43733246edc7a983f86cd57b8b4cfb2b520dda"
+  },
+  "approval_reason": "Matched runtime IL against managed metadata",
+  "before": {
+    "CHECKPOINT.json": "9844fe5cd79d223b96b32e85c35cd60d3721fcceec354eb747b432624c209442",
+    "MEMORY_SNAPSHOT.md": "9eb1b64e3726169b99051b64725ae2d9b7d3ebb9374dd8f7790f21591fda7cb3",
+    "STATE.json": "d104f744f5f5bdb4ef52479342aba34307dd5da740493c7e58741e8523c9ddc7",
+    "WORK_LOG.md": "b1bd60c52b13de19b2dea677414b0185efea29d12bcf039f4562c23558a3c431"
+  },
+  "created_at": "2026-12-01T11:26:08+07:00",
+  "event_id": "ha-lat-add-rows-metadata-20261201",
+  "finished_at": "2026-12-01T11:26:08+07:00",
+  "status": "COMMITTED",
+  "token": "85369f311eca46768552ee52497ad7ee"
+}

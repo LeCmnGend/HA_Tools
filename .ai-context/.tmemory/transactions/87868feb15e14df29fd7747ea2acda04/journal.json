@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7c5c7063950d0f535bf6d899e3929dfad3757e8696dba30c1961a1fd56c63500",
+    "MEMORY_SNAPSHOT.md": "ff1d143510826019e05891b957c8c3a7da2839a5f0ca1087a456a6f743565f24",
+    "STATE.json": "d0fd5d65ff74b681e1f2d9b88e1d779b47c9bce428a2c03eadd7aac58dcbb38c",
+    "WORK_LOG.md": "4f464e4a4a279a622e95118b8b8d43cd284e5e62d2fd1f003493ae2c61544781"
+  },
+  "approval_reason": "Used REA CLI 6.10.1 and ILSpy static BAML extraction to map every TMT 2023 dialog shell to HA TTHT; updated UI only and kept build prohibited.",
+  "before": {
+    "CHECKPOINT.json": "80d3a8ce6ae4eb0466e96eb2ec7be87c5edf646d39bcc3b9970f2f2e67e895e6",
+    "MEMORY_SNAPSHOT.md": "472d89db0a72bbce04a8d18841a335ac1f90af28650d87acc293266bd29643e7",
+    "STATE.json": "6ee87800753bb121afc40c533de5fb6bddd13947b0726b784355f860337d1397",
+    "WORK_LOG.md": "9e6eb7bac5cfc8f2c6bc7f3461c02e96c4cfe7a14cb8f8bdc356fa077b6b0683"
+  },
+  "created_at": "2026-12-03T00:00:07+07:00",
+  "event_id": "tmt-ui-dialog-parity-20261202",
+  "finished_at": "2026-12-03T00:00:08+07:00",
+  "status": "COMMITTED",
+  "token": "87868feb15e14df29fd7747ea2acda04"
+}

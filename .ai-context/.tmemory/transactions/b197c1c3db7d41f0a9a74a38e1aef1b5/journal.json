@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ecfad1ffd1d301689cbc90588b9e47ef9bef9f4b8a21ea57b13fd7d550a172fc",
+    "MEMORY_SNAPSHOT.md": "0500e30f884af96002ef7e7c8e3ca8098ce419a40c1ff944681fb2d24a1d82a6",
+    "STATE.json": "51c7b80aeb3ee5b210a533f9092d10713d0ce142ae633667f14dc235a1c958c2",
+    "WORK_LOG.md": "8167ecf3ac094aa0989292b11f24930c60b1726a020910ec6a697e94bc9f6b53"
+  },
+  "approval_reason": "Correct the workbench-layer UI mapping after comparing frmMain.xaml with child-form XAML.",
+  "before": {
+    "CHECKPOINT.json": "b6944fc421f5eb592a4484cf5c7f79a4dc74af1bab3fde0466460316fdd5e27a",
+    "MEMORY_SNAPSHOT.md": "234257f620d92b422498849cb8df5d60fecb65b9d1f70ce42cfd84f86df62bf2",
+    "STATE.json": "4ec9afdb5bd32a33cbfe1c1a82d0461556ffa83a3fd123c1687670443c66c8ec",
+    "WORK_LOG.md": "3653f253f92073ba98ba64b67a3f7207db34c10252d541edff83bb218de8086a"
+  },
+  "created_at": "2026-12-03T18:09:16+07:00",
+  "event_id": "ctk-ui-static-parity-20261203-r4",
+  "finished_at": "2026-12-03T18:09:16+07:00",
+  "status": "COMMITTED",
+  "token": "b197c1c3db7d41f0a9a74a38e1aef1b5"
+}

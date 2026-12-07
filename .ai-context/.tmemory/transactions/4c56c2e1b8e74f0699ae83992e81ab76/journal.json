@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a8745d2e40069060e03f42300ee878e4935beb83ffabf5ed1397ce9aac842ccf",
+    "MEMORY_SNAPSHOT.md": "b02ddd50c3277aa01bef388366c171be0473b40ee5948f21c119bf45b037ec5c",
+    "STATE.json": "0328a4b1990315de57f85ba7d9378591738ab21aaee3ad6de5380c172a249e87",
+    "WORK_LOG.md": "1bad976b151ed345a1c740dad0310037412489b8b70621f82a7b49d2fc57ca79"
+  },
+  "approval_reason": "Record runtime XData reader evidence",
+  "before": {
+    "CHECKPOINT.json": "5d1a6d463ef8fddc3e416b2f3fd5e8d229803a83bfc8474434761987d83a27de",
+    "MEMORY_SNAPSHOT.md": "4c45cb46740d137081562da51748e89410c9c12194c46093043867a64ad5ec05",
+    "STATE.json": "8f36a1379eccfefdce1cb9d0019259ac356d1a3426bc9503f56a633a013be443",
+    "WORK_LOG.md": "2f14efbeda9f08e83c70e07a2eb1c0dc0d6359a65b43ce377a907892db7700d9"
+  },
+  "created_at": "2026-12-01T11:53:04+07:00",
+  "event_id": "lat-xdata-reader-24-2-20261201",
+  "finished_at": "2026-12-01T11:53:04+07:00",
+  "status": "COMMITTED",
+  "token": "4c56c2e1b8e74f0699ae83992e81ab76"
+}

@@ -1,0 +1,30 @@
+[
+  [
+    "HA_CTK_lisp/HA_CTK.dll",
+    "2670182238b12df63d41aadbe4733206f16d8f497d26bb13c55341b27169f2a0"
+  ],
+  [
+    "HA_CTK_lisp/HA_CTK_net10.dll",
+    "082d21adac8edc3324fe8753b7c030fc34f7f6b610d9acc9f58b784695513682"
+  ],
+  [
+    "HA_RCC lisp/HA_CTK.dll",
+    "2670182238b12df63d41aadbe4733206f16d8f497d26bb13c55341b27169f2a0"
+  ],
+  [
+    "HA_CTK_lisp/HA_CTK.lsp",
+    "6e88467c0ee38e8253c14be0a4415367fe2d2b7f0859da41d9ca7a0835a28eeb"
+  ],
+  [
+    "HA_RCC lisp/HA_RCC_LISP.dll",
+    "dd6828a44238e8518c79c0375b45ae6041639270a06733460c09b8d77e058d1f"
+  ],
+  [
+    "HA_RCC lisp/HA_RCC_LISP_net10.dll",
+    "9e10a9f83c10fe47f1d17e8f8cc1bf37f3a387464e5fbcc5ed16a5801058f914"
+  ],
+  [
+    "HA_RCC lisp/HA_RCC_LISP.lsp",
+    "a940527faa2b4a7a22fb2f2fb85f0bb81c809949079bda4a99a98c69e6bfa037"
+  ]
+]
