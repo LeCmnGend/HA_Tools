@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ttht-review-fix: Correct discovered TTHT discrepancies during the audit; do not build until separately authorized. | user: "rà thấy lệch thì phải sửa luôn đi chứ" | why: User clarified the audit includes fixes.

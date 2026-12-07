@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ttht-audit-no-build: Continue TTHT source audit without building or deploying until explicitly authorized. | user: "Chỉ rà mã, chưa build" | why: user selected source-only audit.

@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ttht-material-ha-storage: Use HA TOOL storage for HA material catalogs; use the identified KCS material file as original reference. | user: "chả đến file đấy thì đến file nào, ha thì trỏ sang HA TOOl là đúng rồi" | why: User clarified material storage routing.

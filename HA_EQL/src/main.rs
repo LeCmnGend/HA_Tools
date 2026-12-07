@@ -1547,8 +1547,16 @@ fn main() -> eframe::Result {
 mod tests {
     use super::*;
     fn evidence_path(relative: &str) -> PathBuf {
-        PathBuf::from(r"F:\hackathon-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence")
-            .join(relative)
+        let roots = [
+            PathBuf::from(r"D:\hackaton-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence"),
+            PathBuf::from(r"F:\hackathon-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence"),
+        ];
+        let fallback = roots[0].join(relative);
+        roots
+            .iter()
+            .map(|root| root.join(relative))
+            .find(|path| path.is_file())
+            .unwrap_or(fallback)
     }
     #[test]
     fn original_eql26_spectrum_matches_observed_values() {

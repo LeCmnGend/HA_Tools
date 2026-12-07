@@ -1,13 +1,13 @@
 {
-  "active_task": "CTK desktop asset parity",
+  "active_task": "HA EQL release build and deployment",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Linked 13 C-only HA_CONFIG files into Resources/HA_CONFIG",
-  "next_step": "none",
+  "last_completed_item": "Built, deployed, and opened HA EQL",
+  "next_step": "User testing",
   "open_problem_count": 0,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PASS",
-  "updated_at": "2026-12-07T17:06:38+07:00",
+  "updated_at": "2026-12-07T18:04:31+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
