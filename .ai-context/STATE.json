@@ -1,13 +1,13 @@
 {
-  "active_task": "TTHT UI parity",
+  "active_task": "TTHT dialog fixes",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Built and deployed UI fix; executable hashes match",
-  "next_step": "Verify visual behavior against original in a desktop session",
+  "last_completed_item": "Removed silent no-selection OK guard in live-load dialog",
+  "next_step": "Build and verify dialog behaviors when authorized",
   "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-12-07T22:23:35+07:00",
+  "updated_at": "2026-12-07T22:25:57+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

@@ -1093,7 +1093,7 @@ public partial class MainWindow : Window
         }
     }
 
-    private List<LiveLoadRow> SelectLiveLoadFromCatalog(bool selectForProject = true)
+    private List<LiveLoadRow> SelectLiveLoadFromCatalog()
     {
         LoadLiveLoadCatalog();
         if (_liveLoadCatalog.Count == 0)
@@ -1198,7 +1198,6 @@ public partial class MainWindow : Window
         ok.HorizontalAlignment = HorizontalAlignment.Center;
         ok.Click += (_, _) =>
         {
-            if (selectForProject && list.SelectedItems.Count == 0) return;
             if (catalogChanged)
             {
                 try
@@ -3354,7 +3353,7 @@ public partial class MainWindow : Window
 
     private void EditLiveLoadCatalog()
     {
-        SelectLiveLoadFromCatalog(selectForProject: false);
+        SelectLiveLoadFromCatalog();
         LoadLiveLoadCatalog();
     }
 
@@ -3575,13 +3574,31 @@ public partial class MainWindow : Window
             e.Cancel = true;
     }
 
-    private static MessageBoxResult ShowExitConfirmation(string message)
+    private MessageBoxResult ShowExitConfirmation(string message)
     {
-        return MessageBox.Show(
-            message,
-            "Xác nhận",
-            MessageBoxButton.YesNoCancel,
-            MessageBoxImage.Question);
+        var dialog = CreateCompactDialog("Xác nhận", 390, 155);
+        dialog.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+        var result = MessageBoxResult.Cancel;
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 16, 0, 0) };
+        var style = (Style)Application.Current.FindResource("TmtConstructionButton");
+        Button AddChoice(string label, MessageBoxResult choice)
+        {
+            var button = new Button { Content = label, Style = style, Width = 85, Margin = new Thickness(8, 0, 0, 0) };
+            button.Click += (_, _) => { result = choice; dialog.DialogResult = true; };
+            buttons.Children.Add(button);
+            return button;
+        }
+        var save = AddChoice("Lưu", MessageBoxResult.Yes);
+        save.Background = new SolidColorBrush(Color.FromRgb(50, 108, 243));
+        save.Foreground = Brushes.White;
+        AddChoice("Không lưu", MessageBoxResult.No);
+        AddChoice("Hủy", MessageBoxResult.Cancel).IsCancel = true;
+        var content = new StackPanel { Margin = new Thickness(20) };
+        content.Children.Add(new TextBlock { Text = message, TextWrapping = TextWrapping.Wrap });
+        content.Children.Add(buttons);
+        dialog.ContentHost.Child = content;
+        dialog.ShowDialog();
+        return result;
     }
 
     private void ShutdownApplication()
