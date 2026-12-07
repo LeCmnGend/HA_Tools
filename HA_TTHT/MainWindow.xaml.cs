@@ -67,9 +67,7 @@ public partial class MainWindow : Window
         var path = Path.Combine(AssetsRoot, "QC022022 Default.txt");
         if (!File.Exists(path))
         {
-            // Keep the verified default visible if the copied source table is unavailable.
-            _provinces.Add(new ProvinceOption(1, "Thành phố Hà Nội"));
-            _districts.Add(new DistrictOption(1, 1, "Quận Ba Đình", "", "II", "0.1", "95", "44"));
+            // Evidence rule: no QC source means no location rows; do not fabricate a city or district.
         }
         else
         {
@@ -154,7 +152,8 @@ public partial class MainWindow : Window
         foreach (var rawLine in File.ReadLines(path))
         {
             var fields = rawLine.TrimStart('\uFEFF').Split('$');
-            if (fields.Length < 5 || !TryParseCatalogNumber(fields[2], out var weight) ||
+            if (fields.Length != 5 || !int.TryParse(fields[0], out var id) ||
+                string.IsNullOrWhiteSpace(fields[1]) || !TryParseCatalogNumber(fields[2], out var weight) ||
                 !TryParseCatalogNumber(fields[4], out var reliability))
             {
                 continue;
@@ -163,7 +162,9 @@ public partial class MainWindow : Window
             var code = fields[3];
             if (legacyDefault ? code is not ("0" or "1") : code is not ("1" or "2")) continue;
             var unit = legacyDefault ? (code == "0" ? "kN/m³" : "kN/m²") : (code == "1" ? "kN/m³" : "kN/m²");
-            target.Add(new MaterialOption(int.TryParse(fields[0], out var id) ? id : target.Count + 1, fields[1], weight, unit == "kN/m³" ? "1" : "2", unit, reliability));
+            // Evidence: ValidateCatalogFile requires a real material ID and name;
+            // never synthesize identity for malformed catalog rows.
+            target.Add(new MaterialOption(id, fields[1], weight, unit == "kN/m³" ? "1" : "2", unit, reliability));
         }
     }
 
@@ -229,8 +230,8 @@ public partial class MainWindow : Window
         }
     }
 
-    // ASSUMPTION: The original protected condition using the 17 FieldRVA
-    // district IDs applies to zone IV. The encrypted zone string is unresolved.
+    // Evidence: TMT returns 55 for ListIDQuanHuyenV55 and 56 otherwise.
+    // QC022022 Default.txt maps all 17 IDs in that list to wind zone IV.
     private static readonly HashSet<int> WindZoneIvVelocity55Districts =
         [57, 58, 59, 61, 62, 63, 64, 65, 67, 68, 69, 70, 71, 314, 316, 319, 324];
 
@@ -540,8 +541,8 @@ public partial class MainWindow : Window
             }
         }
         edit.Click += (_, _) => EditSelectedLayer();
-        // ASSUMPTION: recovered slab/wall handlers delegate to the edit route;
-        // verify original runtime behavior and selection guards against TMT 2023.
+        // Evidence: TMT 2023 slab/wall handlers delegate to the edit route,
+        // return when no material is selected, and open CurrentFunction = 1.
         grid.MouseDoubleClick += (_, e) =>
         {
             if (e.OriginalSource is DependencyObject source &&
@@ -674,14 +675,18 @@ public partial class MainWindow : Window
                 option.Unit == current.Unit && option.Reliability == current.Reliability);
             if (matched is null)
             {
-                matched = new MaterialOption(0, current.Name, current.Weight, current.Unit == "kN/m²" ? "2" : "1", current.Unit, current.Reliability);
-                material.ItemsSource = _materialCatalog.Concat(new[] { matched }).ToList();
+                var unitCode = GetMaterialUnitCode(current.Unit);
+                if (unitCode is not null)
+                {
+                    matched = new MaterialOption(0, current.Name, current.Weight, unitCode, current.Unit, current.Reliability);
+                    material.ItemsSource = _materialCatalog.Concat(new[] { matched }).ToList();
+                }
             }
             material.SelectedItem = matched;
         }
         var thickness = new TextBox { Text = current?.Thickness ?? "", Margin = new Thickness(2, 2, 15, 2) };
         void UpdateThicknessVisibility() => thickness.Visibility =
-            material.SelectedItem is MaterialOption selected && selected.Unit == "kN/m²" ? Visibility.Collapsed : Visibility.Visible;
+            material.SelectedItem is MaterialOption selected && IsAreaMaterialUnit(selected.Unit) ? Visibility.Collapsed : Visibility.Visible;
         material.SelectionChanged += (_, _) => UpdateThicknessVisibility();
         UpdateThicknessVisibility();
         var result = (JsonObject?)null;
@@ -703,8 +708,14 @@ public partial class MainWindow : Window
             {
                 return;
             }
+            if (GetMaterialUnitCode(option.Unit) is not { } unitCode)
+            {
+                MessageBox.Show(dialog, "Đơn vị vật liệu không được hỗ trợ.", "Lớp cấu tạo sàn", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
             var thicknessValue = 0.0;
-            if (option.Unit == "kN/m³" && !TryParseCatalogNumber(thickness.Text, out thicknessValue))
+            var isVolumeMaterial = unitCode == "1";
+            if (isVolumeMaterial && !TryParseCatalogNumber(thickness.Text, out thicknessValue))
             {
                 MessageBox.Show(dialog, "Chiều dày phải là số hợp lệ.", "Lớp cấu tạo sàn", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
@@ -712,7 +723,7 @@ public partial class MainWindow : Window
             result = current is null ? CreateMaterialLayer(option) : (JsonObject)current.Data.DeepClone();
             result["VatLieu"] = CreateMaterialLayer(option)["VatLieu"]!.DeepClone();
             result["ChieuDay"] = thickness.Text.Trim();
-            var standard = option.Unit == "kN/m³" ? option.Weight * thicknessValue / 1000.0 : option.Weight;
+            var standard = isVolumeMaterial ? option.Weight * thicknessValue / 1000.0 : option.Weight;
             result["TaiTieuChuan"] = standard;
             result["TaiTinhToan"] = standard * option.Reliability;
             dialog.DialogResult = true;
@@ -768,6 +779,17 @@ public partial class MainWindow : Window
         dialog.Content = content;
         return dialog.ShowDialog() == true ? list.SelectedItem as MaterialOption : null;
     }
+
+    private static string? GetMaterialUnitCode(string unit) =>
+        unit == "1" || IsVolumeMaterialUnit(unit) ? "1" : unit == "2" || IsAreaMaterialUnit(unit) ? "2" : null;
+
+    private static bool IsVolumeMaterialUnit(string unit) =>
+        unit.Equals("kN/m³", StringComparison.OrdinalIgnoreCase) ||
+        unit.Equals("kN/m3", StringComparison.OrdinalIgnoreCase);
+
+    private static bool IsAreaMaterialUnit(string unit) =>
+        unit.Equals("kN/m²", StringComparison.OrdinalIgnoreCase) ||
+        unit.Equals("kN/m2", StringComparison.OrdinalIgnoreCase);
 
     private static JsonObject CreateMaterialLayer(MaterialOption option) => new()
     {
@@ -1130,7 +1152,7 @@ public partial class MainWindow : Window
 
         add.Click += (_, _) =>
         {
-            var blank = new LiveLoadRow(new JsonObject { ["ID"] = 0, ["KyHieuKhuVuc"] = "", ["TenKhuVuc"] = "", ["PhanLoai"] = "", ["TaiPhanBoTieuChuan"] = 0, ["HSDoTinCay"] = 1, ["PhanDaiHan"] = 0, ["TaiPhanBoTinhToan"] = 0 });
+            var blank = new LiveLoadRow(new JsonObject { ["ID"] = 0, ["KyHieuKhuVuc"] = "", ["TenKhuVuc"] = "", ["PhanLoai"] = "", ["TaiPhanBoTieuChuan"] = 0, ["HSDoTinCay"] = 0, ["PhanDaiHan"] = 0, ["TaiPhanBoTinhToan"] = 0 });
             if (PromptLiveLoadEdit(blank, dialog) is { } created) { rows.Add(created); catalogChanged = true; }
         };
         void EditSelectedLiveLoad()
@@ -1144,8 +1166,8 @@ public partial class MainWindow : Window
             if (PromptLiveLoadEdit(item, dialog) is { } edited) { rows[rows.IndexOf(item)] = edited; catalogChanged = true; }
         }
         edit.Click += (_, _) => EditSelectedLiveLoad();
-        // ASSUMPTION: recovered manager double-click invokes the edit route;
-        // original runtime selection and default-item guards remain unverified.
+        // Evidence: TMT 2023 live-load handler delegates to the edit route,
+        // rejects IndSelectedRow < 0, and opens the editor with CurrentFunction = 1.
         list.MouseDoubleClick += (_, e) =>
         {
             if (e.OriginalSource is DependencyObject source &&
@@ -1345,8 +1367,8 @@ public partial class MainWindow : Window
 
     private void ConvertedLoadsGrid_MouseDoubleClick(object sender, MouseButtonEventArgs e)
     {
-        // ASSUMPTION: the recovered grid mouse handler invokes the edit route;
-        // verify original event binding and selection guards in TMT 2023.
+        // Evidence: TMT 2023 lstTaiQuyDoi double-click delegates to the edit
+        // route, rejects SelectedIndex == -1, and opens CurrentFunction = 1.
         if (e.OriginalSource is DependencyObject source &&
             ItemsControl.ContainerFromElement(ConvertedLoadsGrid, source) is DataGridRow)
         {
@@ -1363,37 +1385,42 @@ public partial class MainWindow : Window
         var width = new RadioButton { Content = "Bề rộng (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(15, 0, 0, 0) };
         var height = new RadioButton { Content = "Chiều cao (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(23, 0, 0, 0) };
         var area = new RadioButton { Content = "Diện tích (m²)", GroupName = "ConvertedLoadKind", Margin = new Thickness(23, 0, 0, 0) };
-        var factor = new TextBox { Text = existing is null ? "2" : ReadDouble(existing, "GiaTriQuyDoi").ToString("0.##", CultureInfo.CurrentCulture), Margin = new Thickness(15, 2, 15, 2) };
+        var factor = new TextBox { Text = existing is null ? "" : ReadDouble(existing, "GiaTriQuyDoi").ToString("0.##", CultureInfo.CurrentCulture), Margin = new Thickness(15, 2, 15, 2) };
         var result = (JsonObject?)null;
 
         var existingGroup = existing is null ? "" : ReadString(existing, "NhomTaiTrong");
         var existingKind = existing is null ? "" : ReadString(existing, "DangQuyDoiName");
         if (string.IsNullOrWhiteSpace(existingKind) && existing is not null)
         {
-            existingKind = ReadInt(existing, "DangQuyDoi", 0) switch
+            existingKind = ReadInt(existing, "DangQuyDoi", -1) switch
             {
+                0 => "Bề rộng (m)",
                 1 => "Chiều cao (m)",
                 2 => "Diện tích (m²)",
-                _ => "Bề rộng (m)"
+                _ => ""
             };
         }
-        regular.IsChecked = existing is not null
-            ? IsRegularConvertedGroup(existingGroup)
-            : _slabRows.Count > 0 && _liveLoadRows.Count == 0;
-        temporary.IsChecked = regular.IsChecked != true;
-        width.IsChecked = existing is null || IsConvertedKind(existingKind, "Bề rộng");
+        regular.IsChecked = existing is not null && IsRegularConvertedGroup(existingGroup);
+        temporary.IsChecked = existing is not null && IsTemporaryConvertedGroup(existingGroup);
+        // Evidence rule: unknown or missing conversion kind stays unselected.
+        width.IsChecked = existing is not null && IsConvertedKind(existingKind, "Bề rộng");
         height.IsChecked = existing is not null && IsConvertedKind(existingKind, "Chiều cao");
         area.IsChecked = existing is not null && IsConvertedKind(existingKind, "Diện tích");
 
         void RefreshLoadChoices()
         {
-            var choices = regular.IsChecked == true ? BuildSlabChoices() : BuildLiveLoadChoices();
+            var choices = regular.IsChecked == true
+                ? BuildSlabChoices()
+                : temporary.IsChecked == true ? BuildLiveLoadChoices() : [];
             loadName.ItemsSource = choices;
             var selectedName = existing is null ? "" : ReadString(existing, "TenTaiTrong");
             var selectedSource = existing?["LoadCase"] as JsonObject;
+            // Evidence: TMT IndSelectedTaiTrong defaults to CLR index 0 for a new row;
+            // preserve unmatched saved rows as unselected instead of replacing them.
             loadName.SelectedItem = choices.FirstOrDefault(choice =>
-                choice.Name == selectedName && (selectedSource is null || SameConvertedLoadSource(choice.LoadCase, selectedSource)))
-                ?? choices.FirstOrDefault();
+                choice.Name == selectedName && (selectedSource is null || SameConvertedLoadSource(choice.LoadCase, selectedSource)));
+            if (existing is null && loadName.SelectedItem is null)
+                loadName.SelectedIndex = choices.Count > 0 ? 0 : -1;
         }
 
         regular.Checked += (_, _) => RefreshLoadChoices();
@@ -1425,6 +1452,18 @@ public partial class MainWindow : Window
             {
                 MessageBox.Show(dialog, "Giá trị quy đổi phải lớn hơn 0.", "Tải trọng quy đổi", MessageBoxButton.OK, MessageBoxImage.Warning);
                 factor.Focus();
+                return;
+            }
+
+            if (width.IsChecked != true && height.IsChecked != true && area.IsChecked != true)
+            {
+                MessageBox.Show(dialog, "Chưa chọn dạng quy đổi.", "Tải trọng quy đổi", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            if (regular.IsChecked != true && temporary.IsChecked != true)
+            {
+                MessageBox.Show(dialog, "Chưa chọn loại tải trọng.", "Tải trọng quy đổi", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
             }
 
@@ -1532,6 +1571,10 @@ public partial class MainWindow : Window
         group.Contains("Thường", StringComparison.OrdinalIgnoreCase) ||
         group.Contains("Thuong", StringComparison.OrdinalIgnoreCase) || group == "0";
 
+    private static bool IsTemporaryConvertedGroup(string group) =>
+        group.Contains("Tạm", StringComparison.OrdinalIgnoreCase) ||
+        group.Contains("Tam", StringComparison.OrdinalIgnoreCase) || group == "1";
+
     private static bool IsConvertedKind(string value, string expected) =>
         value.Contains(expected, StringComparison.OrdinalIgnoreCase) ||
         (expected.StartsWith("Bề", StringComparison.Ordinal) && value.Contains("BeRong", StringComparison.OrdinalIgnoreCase)) ||
@@ -1605,12 +1648,14 @@ public partial class MainWindow : Window
     private void UpdateLocationValues(DistrictOption? district)
     {
         var selectedArea = KhuVucComboBox.SelectedItem?.ToString();
-        // ASSUMPTION: Match QC rows by province/name and selected area; the
-        // original query's encrypted grouping and delimiter are unresolved.
-        var variant = district is null ? null : _districts
+        // Evidence: QC Return_List_Chu_Thich filters by district and province
+        // and returns area labels; HA QC rows store those labels comma-delimited.
+        List<DistrictOption> districtRows = district is null ? [] : _districts
             .Where(row => row.ProvinceId == district.ProvinceId && row.Name == district.Name)
-            .FirstOrDefault(row => !string.IsNullOrWhiteSpace(selectedArea) &&
-                row.Area.Split(',').Any(area => area.Trim() == selectedArea)) ?? district;
+            .ToList();
+        var variant = district is null ? null : string.IsNullOrWhiteSpace(selectedArea)
+            ? districtRows.Count == 1 ? districtRows[0] : null
+            : districtRows.FirstOrDefault(row => row.Area.Split(',').Any(area => area.Trim() == selectedArea));
         WindZoneValue.Text = variant?.WindZone ?? "—";
         GroundAccelerationValue.Text = variant?.GroundAcceleration ?? "—";
         WindPressureValue.Text = variant?.WindPressure ?? "—";
@@ -1635,9 +1680,14 @@ public partial class MainWindow : Window
         KhuVucComboBox.Visibility = distinctOptions.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
         AllAreasText.Visibility = distinctOptions.Count > 0 ? Visibility.Collapsed : Visibility.Visible;
         if (distinctOptions.Count == 0) return;
-        var desired = string.IsNullOrWhiteSpace(selected) ? distinctOptions[0] : selected;
-        KhuVucComboBox.SelectedItem = distinctOptions.Any(option => string.Equals(option, desired, StringComparison.Ordinal))
-            ? desired : distinctOptions[0];
+        if (string.IsNullOrWhiteSpace(selected))
+        {
+            KhuVucComboBox.SelectedIndex = -1;
+            return;
+        }
+
+        KhuVucComboBox.SelectedItem = distinctOptions.FirstOrDefault(option =>
+            string.Equals(option, selected, StringComparison.Ordinal));
     }
 
     private void SoilType_Changed(object sender, RoutedEventArgs e) => MarkProjectModified();
@@ -1825,7 +1875,7 @@ public partial class MainWindow : Window
     {
         _isLoadingProject = true;
         _areaSelectionChanged = false;
-        LoadInferredLoadCaseState(data);
+        LoadExtensionLoadCaseState(data);
         _slabRows.Clear();
         if (data["ListSlab"] is JsonArray slabs)
         {
@@ -1875,14 +1925,9 @@ public partial class MainWindow : Window
         var districtIndex = ReadInt(data, "HuyenId", 0);
         var provinceDistricts = GetDistrictsForProvince(provinceId);
         DistrictComboBox.ItemsSource = provinceDistricts;
+        // Evidence: TMT binds HuyenId to SelectedIndex and saves/loads that value.
         if (districtIndex >= 0 && districtIndex < provinceDistricts.Count)
             DistrictComboBox.SelectedIndex = districtIndex;
-        else
-        {
-            // ASSUMPTION: Older HA files may contain a district ID instead.
-            // Use that ID only when it cannot be a valid original index.
-            DistrictComboBox.SelectedItem = provinceDistricts.FirstOrDefault(district => district.Id == districtIndex);
-        }
         RefreshLocationValues(DistrictComboBox.SelectedItem as DistrictOption, updateArea: false);
         var khuVuc = ReadString(data, "KhuVuc");
         RefreshKhuVucOptions(DistrictComboBox.SelectedItem as DistrictOption, khuVuc);
@@ -1899,8 +1944,8 @@ public partial class MainWindow : Window
 
     private List<DistrictOption> GetDistrictsForProvince(int provinceId) => _districts
         .Where(district => district.ProvinceId == provinceId)
-        // ASSUMPTION: QC groups rows by district name; the original group key
-        // and sort expression are encrypted and require runtime verification.
+        // Evidence: QC Return_List_Quan_Huyen filters by province, groups by
+        // the district-name field, and takes the first row from each source-order group.
         .GroupBy(district => district.Name, StringComparer.Ordinal)
         .Select(group => group.First())
         .ToList();
@@ -1963,7 +2008,7 @@ public partial class MainWindow : Window
             convertedLoads.Add(convertedLoad.Data.DeepClone());
         }
         data["ListTaiQuyDoi"] = convertedLoads;
-        SaveInferredLoadCaseState(data);
+        SaveExtensionLoadCaseState(data);
 
         if (ProvinceComboBox.SelectedItem is ProvinceOption province)
         {
@@ -2242,7 +2287,8 @@ public partial class MainWindow : Window
                 CopyExcelTemplateRow(sheet, 42, row);
                 var layer = layers[i];
                 var unit = layer["VatLieu"] is JsonObject material ? ReadString(material, "DonVi") : "";
-                var isVolumeWeight = unit is "kN/m³" or "1";
+                var unitCode = GetMaterialUnitCode(unit) ?? throw new InvalidOperationException($"Đơn vị vật liệu không hợp lệ: {unit}");
+                var isVolumeWeight = unitCode == "1";
                 SetExcelCell(sheet, row, 2, i + 1);
                 SetExcelCell(sheet, row, 3, GetLayerMaterialName(layer));
                 SetExcelCell(sheet, row, 5, isVolumeWeight ? ReadString(layer, "ChieuDay") : "");
@@ -2266,8 +2312,12 @@ public partial class MainWindow : Window
             foreach (var load in _convertedLoadRows.Where(load =>
                          (load.NhomTaiTrong is "0" or "Thường xuyên") && load.TenTaiTrong == slab.Name))
             {
-                var area = load.DangQuyDoiName.Contains("Diện tích", StringComparison.OrdinalIgnoreCase);
-                var dimension = area ? "diện tích" : load.DangQuyDoiName.Contains("cao", StringComparison.OrdinalIgnoreCase) ? "chiều cao" : "chiều rộng";
+                var area = IsConvertedKind(load.DangQuyDoiName, "Diện tích");
+                var height = IsConvertedKind(load.DangQuyDoiName, "Chiều cao");
+                var width = IsConvertedKind(load.DangQuyDoiName, "Bề rộng");
+                if (!area && !height && !width)
+                    throw new InvalidOperationException($"Dạng quy đổi không hợp lệ: {load.DangQuyDoiName}");
+                var dimension = area ? "diện tích" : height ? "chiều cao" : "chiều rộng";
                 var dimensionUnit = area ? "m2" : "m";
                 var loadUnit = area ? "kN" : "kN/m";
                 var symbol = area ? "Q" : "q";
@@ -2308,7 +2358,8 @@ public partial class MainWindow : Window
                 CopyExcelTemplateRow(sheet, 517, row);
                 var layer = layers[i];
                 var unit = layer["VatLieu"] is JsonObject material ? ReadString(material, "DonVi") : "";
-                var isVolumeWeight = unit is "kN/m³" or "1";
+                var unitCode = GetMaterialUnitCode(unit) ?? throw new InvalidOperationException($"Đơn vị vật liệu không hợp lệ: {unit}");
+                var isVolumeWeight = unitCode == "1";
                 var weight = GetLayerMaterialNumber(layer, "TrongLuong");
                 var reliability = GetLayerMaterialNumber(layer, "HSDoTinCay");
                 SetExcelCell(sheet, row, 2, i + 1);
@@ -2425,7 +2476,12 @@ public partial class MainWindow : Window
             CopyExcelTemplateRow(sheet, 910, row);
             var loadCase = converted.Data["LoadCase"] as JsonObject;
             var kind = converted.DangQuyDoiName;
-            var unit = kind.Contains("Diện tích", StringComparison.OrdinalIgnoreCase) ? "m²" : "m";
+            var isArea = IsConvertedKind(kind, "Diện tích");
+            var isWidth = IsConvertedKind(kind, "Bề rộng");
+            var isHeight = IsConvertedKind(kind, "Chiều cao");
+            if (!isArea && !isWidth && !isHeight)
+                throw new InvalidOperationException($"Dạng quy đổi không hợp lệ: {kind}");
+            var unit = isArea ? "m²" : "m";
             SetExcelCell(sheet, row, 2, outputIndex);
             var areaName = ReadString(loadCase ?? new JsonObject(), "TenKhuVuc");
             var category = ReadString(loadCase ?? new JsonObject(), "PhanLoai");
@@ -3095,8 +3151,12 @@ public partial class MainWindow : Window
 
             var weight = ReadDouble(material, "TrongLuong");
             var unit = ReadString(material, "DonVi");
-            if (!unit.Equals("kN/m³", StringComparison.OrdinalIgnoreCase) &&
-                !unit.Equals("kN/m3", StringComparison.OrdinalIgnoreCase))
+            var unitCode = GetMaterialUnitCode(unit);
+            if (unitCode is null)
+            {
+                continue;
+            }
+            if (unitCode == "2")
             {
                 result += weight;
                 continue;
@@ -3256,7 +3316,9 @@ public partial class MainWindow : Window
             var replacement = Prompt(item);
             if (replacement is not null) rows[rows.IndexOf(item)] = replacement;
         }
-        add.Click += (_, _) => { var item = Prompt(new MaterialOption(0, "", 0, "1", "kN/m³", 1.1)); if (item is not null) rows.Add(item); };
+        // Evidence: TMT vmHieuChinhVatLieu initializes a new material weight to 2.5
+        // and reliability to 1.1 before the editor opens.
+        add.Click += (_, _) => { var item = Prompt(new MaterialOption(0, "", 2.5, "1", "kN/m³", 1.1)); if (item is not null) rows.Add(item); };
         edit.Click += (_, _) => EditSelected();
         grid.MouseDoubleClick += (_, _) => EditSelected();
         remove.Click += (_, _) => { foreach (var item in grid.SelectedItems.Cast<MaterialOption>().ToList()) { if (IsUsed(item)) { MessageBox.Show(dialog, $"Vật liệu đang được sử dụng: {item.Name}", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); continue; } rows.Remove(item); } };
@@ -3385,8 +3447,8 @@ public partial class MainWindow : Window
         add.Click += (_, _) => { if (list.SelectedItems.Count > 0) dialog.DialogResult = true; };
         if (isMaterial)
         {
-            // ASSUMPTION: the recovered material-library mouse handler invokes the add route;
-            // event binding and original selection guards still require runtime verification.
+            // Evidence: TMT 2023 material-library handler copies selected rows into
+            // the manager list; the current route requires at least one selection.
             list.MouseDoubleClick += (_, e) =>
             {
                 if (e.OriginalSource is DependencyObject source &&
@@ -3570,7 +3632,7 @@ public partial class MainWindow : Window
     {
         public int Id { get; private set; }
         public string Name { get; set; } = "";
-        public string Weight { get; set; } = "0";
+        public string Weight { get; set; } = "2.5";
         public string Unit { get; set; } = "kN/m³";
         public string Reliability { get; set; } = "1.1";
         public MaterialEditorRow() { }
@@ -3579,7 +3641,7 @@ public partial class MainWindow : Window
         {
             TryParseCatalogNumber(Weight, out var weight);
             TryParseCatalogNumber(Reliability, out var reliability);
-            return new MaterialOption(Id > 0 ? Id : fallbackId, Name.Trim(), weight, Unit == "kN/m³" ? "1" : "2", Unit, reliability);
+            return new MaterialOption(Id > 0 ? Id : fallbackId, Name.Trim(), weight, GetMaterialUnitCode(Unit) ?? "", Unit, reliability);
         }
     }
 
@@ -3590,8 +3652,8 @@ public partial class MainWindow : Window
         public string Area { get; set; } = "";
         public string Category { get; set; } = "";
         public string Standard { get; set; } = "0";
-        public string Reliability { get; set; } = "1.3";
-        public string LongTerm { get; set; } = "0.35";
+        public string Reliability { get; set; } = "0";
+        public string LongTerm { get; set; } = "0";
         public string Calculated { get; set; } = "0";
         public bool HasId { get; private set; }
         public LiveLoadEditorRow() { }
@@ -3628,12 +3690,12 @@ public partial class MainWindow : Window
 
     private sealed record SlabRow(JsonObject Data)
     {
-        public string Name => Data["Name"]?.GetValue<string>() ?? "Sàn chưa đặt tên";
+        public string Name => Data["Name"]?.GetValue<string>() ?? "";
     }
 
     private sealed record WallRow(JsonObject Data)
     {
-        public string Name => Data["Name"]?.GetValue<string>() ?? "Tường chưa đặt tên";
+        public string Name => Data["Name"]?.GetValue<string>() ?? "";
     }
 
     private sealed record StoryRow(JsonObject Data)

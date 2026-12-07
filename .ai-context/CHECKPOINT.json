@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T21:16:46+07:00",
-  "last_event_id": "ttht-build-deploy-result-20261207",
+  "created_at": "2026-12-07T22:01:12+07:00",
+  "last_event_id": "ha-ttht-build-open-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -11,32 +11,32 @@
       "size": 749
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "852d5fbf55530681c32f04ad11c5a2a3855d22e7380860f3f3d691b5676d9261",
-      "size": 686
+      "sha256": "7e0f9d537db7be0bb7e23edf106d62ca4216927f1f146a730887b89c4c231e1a",
+      "size": 565
     },
     "DECISIONS.md": {
       "sha256": "b8c20140dbfc1a97c82a1405195a3d9fc81fca138fc725d4a12e0ba3a87582c3",
       "size": 40933
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "088ccd50d944bbd887378179c082271d425a76afdda096a9817b1839cd53e12d",
-      "size": 7533
+      "sha256": "1a4137c73ebd9a15f43c7b4039e894dcfc0503298e2522218a2a5120bb6b2716",
+      "size": 7472
     },
     "OPEN_PROBLEMS.md": {
-      "sha256": "dac7aa49e22d74b429eb9f6f879fc24de8f22d7e27f0ce0d1d71fb8bc2ef9366",
-      "size": 2204
+      "sha256": "1c50bb04da9e324d452b2c51de4ab9b3f0ad0438065b9773ccce9a92fa8d1f23",
+      "size": 6148
     },
     "PROTOCOL.md": {
       "sha256": "c2d19f1a8b234cf0326a0816646f2c7545b506f7d8db04cf83fc14af8c954895",
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "9a03772e611fb30f59128b428d76d6f33fbe5bda63c342b971e2e5490fd3a10d",
-      "size": 510
+      "sha256": "56ad5912cb4cbb3fb1fe47093fa55db091c6d904accdcd24741e5c3ca1b6e027",
+      "size": 498
     },
     "WORK_LOG.md": {
-      "sha256": "3a268a7eff704882b35dc9e1f12b8c75685e240db979b14fd04c9561fb6402b3",
-      "size": 226103
+      "sha256": "c594f811d302446f512b34b57fd09f80a715c61e370dcb2b5aa17545ea263974",
+      "size": 238135
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T21:16:46+07:00"
+  "state_updated_at": "2026-12-07T22:01:11+07:00"
 }

@@ -11,28 +11,28 @@ public partial class MainWindow
     private sealed record LoadCaseEntry(string Name, int Type, double Reliability);
     private sealed record LoadCaseGroup(string Name, int Type, IReadOnlyList<LoadCaseEntry> Loads);
 
-    // ASSUMPTION: TMT SaveData omits these lists and no separate storage path
-    // has been recovered. HA stores an optional versioned extension to avoid
-    // losing edits. This is not evidence of original TMT persistence.
+    // Evidence: TMT has LoadCase and GroupLoadCase models plus group-editor code,
+    // but SaveData serializes no load-case/group fields. HA stores a separate
+    // versioned extension; its persistence is not claimed as TMT persistence.
     private readonly ObservableCollection<LoadCaseEntry> _loadCases = [];
     private readonly ObservableCollection<LoadCaseGroup> _loadCaseGroups = [];
     private bool _loadCaseStateWritable = true;
     private bool _loadCaseStateChanged;
-    private const string InferredLoadCaseStateKey = "HA_LoadCaseState";
-    // ASSUMPTION: The labels match the four recovered SYS_TAI constants;
-    // the original dialog's encrypted string bindings are not yet resolved.
+    private const string ExtensionLoadCaseStateKey = "HA_LoadCaseState";
+    // Evidence: TMT declares LoaiTaiTrong in this order and defines these exact
+    // SYS_TAI_*_LABEL values.
     private static readonly string[] LoadTypeNames =
     [
         "Thường xuyên", "Tạm thời dài hạn", "Tạm thời ngắn hạn", "Đặc biệt"
     ];
 
-    private void LoadInferredLoadCaseState(JsonObject data)
+    private void LoadExtensionLoadCaseState(JsonObject data)
     {
         _loadCases.Clear();
         _loadCaseGroups.Clear();
         _loadCaseStateChanged = false;
         _loadCaseStateWritable = true;
-        if (!data.TryGetPropertyValue(InferredLoadCaseStateKey, out var raw)) return;
+        if (!data.TryGetPropertyValue(ExtensionLoadCaseStateKey, out var raw)) return;
 
         try
         {
@@ -89,7 +89,7 @@ public partial class MainWindow
         }
     }
 
-    private void SaveInferredLoadCaseState(JsonObject data)
+    private void SaveExtensionLoadCaseState(JsonObject data)
     {
         if (!_loadCaseStateWritable || !_loadCaseStateChanged) return;
         var cases = new JsonArray();
@@ -102,7 +102,7 @@ public partial class MainWindow
             foreach (var item in group.Loads) names.Add(item.Name);
             groups.Add(new JsonObject { ["Name"] = group.Name, ["Type"] = group.Type, ["Loads"] = names });
         }
-        data[InferredLoadCaseStateKey] = new JsonObject { ["Version"] = 1, ["Cases"] = cases, ["Groups"] = groups };
+        data[ExtensionLoadCaseStateKey] = new JsonObject { ["Version"] = 1, ["Cases"] = cases, ["Groups"] = groups };
     }
 
     private void MarkLoadCaseStateChanged()
@@ -293,8 +293,9 @@ public partial class MainWindow
         return dialog.ShowDialog() == true ? result : null;
     }
 
-    // ASSUMPTION: The original entry point is unresolved. This menu provides access
-    // to the recovered dialogs without claiming that the original used this manager.
+    // Evidence: TMT InitializeComponent binds mnuBtnThietLapHoatTai to ORtwdNojjU,
+    // which constructs vLiveLoadManager. This HA group manager is a separate
+    // extension; no original group-manager entry binding is claimed here.
     private void LoadCaseManager_Click(object sender, RoutedEventArgs e)
     {
         if (!_loadCaseStateWritable)

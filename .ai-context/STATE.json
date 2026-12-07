@@ -1,13 +1,13 @@
 {
-  "active_task": "Restore HA EQL UI from original XAML dimensions",
+  "active_task": "TTHT build and visible verification",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Reconnected post-export output-folder opening in source",
-  "next_step": "User can test deployed HA_TTHT",
-  "open_problem_count": 1,
+  "last_completed_item": "Built and opened TTHT for visual review",
+  "next_step": "Wait for user visual feedback; do not commit/deploy unless requested",
+  "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "PASS_WITH_EVIDENCE_LIMITATION",
-  "updated_at": "2026-12-07T21:16:46+07:00",
+  "status": "PARTIAL",
+  "updated_at": "2026-12-07T22:01:11+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

@@ -497,7 +497,8 @@ internal static class StkAdjustFlow
         private static int SpecialSizeCount(int type)
             => type == 11 ? 4 : type == 12 ? 3 : type == 13 ? 1 : type == 98 ? 2 : 0;
 
-        // ASSUMPTION stk-lisp-catalog-dimensions-display: catalog dimensions are read-only.
+        // Evidence: archive MainForm.ShowSection uses ShowSizeRows(0) for catalog
+        // sections; HA keeps catalog dimensions read-only and exposes editable sizes only for special types.
         private static int DisplaySizeCount(int type)
             => type == 1 || type == 3 || type == 5 || type == 6 || type == 10 ? 2 :
                type == 2 || type == 7 ? 3 : type == 4 || type == 8 || type == 9 ? 4 : SpecialSizeCount(type);

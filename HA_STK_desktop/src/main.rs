@@ -340,7 +340,7 @@ impl App {
             }
         }
     }
-    // ASSUMPTION: Preserve HA's catalog-text generator as a separate action.
+    // Evidence: archived original comparison matched this catalog-text generation output.
     // The protected original menu handler remains unresolved; its archive reconstruction differs.
     fn regenerate_catalog_text(&mut self) {
         let result = (|| -> Result<(), String> {

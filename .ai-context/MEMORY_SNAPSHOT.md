@@ -1,14 +1,14 @@
 # tMemory 3.3.0.0 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: Restore HA EQL UI from original XAML dimensions
-status: PASS_WITH_EVIDENCE_LIMITATION
-next_step: User can test deployed HA_TTHT
-updated_at: 2026-12-07T21:16:46+07:00
+active_task: TTHT build and visible verification
+status: PARTIAL
+next_step: Wait for user visual feedback; do not commit/deploy unless requested
+updated_at: 2026-12-07T22:01:11+07:00
 updated_by: codex
-NOW: HA TTHT Release has been built, deployed, and opened for user testing on CCU12.
-DECISIONS: Remove KSM; label bounded inferences. User authorized the current build and launch.
-NEXT: Await user testing; address observed issues and continue original-behavior audit as requested.
+NOW: HA TTHT source audit continues; no build or deploy in current pass.
+DECISIONS: Remove KSM; require evidence before closing unknown behavior.
+NEXT: Continue source audit; build only after explicit authorization.
 rules_full (global, 12 of 93):
 ! DECISION 2026-12-07 stk-adjust-minimum-one: In STK Lisp multi-adjust, SH, SL1 and SLCK accept integers greater than or equal to one when supplied. | user (English translation): "These fields require integers >=1, why does entering 1 produce an error?" | verbatim source: .ai-context/stk-input-rule-user-20261207.txt | why: user corrected the previous greater-than-one rule.
 ! DECISION 2026-12-07 stk-desktop-legacy-reference: Use the older KCS STK application as the HA STK desktop UI reference; do not use STK 2026 for this comparison. | user (English translation): "Old STK, not STK 2026." | verbatim source: .ai-context/stk-desktop-reference-user-20261207.txt | why: user explicitly corrected the reference application.

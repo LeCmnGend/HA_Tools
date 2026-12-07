@@ -82,7 +82,7 @@ internal static class StkFileReader
     private static Encoding CreateAnsiEncoding()
     {
 #if NET10_0_OR_GREATER
-        // ASSUMPTION stk-lisp-cp1258-provider: do not depend on host registration.
+        // Evidence: net10 requires the local CodePages provider before resolving Windows-1258.
         Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
 #endif
         return Encoding.GetEncoding(1258);
