@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ef1869fdb2f0612759cf371c0169d8b3412a441ca3993f0da51e4d75a432a332",
+    "MEMORY_SNAPSHOT.md": "636e6a14b58b62cb5539cc440c4a1ed103d06d064bf1abb051a0d1b6fa15e09d",
+    "STATE.json": "eb0d50c70bf8a2d6a4078a85e6c4eba4df0bcc6e7763376ef971151b34fb4c36",
+    "WORK_LOG.md": "18879227ce84dadc6434b16b3c94643917cbffa941640914604e20bf9e6f4824"
+  },
+  "approval_reason": "Compared all archive form inventories, 16 type paths and file menu mappings",
+  "before": {
+    "CHECKPOINT.json": "8fb7fb99712f32e5970b29e05e94e7bd714e3e72e4b56f3577e7721c58c71e39",
+    "MEMORY_SNAPSHOT.md": "916c5330a210ffb4c242fcbb41e866a98322138c468df35ee55daf2afc7153e7",
+    "STATE.json": "9da1236be81834245f8f50d71d926e5af858c65e0088f76b54b6c1c33c06cbfa",
+    "WORK_LOG.md": "1076ad6a328076a71b8d7082a091483a44ade60426636006a2219c0ece2eabe6"
+  },
+  "created_at": "2026-12-07T01:15:32+07:00",
+  "event_id": "stk-desktop-archive-coverage-20261207",
+  "finished_at": "2026-12-07T01:15:32+07:00",
+  "status": "COMMITTED",
+  "token": "627199c19ead47bd934675f84911efce"
+}

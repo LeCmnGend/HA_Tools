@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a950ceb37fa1e56e66103f10e68cea734e6d980dabb959c8e2810abdb7d51053",
+    "MEMORY_SNAPSHOT.md": "81c0623f53cd8f3994208779e87bc45e7067883b0e829ff364267f5f6ca5e77d",
+    "STATE.json": "6bcd9490a6f127089aa1ba885e14a86e2af2741559759df7836213bbbbb05e80",
+    "WORK_LOG.md": "277c65f64faa75fb3cc80379826f353aed009223bae2f2e63b8b339cae8dcbdf"
+  },
+  "approval_reason": "Verified user removed source folders, evidence destinations exist, and source syntax and formatting checks passed",
+  "before": {
+    "CHECKPOINT.json": "350698e2a7c9ee0882dba46e66d89e338327d6aecaffb34218b3caa822de21bb",
+    "MEMORY_SNAPSHOT.md": "c74c9ca0b8611833c0b74d0ba46549e8f1c9eed8fa11be6f58e23f1286c688c3",
+    "STATE.json": "20a80e74fa21352267b8173defcc95edf8f84fc198757f38211130fced97aaae",
+    "WORK_LOG.md": "4fc31fe417a7ae082decf035aa7b30fb0f149ce4ebd48b286077757df8d32609"
+  },
+  "created_at": "2026-12-06T22:23:21+07:00",
+  "event_id": "evidence-removal-user-verified-20261206",
+  "finished_at": "2026-12-06T22:23:21+07:00",
+  "status": "COMMITTED",
+  "token": "3af5368da58f4918ac6c25e8aea9f10a"
+}

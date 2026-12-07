@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk2-skip: Exclude STK2 from the current STK Lisp audit and do not implement or investigate its separate path. | user (English translation): "I already made a user choice to skip STK2." | verbatim source: .ai-context/stk2-skip-user-20261207.txt | why: user reaffirmed an explicit prior choice.

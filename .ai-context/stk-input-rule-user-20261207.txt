@@ -1,0 +1,1 @@
+các ô này điều kiện số nguyên >=1 chứ, sao nhập 1 cũng lỗi????

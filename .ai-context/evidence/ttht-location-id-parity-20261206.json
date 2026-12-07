@@ -1,9 +1,0 @@
-{
-  "source": [".ai-context/evidence/tmt-baml-extra-20261203/TMT_2023/frmMain.xaml.cs", "HA_TTHT/MainWindow.xaml.cs"],
-  "method": "static source comparison",
-  "original": {"save": "saveData.HuyenId = DcMain.SelectedIdHuyen", "load": "DcMain.SelectedIdHuyen = saveData.HuyenId"},
-  "old_ttht_behavior": "treated HuyenId as the selected row index",
-  "change": "TTHT now saves DistrictOption.Id and restores by matching Id within the selected province.",
-  "conclusion": "District save/open parity is closed; reordered or sparse district IDs no longer select the wrong district.",
-  "runtime_or_build": false
-}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9f8fea994dae81f5d50a73f3e321f459a613f494de88a8ee492e57abcf67d9a7",
+    "MEMORY_SNAPSHOT.md": "ff8252e55386310dcba45b0b56fb803c706088830625cb1128444d27347c9adb",
+    "STATE.json": "a362906610767fb14c30221a438ee4b1cb24d58c5088e8890c4c5172a23eb683",
+    "WORK_LOG.md": "17a47c79f18debb64bc74834794d9a7304a5d8c37b1d4e27e8ff6024e5a17e21"
+  },
+  "approval_reason": "Matched user supplied SH validation message and threshold",
+  "before": {
+    "CHECKPOINT.json": "10ce018a65e3451c5664907957122d177d5027ad637bacd6f5a564a9116ee027",
+    "MEMORY_SNAPSHOT.md": "244e19b515f5f7c97ff943dad7ec9ad68ffdc9c693a594b4ee3856f6a31cc871",
+    "STATE.json": "55d083554e6f70e9d5627855976866da800734d7a0d51397e3ca4e53606b407f",
+    "WORK_LOG.md": "cd2b5aed36a9c481fdbc5fd5c630e00151440017b0de0db29d1edafe954da351"
+  },
+  "created_at": "2026-11-27T22:52:34+07:00",
+  "event_id": "20261127-stm-sh-validation",
+  "finished_at": "2026-11-27T22:52:34+07:00",
+  "status": "COMMITTED",
+  "token": "b1a3542eae1f4e95b3d3ab6755a4640c"
+}

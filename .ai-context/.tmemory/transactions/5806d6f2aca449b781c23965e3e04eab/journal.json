@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6dcb719db64d40187061147959b3427d99db1e298c058744eb32dc0983e56031",
+    "MEMORY_SNAPSHOT.md": "d9c489d620ad0bbc679ef00c6dc19eeb59bd2802098678b7d1f558f190f941c7",
+    "STATE.json": "1c6a198eed50f9162b913a09e03178f964d5f861cd365f821d273ce43c4e88fe",
+    "WORK_LOG.md": "08b0cdf294c15659823b9625fa506b13c102482c315f70afba4b8005ec286f9a"
+  },
+  "approval_reason": "Compared STK source, shared crosswalk and catalog fields",
+  "before": {
+    "CHECKPOINT.json": "de0d2e5d89b3234632c1fa3c7bb1f44aacf63b4b07c4172288204f1392daca61",
+    "MEMORY_SNAPSHOT.md": "2ddfeb207433e0154e7922c77ae68433b848214760c44154adaa27c4a71c3645",
+    "STATE.json": "bc14989f46db1f5c12ad1e07103d25cd8da5a102ca6c369aad731837f3624980",
+    "WORK_LOG.md": "2fcc3075a93b36b5ad4c775fbeaf12fa4365fd5eb96bd1c26a51443d8fb06c95"
+  },
+  "created_at": "2026-12-07T01:19:46+07:00",
+  "event_id": "stk-lisp-summary-and-mass-20261207",
+  "finished_at": "2026-12-07T01:19:46+07:00",
+  "status": "COMMITTED",
+  "token": "5806d6f2aca449b781c23965e3e04eab"
+}

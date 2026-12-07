@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ccu12-conflict-web-priority: Resolve CCU12 conflicts using the current remote version; user states the web version is always the newest from the other machine. | user: "xung đột thì lấy theo web, ai bảo mày push chậm, trên web là tao làm trên máy khác lúc nào web cũng mới nhất" | why: user explicitly chose the remote version for conflicts.

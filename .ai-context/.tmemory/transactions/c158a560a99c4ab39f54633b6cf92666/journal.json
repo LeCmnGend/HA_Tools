@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7261d9cb41da51d47c02d74ca372c18bd948b755707e0c959fa1f3e4100fb25f",
+    "MEMORY_SNAPSHOT.md": "2b8b7792b060e5c652eace537b0d78da50dbb567fa881c9b5ff394d045996675",
+    "STATE.json": "6cbc411fdd119a7910d6472577e723c57c8d1a1ff74d6b5ef321781e83a201ba",
+    "WORK_LOG.md": "efd01415b60df454609d20b60dec36327e0b465215dee1beeb17c6275ab9a82f"
+  },
+  "approval_reason": "Audit main UI actions",
+  "before": {
+    "CHECKPOINT.json": "8998d3bfd5255e88def6c3680f8dde76ac2b6d81d00d693a6e8fe2af0ee4c455",
+    "MEMORY_SNAPSHOT.md": "9e4e276d03f07564089031689a8d872ed3ba1db5e27f70e63d61daa1d0945f1b",
+    "STATE.json": "a931705de103f4847dade97152f69bddcf22d7b2928c930f645151e9dbf270c6",
+    "WORK_LOG.md": "6fbdb029f48872488bd1fe70dfdb39bb6726c27e5ba434ae2810edc09adb1383"
+  },
+  "created_at": "2026-12-07T01:40:55+07:00",
+  "event_id": "stk-desktop-main-controls-reachability-20261207",
+  "finished_at": "2026-12-07T01:40:55+07:00",
+  "status": "COMMITTED",
+  "token": "c158a560a99c4ab39f54633b6cf92666"
+}

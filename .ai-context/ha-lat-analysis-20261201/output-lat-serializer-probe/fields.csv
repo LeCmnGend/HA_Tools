@@ -1,3 +1,0 @@
-﻿"stage","token","name","declaring_type","field_type","is_static","read_status","value","err"
-"after_init","04000719","Config_Limit_B_for_SecType_BarNum","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","System.String","False","NO_INSTANCE","null",""
-"after_init","0400071A","Config_Limit_L_for_H_BarFi","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","System.String","False","NO_INSTANCE","null",""

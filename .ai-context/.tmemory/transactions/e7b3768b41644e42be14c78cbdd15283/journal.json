@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7e8fddc6a0bd1b163b3cdeb7a5db59c84990ed4aef514caa204d7bc511e55865",
+    "MEMORY_SNAPSHOT.md": "8d0f4234d5d6c00efadd9a04419fd5c4b4890a4897e9c5cc0573daa485e287a2",
+    "STATE.json": "647f0d7e9b8605fb04271e448502bf3599f04b962eb5b0bc10cf59d037075537",
+    "WORK_LOG.md": "14646a5489a5d2b6ac408f37106b3b0b91f4e2aca0cf08d21f36351c3cfb9fe0"
+  },
+  "approval_reason": "Verified both destination directories and reviewed the protocol routing",
+  "before": {
+    "CHECKPOINT.json": "2d37b1e49024f612e7dfb344ba51c64615a400128c39ee07ff4176c5761792f6",
+    "MEMORY_SNAPSHOT.md": "ff8768dccb1dcbe837f382cd4749591d15f7bf6ea41831fd3e2e1837a669334f",
+    "STATE.json": "d4f42321970770c2de19544a130b0af270f35daff12d178870dcd00ae5980fbe",
+    "WORK_LOG.md": "42c1c49551625520d1ddf61c8d727bd387cdc5436cae17c877bff3c865a11aa9"
+  },
+  "created_at": "2026-12-06T22:18:55+07:00",
+  "event_id": "git-evidence-routing-protocol-20261206",
+  "finished_at": "2026-12-06T22:18:56+07:00",
+  "status": "COMMITTED",
+  "token": "e7b3768b41644e42be14c78cbdd15283"
+}

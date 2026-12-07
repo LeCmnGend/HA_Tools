@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c2296908eab16431815c303eef13b831e4b08d265faac568536e03dfce098d7d",
+    "MEMORY_SNAPSHOT.md": "6f94c302b6406db15d3961a25aed88b66ccb03ef85a9ceaeffe0ce0ab9de4b44",
+    "STATE.json": "4aceae7d45484fae0e40e3080f8b333ed1bbdb085f9888f17b90f3edcbd1ca5e",
+    "WORK_LOG.md": "945c6c84648a4a1845e2aab06a31d74ecdf328e068040b1a648fd5a8757b1a43"
+  },
+  "approval_reason": "Verified Release build, matching executable hashes, and responsive application window",
+  "before": {
+    "CHECKPOINT.json": "ad0796e65a1dcb4701b307b9189dbdd3389cb9b8b074946ed4a607769bbfb8d9",
+    "MEMORY_SNAPSHOT.md": "2cb5931953de42302bf50612c0a818b152f661e5e813ebb0a58ef9e736ef75be",
+    "STATE.json": "4e1bd35943e5bc43b25bec7091644bf4bcee94f7a666ba15e237320b72b322aa",
+    "WORK_LOG.md": "314e5c35c2b961a60b36f0f17999fa5f45a2dca75c071c67a5d2acd00c624dd8"
+  },
+  "created_at": "2026-12-06T22:12:31+07:00",
+  "event_id": "ttht-release-deploy-20261206",
+  "finished_at": "2026-12-06T22:12:31+07:00",
+  "status": "COMMITTED",
+  "token": "b481ac56ccbe407c82ff49f1a3e8e5a7"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bbdb6f8f266396871b2c6bb397891484059b126b4f90b6380fa63b0935572c31",
+    "MEMORY_SNAPSHOT.md": "48f10ec5e0116137513d1ba9984c820090b3a48e74ce222905fd4ac686b53edc",
+    "STATE.json": "c5e392db374aedb3f6037e35f214323d34459924e2b8f9d4fd381c56b2aaa131",
+    "WORK_LOG.md": "0940db0f85e37381d41c9a71b605608f49bdc922c4e1c9d536d13e614e1190a3"
+  },
+  "approval_reason": "Compared CTK count derivation and STK row creation formula",
+  "before": {
+    "CHECKPOINT.json": "5b02063da0ba791d2975650b0010a84777be748df26edf2b57c074866b8b5960",
+    "MEMORY_SNAPSHOT.md": "808c7dc2e4a551079ea63cd880db8312b629f87efa41da0377910d8975c1b5e3",
+    "STATE.json": "eeb8031e8e2d5ed68747356fa2b52ae90189aed1a80670a11edd3fcd3f475e17",
+    "WORK_LOG.md": "8f02a74ad9556ef235ce1407496dbced7e5d227e23efabe548bc0bbc466d08d0"
+  },
+  "created_at": "2026-11-27T22:45:31+07:00",
+  "event_id": "20261127-stk-single-recalculate",
+  "finished_at": "2026-11-27T22:45:31+07:00",
+  "status": "COMMITTED",
+  "token": "57f361e2c513480ca868fbcb95a4250d"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5d912f391ea0386c5be02b70e940b0fdbaa3808e4ad621bc4940f4b3fd758fd4",
+    "MEMORY_SNAPSHOT.md": "7938ba44fbbaadb1ef458eafa327ec4c3c01721d51836205c70aab35f7cba97c",
+    "STATE.json": "73c51aca89b68a880004eedf15c73984f62540ee71e314de45e017c82dc3050d",
+    "WORK_LOG.md": "81abdfef4f44a5f7e91b4c5dd2632341af90bcce0188f55295cf3676677ecb4d"
+  },
+  "approval_reason": "Record external Sandbox state without altering it",
+  "before": {
+    "CHECKPOINT.json": "1c54200fc40e790f5b242d678e799a74ba2f052744a3bbb16db07f18ecdc2fab",
+    "MEMORY_SNAPSHOT.md": "288bdbf81b532beb4a8b6239c320cddf60182cea9793e744ca6543d0e8c82e9d",
+    "STATE.json": "1283dbd82169af83f70c0b4e4cd4b9cab3df337f2a444b9a668827a79b450b0f",
+    "WORK_LOG.md": "4670b33b2ed8d1c49a256b67868ec8262dabe10a94d8c7690da4fa85f3029d28"
+  },
+  "created_at": "2026-12-07T01:48:53+07:00",
+  "event_id": "stk-sandbox-other-session-20261207",
+  "finished_at": "2026-12-07T01:48:53+07:00",
+  "status": "COMMITTED",
+  "token": "37135b91052c41be91a21223166f0f98"
+}

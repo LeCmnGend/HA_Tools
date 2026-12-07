@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2380edc36478a543dcb6aa14a628ca994c5897d728352a658cd5edc777640771",
+    "MEMORY_SNAPSHOT.md": "46b0678fc3b15a3012a4dd7746ce3c64010d7a9452781348bfef12f4273ed2d2",
+    "STATE.json": "4775f0ad57cef63cbf799e31c63d91c471473924df867d6bd3c96e5f74dfb846",
+    "WORK_LOG.md": "4056a1514be4e2d8e713351d9dd65dab7bd780e85fdabed9571c027dbf58c845"
+  },
+  "approval_reason": "Traced CTK rounding settings and corrected fixed and default precision paths",
+  "before": {
+    "CHECKPOINT.json": "7ea5803edf9b30e649900ace371beb5eda29b24966e3aba05d04f4e945586604",
+    "MEMORY_SNAPSHOT.md": "0e1b433bac45b1546912cc68ae2b03f5e365c3e197bd542f5b533c4c452683f3",
+    "STATE.json": "35209b1aa9ea87121d9ab734090d9337e897663c03475f09a2ff3f9144d613cc",
+    "WORK_LOG.md": "abfd53c2f619a6748f2ea8c3f22327b02485872b1686936d72404cc6e63f24a4"
+  },
+  "created_at": "2026-11-28T00:13:52+07:00",
+  "event_id": "20261128-ctk-config-rounding",
+  "finished_at": "2026-11-28T00:13:52+07:00",
+  "status": "COMMITTED",
+  "token": "552e5de4081a4dba8a10e5a5ff93cd4c"
+}

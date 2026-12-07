@@ -1,9 +1,0 @@
-RET conds: brfalse@434=F[pop ldc.i4 0 br T20 ldloc.s 2] ; beq@74=T[ldloc 5 switch T271,352,355,432,141,470,524,327,179,98 ldloc 5 ldc.i4 16]
-     calls: clsFunc_File.Load_File_Ex_to_String > p1q9w6un2MD4V1hlIQ2.TbI3vXBX4T > oMu6jVbdhHEH79DDhU.iX38Xvt6D > KCS_DATA_Tag_Object.Get_Value_by_Tag > JXSDRs9MRdFcHtdMy9L.TbI3vXBX4T > oMu6jVbdhHEH79DDhU.iX38Xvt6D > KCS_DATA_Tag_Object.Get_Value_by_Tag > JXSDRs9MRdFcHtdMy9L.TbI3vXBX4T > XX48wr44A34woXuvMiq.TbI3vXBX4T > jw3iYI4Hjyk1FGxkxbD.TbI3vXBX4T > ePfCmh4tyND9IKmtPFL.TbI3vXBX4T
-RET conds: brfalse@434=T[pop ldc.i4 0 br T20 ldloc.s 2]
-     calls: clsFunc_File.Load_File_Ex_to_String > p1q9w6un2MD4V1hlIQ2.TbI3vXBX4T
-dispatcher 20 states 10 explored nodes 139
-states reached [0, 2, 3, 4, 5, 6, 7, 8, 9]
-states NOT reached [1]
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 2

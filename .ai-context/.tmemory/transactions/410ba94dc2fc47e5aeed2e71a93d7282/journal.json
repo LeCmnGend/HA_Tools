@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "18abf16fb15ba5af0980a1f607472c8286127d278cc2343036d2c48534511e26",
+    "MEMORY_SNAPSHOT.md": "caaf68c40991ac13ea2b8b7d0a3aa51be9a9d569ef1b5b54ee50db76c0997316",
+    "STATE.json": "18c624d4fa4333752bfaf9541e7503dbbfb1411152f1dae98ffe8727cb7b3c53",
+    "WORK_LOG.md": "29080c12e3eb0c932f02ba8ccb9b0ecf4f7fa78380dcdadbb44eb6def294448e"
+  },
+  "approval_reason": "Compared original static insertion routine and shared crosswalk with reusable HA editor and writer",
+  "before": {
+    "CHECKPOINT.json": "e63e781bcf429b697f864b2a1e714cdc4f5f72c4d83e9b7f9a3c9d8a7dad29cc",
+    "MEMORY_SNAPSHOT.md": "71993001cf857403edac0c5f1ee4b36464ef6d86ee1b3fbe6111508dcbe872ff",
+    "STATE.json": "d62b011f552220f33c3aa28e233e3b9e400dfc8d15bc60b8aeec99627c788a6f",
+    "WORK_LOG.md": "73493f8eb2e956cb1d1c64aa09e80de128d74cd705c18ab1d199bb6b5e12f277"
+  },
+  "created_at": "2026-12-07T01:18:11+07:00",
+  "event_id": "stk-lisp-insert-fallback-20261207",
+  "finished_at": "2026-12-07T01:18:11+07:00",
+  "status": "COMMITTED",
+  "token": "410ba94dc2fc47e5aeed2e71a93d7282"
+}

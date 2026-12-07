@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7ea5803edf9b30e649900ace371beb5eda29b24966e3aba05d04f4e945586604",
+    "MEMORY_SNAPSHOT.md": "0e1b433bac45b1546912cc68ae2b03f5e365c3e197bd542f5b533c4c452683f3",
+    "STATE.json": "35209b1aa9ea87121d9ab734090d9337e897663c03475f09a2ff3f9144d613cc",
+    "WORK_LOG.md": "abfd53c2f619a6748f2ea8c3f22327b02485872b1686936d72404cc6e63f24a4"
+  },
+  "approval_reason": "Release builds passed; deployed files matched build outputs",
+  "before": {
+    "CHECKPOINT.json": "9ab5be42ffef28d304226339bb8a57e1a682af8588f6a4ea99093ab5dc147ba6",
+    "MEMORY_SNAPSHOT.md": "dfee2fb2095802d7bdc78c136e86ebe4bd98dc698ada8c33aef9d0a40f1284a9",
+    "STATE.json": "7fb5cb9527be6fa05e0acd0c8eccbcfacf7d46d403e2ffd72dd6eaeb6b547362",
+    "WORK_LOG.md": "fd3b8b866490bcaa5b77dad93572ca470e8f19ab139c8b5e1e891c07443c9bfe"
+  },
+  "created_at": "2026-11-28T00:10:43+07:00",
+  "event_id": "20261128-stkconfig-build-deploy",
+  "finished_at": "2026-11-28T00:10:43+07:00",
+  "status": "COMMITTED",
+  "token": "5732c534272746ac98f3a4d71cd125ca"
+}

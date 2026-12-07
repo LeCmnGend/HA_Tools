@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0b5f7ac2e17414b06a6e422481b4861543d29da08611184274273c43a0442263",
+    "MEMORY_SNAPSHOT.md": "e004bd42d304baf26b1e886a332d166c47bc4b808dc3efe45f284a71b61006dc",
+    "STATE.json": "e932bca4ca7cd50e37505df2fa3b9582c79bd33a619ed91955cf8df64b2fa386",
+    "WORK_LOG.md": "528e4912c2a194d39da41949254aa58a2e3fc14ad25e86827d2dfb62887797f5"
+  },
+  "approval_reason": "Reviewed the requested close control and border changes in source only.",
+  "before": {
+    "CHECKPOINT.json": "5e18ef5728e62490fda79c7182f47885338aad0b33cc23f27fd259c62c980aba",
+    "MEMORY_SNAPSHOT.md": "5a4cc1d2ff9e9a2f46da66b839b660dc32ac78f21d3ad2da03b94b513a3d1cbe",
+    "STATE.json": "376d4f102473213dd4eb31222698e2b3922c6104c21ea90f34948e24d6f2f3cb",
+    "WORK_LOG.md": "1c26eced1e57472b083eb9465e956843070ed595d4c793227220491845664aa8"
+  },
+  "created_at": "2026-11-26T23:08:51+07:00",
+  "event_id": "ha-config-close-and-border-20261126",
+  "finished_at": "2026-11-26T23:08:51+07:00",
+  "status": "COMMITTED",
+  "token": "0b0caead6f374118b658e47d52ac8aaf"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f67bb5850851c5578eda8cd81652f6746d05169f724b211ccbd1c6533874859e",
+    "MEMORY_SNAPSHOT.md": "b8c35e7989bd59b7c95f24c2609fe05d8062a758cc00fe8ed54bc1ea1da69972",
+    "STATE.json": "83c95b50e50aef0245ecef1f5dea15b0e57836fa6189372a01e64a54b7dcdf01",
+    "WORK_LOG.md": "7ddd3be270b66c0673cae5e168ee8469f4e66448c4b974973d88d02ddc697b5c"
+  },
+  "approval_reason": "Release build succeeded and deployment hash matched",
+  "before": {
+    "CHECKPOINT.json": "a3c00702db3433f8e7ce62e40baab5fadc7a91f12151830403e807ba8740ecf1",
+    "MEMORY_SNAPSHOT.md": "85262c580c74e09afc7998b65fc049685c0734c7c6acb760ba208c89e95982ce",
+    "STATE.json": "38ca91a173a8e27720cd64ab77741619ca7070c83747e5425a181fe4cc15a01a",
+    "WORK_LOG.md": "f9a7ea04371bd578384d424417e1e3981136205c60748ea68f077f6ab05f7914"
+  },
+  "created_at": "2026-12-04T01:06:33+07:00",
+  "event_id": "ha-config-deploy-20261204",
+  "finished_at": "2026-12-04T01:06:33+07:00",
+  "status": "COMMITTED",
+  "token": "a23cfd1c466e4c22aa75f0b6b3b6f51c"
+}

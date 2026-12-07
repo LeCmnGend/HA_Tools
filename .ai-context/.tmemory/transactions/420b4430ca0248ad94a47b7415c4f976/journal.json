@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "94fe9688678e1fff4138e29effec1d3c39fbf8c410fab4dcfac18ff1e93367ad",
+    "MEMORY_SNAPSHOT.md": "3e7373ac945cb37493831083c8383f8f75b399eaa53567b7de7734582030ad27",
+    "STATE.json": "3d5a2caea1a53de4b49aecef4e7bd17f8657886f60875f7518ca1918bec46796",
+    "WORK_LOG.md": "b40b182860430e96e6e896aba69e088beb551f2ee0399a2fc01494fdd9fafb85"
+  },
+  "approval_reason": "Reviewed same-hash sandbox formatter and mass sample results",
+  "before": {
+    "CHECKPOINT.json": "f00dc9f58fb3eafffb6cbe03a7af0c57d9a006d39e84e8bf8cf044686322960d",
+    "MEMORY_SNAPSHOT.md": "627ca6a5ae389dbdc53fd80b1ca567167aad42e552db473be9743554eecf0668",
+    "STATE.json": "bf49d1fd2a64e9da6f8b99718319076bc4921433d8d95fda414b654e8b7a6794",
+    "WORK_LOG.md": "61d237ce7b1c7ed62b68ac0e81720e5bf221eb0febec0e362d1a6e3730de682f"
+  },
+  "created_at": "2026-12-07T01:29:51+07:00",
+  "event_id": "stk-lisp-zero-size-probe-20261207",
+  "finished_at": "2026-12-07T01:29:51+07:00",
+  "status": "COMMITTED",
+  "token": "420b4430ca0248ad94a47b7415c4f976"
+}

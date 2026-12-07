@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ced296a1ef571f6428f2c6806d391786f6a4212993f9779ed31cb3f77fa3c238",
+    "DECISIONS.md": "82650fcb2318793f478b497edf16759c90a5e2c4a481193a9a50b82834723d63",
+    "MEMORY_SNAPSHOT.md": "29808abd6a57be9c1e336f33b7185abe0c07071723f30e881655d17c99fb35d7",
+    "STATE.json": "9c30c66f4554c0b420697906bd9c3640be9b5d901dcf42b937836e95d87cd302",
+    "WORK_LOG.md": "f6ba7c0dca0cec58383fcc19734c05c4a123389400104b1b738ca0cb2be569ed"
+  },
+  "approval_reason": "User directed preservation of unproven existing behavior",
+  "before": {
+    "CHECKPOINT.json": "65a99042d5c960dc06752417aa0ec5ec34d8101ac061d8e0abfb6e10369e30b2",
+    "DECISIONS.md": "23d07771d58189f70fb115eb0b5313f4d796605e803a472c9993540cbcd86ff2",
+    "MEMORY_SNAPSHOT.md": "43e7d11c1eabf0a304aa12c73a4a4d9274d92b0865b5ddde0f8bbdb02b129fa9",
+    "STATE.json": "7e449211044d484afcc5fbfe2b827a8b0da518aa8fbc64c05ac347985446ea27",
+    "WORK_LOG.md": "6f12fd0677225e5f9657514462ed51e0a0b83a62d95f6a097107562a35507c38"
+  },
+  "created_at": "2026-12-07T01:17:24+07:00",
+  "event_id": "stk-desktop-preserve-unproven-20261207",
+  "finished_at": "2026-12-07T01:17:24+07:00",
+  "status": "COMMITTED",
+  "token": "3dad058c4616481b875f33717966acbf"
+}

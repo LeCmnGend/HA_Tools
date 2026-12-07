@@ -10,3 +10,9 @@
 - Windows feature-state verification is blocked by DISM error 740 because this session is not elevated.
 - Static location parity is now closed for the recovered evidence: `KhuVucComboBox` splits the original district area list, preserves saved `KhuVuc`, and falls back to the all-areas sentinel. Runtime DPI/layout remains unverified.
 - Static material persistence parity is now closed for the recovered evidence: shipped default rows are read-only in the editor, and `Material Custom.mat` receives only non-default rows. Runtime file replay remains unverified.
+
+## Corrections 2026-12-06
+
+- The earlier instruction to keep a disabled KSM control is superseded by the explicit user choice to remove KSM from HA TTHT; original protocol research remains historical.
+- The earlier statement that TTHT displays only a fixed area TextBlock is superseded: TTHT has a conditional selector and all-areas text; exact QC grouping and runtime parity remain unverified.
+- The earlier claim that static location parity is closed is superseded: original HuyenId is a selected index, not a district ID; district grouping and sort remain provisional.

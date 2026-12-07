@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d38969e3614714fd4eea40198c45f03fa8c8d5e2fa7b480ec8db19fae831896c",
+    "DECISIONS.md": "81b9e196d9d980e9b677fbd34332a997e3a3e73c644aa99713063b5e6e850046",
+    "MEMORY_SNAPSHOT.md": "8efa8124f7df6bfcf09c95ccee8f020ffd6ebf6708fc1f4a8955b4207a29e71a",
+    "STATE.json": "eedfb3d5979f2c4302b47d21c945734e2c55b753d6bc8a5816f51e68a2639a0f",
+    "WORK_LOG.md": "ba6f37c3c02aa191323957847aa8edd05201e61adf23e002549f8caea3fedf22"
+  },
+  "approval_reason": "User specified investigation order",
+  "before": {
+    "CHECKPOINT.json": "d1bf0223c20932370786552293b2d6267ae04a918bdb7db1019935995954b8ae",
+    "DECISIONS.md": "7cc480f7113377d7efb40f3bb294132aac20ebdc99cb8d7d3dea9f9d3f19ebe8",
+    "MEMORY_SNAPSHOT.md": "07a739f954a3e4dbdd6fb7bb657cff7196371311146de92af2955a02238e7a76",
+    "STATE.json": "5d5eeee62de8b10bdcdc330d4b185ec9c0d39fe590c560deb67677fd8b54314a",
+    "WORK_LOG.md": "a498b97cc0ec375da362c620b6751af07869a2030aa6a34290cf7f4196dfab31"
+  },
+  "created_at": "2026-12-07T01:43:41+07:00",
+  "event_id": "stk-static-sandbox-inference-20261207",
+  "finished_at": "2026-12-07T01:43:41+07:00",
+  "status": "COMMITTED",
+  "token": "2b6a2f6a985c48bb904733acaa342ead"
+}

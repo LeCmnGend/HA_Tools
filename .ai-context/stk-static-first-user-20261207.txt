@@ -1,0 +1,1 @@
+dùng toàn bộ tool chung + từ điển giải nhiễu mà làm, ưu tiên giải tĩnh, cái nào không giải tính được thì mới dùng sandbox

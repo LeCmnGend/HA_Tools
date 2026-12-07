@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2d92215106a244ea5210175a618776403cb90d9bae3bd448559f24ba80a183da",
+    "MEMORY_SNAPSHOT.md": "b67a10d44a406dfb1e0f62801c901d8b64b5f026f4cd85db5eab0c056374c670",
+    "STATE.json": "d262e3c1e1d5e1693610d7d95d0ca5aa54227920277a3a7fc2f3bef156b38137",
+    "WORK_LOG.md": "432fb18743162f62b00e0880c88af5f5f02997ddecee1804b9844215b95dd349"
+  },
+  "approval_reason": "Record the source dependency fix and successful rebuild before replacing the test package.",
+  "before": {
+    "CHECKPOINT.json": "3320def1734eae502324c4299cc5e79a3b475497ce5e90c781e1aa8acfa99e12",
+    "MEMORY_SNAPSHOT.md": "17f23cf5e12e9601acbb0f78de212f4ae5a76a0afd72194bc1f6e16e7fac7258",
+    "STATE.json": "f81699e8e968f92ba919d52cd7b8d9c1cfb4d8a2b5eb46a64eeac990ff4da513",
+    "WORK_LOG.md": "d1b59fe30e9bdd5c6eb5058cf8b5a8391e1f595f12b77f053dd429e9fd9d919f"
+  },
+  "created_at": "2026-11-24T21:59:46+07:00",
+  "event_id": "codex-ctk-desktop-missing-material-deps-20261124",
+  "finished_at": "2026-11-24T21:59:46+07:00",
+  "status": "COMMITTED",
+  "token": "ddabd5ec7d584cf78aad81c4592ec2ce"
+}

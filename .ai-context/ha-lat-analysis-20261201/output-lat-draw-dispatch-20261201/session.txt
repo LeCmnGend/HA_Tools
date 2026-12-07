@@ -1,6 +1,0 @@
-DLL SHA256: 712912670DA35926048D2F4246398F44DD9C94B0D802B309147B27D6419086B6
-Rows: 4
-Call culture: en-US
-after_iX38Xvt6D(34902) returned: KCS_VeLanhToEx2 
-after_iX38Xvt6D(34868) returned: KCS_VeLanhToEx 
-after_iX38Xvt6D(34938) returned: KCS_VeLanhToEx3 

@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6ea45beec33b8e51ffc45f175c8bcdf4a5344ecce50ec25241f32f44e11a0c14",
+    "CURRENT_HANDOVER.md": "c3ac8107a615f858fe7a24746676123fcdca48e964a24c061e45ee46dbc81131",
+    "DECISIONS.md": "a0e629588bf066ac9c43c45f8d4949810a721588bbf2708647c6153a8de2de9c",
+    "MEMORY_SNAPSHOT.md": "d25a8ee66b55da1b20e359932d346d9374a3214d579879fecb84a7d1c4834f97",
+    "STATE.json": "02d2b08262a5de2f6a0d9e8aab5f20c30cb4b171899d000f5ad73466588d7ac4",
+    "WORK_LOG.md": "1b121a235f29a5f0abf38a1ab7527e331f1b943b187c667f33be4bb51777ca54"
+  },
+  "approval_reason": "User explicitly defined successful HA_CONFIG build as immediate deployment and requested the protocol update.",
+  "before": {
+    "CHECKPOINT.json": "b820ea27ba85dd3cc1a2c8eab6a9c15d1b559707e1300c7d1df7520e6314d4c5",
+    "CURRENT_HANDOVER.md": "ad4187d675cae5950e3c342e3cd6718cf27761b991a2b418b5d3e86e203bb37b",
+    "DECISIONS.md": "88b9eab66c4912098b6e04803ff250a4908deb163710371c60c167cd35716465",
+    "MEMORY_SNAPSHOT.md": "03da785c5f1fcf02d1250de6524a53ee43fdeec439f610d332d3ecf692c9c996",
+    "STATE.json": "b9c85ac35a44715445cd005b8cdf816a0872deaaf2e5aa45d946258aa7b35014",
+    "WORK_LOG.md": "39825cdc58e25c27b59948fd9151b95b65fd021430caffd337d9a35dbc0a72d1"
+  },
+  "created_at": "2026-12-04T01:13:13+07:00",
+  "event_id": "20261204-ha-config-build-deploy",
+  "finished_at": "2026-12-04T01:13:13+07:00",
+  "status": "COMMITTED",
+  "token": "0b00cdd4bb8f4ee8b642f13d7dd6f21e"
+}

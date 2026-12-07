@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a20c54dbfefdd212eb788fb0db7d03d65556cb941e8541f538ee2b658cc592fc",
+    "MEMORY_SNAPSHOT.md": "f32421766c8baea5aae197a490cc391a18d51bcc74d37a5c757e8fd4a25aa4b1",
+    "STATE.json": "09d7cd9a23e99af494ae6799c8e5a2cda47c2627d2a9c1097d1e6541f93e58a4",
+    "WORK_LOG.md": "a09f9b415977b303a80bb232aa7e0750b2d2aac403c6538a41c918c7746d67dd"
+  },
+  "approval_reason": "Record user choice applied and dictionary correction",
+  "before": {
+    "CHECKPOINT.json": "fb04fbabff97cdea5a4ea992b47c5dfb87b752fff806905e83371a86f42a0dfd",
+    "MEMORY_SNAPSHOT.md": "61fc1d5a151509d701e242cea8fbcf63c64a890cbcc1e5c7f5e9e6dfa6c2e3a6",
+    "STATE.json": "91b9bf3d65da29ab31e4f219339fc4ad245d550dda371e9d94a73a7e18fb9829",
+    "WORK_LOG.md": "bd8050d3fca8eca3c1401e034e9320f9544a37d695c7eb217aeace96bc1302e8"
+  },
+  "created_at": "2026-12-07T01:45:08+07:00",
+  "event_id": "stk2-skip-correction-20261207",
+  "finished_at": "2026-12-07T01:45:08+07:00",
+  "status": "COMMITTED",
+  "token": "a5886b2dc1ac4dd38596f94053b8f835"
+}

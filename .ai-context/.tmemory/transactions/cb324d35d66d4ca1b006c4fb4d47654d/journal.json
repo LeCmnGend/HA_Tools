@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "da05eacb3b19abe478012428eb7c99c7563609e28edd077290f05c750eee1971",
+    "MEMORY_SNAPSHOT.md": "f1767f288e0db249aeb083d2d0a24cfee8c94684537e41f43c22d97e08dfb7f5",
+    "STATE.json": "732534bccb102c2eb79da04c769c8e93178f62e40fc94aaa39cf6f9dd50fe4ea",
+    "WORK_LOG.md": "67e042afec986bc8909275e626d7e0dbea85c32c7940eea57cc065202573c1e4"
+  },
+  "approval_reason": "Record static original command distinction and provisional scale/size display",
+  "before": {
+    "CHECKPOINT.json": "5776c0f8c76e917d3cdbd2ba6916c38df406582c8519cdf64af15fe5284c6619",
+    "MEMORY_SNAPSHOT.md": "d827d5f5a2f16ec1b2ab5de79f4e2eba9956784fa7fadf39476505a19444d504",
+    "STATE.json": "ace28cb5a8e0dd5a8f8bcdf839ac8ef239a2cf97db055f195291de9df30c095a",
+    "WORK_LOG.md": "01095f0128be03ffe5587d747841d8b76b6040fcffdfdd66e365732d69969887"
+  },
+  "created_at": "2026-12-07T01:43:27+07:00",
+  "event_id": "stk-static-alias-scale-display-20261207",
+  "finished_at": "2026-12-07T01:43:27+07:00",
+  "status": "COMMITTED",
+  "token": "cb324d35d66d4ca1b006c4fb4d47654d"
+}

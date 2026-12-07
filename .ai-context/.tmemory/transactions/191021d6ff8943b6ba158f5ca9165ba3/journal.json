@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a75d031a1a4bb5718069e7da8f63daab1aabaa3deabcfe710a25bdc3a04844d2",
+    "MEMORY_SNAPSHOT.md": "59ba84293a9e7b2677336ae1297ae02cd7e25a6594a8431bd7d557cd59902b54",
+    "STATE.json": "17297e9b948b654048707ca52ede6062b6ea3b797cc3b7f59d0b075dac5b210b",
+    "WORK_LOG.md": "6c13890e722fce0db7d7fc95301c408bd3d4b64412e6e047a0acb7772299bc5f"
+  },
+  "approval_reason": "Compared managed binary identity and extracted original dialog and handler against current source",
+  "before": {
+    "CHECKPOINT.json": "4627acbd5508e098ca206b3429150d063dec70fb167aa41d22dc607bd2116771",
+    "MEMORY_SNAPSHOT.md": "8ba3d67a2ea49d119dbd880627cad162494908a651dae88d178ce74fca740807",
+    "STATE.json": "482fa9d526abc1f293d2ca1b362eb65c740cee4d48652d323fe3c7234d167c65",
+    "WORK_LOG.md": "cb998e12ed1f74577d8150f54d8a28c85c0d0ad834a9635919ed4a2129eb9819"
+  },
+  "created_at": "2026-12-06T22:14:44+07:00",
+  "event_id": "ttht-live-load-dialog-parity-20261206",
+  "finished_at": "2026-12-06T22:14:45+07:00",
+  "status": "COMMITTED",
+  "token": "191021d6ff8943b6ba158f5ca9165ba3"
+}

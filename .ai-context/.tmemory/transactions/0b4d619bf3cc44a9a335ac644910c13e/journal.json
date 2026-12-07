@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5e93ec0c240763e7e416dada5b6ea39cd067236420c00a10d08e53bfaf333861",
+    "MEMORY_SNAPSHOT.md": "978a29bdb246cf50e7b1c8d8a7c4561b993e65d1704747d70059ff3d04776a55",
+    "STATE.json": "640dbbeef6c583aad05f91fedf6420c6e67372b6526babb08ca7230522901cad",
+    "WORK_LOG.md": "e836fcb37210dc0fb2420e452ab53854094b7a214b5250fb950b743f70c857b9"
+  },
+  "approval_reason": "Verified deployed PE has no resource directory and inspected current runtime icon configuration",
+  "before": {
+    "CHECKPOINT.json": "33b362fafb365ae2ff1e7302f852d3fdad2f3f8d977d1080cdb132338b2cb9dd",
+    "MEMORY_SNAPSHOT.md": "f13570040e7f8270c40d94337811fa0c23f4733e9a1a7e07b274580752c29dbe",
+    "STATE.json": "19fde17e6e25d6a2252487ce484079f6bb051ed4aa279f201a6f1e7571eaec7d",
+    "WORK_LOG.md": "b1f76bac9a705c67baf64c8c16764f16b4237a3719041871bd1ac704412887c9"
+  },
+  "created_at": "2026-12-07T01:04:57+07:00",
+  "event_id": "stk-desktop-exe-icon-20261207",
+  "finished_at": "2026-12-07T01:04:57+07:00",
+  "status": "COMMITTED",
+  "token": "0b4d619bf3cc44a9a335ac644910c13e"
+}

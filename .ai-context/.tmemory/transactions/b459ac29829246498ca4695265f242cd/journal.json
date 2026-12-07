@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e63e781bcf429b697f864b2a1e714cdc4f5f72c4d83e9b7f9a3c9d8a7dad29cc",
+    "MEMORY_SNAPSHOT.md": "71993001cf857403edac0c5f1ee4b36464ef6d86ee1b3fbe6111508dcbe872ff",
+    "STATE.json": "d62b011f552220f33c3aa28e233e3b9e400dfc8d15bc60b8aeec99627c788a6f",
+    "WORK_LOG.md": "73493f8eb2e956cb1d1c64aa09e80de128d74cd705c18ab1d199bb6b5e12f277"
+  },
+  "approval_reason": "Reviewed pinned STK dictionary, HA source, catalog data and archive fallback",
+  "before": {
+    "CHECKPOINT.json": "ced296a1ef571f6428f2c6806d391786f6a4212993f9779ed31cb3f77fa3c238",
+    "MEMORY_SNAPSHOT.md": "29808abd6a57be9c1e336f33b7185abe0c07071723f30e881655d17c99fb35d7",
+    "STATE.json": "9c30c66f4554c0b420697906bd9c3640be9b5d901dcf42b937836e95d87cd302",
+    "WORK_LOG.md": "f6ba7c0dca0cec58383fcc19734c05c4a123389400104b1b738ca0cb2be569ed"
+  },
+  "created_at": "2026-12-07T01:17:30+07:00",
+  "event_id": "stk-lisp-type-mass-designation-20261207",
+  "finished_at": "2026-12-07T01:17:30+07:00",
+  "status": "COMMITTED",
+  "token": "b459ac29829246498ca4695265f242cd"
+}

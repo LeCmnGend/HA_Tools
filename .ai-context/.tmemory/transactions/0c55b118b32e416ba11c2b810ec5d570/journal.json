@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "45ddbbb52d09cf7b107e16359ee6951b014f8007a51784e6b42b6471c3311f57",
+    "MEMORY_SNAPSHOT.md": "f881edfe4b73805e3745c7b4c0cd3c385cd18c7c454e586c9287c9fbd9dd6b58",
+    "STATE.json": "38137f6b6fb490dda662911cdb027b6f21d1e14c76d6fef2e2305b18ea94831d",
+    "WORK_LOG.md": "07deb27c6928ce1366b94490417d95edd0fbea61720c5a766e8c06272e14f2c5"
+  },
+  "approval_reason": "Verified four original icon hashes and shared C# parser",
+  "before": {
+    "CHECKPOINT.json": "56c42ec9fee45a1680944cb90c2396043a0457569555c54e30d5ca8c998459ad",
+    "MEMORY_SNAPSHOT.md": "f19d270cc018fe3d213760af112532aa30a16c64b1abb5d208201c7464c4eb11",
+    "STATE.json": "4b795f8ac9f5c048f6d55e00309848bc11c6844246f0c0c2969946a974e2c8a5",
+    "WORK_LOG.md": "83415845c0f7530093087236da5aa148d1b5b399ccca4de28834a4cc200c35b0"
+  },
+  "created_at": "2026-12-06T22:36:50+07:00",
+  "event_id": "ccu12-loadcase-icons-20261206",
+  "finished_at": "2026-12-06T22:36:50+07:00",
+  "status": "COMMITTED",
+  "token": "0c55b118b32e416ba11c2b810ec5d570"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8f75cc92cfd08de59617c8b0ca8b8fc0842177e338494900dc2bb9ed23e03141",
+    "MEMORY_SNAPSHOT.md": "17eef43f21a8fcff68e0bdee08442509e01462136dc97fc23b88572bf230c33d",
+    "STATE.json": "b6461989d801aebd3f15353e33dd11a7b31b28d2d7b7432eb87cab31ee24c2bf",
+    "WORK_LOG.md": "a1663f502632c58fb3e7bd8fe3b45a204b10a63054d77e1bb4e0925fbabe2bf9"
+  },
+  "approval_reason": "Compared STK standalone and combined loader and verified CUIX archive",
+  "before": {
+    "CHECKPOINT.json": "64a46795c6606381a99972d104caa61a8940ef0a8cf321d002ce9bac080ff595",
+    "MEMORY_SNAPSHOT.md": "6e5a74ae2fd883b5e073ce4dca338dfd2b9682ad30ba5eb339b0d77172343abd",
+    "STATE.json": "4ffe4d72293f5cdc5478add3ade912f64c7fb876aa487cb3f3919dbc40133ced",
+    "WORK_LOG.md": "9278d9ecd0634ddfc9a4984d06b11c9f59f08487fd6384fe66c4f3671e49d12b"
+  },
+  "created_at": "2026-11-28T00:25:07+07:00",
+  "event_id": "20261128-stk-independent-loaders",
+  "finished_at": "2026-11-28T00:25:07+07:00",
+  "status": "COMMITTED",
+  "token": "0c472be8d50744198ae00258bb5e2b21"
+}

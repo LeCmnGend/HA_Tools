@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6edb63de3032cd1cf7dcb177eea19041099d3eb39f5ee98de4c8772c38e031e4",
+    "MEMORY_SNAPSHOT.md": "a7f9e43c424eaea9b28ae8a40f1d275ff6587259759759a539dc3b0994e7b5d8",
+    "STATE.json": "100d81100fefa78144ac95bb27de8315416e8d0801873f2a9d25fdbc0e08e4f9",
+    "WORK_LOG.md": "5de7e9e94027e6182d3ee625d0206069e94e9770a094774d4bc6d38a8e3a263b"
+  },
+  "approval_reason": "Preserve identity and displayed mass after custom deletion",
+  "before": {
+    "CHECKPOINT.json": "8e13596b6eae11aaf9d300920eed3920d510fb391d9eb2f941a04630eceeb812",
+    "MEMORY_SNAPSHOT.md": "f8cf31f53668039d37e354fcbcda09c63f0cfeedb49601c4ba10ee554f487612",
+    "STATE.json": "405fb4b288cbfda72fffe342d3e479ed7f83084ff4fbf290083c3a719db79e70",
+    "WORK_LOG.md": "f4d3b72c19127cfc362b9c8a9f42aaffc8ed9fa3d048a418aefd7a90094b08a3"
+  },
+  "created_at": "2026-12-07T01:39:20+07:00",
+  "event_id": "stk-desktop-deleted-selection-20261207",
+  "finished_at": "2026-12-07T01:39:20+07:00",
+  "status": "COMMITTED",
+  "token": "76fc5ac487684fa992ffc11510c8dc67"
+}

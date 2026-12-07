@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cfc4511dab722636eaad638070d584fe62cb9fb721d064dea1d0c72bbcfab532",
+    "DECISIONS.md": "344d026ffbfb8c1ffb86ef936c68bafa55997fc2cc2d8d98e7a9f78ae29ba3a0",
+    "MEMORY_SNAPSHOT.md": "997ae6e104751e07b2a4973a464bdbdac584f252e1c7cee87bd6ca071f278fcb",
+    "STATE.json": "dcf617b7c4b4dd68c124fa4452492f01af6058f0579d6be73ebfb3f75fe51665",
+    "WORK_LOG.md": "2ec5866d0ebfdf8ef465090f43219882e0f6eeae2b0c0ac53a248f5a17f899d8"
+  },
+  "approval_reason": "Record the explicitly scoped WPF build and deployment order.",
+  "before": {
+    "CHECKPOINT.json": "bb867e9b115686df055900ca376139512a784c8a82eb025d068a3875df3271de",
+    "DECISIONS.md": "b15b6002b814c9b972b41d7e407361629f3ca82eabcbf62ab1d0e6eb40bc08ee",
+    "MEMORY_SNAPSHOT.md": "dbd3f6ce47f0c16d28f21bf0382fbeddeb09f666115536f4262ccd07d961b6cd",
+    "STATE.json": "e060f9d665ad2a2253da4a34b35838cacd30e916b608ed9b6d317421bca3f8cc",
+    "WORK_LOG.md": "23f5649a073069e85e4c25d84a1c0ce073c69c035a30ad16ed9a2d84a4a31ffb"
+  },
+  "created_at": "2026-11-26T22:55:05+07:00",
+  "event_id": "ha-config-wpf-baseline-deploy-order-20261126",
+  "finished_at": "2026-11-26T22:55:06+07:00",
+  "status": "COMMITTED",
+  "token": "b976237adeb04d73a8a367b3d44012fa"
+}

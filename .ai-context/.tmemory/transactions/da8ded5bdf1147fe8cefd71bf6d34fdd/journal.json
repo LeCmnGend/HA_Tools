@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bea1a3abbecdaed8639f338a971efc127243b9dc961407d286053e35b795f640",
+    "CURRENT_HANDOVER.md": "fa661237a2d3bc55f27c0c1033aca0af42b97231d113d9c9e6dd5f315f488939",
+    "MEMORY_SNAPSHOT.md": "d40ab23a968e60288f39074afd397628899c0d09aab27b67443d1bc05500e299",
+    "STATE.json": "93f4d138fbc9d0ef34042c5bbed22f7c248c4ed34b6826a25b87043f77629080",
+    "WORK_LOG.md": "bca74f4197e86d8dbc0c67604f1c96af6b16539ff3b545c0fc46eee7090740bb"
+  },
+  "approval_reason": "Built and deployed the AutoCAD 2024 net48 test artifact; verified destination hashes",
+  "before": {
+    "CHECKPOINT.json": "bb8a53aaa3279107f73d5125e5bb8768889dbf8cbaf5a88b74222a0b3589c460",
+    "CURRENT_HANDOVER.md": "1a00a1965c2863a72a1a71069dfa6029e3f646a6b70e124c979cee3b4f1b1693",
+    "MEMORY_SNAPSHOT.md": "0ab5e4ed191f2ff2cfa9d45254e9d644d766c765e585e1c75ff7d91a4646118c",
+    "STATE.json": "d0b063aeaa8a125593f5dd54979ea070962ad7a59435018d398fae978f3badec",
+    "WORK_LOG.md": "9538c703afb0104e88673281eebedfb67bc0b83ab962a714e6570469f00f3844"
+  },
+  "created_at": "2026-11-24T20:24:42+07:00",
+  "event_id": "ha-ctk-lisp-net48-test-build-20261124",
+  "finished_at": "2026-11-24T20:24:42+07:00",
+  "status": "COMMITTED",
+  "token": "da8ded5bdf1147fe8cefd71bf6d34fdd"
+}

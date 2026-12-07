@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b65d133e1e88752f5c1720062ac31f105b9fa3606da230a7beeb10ca047cf503",
+    "MEMORY_SNAPSHOT.md": "f36367ae08998cf39e9ed5340d60bd2ce4b9345654131f5009cdfa471e001892",
+    "STATE.json": "aae2308f7ff0c1803042686e16c0fbe3343dac8e3de88255eb57188d3b40f7b8",
+    "WORK_LOG.md": "1945f4d23bc9dd3c43d2d7a3e595ddb166cec1195d25e5df2efc8f1c6365f29a"
+  },
+  "approval_reason": "Explicit user request; Release build and deployment hash checked",
+  "before": {
+    "CHECKPOINT.json": "41b9df338c6d351c5f336c72dfab55167a59c9c5fa922846924acb5d26661ec5",
+    "MEMORY_SNAPSHOT.md": "d5d4d9a13ca99510ecf2b0899910571bc71ebe7fb72b1e739f26eadc36cce16e",
+    "STATE.json": "a25ebbc8638f746f8b4d084d998081070ab27573f12092429399bc073b904a0e",
+    "WORK_LOG.md": "49d0fd704fd0a8a94a85d20b7de5d8a85cf3a363fa40f02196b893c750a8e162"
+  },
+  "created_at": "2026-12-07T01:01:49+07:00",
+  "event_id": "stk-desktop-release-deploy-20261207",
+  "finished_at": "2026-12-07T01:01:49+07:00",
+  "status": "COMMITTED",
+  "token": "9c12b410a8b24d5a83c349bbf00f6fc7"
+}

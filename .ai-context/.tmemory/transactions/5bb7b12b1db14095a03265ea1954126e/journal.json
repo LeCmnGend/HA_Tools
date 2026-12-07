@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b93f4d6e7e2bf4316b92bbd45e89ffcfd25992f5ba73c360f87eb7ea5b587fba",
+    "MEMORY_SNAPSHOT.md": "6e5a58d495f01c45356ce78db883212b11598a1b2855b5963fdd9314ba9bde60",
+    "STATE.json": "663111a20105df676efa236006fbceafe3a80d3709c06bb9de26046638bbb238",
+    "WORK_LOG.md": "5c9b39c16c902b26947634be35f8b9bae453c4f36393d03b33458354bf3ca7f2"
+  },
+  "approval_reason": "Verified branch evidence hashes and preserved the one divergent file and backups",
+  "before": {
+    "CHECKPOINT.json": "a45ce664fa9a1ce163202760dbbb030d3d29ecc0fd7aecc7b2cbc9ef14d9a087",
+    "MEMORY_SNAPSHOT.md": "7c3e8b269c72645a6d5717d9c4d3c84929c2e7784742e432b742b7891afe54ef",
+    "STATE.json": "b9c85ac35a44715445cd005b8cdf816a0872deaaf2e5aa45d946258aa7b35014",
+    "WORK_LOG.md": "39825cdc58e25c27b59948fd9151b95b65fd021430caffd337d9a35dbc0a72d1"
+  },
+  "created_at": "2026-12-06T22:26:45+07:00",
+  "event_id": "ccu12-evidence-migration-20261206",
+  "finished_at": "2026-12-06T22:26:45+07:00",
+  "status": "COMMITTED",
+  "token": "5bb7b12b1db14095a03265ea1954126e"
+}

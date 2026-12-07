@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c8df60fc3bafa8edddcdf5f84de82d2ff56ffab750bc047b2e8dae26023dcfdd",
+    "MEMORY_SNAPSHOT.md": "86af6686c9c2b0dda0886b3fc0c2924cfa6ca9e53dacda858593e3b1eb826093",
+    "STATE.json": "b882990be40843f0aeffb21898a6f01a13a8cdcd167bd60b9137c7a0787c6263",
+    "WORK_LOG.md": "a749bdfb32f761250399b1899c55b1a39da5f48833f057e3244aae2121e7775b"
+  },
+  "approval_reason": "Archived WPF source with per-file hash verification; captured visual baseline; created initial Rust config parser, schema, atomic writer, and custom egui UI. No build or tests were run.",
+  "before": {
+    "CHECKPOINT.json": "dda95bf80afe17f5c3aea84444acbad3b09bdee086d88b1279650793578f44b8",
+    "MEMORY_SNAPSHOT.md": "f95a0a1653519904324080adec9e21fec2ace5ebf7fb71dcd05b0279fcb73a7b",
+    "STATE.json": "65e79baa24c24ab4e896c9ca288e8a2490ddc3fb8cf3753de8abe6fea73651e2",
+    "WORK_LOG.md": "79c72accd4d917d43e392f0363ad2e1c310a1a95c0a583cbc6d9af6659eff665"
+  },
+  "created_at": "2026-11-26T22:36:17+07:00",
+  "event_id": "ha-config-rust-bootstrap-20261126",
+  "finished_at": "2026-11-26T22:36:17+07:00",
+  "status": "COMMITTED",
+  "token": "ba27cd4590b8482989b33deaee96268c"
+}

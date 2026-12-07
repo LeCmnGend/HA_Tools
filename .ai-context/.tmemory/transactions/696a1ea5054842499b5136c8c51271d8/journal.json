@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "faa1c046a00287cc0086aa344da2e2bf44c72399317711839a066aa5d3570c1b",
+    "MEMORY_SNAPSHOT.md": "f902ac12c3caf1e502cbad18535b157423b0fd4b5d84964e528646b41eac9726",
+    "STATE.json": "5a814ff85e667fc80026238b9deebf3633ff155985ffdf37689e840ffba914dc",
+    "WORK_LOG.md": "154c285e7ba50166a4f1b4c215b7bc3f7842fec86790b720c2578e4ac69f8e14"
+  },
+  "approval_reason": "Verified egui uses title as default window identity and archive has two dialogs with the same caption",
+  "before": {
+    "CHECKPOINT.json": "4dc509d545b443c3b6f8b45819a152801a5508a0da4d7cc5c242d3bac3cbd679",
+    "MEMORY_SNAPSHOT.md": "06104e5876df5d0a089c2883dd27957fbebd0addbeb6e13d75e8329f0c7b2b4a",
+    "STATE.json": "370a66980693fd73cf3c556d107804b17b4077051d66d7f785a89ba284eedf3d",
+    "WORK_LOG.md": "b3783063fc90b2626ee79f343466fe4ffc9f80719de0bc1dfcd9d01e03bfd3d4"
+  },
+  "created_at": "2026-12-07T01:09:08+07:00",
+  "event_id": "stk-custom-window-ids-20261207",
+  "finished_at": "2026-12-07T01:09:08+07:00",
+  "status": "COMMITTED",
+  "token": "696a1ea5054842499b5136c8c51271d8"
+}

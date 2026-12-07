@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8722e091ee9fee2b0a6d6c9e33f79f17230bb3d4db3b662d3ddf29d00eeb41cd",
+    "MEMORY_SNAPSHOT.md": "9f0a4d51b2015dedc48d2c4b591b149ceb5f052815cf520a10f434cc1f1f5f5a",
+    "STATE.json": "05661aaf8befa56c90504688e6239edb6403cac1fa37c6a885420caef976f158",
+    "WORK_LOG.md": "b9582e63d3c54e0ff656507c36451cf103464889f92ad6b285128d348874de9f"
+  },
+  "approval_reason": "Reviewed original 18 window inventory and source changes; shared Roslyn parser passed",
+  "before": {
+    "CHECKPOINT.json": "cbb39bb42f4b0a88642a6cac0ea371c9c824f7098d8a26d1d954c746e55bbb51",
+    "MEMORY_SNAPSHOT.md": "fda03fdf3e7139f2a5cab968c9cf75c79af541d4f2664fa25197f61fb2caf6e4",
+    "STATE.json": "f491c4eeaa790b4cf87b1199ad463d0370e2733baa6eb696f7ea0da1966b86a2",
+    "WORK_LOG.md": "05b02fd6c8eb55b822d8d31091e74cd5c8b728f4424dca1f37bb266ff5ee25fd"
+  },
+  "created_at": "2026-12-06T22:18:03+07:00",
+  "event_id": "ttht-window-audit-20261206-full-sweep",
+  "finished_at": "2026-12-06T22:18:03+07:00",
+  "status": "COMMITTED",
+  "token": "8fbc4ecda3a94b34ba72045045d7d8b1"
+}

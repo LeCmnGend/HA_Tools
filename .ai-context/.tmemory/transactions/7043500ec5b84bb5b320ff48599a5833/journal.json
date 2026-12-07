@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "27a306d22638b0abe7d63ff7d429172c5e7c8d15f9f18fc316b6605462836be8",
+    "MEMORY_SNAPSHOT.md": "b98802132b5fb4e410c12edf2547c16e82a60ffa0cf3b38b3fcd25438866b834",
+    "STATE.json": "36cef6be2e34f397bde55e79d395191892823b16e461914dd5ed723630b16310",
+    "WORK_LOG.md": "f0569fc7ad9b302bb7ddbe6e99cf0e27999900b59e2950122a62a47f70a9b286"
+  },
+  "approval_reason": "Record static reader route and HA case-preservation correction",
+  "before": {
+    "CHECKPOINT.json": "d38969e3614714fd4eea40198c45f03fa8c8d5e2fa7b480ec8db19fae831896c",
+    "MEMORY_SNAPSHOT.md": "8efa8124f7df6bfcf09c95ccee8f020ffd6ebf6708fc1f4a8955b4207a29e71a",
+    "STATE.json": "eedfb3d5979f2c4302b47d21c945734e2c55b753d6bc8a5816f51e68a2639a0f",
+    "WORK_LOG.md": "ba6f37c3c02aa191323957847aa8edd05201e61adf23e002549f8caea3fedf22"
+  },
+  "created_at": "2026-12-07T01:44:08+07:00",
+  "event_id": "stk-stk2-empty-line-show-case-20261207",
+  "finished_at": "2026-12-07T01:44:08+07:00",
+  "status": "COMMITTED",
+  "token": "7043500ec5b84bb5b320ff48599a5833"
+}

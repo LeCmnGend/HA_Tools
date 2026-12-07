@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7b39bb7c585bc176b2141f4a0d0a4a638365650842adfccff6c6df7c87f30b9b",
+    "CURRENT_HANDOVER.md": "718e7bdb768c12ee85b25d0a3ccc27df5078cb07a27ea9fd00b33eea324905ff",
+    "DECISIONS.md": "d25148f06cf510aabc338ea51a6665c42af03d9a400e9d39615c9ac1e8da864b",
+    "MEMORY_SNAPSHOT.md": "fffa002598268b1dcfe2a616dffda4dff7470b1a8adfe1350dc06787c3b95d3a",
+    "STATE.json": "c0e2339ac5a34902b5802f659e7a3b12d545f2711cfe68eb3a67e4cfca9ea7c9",
+    "WORK_LOG.md": "7058d47508a83e6a3fb2161d8ab871e41f573f8fb9c86472ffed1991cd7686ce"
+  },
+  "approval_reason": "Recorded the user clarification that HA_CTK_lisp uses only the shared project context",
+  "before": {
+    "CHECKPOINT.json": "0cdcf3955bd3ccd87f284571fb84afb5919348700148109fb771c3011ee52a2a",
+    "CURRENT_HANDOVER.md": "180b3b937bc6fad47bd5cb8d6730915125c87b8e20bf54336f42a41bedefc834",
+    "DECISIONS.md": "c9c96440c11fd5c2d6aabb58f2598d468ee77cd56551281737816d4ebad93000",
+    "MEMORY_SNAPSHOT.md": "70ebe5fd937ccadd7a77777025d604dfdb5d59d7d53c6587466ad0b16dd01ec8",
+    "STATE.json": "17445b2f836a244917654a2a3e1fb5c0714ab051ef00e7d967fbd0199a535ad5",
+    "WORK_LOG.md": "3a096158e83c06b163529b6365e20a6065e29d82178f31cb17402cb1345ee20c"
+  },
+  "created_at": "2026-11-24T20:17:44+07:00",
+  "event_id": "ha-ctk-lisp-shared-context-20261124",
+  "finished_at": "2026-11-24T20:17:44+07:00",
+  "status": "COMMITTED",
+  "token": "aa67d031b92a4ca690f3b556ab94f2e9"
+}

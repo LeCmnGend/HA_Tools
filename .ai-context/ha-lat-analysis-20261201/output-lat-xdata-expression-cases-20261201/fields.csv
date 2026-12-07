@@ -1,7 +1,0 @@
-﻿"stage","token","name","declaring_type","field_type","is_static","read_status","value","err"
-"after_init","04000743","SYS_Work_Log","KCS_LAT.molSYS_VAR","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","True","VALUE","obj:KCS_LAT.molSYS_TYPE+WORK_LOG_INFO",""
-"after_SYS_Work_Log(static-fields64=eyJDb25maWdfTGltaXRfTF9mb3JfSF9CYXJGaSI6IjAjNzAjOF4xMjAwIzE0MCMxMF4yMDAwIzIxMCMxMiIsIkNvbmZpZ19MaW1pdF9CX2Zvcl9TZWNUeXBlX0Jhck51bSI6IjAjMV4xNTAjMl4yNTAjM140MDAjNCJ9)","04000743","SYS_Work_Log","KCS_LAT.molSYS_VAR","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","True","VALUE","obj:KCS_LAT.molSYS_TYPE+WORK_LOG_INFO",""
-"after_0x06001595(instance-string64=MV4xMjAwKzIwMF4xNTBeMTEwXjQwMF4xMDBeMF5eXl5e)","04000743","SYS_Work_Log","KCS_LAT.molSYS_VAR","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","True","VALUE","obj:KCS_LAT.molSYS_TYPE+WORK_LOG_INFO",""
-"after_0x06001595(instance-string64=MV5hYmNeMTUwXjExMF40MDBeMTAwXjBeXl5eXg==)","04000743","SYS_Work_Log","KCS_LAT.molSYS_VAR","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","True","VALUE","obj:KCS_LAT.molSYS_TYPE+WORK_LOG_INFO",""
-"after_0x06001595(instance-string64=MV4xMjAwXjE1MF4xMTBeNDAwXjEwMF4wXjEzMDBeXl5e)","04000743","SYS_Work_Log","KCS_LAT.molSYS_VAR","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","True","VALUE","obj:KCS_LAT.molSYS_TYPE+WORK_LOG_INFO",""
-"after_0x06001595(instance-string64=NF4xMjAwXjE1MF4yMjBeNDAwXjEwMF4wXl5eXl4=)","04000743","SYS_Work_Log","KCS_LAT.molSYS_VAR","KCS_LAT.molSYS_TYPE+WORK_LOG_INFO","True","VALUE","obj:KCS_LAT.molSYS_TYPE+WORK_LOG_INFO",""

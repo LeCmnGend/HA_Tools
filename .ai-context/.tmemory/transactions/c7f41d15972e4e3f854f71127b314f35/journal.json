@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b5c8cea895081799b089cbc195668cf624c23b5e6c55f2b8e74aaf22a9af7713",
+    "MEMORY_SNAPSHOT.md": "8328622ceb9e0b1f14da6c57ee923dd53b7fdceef139b73c5b06727b221324f7",
+    "STATE.json": "78bea4bee7709f1b31c9b1022e109ac6d9bbb858a3b0837de41f56ce0ba66f3a",
+    "WORK_LOG.md": "455f60f2583e012dd937cd0bb5c7b0214826a47e9b9e2eae2e8f092d9998c147"
+  },
+  "approval_reason": "Compared archived type switch, 16 picker entries and custom selection update rules",
+  "before": {
+    "CHECKPOINT.json": "cab33a730a7f7035a7823d402a5c94b60bf64c8766bb6731a287b1983251c174",
+    "MEMORY_SNAPSHOT.md": "b7975d0c63501b36fed4c7ad7be84fc2a048b6e163f3bd5cc0a6ae3182c66135",
+    "STATE.json": "2f95053c7124ad136b88f8578586c00e9b131760fc9a0dbb418d76f96804827b",
+    "WORK_LOG.md": "63cf4745a43c615d8458b5c32eaea284c7c16eb848e62ec0db58da2375b3ec8b"
+  },
+  "created_at": "2026-12-07T01:13:47+07:00",
+  "event_id": "stk-desktop-types-archive-20261207",
+  "finished_at": "2026-12-07T01:13:47+07:00",
+  "status": "COMMITTED",
+  "token": "c7f41d15972e4e3f854f71127b314f35"
+}

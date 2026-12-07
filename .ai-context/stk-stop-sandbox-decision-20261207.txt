@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 stk-stop-sandbox: Stop the current STK Sandbox investigation and record the results so far. | user (English translation): "Record the results so far and stop the Sandbox thread; this has gone too far." | verbatim source: .ai-context/stk-stop-sandbox-user-20261207.txt | why: user explicitly stopped the ongoing Sandbox work.

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a2064e021b821942db3e950ba0610158f128546dc399ac98a8d826bb4071af9f",
+    "MEMORY_SNAPSHOT.md": "d9feb641d17aa863b53b525b9b10cfef954ab7dce5ea5f60747eaa5d8f20fa26",
+    "STATE.json": "af7718e6eadfec509889accdbaf9edb7dac0081ce0b1fe900e5f14626a466b6b",
+    "WORK_LOG.md": "890a98bcfee87796d7c93e2978d4e89e099faac735f6ac85a1005d78cadd7e9c"
+  },
+  "approval_reason": "Record original custom manager event mapping",
+  "before": {
+    "CHECKPOINT.json": "27a306d22638b0abe7d63ff7d429172c5e7c8d15f9f18fc316b6605462836be8",
+    "MEMORY_SNAPSHOT.md": "b98802132b5fb4e410c12edf2547c16e82a60ffa0cf3b38b3fcd25438866b834",
+    "STATE.json": "36cef6be2e34f397bde55e79d395191892823b16e461914dd5ed723630b16310",
+    "WORK_LOG.md": "f0569fc7ad9b302bb7ddbe6e99cf0e27999900b59e2950122a62a47f70a9b286"
+  },
+  "created_at": "2026-12-07T01:44:21+07:00",
+  "event_id": "stk-desktop-userdefine-events-20261207",
+  "finished_at": "2026-12-07T01:44:21+07:00",
+  "status": "COMMITTED",
+  "token": "1e9eca4e91cb40af887b1bde2f9404ec"
+}

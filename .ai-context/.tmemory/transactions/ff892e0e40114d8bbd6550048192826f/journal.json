@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "87d6d103e0ba9c2f9e4aa7f91ee5162645ba09323b24593c8d718f78d0e417e1",
+    "CURRENT_HANDOVER.md": "4e273ca0896c2e18ab656dc5dca7c8011b4c71bdfc2a1bbf66d804229c2584f2",
+    "MEMORY_SNAPSHOT.md": "3acb1532a298125fa80a4b9926209bca67c23f7893127a9892ba5adccf9e5511",
+    "STATE.json": "5394961bd3554f06ffe1192a95285c74bdb6481da8e54d96f457dacc86f2f2ef",
+    "WORK_LOG.md": "9e6f65727f4e55ab1285aacf182261177d95bd5cd55ed9fd3d038104da6ab6eb"
+  },
+  "approval_reason": "Record merge completion",
+  "before": {
+    "CHECKPOINT.json": "99056cafd82f01525615a2c5b39bc845c9d7a109cbe46c472e63f2e0368783c4",
+    "CURRENT_HANDOVER.md": "88b732711deb6490da6c59bac52d2265c470298ce715653378706f843f91c8eb",
+    "MEMORY_SNAPSHOT.md": "09dd7ac348e171d4eb617e564f5b6d480a31b7b413c4cb7f389a939c0a7610b1",
+    "STATE.json": "03edd10b7469ec256fe17b0c58dac7ba0b2c23f0850a8eff7443e3c8e9a9199b",
+    "WORK_LOG.md": "d4a29e64e8c97cbca020274fbd71f4aff97159970c2f0777c2eb1e8a94557217"
+  },
+  "created_at": "2026-11-26T21:58:16+07:00",
+  "event_id": "ha-tools-merge-ccu12-20261126",
+  "finished_at": "2026-11-26T21:58:16+07:00",
+  "status": "COMMITTED",
+  "token": "ff892e0e40114d8bbd6550048192826f"
+}

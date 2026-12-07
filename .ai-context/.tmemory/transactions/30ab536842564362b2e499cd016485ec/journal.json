@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d44a3e458b88514004c694c64af23dfe2b76fec18124d2cf052074f1bf837b6c",
+    "MEMORY_SNAPSHOT.md": "22a9e7d3f6ce376443784948cc7ce1cc380f8549be91313d48e1363e2fba1e5e",
+    "STATE.json": "fb10278a43decb7457868afc93e6db38d641d939f15ed27131f8fecb253bd38e",
+    "WORK_LOG.md": "df57b77de9036acbce8d17210340320f1dfccc1512133f51370f5698ae4253a0"
+  },
+  "approval_reason": "Static PE and prior dictionary assertions compared with recovered TMT XAML and source",
+  "before": {
+    "CHECKPOINT.json": "41c3bee0339ed8149e1cb41467a89cde0355cf78820a381ff038a3d4969eca9d",
+    "MEMORY_SNAPSHOT.md": "2fdfb789351ff816dd886367599ca680b46244114e15e338deab391430ffd9e4",
+    "STATE.json": "f9f10874a8f2a039308395acb51e7bc4f9ae9d5f0609001dc35044a6a630a084",
+    "WORK_LOG.md": "6d31f0ef41143fe849d274f0be21e5806a36a9eff460efd522ee2409b23db973"
+  },
+  "created_at": "2026-12-06T22:50:15+07:00",
+  "event_id": "ttht-fieldrva-tool-20261206",
+  "finished_at": "2026-12-06T22:50:15+07:00",
+  "status": "COMMITTED",
+  "token": "30ab536842564362b2e499cd016485ec"
+}

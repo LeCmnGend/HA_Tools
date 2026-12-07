@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "09d203ff397ead571aa0355671de3530e43096a21e0ea66556d3c2ab11ade524",
+    "MEMORY_SNAPSHOT.md": "507286ed7d0630d2eeb48fcfadd138f97874ca5dc233e90e22809c2d1972c33d",
+    "STATE.json": "a5ba357522e591bbab4bb097d92c57896c3cae0097ee1884f969937aa1d94d98",
+    "WORK_LOG.md": "ae83fb0d985a9d6076a9262c9ccfac85ce207b47c1b2289521f40d098bde8cf1"
+  },
+  "approval_reason": "Build and embedded resource checks succeeded; deployed DLL locked",
+  "before": {
+    "CHECKPOINT.json": "f8de0a3ebd9c0e8e3285868b427edc8843815b1e0dae838a58a259cdea843e20",
+    "MEMORY_SNAPSHOT.md": "0711ff85788d173c4a7bc2483cc347782d17cc53b16f03d5c72dfda47b21c381",
+    "STATE.json": "1e66fca8b5297ca0366e32bfa18b51d37b2e5d49be5682b3139e6d0bc295533a",
+    "WORK_LOG.md": "9c95bce412a42b7d4fbcdcac08edd9256dbe8dcd5f4ca1c20322d80df8de82a6"
+  },
+  "created_at": "2026-11-27T22:04:27+07:00",
+  "event_id": "20261127-stk-image-deploy-blocked",
+  "finished_at": "2026-11-27T22:04:27+07:00",
+  "status": "COMMITTED",
+  "token": "7eb44e3631a14ed6bcfc80a4b12d4d35"
+}

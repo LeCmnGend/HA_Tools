@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7293214bc62c8c3489a62e40d8b249065934fb606f60c03ed17841c4c46336f7",
+    "MEMORY_SNAPSHOT.md": "1feca2ef401b922e6a8aa34559a00e2f18867dcddda5c7fc09ede4dab17b1701",
+    "STATE.json": "988b325f44a3854a562650db208ec4ba12d17c7d372b65b80f1c0b285c2f8f65",
+    "WORK_LOG.md": "08df6674ac9468ea2cb75afa443791ac81f6f28fe081a531213f06e0321a4416"
+  },
+  "approval_reason": "Reviewed source XAML, recovered dialog handlers and model declarations; shared C# and XML syntax checks passed",
+  "before": {
+    "CHECKPOINT.json": "fb5b3f7e084a42542cc81bd2eeddda1293b194970954f3715c635439a89e56e3",
+    "MEMORY_SNAPSHOT.md": "3895e465f72ac767336dd365e52fa15940faff11dc094037603c3af997443196",
+    "STATE.json": "41318a2d4bb0612364b2815f824f4a2fdb2dcbbacee87ecacce51e53e8992dca",
+    "WORK_LOG.md": "866b4b6b658589557ece3a2484177666828a221d24cbfc73be4c9f3a1437cfcd"
+  },
+  "created_at": "2026-12-06T22:36:04+07:00",
+  "event_id": "ccu12-loadcase-dialogs-20261206",
+  "finished_at": "2026-12-06T22:36:04+07:00",
+  "status": "COMMITTED",
+  "token": "9512e0e486744a5784f267d09e20cd97"
+}

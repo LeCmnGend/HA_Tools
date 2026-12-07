@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e010218fcd8027546eebb0da066b7dc8eb6815117468aaaf54597752b74c0f65",
+    "DECISIONS.md": "b61b3a4ff79265c471e7782b6df00ade5e788eecd09fe0416856f5fbb8a7aceb",
+    "MEMORY_SNAPSHOT.md": "130c02c7f23687341627075f9c86387b3efc41002ebdb5f936f703bf11ac5b2e",
+    "STATE.json": "ee902f7f3d480f97ba04b419b00987a034c4aeb04f55bcaed16abfed292c830c",
+    "WORK_LOG.md": "f18226f2a705dc6acbea45e0df138817a36a7a3b3c17825cfcc7ccba4a1e27c4"
+  },
+  "approval_reason": "Record explicit current build authorization",
+  "before": {
+    "CHECKPOINT.json": "f6fa16aa65a7f4c48109ce312bc5ed5dd47724eaddf8f43250beaeb6d8387d52",
+    "DECISIONS.md": "e571139b4e284159fa764588c61759d7ccf7475ea0dbe30eef048981c45951e7",
+    "MEMORY_SNAPSHOT.md": "6e4a5934b4b6b3b53bc6873e222b19609d226cf30adfbc394d6368f6eb208596",
+    "STATE.json": "eb5c29e4e8f3dee59880f0699d46848c9e7501ab4d436a7e5d02472b4a82f859",
+    "WORK_LOG.md": "23a81f13f244c5fd3cd6aaa5753a0d57ca130a41bac0d655c461393a90ca1745"
+  },
+  "created_at": "2026-12-07T01:53:56+07:00",
+  "event_id": "stk-lisp-build-authorized-20261207",
+  "finished_at": "2026-12-07T01:53:56+07:00",
+  "status": "COMMITTED",
+  "token": "4d0fae83b04d4491babb3d5fca171c26"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9281652400e38268baa9117513345d2868682d704667035aabd76ee59598d1d1",
+    "DECISIONS.md": "34112ae9f54e71f808e15a0f72d76c8e7c01084eb1fc50e3d0a2bb28ee4f0f84",
+    "MEMORY_SNAPSHOT.md": "182df2678e81382f80433b9520f9c890d33d882e1403417800c7b348e8df07d5",
+    "STATE.json": "70f44f32a42a0ac07a0fac9434d390ff0b5113ebfd08183ff5b4466d2932c410",
+    "WORK_LOG.md": "dadacac47cb46e4cf9843364a8aabff81845aa569455d77a310b0415804d21d7"
+  },
+  "approval_reason": "User required existing evidence and tools moved before TTHT work",
+  "before": {
+    "CHECKPOINT.json": "7e8fddc6a0bd1b163b3cdeb7a5db59c84990ed4aef514caa204d7bc511e55865",
+    "DECISIONS.md": "2dc3b77b404c0f967c9fa4ee068d7009d5e8f2ae8d243767dac5cf7b6d312135",
+    "MEMORY_SNAPSHOT.md": "8d0f4234d5d6c00efadd9a04419fd5c4b4890a4897e9c5cc0573daa485e287a2",
+    "STATE.json": "647f0d7e9b8605fb04271e448502bf3599f04b962eb5b0bc10cf59d037075537",
+    "WORK_LOG.md": "14646a5489a5d2b6ac408f37106b3b0b91f4e2aca0cf08d21f36351c3cfb9fe0"
+  },
+  "created_at": "2026-12-06T22:19:26+07:00",
+  "event_id": "move-evidence-tools-first-20261206",
+  "finished_at": "2026-12-06T22:19:26+07:00",
+  "status": "COMMITTED",
+  "token": "31e7a44e54d74aadb0c8a195544089d6"
+}

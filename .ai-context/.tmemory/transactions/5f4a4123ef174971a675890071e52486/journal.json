@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "88c09830f17ca3dcaea3efd30f0f7ca36b2678d7e12be16e8638a2b299c59ddf",
+    "DECISIONS.md": "e571139b4e284159fa764588c61759d7ccf7475ea0dbe30eef048981c45951e7",
+    "MEMORY_SNAPSHOT.md": "4450424d7d99f4176d6a099055f1102a88db8fc0907d5ae27b334b1ec1dd68ce",
+    "STATE.json": "a392fc8c711697516429122c4c19d19efd5d70b6125062047e8d42cf68aff55c",
+    "WORK_LOG.md": "4339bf2dc6d647d5b3322eed7004ba3f2544affae186640fafd0f433452ec06a"
+  },
+  "approval_reason": "Record explicit stop and owned VM cleanup",
+  "before": {
+    "CHECKPOINT.json": "35ca883118a084e70cd5db45f2a1fafe1f475f4d2b1391373c52a201a1ca6f4c",
+    "DECISIONS.md": "78340db89e9925dab728aed99e987cfc43c39c0cd103cdf2489a60d1108eb5df",
+    "MEMORY_SNAPSHOT.md": "07ec74492755ccb3ef89e564cf556f24e9b4d4f4dd14d8b7530a28922d54febd",
+    "STATE.json": "2b64382da91107f31b1f2cf11290b7fbb456ee74334e4ec658f686038846e3b9",
+    "WORK_LOG.md": "e2e2bfc6e5b4de88cb0f010fe789615f2da9bdf2fb86f3b001ff2d6383202f2e"
+  },
+  "created_at": "2026-12-07T01:53:39+07:00",
+  "event_id": "stk-stop-sandbox-user-20261207",
+  "finished_at": "2026-12-07T01:53:39+07:00",
+  "status": "COMMITTED",
+  "token": "5f4a4123ef174971a675890071e52486"
+}

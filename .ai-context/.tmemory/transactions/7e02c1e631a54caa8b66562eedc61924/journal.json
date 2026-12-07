@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "08b9d31b2b33ae5bf9a13d01186ac6c1264896bf303810fc734c84828ca22f72",
+    "MEMORY_SNAPSHOT.md": "6fa2229c3547fbfb6f0feccb00993c1daa614480704584fa0c47ffa623b2a3ba",
+    "STATE.json": "9ff5d5e997778a1924785c094a848a6825680e7748680d366f8b480f0fc9114a",
+    "WORK_LOG.md": "c7ebaffdb3f4075b4e55ac254d63f6a8764f17a8747b1bbd59d71b8e058ec151"
+  },
+  "approval_reason": "Inspected runtime icon path and user-selected HA STK icon resources",
+  "before": {
+    "CHECKPOINT.json": "e496c38a0b0c1850a740f69d25547564e117fad0709c6477142de7d09ee951d2",
+    "MEMORY_SNAPSHOT.md": "868e637a57c1a64f711e599f561ef79d0065477db262363e993242b4169f6207",
+    "STATE.json": "567d0ddf5f9dcc09e9524e2f7404b76ec31c5c7ff7eefb78d9e12e59509bd3b6",
+    "WORK_LOG.md": "d66021e2e115de4c21c5f1b10fd7e728100ff205e52ea87ec222a2be2de26abb"
+  },
+  "created_at": "2026-12-07T01:16:40+07:00",
+  "event_id": "stk-desktop-archive-logo-20261207",
+  "finished_at": "2026-12-07T01:16:40+07:00",
+  "status": "COMMITTED",
+  "token": "7e02c1e631a54caa8b66562eedc61924"
+}

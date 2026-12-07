@@ -1,8 +1,0 @@
-{
-  "source": "HA_TTHT/MainWindow.xaml.cs",
-  "method": "static parser review against shipped UTF-8 catalog assets",
-  "observation": "Location parsing already stripped UTF-8 BOM, while material/live-load catalog readers and validation parsed the first field directly.",
-  "change": "Material and live-load readers plus import validation now strip a leading UTF-8 BOM before splitting fields.",
-  "conclusion": "UTF-8 BOM-prefixed imported catalog files no longer lose their first row; no invented data or runtime behavior was added.",
-  "runtime_or_build": false
-}

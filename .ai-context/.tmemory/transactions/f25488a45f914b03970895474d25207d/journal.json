@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4627acbd5508e098ca206b3429150d063dec70fb167aa41d22dc607bd2116771",
+    "MEMORY_SNAPSHOT.md": "8ba3d67a2ea49d119dbd880627cad162494908a651dae88d178ce74fca740807",
+    "STATE.json": "482fa9d526abc1f293d2ca1b362eb65c740cee4d48652d323fe3c7234d167c65",
+    "WORK_LOG.md": "cb998e12ed1f74577d8150f54d8a28c85c0d0ad834a9635919ed4a2129eb9819"
+  },
+  "approval_reason": "Reviewed source change and successful Release build; running app did not close",
+  "before": {
+    "CHECKPOINT.json": "b081b083fa2893cf1b27782ae4bc438bc89e4aa4d41ec98d5f3be104fd58dffd",
+    "MEMORY_SNAPSHOT.md": "101773ebd3089ad26efd3c56c7a98a00dede03098c6b5f2544215da2f478a302",
+    "STATE.json": "64cca254b427a51318a7ede427c735215fe7d528b6dec37d61b6316115780088",
+    "WORK_LOG.md": "5ef6e9e0e8acecc7d563214d0effd332a766c89add61751f7565e45900c49b0a"
+  },
+  "created_at": "2026-12-06T22:13:18+07:00",
+  "event_id": "ttht-remove-ksm-build-20261206",
+  "finished_at": "2026-12-06T22:13:18+07:00",
+  "status": "COMMITTED",
+  "token": "f25488a45f914b03970895474d25207d"
+}

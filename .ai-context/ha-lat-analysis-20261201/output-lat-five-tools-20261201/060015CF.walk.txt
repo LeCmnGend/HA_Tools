@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: brtrue@486=F[call 06003DD3 ldc.i4 6 ldsfld 0400816B ldfld 04008191]
-     calls: DvIS383jk4YXVO3b3U1.TbI3vXBX4T > Qjt1KfuWSZ00rIbLYaO.TbI3vXBX4T > NnyXXlwiFXaGetCcj36.TbI3vXBX4T > clsFunc.Get_Window
-dispatcher 20 states 22 explored nodes 225
-states reached [0, 1, 3, 5, 6, 7, 9, 10, 11, 12, 13, 15, 17, 18, 19, 21]
-states NOT reached [2, 4, 8, 14, 16, 20]
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1

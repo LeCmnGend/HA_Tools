@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d1bf0223c20932370786552293b2d6267ae04a918bdb7db1019935995954b8ae",
+    "MEMORY_SNAPSHOT.md": "07a739f954a3e4dbdd6fb7bb657cff7196371311146de92af2955a02238e7a76",
+    "STATE.json": "5d5eeee62de8b10bdcdc330d4b185ec9c0d39fe590c560deb67677fd8b54314a",
+    "WORK_LOG.md": "a498b97cc0ec375da362c620b6751af07869a2030aa6a34290cf7f4196dfab31"
+  },
+  "approval_reason": "Add focused regression coverage for user data preservation",
+  "before": {
+    "CHECKPOINT.json": "da05eacb3b19abe478012428eb7c99c7563609e28edd077290f05c750eee1971",
+    "MEMORY_SNAPSHOT.md": "f1767f288e0db249aeb083d2d0a24cfee8c94684537e41f43c22d97e08dfb7f5",
+    "STATE.json": "732534bccb102c2eb79da04c769c8e93178f62e40fc94aaa39cf6f9dd50fe4ea",
+    "WORK_LOG.md": "67e042afec986bc8909275e626d7e0dbea85c32c7940eea57cc065202573c1e4"
+  },
+  "created_at": "2026-12-07T01:43:31+07:00",
+  "event_id": "stk-custom-preservation-regression-20261207",
+  "finished_at": "2026-12-07T01:43:31+07:00",
+  "status": "COMMITTED",
+  "token": "17ad8cd562dc4ab19d14bbec8de9c69b"
+}

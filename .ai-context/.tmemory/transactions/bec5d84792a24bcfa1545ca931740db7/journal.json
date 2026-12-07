@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ad4c3e80a223cce2e29f3383e52be1bf771063bac1f80e6df50ce8d42d534352",
+    "MEMORY_SNAPSHOT.md": "c021939f42bdb33972a5a2ee2c41c1f4b930cff29f69ac97e34307b7a0d31ed2",
+    "STATE.json": "d44cf62e2045c215da4d3ba309fd0b8d8a53d8d31d5f65dee9b1b9d23a639341",
+    "WORK_LOG.md": "4522e07b7dfcb9853e9966143210f318ddf53c8284b725c2d0d46acbbc086388"
+  },
+  "approval_reason": "Release builds succeeded and deployed hashes match",
+  "before": {
+    "CHECKPOINT.json": "642787808df51ef9a1647394e171975a7a9a5643628e1c50b95f4c45b58ad400",
+    "MEMORY_SNAPSHOT.md": "64c5f6bf34d0020c354336094dbb567a07537f05d7d8e58e4e633629e0d0929f",
+    "STATE.json": "8e5ffca575737390a75f4933198600c1f52496a1543b3acf4048efcbd933ed08",
+    "WORK_LOG.md": "30fb3dedad2b580042c787dd1c0002639a3608120f572b0b333bfb446c140ffa"
+  },
+  "created_at": "2026-12-04T01:17:41+07:00",
+  "event_id": "alias-suffix-deploy-20261204",
+  "finished_at": "2026-12-04T01:17:41+07:00",
+  "status": "COMMITTED",
+  "token": "bec5d84792a24bcfa1545ca931740db7"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f37c2f933a5ac0e86894b24afcb7868fbb3860e13e3d9f58abdd58235babd02b",
+    "MEMORY_SNAPSHOT.md": "206e754f31e62986a147a66208ffde62c3c51b2e3765d4ae78e3b3ee9eefa1f6",
+    "STATE.json": "79ede8a44c72c149e85d1e8db6ff8c58abfdb46f3308dfa08c23868d07c499d1",
+    "WORK_LOG.md": "f8f2eda36a86168004091d386b041fc2d82c90d5c496dc8697414382c1418be5"
+  },
+  "approval_reason": "Continue static custom-data flow audit",
+  "before": {
+    "CHECKPOINT.json": "bdee484fb4fa7d9ea78ce87053b6215e278c86ad5d1d271359c77f69a2f0337d",
+    "MEMORY_SNAPSHOT.md": "1c043fe12b59e7fb7f7682450a454dbaf4f5776bcb646e28a0d31cbd6a461c81",
+    "STATE.json": "65f4c116974ea4074fb7c60a0fa8fb344b7abbd45a79cfc4592a62c5fd30a494",
+    "WORK_LOG.md": "0fc6c62aa0ad25a0376cd16ae28fca3a3cb8f1182382dd40e2c66c89d6039a3c"
+  },
+  "created_at": "2026-12-07T01:38:37+07:00",
+  "event_id": "stk-desktop-custom-cancel-id-20261207",
+  "finished_at": "2026-12-07T01:38:37+07:00",
+  "status": "COMMITTED",
+  "token": "5ab2d77cfc8d43688fed8ecaed66d033"
+}

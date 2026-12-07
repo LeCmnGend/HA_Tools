@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "07eb01929066b7aab469f905a277ccc8fafec436100c2dd3e482bc15c7c2378a",
+    "MEMORY_SNAPSHOT.md": "e0f852c5ec262b3e6b0731a0fa5a02dfee3d552e922febeab389ec0557ec99d8",
+    "STATE.json": "ce3501f372ea33639355db21598f49dcdc862481aee81f5b650b12d6d13b5dd2",
+    "WORK_LOG.md": "68ce79001304dcc184f84c05c663fdac82f49119c512a27388375adb75842803"
+  },
+  "approval_reason": "Map original list selection and scroll handlers",
+  "before": {
+    "CHECKPOINT.json": "2f79cdfd0d51df6d252ffe7f9a84022471f8e80e13fb7d849837aefc12c7195f",
+    "MEMORY_SNAPSHOT.md": "c73636ee8a2ffb859252d162482b6a5ee3777c3d61904aeae726724b0338c95f",
+    "STATE.json": "512efc298af7881b83f693cc315e3e017e28485b9bf913d13e2bd97ad0d5a56b",
+    "WORK_LOG.md": "171c48a119c2bbbb65dab613407108bc40c06c9ea7d2d20e8d2f30f284883e31"
+  },
+  "created_at": "2026-12-07T01:49:59+07:00",
+  "event_id": "stk-desktop-list-event-bindings-20261207",
+  "finished_at": "2026-12-07T01:49:59+07:00",
+  "status": "COMMITTED",
+  "token": "a77da347701c4344815d3d4b7ae3515b"
+}

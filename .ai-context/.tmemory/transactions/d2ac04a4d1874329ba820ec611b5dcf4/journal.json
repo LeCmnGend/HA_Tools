@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3bc933534657bed13c071a75c9aa634aacd95ef3f0416af71e54cd709a301f1a",
+    "MEMORY_SNAPSHOT.md": "414d817678182a7edcb4a7f6cc3bc451e50a34a812b4e1303887a3f376896b8a",
+    "STATE.json": "780f74fe9c4dbeb3d7d2e12aafdd551838e798b7f2ae617e0e585c3d93fa4f0a",
+    "WORK_LOG.md": "c50ad717c9ccb10907874789c3038491acb17c2086c68121247e948cde8efcf1"
+  },
+  "approval_reason": "Probe original custom-type selection",
+  "before": {
+    "CHECKPOINT.json": "fe6299f6373ec5731ada0ac8940de7b54e84008d88e9b90581d102c72ef5a300",
+    "MEMORY_SNAPSHOT.md": "f9cbed70cb8b40985c27a977ffd86559f0fc16dbe384b5625227dbbe7a5a98b1",
+    "STATE.json": "230e86ebf25c6814fca913c41e3baa05e1ec6e699a08cae83b365d920c06b7ab",
+    "WORK_LOG.md": "77d0783f85d859886bb3a858fc8b6e304a114a30890ae12577311f7c7c89993a"
+  },
+  "created_at": "2026-12-07T01:57:55+07:00",
+  "event_id": "stk-desktop-type91-picker-probe-20261207",
+  "finished_at": "2026-12-07T01:57:55+07:00",
+  "status": "COMMITTED",
+  "token": "d2ac04a4d1874329ba820ec611b5dcf4"
+}

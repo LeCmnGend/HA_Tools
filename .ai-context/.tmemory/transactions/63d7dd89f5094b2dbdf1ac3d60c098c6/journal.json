@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6fe6e87a3627dd83c05d2a4c73ec062d004c6e97e32a8e2622e06bf03d2dec6f",
+    "MEMORY_SNAPSHOT.md": "51e3d686670f1ae3518c556c536e52f6a9fd26088940e7875e245b0a37b786d3",
+    "STATE.json": "95efe4cc7d141821139da78511b99b0d2c5ec0d8fbbb24322f04e4427b9c7bbb",
+    "WORK_LOG.md": "9ceaf8538bf86422f16d82bad0cc70cc5109eb9fe30d8350304a26fd35997c1f"
+  },
+  "approval_reason": "Record provisional button appearance correction",
+  "before": {
+    "CHECKPOINT.json": "b7b411810919e9060dedda1e80a4e74a150796d434ef88f2a41af567a22b7511",
+    "MEMORY_SNAPSHOT.md": "d12de1d3836b6c56dc1c808c0093010c0f7642f9c0ac9d231ace66e445c01dc5",
+    "STATE.json": "e13b5f4a7566f6ac1a17d5fe53d4e69a89d618b79c10769e77785e55bdb4143f",
+    "WORK_LOG.md": "ce9ef8c0577079ff21c4ac8423869c7d887fe31835f3004fbf8bebcb098854ab"
+  },
+  "created_at": "2026-12-07T02:03:02+07:00",
+  "event_id": "stk-desktop-statistic-button-states-20261207",
+  "finished_at": "2026-12-07T02:03:02+07:00",
+  "status": "COMMITTED",
+  "token": "63d7dd89f5094b2dbdf1ac3d60c098c6"
+}

@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "fcd5143aa42ee9357a7a5fb1e6008e214d4bb5cdabfe1ac9443297bb0a49c2bb",
+    "DECISIONS.md": "8af36506f1d10713f0230ebb73fc28138d0083106d527e0b45aae27d36900152",
+    "MEMORY_SNAPSHOT.md": "c2a0841fcffcdcdda48eb8a523a1ce2600a438f9c268fd660c188598cdeee4ac",
+    "STATE.json": "207e311ad0376cc644c917667fa5f6bf5810e414252d7bd1892855e32168f405",
+    "WORK_LOG.md": "21a89aec1f425c83ab5c5fd00d21c1a9baf4155520b108199854dac492e69bc2"
+  },
+  "approval_reason": "User authorized conflict resolution; newer independent loader instructions supersede prior fixed list",
+  "before": {
+    "CHECKPOINT.json": "bb355dfafc4d6a9fdffa70b97989e4a4da52157b2051adb7616b8ca85d88476a",
+    "DECISIONS.md": "e00356326b6cea880e4596f8210e9bc6481136797edf8cd5bcfe9728383d2fa5",
+    "MEMORY_SNAPSHOT.md": "52da6b30abb0a984f9c0e60e9426cf26e6a751d3897b7d4a99512c67bd258351",
+    "STATE.json": "a2a1401df2222c6e5cb3c567b5757bf39833d2fbc7df909bb14b85dcc5c01542",
+    "WORK_LOG.md": "1960aab35f33d10055f6779d2ccd248e723a5b74c6d48317de723e5cc9fef207"
+  },
+  "created_at": "2026-11-28T00:31:44+07:00",
+  "event_id": "20261128-cuix-loader-supersession",
+  "finished_at": "2026-11-28T00:31:44+07:00",
+  "status": "COMMITTED",
+  "token": "9df9a2223eaf4f0496f264c89735b374"
+}

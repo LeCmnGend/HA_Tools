@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "47bcaed0b9aa37830f163d022178feafde149471ad257b57ea233978edb38a60",
+    "DECISIONS.md": "a997396cb748201255006f76b55cc2e26f195200004de5fb49440bff87f54a08",
+    "MEMORY_SNAPSHOT.md": "6dc05650c285157c9856e0e4ca15b6c909e05b388bd55346d258f32f31d0207f",
+    "STATE.json": "50605eac2ae9939c2143848b15654f32dd4ffb3aa214b56169174de550ba267b",
+    "WORK_LOG.md": "060310e97efecfd9b83cf7216101c9a77010d0dc5a42b91955ca6481a16e55df"
+  },
+  "approval_reason": "User instructed continued TTHT work without building",
+  "before": {
+    "CHECKPOINT.json": "0a29feba485680df94e278341feaa9e00ace9574decbb8f6cc77f863809b4bbf",
+    "DECISIONS.md": "88b9eab66c4912098b6e04803ff250a4908deb163710371c60c167cd35716465",
+    "MEMORY_SNAPSHOT.md": "713ac2692de65f5532647c861a3287fbb37afe4a802889b32ffe6c60806cd061",
+    "STATE.json": "7e71e784c9ac7680ec4cba72bed0cabb4b646b65cb944901a2b3c7650e31d7b6",
+    "WORK_LOG.md": "a6bfcfa024bf6595fed6b2c51ec9010dd0f675bbc1c638d74e28a1a1e1cc52cf"
+  },
+  "created_at": "2026-12-06T22:31:39+07:00",
+  "event_id": "ccu12-ttht-no-build-20261206",
+  "finished_at": "2026-12-06T22:31:39+07:00",
+  "status": "COMMITTED",
+  "token": "45fcccaad1f044f78f77c31f1a6fd856"
+}

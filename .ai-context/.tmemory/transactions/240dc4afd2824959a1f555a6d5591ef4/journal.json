@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5310d6934fba9a1c95290d588d6412dd4ebde855dc34052b90da62fb4486f358",
+    "DECISIONS.md": "01a2036fc3eae8a6911725bae3b39f56fa8525b11ad3eca932c7f213622bfa83",
+    "MEMORY_SNAPSHOT.md": "16695a5aac82273ec96fe4990c517cb7784d7c3e96421d4abf3bb7996b0c253f",
+    "STATE.json": "e93d0d9fdfa6e7419eec9a23827140515de4241392f6714baa414a11d47bb652",
+    "WORK_LOG.md": "209eb627cb5720b1a28bfa2dea61ecc6eaa817d70420a93afb699d85373fb6fe"
+  },
+  "approval_reason": "Retain the existing user choice on CCU12",
+  "before": {
+    "CHECKPOINT.json": "5d28bdd1d49e937dd0493ad728569a018baeab9abbd6f7086b25bae670f4927e",
+    "DECISIONS.md": "756c0ce6ed667d7034f4fed99a8d1fe2cc194406a91970bf9e84a5360edddcbd",
+    "MEMORY_SNAPSHOT.md": "effd878d8d51c63203076700899e23f62d892292fe85e25bef5386c12d3ef030",
+    "STATE.json": "e1a80f0fc6c71b5eccbea9c80de184b10538a036cf0ed259c5e1cb3a4c6c7203",
+    "WORK_LOG.md": "e69137b639f62fa80ab46ea5dc9d62c5013acdbe88b0dab51798b6f445fc0fbe"
+  },
+  "created_at": "2026-12-06T22:42:07+07:00",
+  "event_id": "ccu12-ttht-ksm-choice-20261206",
+  "finished_at": "2026-12-06T22:42:07+07:00",
+  "status": "COMMITTED",
+  "token": "240dc4afd2824959a1f555a6d5591ef4"
+}

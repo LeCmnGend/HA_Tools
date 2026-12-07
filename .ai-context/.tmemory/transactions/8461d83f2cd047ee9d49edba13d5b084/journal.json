@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "82e11af593198da6330b8bdfdd08e0f8dfb0ea73fecf00c46a8b2ab721c115f6",
+    "CURRENT_HANDOVER.md": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
+    "MEMORY_SNAPSHOT.md": "77f42142f5d37dae59fcf8aedeea2190428ae6c866046a6c74ef294599d7905d",
+    "STATE.json": "f244b39bff90a25137036a1d82462f317df62a82aa0bbacc228c6661cb72b25d",
+    "WORK_LOG.md": "306b3eab61986a55ccc447938744c284ac3031829648ad80a5a88f12fe96f1c8"
+  },
+  "approval_reason": "Reviewed the source, archive, generated output exclusions and shared handover for the requested Git publication.",
+  "before": {
+    "CHECKPOINT.json": "691cd061fc86e59c41dcc9daaa202e11ba5c735085c3f8c5224ff0a3e6196a34",
+    "CURRENT_HANDOVER.md": "b5c3ac7a357c7a6e52c5839d05016ed48ef8fa34c207abb3d08877f511099f12",
+    "MEMORY_SNAPSHOT.md": "b513524e305fb2fd7c645d5cdf157478bdb0b133e20ec7373a4d90bb062beb47",
+    "STATE.json": "672900a1f485da57b0bc65c7f5781db43da79a9a2ce68e443cdb3eaddfeaf2a2",
+    "WORK_LOG.md": "85e8d48be145dcb246e7627db7898c2f14a0dc81a5f1a5dd954b7055ac0ea937"
+  },
+  "created_at": "2026-11-26T23:11:53+07:00",
+  "event_id": "ha-config-rust-publish-prep-20261126",
+  "finished_at": "2026-11-26T23:11:54+07:00",
+  "status": "COMMITTED",
+  "token": "8461d83f2cd047ee9d49edba13d5b084"
+}

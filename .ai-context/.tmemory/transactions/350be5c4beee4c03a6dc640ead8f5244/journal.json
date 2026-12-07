@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c5217076ca0229367ccc92a137cf0bfc8a401c2e5c22c44c41ae9e33214f63c3",
+    "MEMORY_SNAPSHOT.md": "5623d61729fc798b064e141abeac69e68c969ea50ac60ac7b2eff4cebb669ccd",
+    "STATE.json": "1257040d5647aaeb9773b5c024555c12ee0e7104a48e77108b4a207d58989e1c",
+    "WORK_LOG.md": "ef8e6d6d856f8db065fd861557171121873c3122a16d6741d767a6bd802ef4c0"
+  },
+  "approval_reason": "Record verified CTK desktop source build before deployment.",
+  "before": {
+    "CHECKPOINT.json": "bea1a3abbecdaed8639f338a971efc127243b9dc961407d286053e35b795f640",
+    "MEMORY_SNAPSHOT.md": "d40ab23a968e60288f39074afd397628899c0d09aab27b67443d1bc05500e299",
+    "STATE.json": "93f4d138fbc9d0ef34042c5bbed22f7c248c4ed34b6826a25b87043f77629080",
+    "WORK_LOG.md": "bca74f4197e86d8dbc0c67604f1c96af6b16539ff3b545c0fc46eee7090740bb"
+  },
+  "created_at": "2026-11-24T21:50:04+07:00",
+  "event_id": "codex-ctk-desktop-build-20261124",
+  "finished_at": "2026-11-24T21:50:04+07:00",
+  "status": "COMMITTED",
+  "token": "350be5c4beee4c03a6dc640ead8f5244"
+}

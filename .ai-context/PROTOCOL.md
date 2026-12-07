@@ -6,6 +6,16 @@ runtime: Python 3.9+ stdlib preferred; manual read-only fallback
 tmemory-cli: <tmemory-cli> = scripts/tmemory.py of the client's installed global tMemory skill; project holds no runtime copy; never a project path
 clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare an actor id + native root file; sync provider names = examples only
 
+## General protocol precedence (user correction 2026-12-06)
+! Before project work, also read `F:\hackathon-kcs\.ai-context\PROTOCOL.md`. Where this protocol conflicts with the general protocol, follow the general protocol, subject to newer explicit user instructions.
+- Keep HA TOOLS-specific rules below when they do not conflict with the general protocol. Building still requires explicit authorization where the general protocol or an applicable decision requires it.
+
+## Evidence and shared tools for this Git project
+! Store new evidence produced for HA TOOLS under `F:\hackathon-kcs\.ai-context\`, organized by project and task, outside this Git repository. Record references and relevant provenance in the HA TOOLS project memory.
+! Store shared tools under `D:\Dropbox\00.AI\Scripts output\scripts\utilities\`. Search and reuse the canonical tools and follow the general protocol's tool maintenance, validation, and documentation rules.
+- Reuse matching existing evidence before creating more; preserve existing evidence and references. This routing does not authorize moving or deleting previously stored evidence.
+- Project decisions, handovers, work logs, and other project-memory records remain in HA TOOLS `.ai-context/`; this section routes evidence and shared tools.
+
 ## Resource editing (all clients)
 ! @resources All apps/AI clients editing, creating, exporting, or replacing HA Tools resource assets MUST use `F:\HA TOOLS\Resources` as the canonical source directory. Save resource changes there; do not use the legacy `F:\Resources` directory or another project-local resource folder. In Git, this is `<project-root>\Resources`. Applies to XAML forms, images, drawings, CUIX/MNR, configuration/templates, and other static assets; source code remains in its source project folder.
 
@@ -81,11 +91,11 @@ project policy: latest confirmed user decision > prior handover > archive
 - sync-provider conflict copies (Dropbox conflicted copies, Synology Drive conflict copies = examples) => WARNING; keep copies; canonical non-conflict filenames remain authoritative; never auto-merge; FS replace NOT distributed transaction across any sync provider
 
 ## Bootstrap rules (moved from native root files)
-- default_mode: at every new conversation, activate when available: Ponytail full, tdoit, brainstorming; if any is missing, give client-specific global install steps and offer AI installation; never install without explicit current-turn authority
+- default_mode: at every new conversation, activate when available: tdoit, brainstorming; if any is missing, give client-specific global install steps and offer AI installation; never install without explicit current-turn authority
 ! before changing project data: follow this PROTOCOL + startup tiers
 - records: every AI-produced record, backup, proposal, evidence or report lives under `.ai-context/`; create no new project-root entries; user-created root entries are declared in `.ai-context/LAYOUT.json` only after user approval; `layout` reports violations read-only
 - `.ai-context` = index, not proof of technical results => verify live model facts independently
 - write: after substantive verified work AI approves content => `prepare` then `commit`; conflict-copy names warn but do not block; canonical non-conflict filenames are authoritative; ! never silently merge sync conflicts; ! never mark PASS without evidence
 - unsafe/missing/ambiguous data => stop writing; report blocker; specialized project instructions stay authoritative
 - HARD RULE user-decision: user stops, corrects, defines, forbids or authorises anything that changes project correctness, scope, policy or defaults => same turn, before more work, record `! DECISION <date> <key>: <rule> | user: "<verbatim quote>" | why: <reason>` in DECISIONS.md via prepare+commit (commit moves any `! ` line from CURRENT_HANDOVER.md there); change a key only with a new line quoting the user; never drop, infer or invent one; no record => ask, do not assume
-- md-style: binding (references/md-style.md); new memory text English-only, quotes included (prepare/record block LANGUAGE_BLOCKED); WORK_LOG entries on schema (doctor warns ENTRY_FORMAT); history not rewritten; compression never drops an event
+- md-style: binding (references/md-style.md); new memory text English-only except verbatim user quotes in decisions (prepare/record block LANGUAGE_BLOCKED); WORK_LOG entries on schema (doctor warns ENTRY_FORMAT); history not rewritten; compression never drops an event

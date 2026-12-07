@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "635e914c229193662165926cba4ba4ff9474532eabd741b09e0757ae646de2a2",
+    "CURRENT_HANDOVER.md": "852d5fbf55530681c32f04ad11c5a2a3855d22e7380860f3f3d691b5676d9261",
+    "DECISIONS.md": "f310fa0f4646c372e14e19e9121e38d816e7990a53307fdf8bbaf30202ecaff7",
+    "MEMORY_SNAPSHOT.md": "534c50877e5fc211c03ba5719b664f43167d2e3f1e028a6c8959999dda16f100",
+    "STATE.json": "2292176c432239fd17d8edee4f936af21e78f4349587d077ac1e88ae3d6a3232",
+    "WORK_LOG.md": "41fe3dc6e8720a9e019dc81a7f6a2e56830308085f0aef5f058c3180017f3619"
+  },
+  "approval_reason": "User selected remote conflict resolution; checked merged memory",
+  "before": {
+    "CHECKPOINT.json": "0dfaa0fb4c11537134e5219b18087e9a1681d6ae659da6280e22dd37641845f8",
+    "CURRENT_HANDOVER.md": "b317a00b31479b2d9d2da699329174fb75f127ef837ef9d17cfd2f2ef7df5eef",
+    "DECISIONS.md": "90fed80c419ada44d0fd4d007e9b1212e6c4a416942ccf980077c6e86a2a6c5e",
+    "MEMORY_SNAPSHOT.md": "8867571fff3a799ee8027933bb5fde1bd9f62ccf0b574a3b37b931167fd57ab6",
+    "STATE.json": "9eb816ad782eb856ecc525babdf357f09a7e5c68611079efb9a114bd38d4a9ed",
+    "WORK_LOG.md": "ce83aba7678379ea3866c722fcc229a5253eec808dca3062bf8a23232d4472ff"
+  },
+  "created_at": "2026-12-07T12:16:14+07:00",
+  "event_id": "ccu12-web-priority-merge-20261207",
+  "finished_at": "2026-12-07T12:16:14+07:00",
+  "status": "COMMITTED",
+  "token": "73640ce3864347dd876a105c8414e385"
+}

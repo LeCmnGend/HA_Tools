@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cccb8433618674d159cd59ec805edbe4da3d2d471438da404dd053a2ad941dcb",
+    "MEMORY_SNAPSHOT.md": "036d25d9d2f1e2756c9f15b1469b2ac8070e99a31783685cef4c4ffc4ac03324",
+    "STATE.json": "1dfdcc03713b8a702799e97ec824761964d103a0c55db2488cca5b345d36f6ea",
+    "WORK_LOG.md": "80e12130ac16fca6738443a9a4a28e5a962254a32b931bcba7a81e2b82db0445"
+  },
+  "approval_reason": "Both projects built; deployed files verified against source and outputs",
+  "before": {
+    "CHECKPOINT.json": "8f75cc92cfd08de59617c8b0ca8b8fc0842177e338494900dc2bb9ed23e03141",
+    "MEMORY_SNAPSHOT.md": "17eef43f21a8fcff68e0bdee08442509e01462136dc97fc23b88572bf230c33d",
+    "STATE.json": "b6461989d801aebd3f15353e33dd11a7b31b28d2d7b7432eb87cab31ee24c2bf",
+    "WORK_LOG.md": "a1663f502632c58fb3e7bd8fe3b45a204b10a63054d77e1bb4e0925fbabe2bf9"
+  },
+  "created_at": "2026-11-28T00:27:00+07:00",
+  "event_id": "20261128-ctk-stk-loader-deploy",
+  "finished_at": "2026-11-28T00:27:00+07:00",
+  "status": "COMMITTED",
+  "token": "2de7943192ae4506b05db97d39ec61de"
+}

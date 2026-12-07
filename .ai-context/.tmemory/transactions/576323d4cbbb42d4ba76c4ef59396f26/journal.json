@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c9daa3985837fe3636d626bf4fd596ff2647949d5dda8a2462c833dab6f8eb1e",
+    "MEMORY_SNAPSHOT.md": "2dc691d8f6063baf286df097fa6a36adf008f9603431cca26a1c8af280fe92a8",
+    "STATE.json": "0c40da49b740320b3df03e241b7dab3f1bc5cf278854cb509bb3543ed0ea5e71",
+    "WORK_LOG.md": "cdddcb1134e5003ba83bd819f0e50987a58d9cc82a6210b6e780abcc882d3061"
+  },
+  "approval_reason": "Compared original SelectedIndex XAML binding, save/load assignments, and district lookup against TTHT",
+  "before": {
+    "CHECKPOINT.json": "c550c296004f6f8b231bf1c7ce283fffe6824e9b30139818caaef1a7d24762fa",
+    "MEMORY_SNAPSHOT.md": "5a3e9a7970034425db914d0e2b5dc59fa11c6a98c30431ca061ef8a77a3a924b",
+    "STATE.json": "e6637d95da8b974fa824ce47a7cc9ec7ce0e1c9fb73bf0f8089c6d16de05610c",
+    "WORK_LOG.md": "97d4d1d670f0f1967d5ed5b907799e3c260ddc6ffe4c55fdc6ef8eb58657de9c"
+  },
+  "created_at": "2026-12-06T22:44:15+07:00",
+  "event_id": "ttht-district-index-correction-20261206",
+  "finished_at": "2026-12-06T22:44:15+07:00",
+  "status": "COMMITTED",
+  "token": "576323d4cbbb42d4ba76c4ef59396f26"
+}

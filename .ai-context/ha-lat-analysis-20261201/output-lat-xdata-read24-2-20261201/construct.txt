@@ -1,4 +1,0 @@
-declaring=KCS_LAT.molSYS_TYPE+STR_ELEMENT_INFO isCtor=True
-param System.String
-ctor('1^1200^150^110^400^100^0^1200^140^1^8^3') threw InvalidProgramException: Common Language Runtime detected an invalid program.
-ctor('4^1700^200^220^500^45^+300^1750^210^2^12^4') threw InvalidProgramException: Common Language Runtime detected an invalid program.

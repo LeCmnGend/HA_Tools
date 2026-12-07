@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "98b728b948fb1986ca3555bfec8a3ce85bbe80d94cc685851f3338a9e9967ea7",
+    "MEMORY_SNAPSHOT.md": "c39ea54fd338a1b0ea73e742e5e773b69467b76f245e6de74990564b594a6dde",
+    "STATE.json": "b94cf1cb0bc1962c9da36d1b91e282eb1934351cd1e953c2fece084f87125460",
+    "WORK_LOG.md": "c4c08f44c2c67ec7768603f016db5bad04a049f819e0d371554af7340bb9ec69"
+  },
+  "approval_reason": "Document shared tool extension",
+  "before": {
+    "CHECKPOINT.json": "5e385ebf6722fe3c96ebfbec52054e10842e79a10e2740ce9d083684c74d06b1",
+    "MEMORY_SNAPSHOT.md": "cfe3d7739b4f7708b47d3d77d754cb30b74e0f7f14968c999edeb42e9626a394",
+    "STATE.json": "19ffe31494f7945d41789e305d4a36b6bc3b8db3704b8e848aa6a90df9d693bd",
+    "WORK_LOG.md": "f537b1440c690fce36d4a70480c83e467af1556b172769a0dc7f9c8511e055fa"
+  },
+  "created_at": "2026-12-07T01:52:02+07:00",
+  "event_id": "stk-shared-control-readback-20261207",
+  "finished_at": "2026-12-07T01:52:02+07:00",
+  "status": "COMMITTED",
+  "token": "d445dcb7d9d04d378f4870a32f3f9d53"
+}

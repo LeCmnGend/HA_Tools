@@ -8,6 +8,57 @@
     <SolidColorBrush x:Key="AccentBrush" Color="#2E8B8B" />
     <SolidColorBrush x:Key="TextBrush" Color="#1E293B" />
     <SolidColorBrush x:Key="MutedBrush" Color="#64748B" />
+    <Style x:Key="TmtDialogColumnHeader" TargetType="DataGridColumnHeader">
+      <Setter Property="Height" Value="30" />
+      <Setter Property="Background" Value="#EBECF0" />
+      <Setter Property="Foreground" Value="#212121" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="DataGridColumnHeader">
+            <Border Background="{TemplateBinding Background}" BorderBrush="#212121" BorderThickness="1">
+              <ContentPresenter Margin="5,0,0,0" VerticalAlignment="Center" />
+            </Border>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="TmtDialogRow" TargetType="DataGridRow">
+      <Setter Property="Height" Value="30" />
+      <Setter Property="Margin" Value="0,2,0,0" />
+      <Setter Property="Background" Value="#C8E6C9" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="DataGridRow">
+            <Border Margin="0,0,0,2" Background="{TemplateBinding Background}" CornerRadius="5">
+              <Grid>
+                <Grid.ColumnDefinitions><ColumnDefinition Width="Auto" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                <DataGridRowHeader Grid.Column="0" />
+                <DataGridCellsPresenter Grid.Column="1" />
+              </Grid>
+            </Border>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+      <Style.Triggers>
+        <Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#4CAF50" /></Trigger>
+        <Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="#4CAF50" /><Setter Property="Foreground" Value="White" /></Trigger>
+      </Style.Triggers>
+    </Style>
+    <Style x:Key="TmtDialogCell" TargetType="DataGridCell">
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="DataGridCell">
+            <Border Background="{TemplateBinding Background}" CornerRadius="5">
+              <ContentPresenter Margin="5,0,0,0" VerticalAlignment="Center" />
+            </Border>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
     <Style TargetType="Button">
       <Setter Property="FontSize" Value="14" />
       <Setter Property="Padding" Value="12,8" />

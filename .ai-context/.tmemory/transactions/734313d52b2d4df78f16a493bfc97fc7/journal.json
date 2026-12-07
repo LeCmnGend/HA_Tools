@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "af1a947dd50bfe71fc6cf7b32eeac1634787bf23816c1db92f3e1a8ba533cb42",
+    "MEMORY_SNAPSHOT.md": "c16f3849a7c9531ec739390bdc7e5d3cca6707424df1da97b32e46e5f4315f8e",
+    "STATE.json": "311235400101780376c9451323d5e10a5d34dec046b9e2cfe49688a16ae8cfe4",
+    "WORK_LOG.md": "e1e8da13304fe19d43e1bee04ea1192acef9ac2d101a14a88b1727487474cfec"
+  },
+  "approval_reason": "Record test results before commit",
+  "before": {
+    "CHECKPOINT.json": "a267a6f5a4ea7df28cc4817366b2da40d18740ab582f19a778a00e530ae7cf71",
+    "MEMORY_SNAPSHOT.md": "1be61af4b665a8d0466dd69c8e9dd84bc2caad7cf579a2af4dbc3ab3d8fd0f79",
+    "STATE.json": "5bd51576c2aeb9f6d1a3d2fd022808316bbd0fd2019e332e423611152953cca0",
+    "WORK_LOG.md": "05b61a51f4b7481017976f365c4074e72c61e9750bbf05291d68aff621aa5ae2"
+  },
+  "created_at": "2026-12-07T01:27:43+07:00",
+  "event_id": "stk-desktop-release-tests-20261207",
+  "finished_at": "2026-12-07T01:27:43+07:00",
+  "status": "COMMITTED",
+  "token": "734313d52b2d4df78f16a493bfc97fc7"
+}

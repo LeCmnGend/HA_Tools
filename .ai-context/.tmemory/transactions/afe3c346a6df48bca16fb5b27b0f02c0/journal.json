@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4e6b112636978ead722b2b00e1a61ee55e7d31c8f7a2769620c739ccad179a97",
+    "MEMORY_SNAPSHOT.md": "179218bfd677b69c880276e832e72a5ee09dc40edbbaba2eaa6d694c7bc86978",
+    "STATE.json": "c2c5a272b785b5611ffa1fc42d33e2c22c76c1bf8ed79778ae5cfd93b117eb14",
+    "WORK_LOG.md": "5dc83e0779aaa700ed78c8b9f0bdbe494367c548e75aa50b97a926f496462e0d"
+  },
+  "approval_reason": "Release build passed; deployment hashes and AutoCAD window title verified",
+  "before": {
+    "CHECKPOINT.json": "e08e299da562bf59dde7d3a67b82d84bd07371c57d8fee542e3e837fd0df2b9f",
+    "MEMORY_SNAPSHOT.md": "856a560077c0e1f58a7de1bcb198265ef60d3f676975ea837da2c1180ec6cb8b",
+    "STATE.json": "8ef078e2e8f990be70d7c15eff874af23794c78f03a767bc625e25b2f5448fcf",
+    "WORK_LOG.md": "c21bf1e5247cf03ca80e707095bbfcbf8627727e2b995268b0b6aa6010937cad"
+  },
+  "created_at": "2026-11-27T22:58:01+07:00",
+  "event_id": "20261127-stm-build-deploy-reopen",
+  "finished_at": "2026-11-27T22:58:01+07:00",
+  "status": "COMMITTED",
+  "token": "afe3c346a6df48bca16fb5b27b0f02c0"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b092305e83804412ab6d46e9663c704e62f8e5298499d774b26b513476ca62df",
+    "MEMORY_SNAPSHOT.md": "329ae4b8a3d61ea88bb874a03ffaac9c86455f8a6180689cd6a9094f094b1e67",
+    "STATE.json": "5d2d15fd94ff1603808b8ab11fb034e9afeae9dc9dcd63a30e3e038eeb1dd999",
+    "WORK_LOG.md": "644428b84ea49b325d5c670b3af4af7b6b8a8a43ccf8aed61bd75330df3e6762"
+  },
+  "approval_reason": "Restore missing user-requested RCS shared assets",
+  "before": {
+    "CHECKPOINT.json": "45ddbbb52d09cf7b107e16359ee6951b014f8007a51784e6b42b6471c3311f57",
+    "MEMORY_SNAPSHOT.md": "f881edfe4b73805e3745c7b4c0cd3c385cd18c7c454e586c9287c9fbd9dd6b58",
+    "STATE.json": "38137f6b6fb490dda662911cdb027b6f21d1e14c76d6fef2e2305b18ea94831d",
+    "WORK_LOG.md": "07deb27c6928ce1366b94490417d95edd0fbea61720c5a766e8c06272e14f2c5"
+  },
+  "created_at": "2026-12-06T22:37:26+07:00",
+  "event_id": "rcs-resources-restore-before-20261206",
+  "finished_at": "2026-12-06T22:37:26+07:00",
+  "status": "COMMITTED",
+  "token": "af76a47f91344791bba030722fb231d6"
+}

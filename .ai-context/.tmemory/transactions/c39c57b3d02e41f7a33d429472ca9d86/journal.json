@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "accc2ec1616c40df3f88ddea1367994dd609df0f91e8a2c218f8d234c9d94fd5",
+    "MEMORY_SNAPSHOT.md": "6288bf09582c197467c5c4ed100d8145803248da86030a3741f768550a3980c1",
+    "STATE.json": "cbcfce8141e4346bd6f0fa149d1ff28bf2b087d8fd9f6b25a15abe4cef1b62de",
+    "WORK_LOG.md": "ae117489e40ae5105eeca52e46208aa07c9cf559cedc27eed357be1537cf3818"
+  },
+  "approval_reason": "Compared archived and current HA custom-section lookup using static source",
+  "before": {
+    "CHECKPOINT.json": "7e285a6c5f752356c306e50d6f83baedc89b61c120e2711fcc45d52334668ad4",
+    "MEMORY_SNAPSHOT.md": "e2cecd763d5cb5e07f1ef343adf439c9cba8d9498008238a35c67bfc8a02dd37",
+    "STATE.json": "a202f9b42d17b26ad36841c05673eaffb14164de8d6337c320ec4cde7b79d3cf",
+    "WORK_LOG.md": "4a700bcc761d24ba373fbaafa0d6d2cbe6d27445ba8723a19946bc10e4ebdd7e"
+  },
+  "created_at": "2026-12-07T01:33:17+07:00",
+  "event_id": "stk-lisp-custom-index-static-20261207",
+  "finished_at": "2026-12-07T01:33:17+07:00",
+  "status": "COMMITTED",
+  "token": "c39c57b3d02e41f7a33d429472ca9d86"
+}

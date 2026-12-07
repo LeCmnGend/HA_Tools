@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bb355dfafc4d6a9fdffa70b97989e4a4da52157b2051adb7616b8ca85d88476a",
+    "CURRENT_HANDOVER.md": "11c95d5ce89fd6649d091f9b249a6ac9e39cc5083cf35c1f3c9fe1cf7cb30eb9",
+    "DECISIONS.md": "e00356326b6cea880e4596f8210e9bc6481136797edf8cd5bcfe9728383d2fa5",
+    "MEMORY_SNAPSHOT.md": "52da6b30abb0a984f9c0e60e9426cf26e6a751d3897b7d4a99512c67bd258351",
+    "STATE.json": "a2a1401df2222c6e5cb3c567b5757bf39833d2fbc7df909bb14b85dcc5c01542",
+    "WORK_LOG.md": "1960aab35f33d10055f6779d2ccd248e723a5b74c6d48317de723e5cc9fef207"
+  },
+  "approval_reason": "Reviewed current user statements, source, logs and deployed state; preserved full user wording in evidence",
+  "before": {
+    "CHECKPOINT.json": "cccb8433618674d159cd59ec805edbe4da3d2d471438da404dd053a2ad941dcb",
+    "CURRENT_HANDOVER.md": "e83d587f01ec25f1ee53e16f20e659868fae0b959e0cd9e7510c82effcca3e64",
+    "DECISIONS.md": "022e0558f92be3442dff23b64a270b240f25e964086bd51224e3190a5fcdd74b",
+    "MEMORY_SNAPSHOT.md": "036d25d9d2f1e2756c9f15b1469b2ac8070e99a31783685cef4c4ffc4ac03324",
+    "STATE.json": "1dfdcc03713b8a702799e97ec824761964d103a0c55db2488cca5b345d36f6ea",
+    "WORK_LOG.md": "80e12130ac16fca6738443a9a4a28e5a962254a32b931bcba7a81e2b82db0445"
+  },
+  "created_at": "2026-11-28T00:31:22+07:00",
+  "event_id": "20261128-ctk-stk-decisions-handover",
+  "finished_at": "2026-11-28T00:31:22+07:00",
+  "status": "COMMITTED",
+  "token": "072b4269ac6c4888acbeafcb6a039416"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "401f42f89f169533ce4aee0367d4a97c9b29befb5a9ea3ff0824524256b46633",
+    "MEMORY_SNAPSHOT.md": "cc1b7e301554561d48d1344ab9e4827bdb166d48b4607a7d22fd09c19d194854",
+    "STATE.json": "07646706c179d8ab02c26087fd7a3ee84646771e256e123cfc547c099093f4c7",
+    "WORK_LOG.md": "29ba02c894efebd182b80eeac888c13a4ec7a85e20fc775f6a17d9792ccf419e"
+  },
+  "approval_reason": "User identified archive reference and screenshot; compared custom-data forms and save paths",
+  "before": {
+    "CHECKPOINT.json": "6ccb78cdaff9120b7baf0513dcce7d42dd53cd97dd4029cf0a2d0fee79744da8",
+    "MEMORY_SNAPSHOT.md": "ee1c004a3d66c055270f7efc4c5b6493ad38cc890224b931e51fe6724e839635",
+    "STATE.json": "b49b9db140ddb401c1005f500430648e0a670a2ccb14a8f5fd3fd801bdf16b84",
+    "WORK_LOG.md": "eaeb193dc5b0185123e0dd769eaac9b8d3b2437c4a0600bcb3f2cc1c7764a844"
+  },
+  "created_at": "2026-12-07T01:08:00+07:00",
+  "event_id": "stk-desktop-custom-editor-20261207",
+  "finished_at": "2026-12-07T01:08:00+07:00",
+  "status": "COMMITTED",
+  "token": "def10135c30544fa9b633904d5b762be"
+}

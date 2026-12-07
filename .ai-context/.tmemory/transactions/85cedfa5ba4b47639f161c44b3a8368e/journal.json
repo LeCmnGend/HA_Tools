@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8e13596b6eae11aaf9d300920eed3920d510fb391d9eb2f941a04630eceeb812",
+    "MEMORY_SNAPSHOT.md": "f8cf31f53668039d37e354fcbcda09c63f0cfeedb49601c4ba10ee554f487612",
+    "STATE.json": "405fb4b288cbfda72fffe342d3e479ed7f83084ff4fbf290083c3a719db79e70",
+    "WORK_LOG.md": "f4d3b72c19127cfc362b9c8a9f42aaffc8ed9fa3d048a418aefd7a90094b08a3"
+  },
+  "approval_reason": "Prevent silent custom mass rounding",
+  "before": {
+    "CHECKPOINT.json": "f37c2f933a5ac0e86894b24afcb7868fbb3860e13e3d9f58abdd58235babd02b",
+    "MEMORY_SNAPSHOT.md": "206e754f31e62986a147a66208ffde62c3c51b2e3765d4ae78e3b3ee9eefa1f6",
+    "STATE.json": "79ede8a44c72c149e85d1e8db6ff8c58abfdb46f3308dfa08c23868d07c499d1",
+    "WORK_LOG.md": "f8f2eda36a86168004091d386b041fc2d82c90d5c496dc8697414382c1418be5"
+  },
+  "created_at": "2026-12-07T01:38:58+07:00",
+  "event_id": "stk-desktop-custom-mass-precision-20261207",
+  "finished_at": "2026-12-07T01:38:58+07:00",
+  "status": "COMMITTED",
+  "token": "85cedfa5ba4b47639f161c44b3a8368e"
+}

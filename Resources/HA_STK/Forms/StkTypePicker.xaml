@@ -87,6 +87,7 @@
               <RowDefinition Height="Auto" />
               <RowDefinition Height="Auto" />
               <RowDefinition Height="Auto" />
+              <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
             <Grid.ColumnDefinitions>
               <ColumnDefinition Width="Auto" />
@@ -96,52 +97,52 @@
               <ColumnDefinition Width="Auto" />
               <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
-            <Border Grid.Row="0" Grid.Column="0" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="0" Grid.Column="0" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT01" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Góc đều cạnh" />
             </Border>
-            <Border Grid.Row="0" Grid.Column="1" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="0" Grid.Column="1" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT02" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Góc không đều cạnh" />
             </Border>
-            <Border Grid.Row="0" Grid.Column="2" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="0" Grid.Column="2" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT03" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép chữ I" />
             </Border>
-            <Border Grid.Row="0" Grid.Column="3" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="0" Grid.Column="3" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT04" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép chữ H" />
             </Border>
-            <Border Grid.Row="0" Grid.Column="4" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="0" Grid.Column="4" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT05" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép chữ C" />
             </Border>
-            <Border Grid.Row="0" Grid.Column="5" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="0" Grid.Column="5" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT06" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép chữ C cánh song song" />
             </Border>
-            <Border Grid.Row="1" Grid.Column="0" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="1" Grid.Column="0" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT07" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép hộp" />
             </Border>
-            <Border Grid.Row="1" Grid.Column="1" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="1" Grid.Column="1" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT08" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Xà gồ chữ C" />
             </Border>
-            <Border Grid.Row="1" Grid.Column="2" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="1" Grid.Column="2" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT09" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Xà gồ chữ Z" />
             </Border>
-            <Border Grid.Row="1" Grid.Column="3" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="1" Grid.Column="3" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT10" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép ống" />
             </Border>
-            <Border Grid.Row="2" Grid.Column="0" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="2" Grid.Column="0" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT11" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép tổ hợp" />
             </Border>
-            <Border Grid.Row="2" Grid.Column="1" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="3" Grid.Column="0" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT12" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Thép bản" />
             </Border>
-            <Border Grid.Row="2" Grid.Column="2" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="3" Grid.Column="1" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT98" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Diện tích và chiều dày" />
             </Border>
-            <Border Grid.Row="3" Grid.Column="0" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="4" Grid.Column="0" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT13" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Bu lông" />
             </Border>
-            <Border Grid.Row="4" Grid.Column="0" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="5" Grid.Column="0" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT99" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Tùy chỉnh (User Define)" />
             </Border>
-            <Border Grid.Row="4" Grid.Column="1" Width="62" Height="62" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
+            <Border Grid.Row="5" Grid.Column="1" Width="52" Height="52" Margin="3" Background="#FFFFFFFF" BorderBrush="#FF000000" BorderThickness="1">
               <Image Name="picT91" Margin="3" Stretch="Uniform" Cursor="Hand" ToolTip="Tùy chỉnh (User Define 2)" />
             </Border>
           </Grid>

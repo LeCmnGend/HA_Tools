@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b081b083fa2893cf1b27782ae4bc438bc89e4aa4d41ec98d5f3be104fd58dffd",
+    "DECISIONS.md": "cb55402d99ad4e7ff8b1de9858a48e279b2a266f88937a4156f966ff4f7783f6",
+    "MEMORY_SNAPSHOT.md": "101773ebd3089ad26efd3c56c7a98a00dede03098c6b5f2544215da2f478a302",
+    "STATE.json": "64cca254b427a51318a7ede427c735215fe7d528b6dec37d61b6316115780088",
+    "WORK_LOG.md": "5ef6e9e0e8acecc7d563214d0effd332a766c89add61751f7565e45900c49b0a"
+  },
+  "approval_reason": "User explicitly chose to remove KSM",
+  "before": {
+    "CHECKPOINT.json": "c2296908eab16431815c303eef13b831e4b08d265faac568536e03dfce098d7d",
+    "DECISIONS.md": "c2dff13288c6c549db4ef05ea2903b4fe03fd1f90e01fa66ada5bd6f32df0ef0",
+    "MEMORY_SNAPSHOT.md": "6f94c302b6406db15d3961a25aed88b66ccb03ef85a9ceaeffe0ce0ab9de4b44",
+    "STATE.json": "4aceae7d45484fae0e40e3080f8b333ed1bbdb085f9888f17b90f3edcbd1ca5e",
+    "WORK_LOG.md": "945c6c84648a4a1845e2aab06a31d74ecdf328e068040b1a648fd5a8757b1a43"
+  },
+  "created_at": "2026-12-06T22:13:01+07:00",
+  "event_id": "ttht-omit-ksm-choice-20261206",
+  "finished_at": "2026-12-06T22:13:01+07:00",
+  "status": "COMMITTED",
+  "token": "9c2760129d01422fa1eaf1632147e91c"
+}

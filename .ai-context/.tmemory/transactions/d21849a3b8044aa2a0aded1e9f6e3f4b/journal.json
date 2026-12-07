@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "280a4660103997674db2f2a832b4239c1851d940bc488f4cd7d4529b0d2a4a8c",
+    "MEMORY_SNAPSHOT.md": "38b6126c16bc9ae40a5ae257cf9ce6b86ee6d9efece336bc7e705e94e89d9b5b",
+    "STATE.json": "fcc54871b422cf0a5879e8915bdc1ab051cf2be91bbcd82f0fa3e4e952308f65",
+    "WORK_LOG.md": "87ee522eb4d56096fb6872faacca6ad31230e332e8da7c1a112dfcbbd1d725fe"
+  },
+  "approval_reason": "Correct reference and repair reported custom table layout",
+  "before": {
+    "CHECKPOINT.json": "e169a26f63abb0911e11426b20f098a440572ada499f8fcfceec3b3ff581ee8b",
+    "MEMORY_SNAPSHOT.md": "2a1bcd954ee4d66c33722e471ffedee08da9e415ddef71c61a6fec52ac953661",
+    "STATE.json": "8726635cff7ea1ab3d09ba456e77ecba9a0ed459ec65897e9c0ea41e2addf56b",
+    "WORK_LOG.md": "7a6e8f6421a4da492324753c66894460849c7d7163c191b1e3fe669f9f21dbb5"
+  },
+  "created_at": "2026-12-07T01:31:06+07:00",
+  "event_id": "stk-desktop-original-ui-repair-20261207",
+  "finished_at": "2026-12-07T01:31:06+07:00",
+  "status": "COMMITTED",
+  "token": "d21849a3b8044aa2a0aded1e9f6e3f4b"
+}

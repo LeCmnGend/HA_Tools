@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bb8a53aaa3279107f73d5125e5bb8768889dbf8cbaf5a88b74222a0b3589c460",
+    "CURRENT_HANDOVER.md": "1a00a1965c2863a72a1a71069dfa6029e3f646a6b70e124c979cee3b4f1b1693",
+    "DECISIONS.md": "26cded3b96b273f7ea39968b96fd7e2f0542e3b27ae06974979caa264694bc79",
+    "MEMORY_SNAPSHOT.md": "0ab5e4ed191f2ff2cfa9d45254e9d644d766c765e585e1c75ff7d91a4646118c",
+    "STATE.json": "d0b063aeaa8a125593f5dd54979ea070962ad7a59435018d398fae978f3badec",
+    "WORK_LOG.md": "9538c703afb0104e88673281eebedfb67bc0b83ab962a714e6570469f00f3844"
+  },
+  "approval_reason": "Record the user decision that HA_CONFIG depends only on the shared root project memory",
+  "before": {
+    "CHECKPOINT.json": "7b39bb7c585bc176b2141f4a0d0a4a638365650842adfccff6c6df7c87f30b9b",
+    "CURRENT_HANDOVER.md": "718e7bdb768c12ee85b25d0a3ccc27df5078cb07a27ea9fd00b33eea324905ff",
+    "DECISIONS.md": "d25148f06cf510aabc338ea51a6665c42af03d9a400e9d39615c9ac1e8da864b",
+    "MEMORY_SNAPSHOT.md": "fffa002598268b1dcfe2a616dffda4dff7470b1a8adfe1350dc06787c3b95d3a",
+    "STATE.json": "c0e2339ac5a34902b5802f659e7a3b12d545f2711cfe68eb3a67e4cfca9ea7c9",
+    "WORK_LOG.md": "7058d47508a83e6a3fb2161d8ab871e41f573f8fb9c86472ffed1991cd7686ce"
+  },
+  "created_at": "2026-11-24T20:21:53+07:00",
+  "event_id": "ha-config-shared-context-20261124",
+  "finished_at": "2026-11-24T20:21:53+07:00",
+  "status": "COMMITTED",
+  "token": "8d118de7c9c74831babdf595af6f8ceb"
+}

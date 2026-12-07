@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f8de0a3ebd9c0e8e3285868b427edc8843815b1e0dae838a58a259cdea843e20",
+    "MEMORY_SNAPSHOT.md": "0711ff85788d173c4a7bc2483cc347782d17cc53b16f03d5c72dfda47b21c381",
+    "STATE.json": "1e66fca8b5297ca0366e32bfa18b51d37b2e5d49be5682b3139e6d0bc295533a",
+    "WORK_LOG.md": "9c95bce412a42b7d4fbcdcac08edd9256dbe8dcd5f4ca1c20322d80df8de82a6"
+  },
+  "approval_reason": "Release build and deployed file read-back verified",
+  "before": {
+    "CHECKPOINT.json": "fe60d4f6aecbea711789bd4deaeb4ddf24217ecd82af7eeef43c9e779c95ad45",
+    "MEMORY_SNAPSHOT.md": "4cdd3627e0ec66e4358ee5fcefb7f6a4a4a1ad69e8b1fa85bb1d7df9d482f7e1",
+    "STATE.json": "07ed86539a7449d88c38bb6b91932488333e0f761896813aa4f92283e4f77314",
+    "WORK_LOG.md": "693f23914f3f1cecee02b4f1886455e13a7dc9458335d96fc2c06e761d127a9b"
+  },
+  "created_at": "2026-11-27T21:57:54+07:00",
+  "event_id": "20261127-stk-lisp-build-deploy",
+  "finished_at": "2026-11-27T21:57:54+07:00",
+  "status": "COMMITTED",
+  "token": "7818a817d77a465b9d299c5d145780b6"
+}

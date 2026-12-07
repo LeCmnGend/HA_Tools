@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "35ca883118a084e70cd5db45f2a1fafe1f475f4d2b1391373c52a201a1ca6f4c",
+    "MEMORY_SNAPSHOT.md": "07ec74492755ccb3ef89e564cf556f24e9b4d4f4dd14d8b7530a28922d54febd",
+    "STATE.json": "2b64382da91107f31b1f2cf11290b7fbb456ee74334e4ec658f686038846e3b9",
+    "WORK_LOG.md": "e2e2bfc6e5b4de88cb0f010fe789615f2da9bdf2fb86f3b001ff2d6383202f2e"
+  },
+  "approval_reason": "Map original type-picker control handlers",
+  "before": {
+    "CHECKPOINT.json": "98b728b948fb1986ca3555bfec8a3ce85bbe80d94cc685851f3338a9e9967ea7",
+    "MEMORY_SNAPSHOT.md": "c39ea54fd338a1b0ea73e742e5e773b69467b76f245e6de74990564b594a6dde",
+    "STATE.json": "b94cf1cb0bc1962c9da36d1b91e282eb1934351cd1e953c2fece084f87125460",
+    "WORK_LOG.md": "c4c08f44c2c67ec7768603f016db5bad04a049f819e0d371554af7340bb9ec69"
+  },
+  "created_at": "2026-12-07T01:53:21+07:00",
+  "event_id": "stk-desktop-type-picker-bindings-20261207",
+  "finished_at": "2026-12-07T01:53:21+07:00",
+  "status": "COMMITTED",
+  "token": "919b9cd982a64e059ebd295247f265f1"
+}

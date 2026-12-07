@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cab33a730a7f7035a7823d402a5c94b60bf64c8766bb6731a287b1983251c174",
+    "MEMORY_SNAPSHOT.md": "b7975d0c63501b36fed4c7ad7be84fc2a048b6e163f3bd5cc0a6ae3182c66135",
+    "STATE.json": "2f95053c7124ad136b88f8578586c00e9b131760fc9a0dbb418d76f96804827b",
+    "WORK_LOG.md": "63cf4745a43c615d8458b5c32eaea284c7c16eb848e62ec0db58da2375b3ec8b"
+  },
+  "approval_reason": "Compared archived dialog actions, initial values, message and confirmation forms",
+  "before": {
+    "CHECKPOINT.json": "6caf2cbba422b4d4ada85e8876a293391c1120cf841a5f894c5be17ee7f15719",
+    "MEMORY_SNAPSHOT.md": "5d0e86a53bd1a966a3e7e9dc8b6fb2ec841ae0a22dcc505615b233eb5134b318",
+    "STATE.json": "5b773e2309d95f4f30c03ab6dc0c7a2f212f4c597596b2b4da77154ea1c6a8fe",
+    "WORK_LOG.md": "37e0deabfa8b89cbdda392c6a2308d8dbee0f7354f234a0f08678b2e9a0d6e96"
+  },
+  "created_at": "2026-12-07T01:12:57+07:00",
+  "event_id": "stk-desktop-archive-state-20261207",
+  "finished_at": "2026-12-07T01:12:57+07:00",
+  "status": "COMMITTED",
+  "token": "2fef7aa17d9f47d383d827904e159d75"
+}

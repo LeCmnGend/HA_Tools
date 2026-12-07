@@ -1,0 +1,1 @@
+! DECISION 2026-12-06 ccu12-ttht-no-build: Do not build TTHT during the current window parity work on CCU12. | user (English translation): "Continue fixing all TTHT windows to match KCS TMT 2023; do not build yet." | why: user explicitly prohibited building in this task.

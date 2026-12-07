@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ab9b214a8eb76020a3d1b9f0290fe9398d4af14bdb4238886c6ea7dec6b0d944",
+    "MEMORY_SNAPSHOT.md": "15c6c22fa4e79e730933972271ba90b7a84b253e0d543e9c50f48a1e1748c9d5",
+    "STATE.json": "52d0962eb4f6b6889be7404ad1d9c25af2b990202890af4048954f120074ec5c",
+    "WORK_LOG.md": "b36265f3521802236dd2737c7477e7f001501ab75372d52409859135a95f18aa"
+  },
+  "approval_reason": "Verified XAML theme references and original image hashes",
+  "before": {
+    "CHECKPOINT.json": "d98dd4eab0110d70c2a7fefe7067ad4760eaf107cd1ff745ced210e9559502a9",
+    "MEMORY_SNAPSHOT.md": "e9649754bb7395d549b60fb15638ceff82fc440a3d420129f11b2bfb1b2adb5f",
+    "STATE.json": "fb54be50b655e781269216b02345cd8e566701f206ff01cade6e43ba7f80b7ef",
+    "WORK_LOG.md": "424c23c15d8af7dc61fb97496059940490659eff831ee6906c15ce6242cee912"
+  },
+  "created_at": "2026-12-06T22:41:09+07:00",
+  "event_id": "rcs-wpf-theme-image-dependencies-20261206",
+  "finished_at": "2026-12-06T22:41:09+07:00",
+  "status": "COMMITTED",
+  "token": "4db9a8bcf6504dcfb8815da06465a9d9"
+}

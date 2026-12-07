@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2a0308841e819d8aae6260eb9dce8760050106993dd85cbd1e21b80395e85413",
+    "DECISIONS.md": "1c4316fbb1b0666fcbebfddcf64b53e675de9d90aa42149920ef79eb6e5109a3",
+    "MEMORY_SNAPSHOT.md": "24b32a578ef33413e2a8d083cf2dac3df9773c832a6e0a9cd076f4a8a53ed119",
+    "STATE.json": "4bfab1c274b310394e47539e337dc002fb8b383490215683eb98f6e121f62a1f",
+    "WORK_LOG.md": "ace8646195ffa8e238e123ea0d31da6c011a330ab599bb507840c3c501fb27f1"
+  },
+  "approval_reason": "Record explicit user choice before implementation",
+  "before": {
+    "CHECKPOINT.json": "6ce441854a0c2a6c7c58a1e78ce079b4689ecd381d8bffee81597ccb4d2aa7df",
+    "DECISIONS.md": "69ee1f2417f7df5741c61edc57c9b870faaa763c533adac665425a1ccb5be214",
+    "MEMORY_SNAPSHOT.md": "a7b19f4b6a6a7e791705b3a491e0dd1c63d1f1223f4dbbf6ad6e22e41c4a972a",
+    "STATE.json": "c854949aa2a145b2b5f288aec00d8aa015e721923af9c9b3e0704dba0e9d0f01",
+    "WORK_LOG.md": "b0e4d1db1a5263f9a55c146f43844ab344a80da6ef0e79bd202bf722fbf0f158"
+  },
+  "created_at": "2026-12-07T02:00:43+07:00",
+  "event_id": "stk-desktop-remove-about-decision-20261207",
+  "finished_at": "2026-12-07T02:00:43+07:00",
+  "status": "COMMITTED",
+  "token": "b4d8ab3930ef4ef1afacaa886e3c4c90"
+}

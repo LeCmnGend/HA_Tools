@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "10ce018a65e3451c5664907957122d177d5027ad637bacd6f5a564a9116ee027",
+    "MEMORY_SNAPSHOT.md": "244e19b515f5f7c97ff943dad7ec9ad68ffdc9c693a594b4ee3856f6a31cc871",
+    "STATE.json": "55d083554e6f70e9d5627855976866da800734d7a0d51397e3ca4e53606b407f",
+    "WORK_LOG.md": "cd2b5aed36a9c481fdbc5fd5c630e00151440017b0de0db29d1edafe954da351"
+  },
+  "approval_reason": "Reviewed SH ranking and corrected duplicate ranks",
+  "before": {
+    "CHECKPOINT.json": "05e49b1ba4b9c9473b6006910b2b37ae39d2ad54271642d5bccf67aae5c06afe",
+    "MEMORY_SNAPSHOT.md": "c2503afab4f8b498b3bec3d8485da3af3106d46a5bc7b92e67719a4124bf4f12",
+    "STATE.json": "35e9ae11816f1f9ed1896a2bc0cb375aaa0068062b298ccf319395388622e5ca",
+    "WORK_LOG.md": "7186886aab85c56543652233e14c51b1db4ee94a3166d656669047ba6b4004a8"
+  },
+  "created_at": "2026-11-27T22:52:14+07:00",
+  "event_id": "20261127-stm-sh-y-order",
+  "finished_at": "2026-11-27T22:52:14+07:00",
+  "status": "COMMITTED",
+  "token": "46c293808e14406094ce881448d194bc"
+}

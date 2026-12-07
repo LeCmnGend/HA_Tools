@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: brtrue@85=T[call 060134D5 ldc.i4 0 ldsfld 0400816B ldfld 04008192]
-     calls: zDPYXoH9vMQqviiLW6x.TbI3vXBX4T
-dispatcher 20 states 2 explored nodes 31
-states reached [0, 1]
-states NOT reached []
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1

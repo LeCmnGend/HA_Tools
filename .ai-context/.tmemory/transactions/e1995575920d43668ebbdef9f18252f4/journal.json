@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6caf2cbba422b4d4ada85e8876a293391c1120cf841a5f894c5be17ee7f15719",
+    "DECISIONS.md": "09341f8907a7b5714a1a1d975f8f8e260d2e833df954c1099cfddaafeeafa3ba",
+    "MEMORY_SNAPSHOT.md": "5d0e86a53bd1a966a3e7e9dc8b6fb2ec841ae0a22dcc505615b233eb5134b318",
+    "STATE.json": "5b773e2309d95f4f30c03ab6dc0c7a2f212f4c597596b2b4da77154ea1c6a8fe",
+    "WORK_LOG.md": "37e0deabfa8b89cbdda392c6a2308d8dbee0f7354f234a0f08678b2e9a0d6e96"
+  },
+  "approval_reason": "User specified investigation order",
+  "before": {
+    "CHECKPOINT.json": "c73639a4137bd807e7c1cd31b0f90b31ba8ea0b256b79c44c4d18c95ab2b0593",
+    "DECISIONS.md": "cb44dcfb5ac4c2531c5ebbe3a274eb7378d66e0cd91d80dbcf35ada7e6f94f1d",
+    "MEMORY_SNAPSHOT.md": "4e3dd5ec6553fa8a8415099c692dd442b316304ca83b7798fb8cd1a37432d306",
+    "STATE.json": "a9ba371b9a3cca90cab576845c18aae3e4db497b12b645971ed978775fa5d470",
+    "WORK_LOG.md": "50a977f2744d6c079096a8c3242804afa0ed7f13046ddbe77ea2eca761bc88b0"
+  },
+  "created_at": "2026-12-07T01:12:31+07:00",
+  "event_id": "stk-lisp-static-first-20261207",
+  "finished_at": "2026-12-07T01:12:31+07:00",
+  "status": "COMMITTED",
+  "token": "e1995575920d43668ebbdef9f18252f4"
+}

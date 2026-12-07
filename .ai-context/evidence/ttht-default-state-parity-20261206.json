@@ -1,9 +1,0 @@
-{
-  "source": [".ai-context/evidence/tmt-baml-extra-20261203/TMT_2023/vmMain.cs", "HA_TTHT/MainWindow.xaml.cs"],
-  "method": "static constructor/default-state comparison",
-  "original_defaults": {"IdHSTamQTDongDat": 0, "IdLoaiDat": 2, "IsLoaiC": true, "IsLoaiD": false},
-  "old_ttht_defaults": {"IdHSTamQTDongDat": 0, "IdLoaiDat": 3, "IsLoaiC": false, "IsLoaiD": true},
-  "change": "New TTHT projects now default to soil C and preserve district ID rather than selected row index.",
-  "conclusion": "New-project defaults and location identity now match the original TMT state.",
-  "runtime_or_build": false
-}

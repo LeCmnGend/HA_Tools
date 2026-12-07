@@ -1,8 +1,0 @@
-REACHABILITY MODE: non-guard branch outcomes are not retained; results are approximate, not execution proof
-RET conds: brfalse@822=F[br T1620 ldc.i4 43 br T20 ldloc.s 9]
-     calls: myCommand.StartSetup > proxy:Autodesk.AutoCAD.ApplicationServices.Core.Application (asm a > proxy:Autodesk.AutoCAD.ApplicationServices.DocumentCollection (asm > proxy:Autodesk.AutoCAD.ApplicationServices.Document (asm accoremgd > clsFunc.Get_Window > oMu6jVbdhHEH79DDhU.iX38Xvt6D > proxy:Autodesk.AutoCAD.EditorInput.Editor (asm accoremgd).WriteMes
-dispatcher 20 states 56 explored nodes 474
-states reached [0, 1, 2, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 37, 39, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52, 54, 55]
-states NOT reached [3, 4, 5, 7, 21, 32, 38, 40, 41, 43, 53]
-note: state reachability refers to dispatcher entries, not direct jumps to the same instruction offsets
-ret paths 1

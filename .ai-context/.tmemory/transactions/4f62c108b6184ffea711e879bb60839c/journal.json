@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d22c180249f291610fc14b34ac129e2efb42f17a9d6ffd23735fff6475a4999f",
+    "DECISIONS.md": "2dc3b77b404c0f967c9fa4ee068d7009d5e8f2ae8d243767dac5cf7b6d312135",
+    "MEMORY_SNAPSHOT.md": "ff8768dccb1dcbe837f382cd4749591d15f7bf6ea41831fd3e2e1837a669334f",
+    "STATE.json": "d4f42321970770c2de19544a130b0af270f35daff12d178870dcd00ae5980fbe",
+    "WORK_LOG.md": "42c1c49551625520d1ddf61c8d727bd387cdc5436cae17c877bff3c865a11aa9"
+  },
+  "approval_reason": "User explicitly specified external storage for evidence and shared tools",
+  "before": {
+    "CHECKPOINT.json": "9180b7be7286fcbf0966c4d87170bdfb13b80b510ca4c3ce630e6d949777fd44",
+    "DECISIONS.md": "08cc6354f155c8bd2bb75e0d93fbf3c78b2e0256df4801d5df4ce7ad11dc8474",
+    "MEMORY_SNAPSHOT.md": "427129bd983f7550dcdd04ebab5a05e32092c4e756517a185579b184fcabdb1e",
+    "STATE.json": "a53af67ad0b905285ee5e770d1f2a28ed951389ad6c24223c1d7f1fc1e8f2be8",
+    "WORK_LOG.md": "46c7e7ff6880443a12a7bcf834e2f5e5bbbfc84b1457217c9dafde883cf81a13"
+  },
+  "created_at": "2026-12-06T22:18:47+07:00",
+  "event_id": "git-evidence-routing-choice-20261206",
+  "finished_at": "2026-12-06T22:18:47+07:00",
+  "status": "COMMITTED",
+  "token": "4f62c108b6184ffea711e879bb60839c"
+}
