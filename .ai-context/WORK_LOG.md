@@ -605,3 +605,4 @@
 - TTHT now forces WPF software rendering at startup; build passes with 0 warnings and 0 errors, and the visible window renders all controls and loaded data. [event:ha-ttht-fix-white-wpf-render-20261207]
 - Exit confirmation uses native WPF MessageBox to avoid blank HandyControl rendering. [event:ha-ttht-ui-parity-20261207]
 - Standard and isolated UIReview3 builds pass with 0 warnings and 0 errors; UIReview3 process remains open. [event:ha-ttht-ui-parity-20261207-r2]
+- Standard and isolated UIReview4 builds pass with 0 warnings and 0 errors; UIReview4 opens successfully. [event:ha-ttht-earthquake-factor-20261207]

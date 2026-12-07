@@ -1,13 +1,13 @@
 {
-  "active_task": "TTHT TMT-shell visual parity",
+  "active_task": "TTHT earthquake factor visual parity",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Fixed rounded TMT shell, earthquake controls, option display, Help removal, and exit confirmation",
-  "next_step": "Commit and push verified source changes",
+  "last_completed_item": "Fixed disabled earthquake factor ComboBox visibility",
+  "next_step": "Commit and push the focused visibility fix",
   "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-12-07T22:21:08+07:00",
+  "updated_at": "2026-12-07T22:21:59+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
