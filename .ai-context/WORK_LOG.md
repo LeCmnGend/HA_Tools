@@ -609,3 +609,8 @@
 - TTHT removes the unwanted KSM button and makes the ComboBox toggle overlay transparent; the factor field is excluded from keyboard tab navigation. [event:ttht-ui-deploy-20261207-v2]
 - TTHT exit confirmation now uses the existing compact WPF dialog and rounded application buttons, retaining save, discard, and cancel outcomes; runtime verification remains pending. [event:ttht-exit-dialog-style-20261207]
 - TTHT live-load selection dialog now closes with an empty selection on OK, instead of silently remaining open; catalog edits still use the existing save path. [event:ttht-live-load-ok-20261207]
+- TTHT selected tab no longer forces semibold text and now has a subtle shadow consistent with the supplied reference image; visual verification remains pending. [event:ttht-tab-selection-style-20261207]
+- TTHT converted-load editor now uses the shared rounded ComboBox, radio style, and rounded text input; its edit action is labeled OK and selected load choices display their names. [event:ttht-converted-load-dialog-style-20261207]
+- TTHT converted-load grid now uses left-aligned flat headers and rectangular rows based on the supplied reference; selected-row appearance remains provisional pending direct comparison. [event:ttht-converted-grid-style-20261207]
+- TTHT temporary-load grid uses flat left-aligned headers and data values; edit button remains available because no main-grid double-click edit route was verified. [event:ttht-temporary-grid-style-20261207]
+- Removed the main temporary-load list edit button and its handler branch after the user reported that the original lacks this action; catalog editing remains separate. [event:ttht-remove-main-live-edit-20261207]

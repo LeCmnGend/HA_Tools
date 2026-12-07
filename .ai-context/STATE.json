@@ -1,13 +1,13 @@
 {
-  "active_task": "TTHT dialog fixes",
+  "active_task": "TTHT temporary-load grid parity",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Removed silent no-selection OK guard in live-load dialog",
-  "next_step": "Build and verify dialog behaviors when authorized",
+  "last_completed_item": "Removed unsupported main-list live-load edit action",
+  "next_step": "Build and verify UI when authorized",
   "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-12-07T22:25:57+07:00",
+  "updated_at": "2026-12-07T22:28:29+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

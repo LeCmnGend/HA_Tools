@@ -1074,16 +1074,6 @@ public partial class MainWindow : Window
                     SetStatus($"Đã xóa hoạt tải: {removed.TenKhuVuc}");
                 }
                 break;
-            case "Edit":
-                if (selectedIndex >= 0 && selectedIndex < _liveLoadRows.Count &&
-                    PromptLiveLoadEdit(_liveLoadRows[selectedIndex]) is { } edited)
-                {
-                    _liveLoadRows[selectedIndex] = edited;
-                    TemporaryLoadsGrid.SelectedIndex = selectedIndex;
-                    MarkProjectModified();
-                    SetStatus($"Đã sửa hoạt tải: {edited.TenKhuVuc}");
-                }
-                break;
             case "Up":
                 MoveLiveLoad(selectedIndex, selectedIndex - 1);
                 break;
@@ -1385,6 +1375,10 @@ public partial class MainWindow : Window
         var height = new RadioButton { Content = "Chiều cao (m)", GroupName = "ConvertedLoadKind", Margin = new Thickness(23, 0, 0, 0) };
         var area = new RadioButton { Content = "Diện tích (m²)", GroupName = "ConvertedLoadKind", Margin = new Thickness(23, 0, 0, 0) };
         var factor = new TextBox { Text = existing is null ? "" : ReadDouble(existing, "GiaTriQuyDoi").ToString("0.##", CultureInfo.CurrentCulture), Margin = new Thickness(15, 2, 15, 2) };
+        var radioStyle = (Style)FindResource(typeof(RadioButton));
+        foreach (var radio in new[] { regular, temporary, width, height, area }) radio.Style = radioStyle;
+        loadName.Style = (Style)FindResource("TmtComboBox");
+        factor.Style = (Style)FindResource("TmtInputTextBox");
         var result = (JsonObject?)null;
 
         var existingGroup = existing is null ? "" : ReadString(existing, "NhomTaiTrong");
@@ -1426,7 +1420,7 @@ public partial class MainWindow : Window
         temporary.Checked += (_, _) => RefreshLoadChoices();
         RefreshLoadChoices();
 
-        var save = LoadCaseButton("Thêm", isDefault: true);
+        var save = LoadCaseButton(existing is null ? "Thêm" : "OK", isDefault: true);
         var cancel = LoadCaseButton("Thoát", isCancel: true);
         var dialog = new Window
         {
@@ -3691,7 +3685,10 @@ public partial class MainWindow : Window
         }
     }
 
-    private sealed record ConvertedLoadChoice(string Name, double Standard, double Calculated, JsonObject LoadCase);
+    private sealed record ConvertedLoadChoice(string Name, double Standard, double Calculated, JsonObject LoadCase)
+    {
+        public override string ToString() => Name;
+    }
 
     private sealed record MaterialLayerRow(JsonObject Data)
     {

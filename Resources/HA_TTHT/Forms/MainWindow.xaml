@@ -174,6 +174,18 @@
       <Setter Property="VerticalAlignment" Value="Center" />
       <Setter Property="Foreground" Value="{StaticResource TmtText}" />
     </Style>
+    <Style x:Key="TmtInputTextBox" TargetType="TextBox">
+      <Setter Property="Background" Value="White" />
+      <Setter Property="BorderBrush" Value="#DDE3EA" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="Padding" Value="8,0" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TextBox">
+        <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="5">
+          <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}" VerticalAlignment="Center" />
+        </Border>
+      </ControlTemplate></Setter.Value></Setter>
+    </Style>
     <Style x:Key="TmtComboBox" TargetType="ComboBox">
       <Setter Property="Foreground" Value="#334155" />
       <Setter Property="Background" Value="#FFFFFF" />
@@ -264,7 +276,10 @@
               <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
             </Border>
             <ControlTemplate.Triggers>
-              <Trigger Property="IsSelected" Value="True"><Setter TargetName="TabBorder" Property="Background" Value="#FFFFFF" /><Setter Property="FontWeight" Value="SemiBold" /></Trigger>
+              <Trigger Property="IsSelected" Value="True">
+                <Setter TargetName="TabBorder" Property="Background" Value="#FFFFFF" />
+                <Setter TargetName="TabBorder" Property="Effect"><Setter.Value><DropShadowEffect Color="#000000" BlurRadius="4" ShadowDepth="1" Opacity="0.18" /></Setter.Value></Setter>
+              </Trigger>
               <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="TabBorder" Property="Background" Value="#F8FAFC" /></Trigger>
               <Trigger Property="IsEnabled" Value="False"><Setter TargetName="TabBorder" Property="Opacity" Value="0.55" /></Trigger>
             </ControlTemplate.Triggers>
@@ -507,19 +522,37 @@
               <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
               <StackPanel Orientation="Horizontal" Margin="0,0,0,7">
                 <Button Style="{StaticResource AddActionButton}" Content="＋" ToolTip="Thêm hoạt tải từ danh mục" Tag="Add" Click="LiveLoadAction_Click" />
-                <Button Style="{StaticResource EditActionButton}" Content="✎" ToolTip="Sửa hoạt tải" Tag="Edit" Click="LiveLoadAction_Click" />
                 <Button Style="{StaticResource DeleteActionButton}" Content="×" ToolTip="Xóa hoạt tải" Tag="Delete" Click="LiveLoadAction_Click" />
                 <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa hoạt tải lên" Tag="Up" Click="LiveLoadAction_Click" />
                 <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa hoạt tải xuống" Tag="Down" Click="LiveLoadAction_Click" />
               </StackPanel>
               <DataGrid x:Name="TemporaryLoadsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" CanUserResizeColumns="False" CanUserReorderColumns="False" CanUserSortColumns="False" HeadersVisibility="Column" SelectionUnit="FullRow" Margin="5" Background="White" BorderBrush="#DDDDDD" BorderThickness="1" GridLinesVisibility="None" RowHeaderWidth="0" RowHeight="30" ColumnHeaderHeight="40" FontSize="12">
+                <DataGrid.ColumnHeaderStyle>
+                  <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Height" Value="40" />
+                    <Setter Property="Background" Value="#EBEBEB" />
+                    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridColumnHeader">
+                      <Border Background="{TemplateBinding Background}"><ContentPresenter Margin="8,0,0,0" VerticalAlignment="Center" /></Border>
+                    </ControlTemplate></Setter.Value></Setter>
+                  </Style>
+                </DataGrid.ColumnHeaderStyle>
+                <DataGrid.RowStyle>
+                  <Style TargetType="DataGridRow">
+                    <Setter Property="Height" Value="30" />
+                    <Setter Property="Background" Value="#F5F5F5" />
+                    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridRow">
+                      <Border Background="{TemplateBinding Background}"><DataGridCellsPresenter /></Border>
+                    </ControlTemplate></Setter.Value></Setter>
+                    <Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="#D1F0DE" /></Trigger></Style.Triggers>
+                  </Style>
+                </DataGrid.RowStyle>
                 <DataGrid.Columns>
                   <DataGridTextColumn Header="Khu vực" Binding="{Binding TenKhuVuc}" Width="6*" />
                   <DataGridTextColumn Header="Phân loại" Binding="{Binding PhanLoai}" Width="4*" />
-                  <DataGridTextColumn Header="qₖ,ₜ (kN/m²)" Binding="{Binding TaiPhanBoTieuChuan}" Width="2*" ElementStyle="{StaticResource NumericCellText}" />
-                  <DataGridTextColumn Header="γf" Binding="{Binding HSDoTinCay}" Width="2*" ElementStyle="{StaticResource NumericCellText}" />
-                  <DataGridTextColumn Header="η" Binding="{Binding PhanDaiHan}" Width="2*" ElementStyle="{StaticResource NumericCellText}" />
-                  <DataGridTextColumn Header="qᵈ,ₜ (kN/m²)" Binding="{Binding TaiPhanBoTinhToan}" Width="2*" ElementStyle="{StaticResource NumericCellText}" />
+                  <DataGridTextColumn Header="qₖ,ₜ (kN/m²)" Binding="{Binding TaiPhanBoTieuChuan}" Width="2*" />
+                  <DataGridTextColumn Header="γf" Binding="{Binding HSDoTinCay}" Width="2*" />
+                  <DataGridTextColumn Header="η" Binding="{Binding PhanDaiHan}" Width="2*" />
+                  <DataGridTextColumn Header="qᵈ,ₜ (kN/m²)" Binding="{Binding TaiPhanBoTinhToan}" Width="2*" />
                 </DataGrid.Columns>
               </DataGrid>
             </Grid>
@@ -543,6 +576,27 @@
                 <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tải quy đổi xuống" Tag="Down" Click="ConvertedLoadAction_Click" />
               </StackPanel>
               <DataGrid x:Name="ConvertedLoadsGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" HeadersVisibility="Column" SelectionUnit="FullRow" Margin="5" Background="White" BorderBrush="Transparent" BorderThickness="0" GridLinesVisibility="None" RowHeight="30" ColumnHeaderHeight="30" MouseDoubleClick="ConvertedLoadsGrid_MouseDoubleClick">
+                <DataGrid.ColumnHeaderStyle>
+                  <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Height" Value="30" />
+                    <Setter Property="Background" Value="#EBEBEB" />
+                    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridColumnHeader">
+                      <Border Background="{TemplateBinding Background}"><ContentPresenter Margin="15,0,0,0" VerticalAlignment="Center" /></Border>
+                    </ControlTemplate></Setter.Value></Setter>
+                  </Style>
+                </DataGrid.ColumnHeaderStyle>
+                <DataGrid.RowStyle>
+                  <Style TargetType="DataGridRow">
+                    <Setter Property="Height" Value="30" />
+                    <Setter Property="Background" Value="#F5F5F5" />
+                    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="DataGridRow">
+                      <Border Background="{TemplateBinding Background}"><DataGridCellsPresenter /></Border>
+                    </ControlTemplate></Setter.Value></Setter>
+                    <Style.Triggers>
+                      <Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="#D1F0DE" /></Trigger>
+                    </Style.Triggers>
+                  </Style>
+                </DataGrid.RowStyle>
                 <DataGrid.Columns>
                   <DataGridTextColumn Header="Loại tải trọng" Binding="{Binding TenTaiTrong}" Width="5*" />
                   <DataGridTextColumn Header="Dạng quy đổi" Binding="{Binding DangQuyDoiName}" Width="2*" />

@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T22:25:57+07:00",
-  "last_event_id": "ttht-live-load-ok-20261207",
+  "created_at": "2026-12-07T22:28:29+07:00",
+  "last_event_id": "ttht-remove-main-live-edit-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -19,7 +19,7 @@
       "size": 40933
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "e8c821bd6780c643e91d503d812638d33d28419121d85e5dad3ccc8d27a31412",
+      "sha256": "59a69e47062eceb6c881c671fcbf1b16afe60c22bbb410a90be80fb8ddb59017",
       "size": 7547
     },
     "OPEN_PROBLEMS.md": {
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "520a4edc9fde27b27156c5c77df9052ee455b864c03d4d17dce553d9bae5c9c4",
-      "size": 478
+      "sha256": "6ccc8ae8f966f5c1496713585a25033ba64c6cbd292f9f7de5579a8220e82a35",
+      "size": 473
     },
     "WORK_LOG.md": {
-      "sha256": "c3823d27023af9ff4be884a748f5537544adcbb2059ba7da7b45f28c25cd55b8",
-      "size": 239356
+      "sha256": "820a464347da9bf3a879acdcd75f8d9ee1f53d5e7c84828aef8c30fc84ba4f8f",
+      "size": 240441
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T22:25:57+07:00"
+  "state_updated_at": "2026-12-07T22:28:29+07:00"
 }

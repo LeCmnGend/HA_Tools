@@ -1,10 +1,10 @@
 # tMemory 3.3.0.0 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: TTHT dialog fixes
+active_task: TTHT temporary-load grid parity
 status: PARTIAL
-next_step: Build and verify dialog behaviors when authorized
-updated_at: 2026-12-07T22:25:57+07:00
+next_step: Build and verify UI when authorized
+updated_at: 2026-12-07T22:28:29+07:00
 updated_by: codex
 NOW: HA TTHT source audit continues; no build or deploy in current pass.
 DECISIONS: Remove KSM; require evidence before closing unknown behavior.
