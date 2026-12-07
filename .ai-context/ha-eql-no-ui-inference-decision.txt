@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ha-eql-no-ui-inference: HA EQL UI changes must be based only on original XAML/BAML, original resources, or verified runtime evidence; do not infer UI from screenshots or guessed dimensions. | user: "Giao diện dự án dễ giải nên tao cấm suy luận các giao diện đâu" | why: user explicitly forbade inferred UI reconstruction.

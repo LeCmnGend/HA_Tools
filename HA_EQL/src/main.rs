@@ -6,6 +6,7 @@ use std::{
     fs,
     io::{Cursor, Read, Write},
     path::{Path, PathBuf},
+    process::Command,
 };
 
 const QC02_PATH: &str = r"C:\HA_TOOL\HA_CONFIG\QC022022 Default.txt";
@@ -794,6 +795,16 @@ fn icon_button(
         ui.button(label)
     }
 }
+
+fn open_export_location(path: &Path) -> Result<(), String> {
+    let directory = path.parent().ok_or("Đường dẫn xuất không hợp lệ")?;
+    Command::new("explorer.exe")
+        .arg(directory)
+        .spawn()
+        .map(|_| ())
+        .map_err(|error| format!("Không thể mở thư mục kết quả: {error}"))
+}
+
 fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip: &str) {
     if let Some(icon) = icons.get(9) {
         if ui
@@ -944,9 +955,10 @@ impl eframe::App for App {
                         }
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                             if ui
-                                .add(
+                                .add_sized(
+                                    [28.0, 30.0],
                                     egui::Button::new(
-                                        egui::RichText::new("X").color(Color32::WHITE),
+                                        egui::RichText::new("✕").color(Color32::WHITE).size(14.0),
                                     )
                                     .frame(false),
                                 )
@@ -955,9 +967,10 @@ impl eframe::App for App {
                                 ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
                             }
                             if ui
-                                .add(
+                                .add_sized(
+                                    [28.0, 30.0],
                                     egui::Button::new(
-                                        egui::RichText::new("—").color(Color32::WHITE),
+                                        egui::RichText::new("—").color(Color32::WHITE).size(14.0),
                                     )
                                     .frame(false),
                                 )
@@ -1098,7 +1111,12 @@ impl eframe::App for App {
                                 .save_file()
                             {
                                 self.status = match self.export_spectrum(&path) {
-                                    Ok(()) => "Đã xuất thuyết minh phổ".into(),
+                                    Ok(()) => match open_export_location(&path) {
+                                        Ok(()) => {
+                                            "Đã xuất thuyết minh phổ và mở thư mục kết quả".into()
+                                        }
+                                        Err(error) => error,
+                                    },
                                     Err(e) => e,
                                 };
                             }
@@ -1292,23 +1310,33 @@ impl eframe::App for App {
                             ("Thông số xác định phổ, TD", td, "s"),
                             ("Hệ số ứng xử, q", q, "-"),
                         ];
-                        let width = ui.available_width();
-                        let column = (width - 190.0).max(100.0);
+                        let width = ui.available_width().max(380.0);
+                        let column = (width - 190.0).max(120.0);
+                        let value_width: f32 = 120.0;
+                        let unit_width: f32 = 70.0;
                         egui::Frame::new().fill(Color32::from_rgb(232, 232, 232)).show(ui, |ui| {
+                            ui.set_min_width(width);
                             ui.horizontal(|ui| {
-                                ui.add_sized([column, 26.0], egui::Label::new("Thông số"));
-                                ui.add_sized([120.0, 26.0], egui::Label::new("Giá trị"));
-                                ui.label("Đơn vị");
+                                let (_, rect) = ui.allocate_space(egui::vec2(column, 26.0));
+                                ui.put(rect, egui::Label::new("Thông số").halign(egui::Align::LEFT));
+                                let (_, rect) = ui.allocate_space(egui::vec2(value_width, 26.0));
+                                ui.put(rect, egui::Label::new("Giá trị").halign(egui::Align::LEFT));
+                                let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 26.0));
+                                ui.put(rect, egui::Label::new("Đơn vị").halign(egui::Align::LEFT));
                             });
                         });
                         for (name, value, unit) in rows {
                             ui.add_space(2.0);
                             egui::Frame::new().fill(Color32::from_rgb(199, 230, 200)).corner_radius(5).show(ui, |ui| {
+                                ui.set_min_width(width);
                                 ui.horizontal(|ui| {
-                                    ui.add_sized([column, 27.0], egui::Label::new(name));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(column, 27.0));
+                                    ui.put(rect, egui::Label::new(name).halign(egui::Align::LEFT));
                                     let text = format!("{value:.4}").trim_end_matches('0').trim_end_matches('.').to_owned();
-                                    ui.add_sized([120.0, 27.0], egui::Label::new(text));
-                                    ui.label(unit);
+                                    let (_, rect) = ui.allocate_space(egui::vec2(value_width, 27.0));
+                                    ui.put(rect, egui::Label::new(text).halign(egui::Align::LEFT));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 27.0));
+                                    ui.put(rect, egui::Label::new(unit).halign(egui::Align::LEFT));
                                 });
                             });
                         }
@@ -1547,16 +1575,8 @@ fn main() -> eframe::Result {
 mod tests {
     use super::*;
     fn evidence_path(relative: &str) -> PathBuf {
-        let roots = [
-            PathBuf::from(r"D:\hackaton-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence"),
-            PathBuf::from(r"F:\hackathon-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence"),
-        ];
-        let fallback = roots[0].join(relative);
-        roots
-            .iter()
-            .map(|root| root.join(relative))
-            .find(|path| path.is_file())
-            .unwrap_or(fallback)
+        PathBuf::from(r"D:\hackaton-kcs\.ai-context\evidence-by-project\HA_TOOLS\evidence")
+            .join(relative)
     }
     #[test]
     fn original_eql26_spectrum_matches_observed_values() {

@@ -1,13 +1,13 @@
 {
-  "active_task": "Await the next user instruction; no build was performed.",
+  "active_task": "Restore HA EQL UI from original XAML dimensions",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Pushed commit d1ac64a to origin/CCU12.",
-  "next_step": "Keep the unrelated HA_EQL change untouched unless explicitly requested.",
+  "last_completed_item": "Reconnected post-export output-folder opening in source",
+  "next_step": "Continue source-only parity review",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "PASS",
-  "updated_at": "2026-12-07T18:06:19+07:00",
+  "status": "IN_PROGRESS",
+  "updated_at": "2026-12-07T18:14:10+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

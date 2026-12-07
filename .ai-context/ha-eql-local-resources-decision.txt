@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ha-eql-local-resources: HA EQL on this machine must use only local D:\\HA_TOOLS resources and D:\\hackaton-kcs evidence; do not use shared tools, dictionaries, or fallback paths under F:\\hackathon. | user: "không dùng tool chung + từ điển chung trong F:hackathon à" | why: user explicitly forbade shared F-drive resources for this project.
