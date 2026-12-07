@@ -1,10 +1,10 @@
 # tMemory 3.3.0.0 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: Continue auditing remaining TMT flows without building.
+active_task: Await the next user instruction; no build was performed.
 status: PASS
-next_step: Continue checking remaining report and UI flows against original evidence.
-updated_at: 2026-12-07T18:05:27+07:00
+next_step: Keep the unrelated HA_EQL change untouched unless explicitly requested.
+updated_at: 2026-12-07T18:06:19+07:00
 updated_by: codex
 NOW: HA TTHT Release has been built, deployed, and opened for user testing on CCU12.
 DECISIONS: Remove KSM; label bounded inferences. User authorized the current build and launch.
