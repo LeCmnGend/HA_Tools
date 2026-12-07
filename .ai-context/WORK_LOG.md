@@ -602,3 +602,4 @@
 - TTHT QC location refresh no longer falls back from an unmatched saved area to the first district row; it preserves unknown area selection and shows unavailable values. [event:ha-ttht-preserve-unmatched-qc-area-20261207]
 - TTHT QC area selector no longer auto-selects the first area; blank area uses a single unambiguous district row only, while multi-area or unmatched state shows unavailable values. [event:ha-ttht-remove-unproven-qc-area-default-20261207]
 - TTHT built successfully with 0 warnings and 0 errors; HA TTHT — New Project launched visibly and accessibility snapshot completed. [event:ha-ttht-build-open-20261207]
+- TTHT now forces WPF software rendering at startup; build passes with 0 warnings and 0 errors, and the visible window renders all controls and loaded data. [event:ha-ttht-fix-white-wpf-render-20261207]
