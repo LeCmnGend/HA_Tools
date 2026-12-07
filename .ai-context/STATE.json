@@ -1,13 +1,13 @@
 {
-  "active_task": "TTHT managed DLL packaging",
+  "active_task": "TTHT UI review",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Built packaged EXE and inspected embedded resources",
-  "next_step": "Save and close running TTHT, deploy and verify packaged EXE",
+  "last_completed_item": "Built, deployed, and opened the packaged TTHT executable",
+  "next_step": "Review the deployed UI and dialog behavior",
   "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-12-07T22:32:04+07:00",
+  "updated_at": "2026-12-07T22:33:12+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

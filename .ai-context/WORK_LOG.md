@@ -617,3 +617,5 @@
 - TTHT story validation warning uses the existing compact dialog and application button style; behavior and runtime appearance remain to be verified. [event:ttht-story-warning-style-20261207]
 - TTHT message calls use a shared styled WPF dialog with OK and confirmation outcomes; runtime behavior and appearance have not been verified. [event:ttht-unified-message-dialog-20261207]
 - TTHT Release build embeds managed dependencies using Costura; resource inventory confirms HandyControl and System.Text.Json in the EXE. Deployment copy was blocked by the running application and remains incomplete. [event:ttht-embed-dll-20261207]
+- TTHT tab FontSize is explicitly set to 12 as a user-requested assumption; the original effective tab font size remains unverified. [event:ttht-tab-font-12-assumption-20261207]
+- TTHT Release build succeeded with zero warnings and errors; deployed executable hash matches the build and the deployed application opened with a new-project window. [event:ttht-build-deploy-open-font12-20261207]

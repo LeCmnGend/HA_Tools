@@ -267,6 +267,8 @@
     </Style>
     <Style x:Key="TmtTabItem" TargetType="hc:TabItem">
       <Setter Property="Foreground" Value="#334155" />
+      <!-- ASSUMPTION: use the HandyControl theme's TextFontSize until the original effective tab font is verified. -->
+      <Setter Property="FontSize" Value="12" />
       <Setter Property="Padding" Value="14,7" />
       <Setter Property="Margin" Value="0" />
       <Setter Property="Template">
