@@ -1,0 +1,73 @@
+﻿Version tự động: 10.0.6.0
+Version Express: 10.0.6.0
+Version: 10.0.6.1
+Ngày cập nhật: 18/11/2026
+
+NỘI DUNG CẬP NHẬT:
+1. Thêm chức năng: Zoom tất cả các sheet.
+    Vào menu: Hiển thị/ Phóng to (zoom) tất cả các bảng
+    Hoặc click nút "Zoom tất cả" trên thanh công cụ, phía trên cùng màn hình.
+
+2. + Thêm 2 chức năng "Cập nhật giá NC và Cập nhật giá máy" để cập nhật giá NC, Ca máy cho các hạng mục
+     trong trường hợp dự án được triển khai ở nhiều Tỉnh, TP khác nhau. Ví dụ: Hà Nội, Hưng Yên, Quảng Ninh
+    Sang các sheet Đầu vào, Nhân công, Máy, rồi click vào các mục: Cập nhật giá NC hoặc Cập nhật giá máy
+    + Áp giá thông báo VL cho một số hạng mục hoặc tất cả
+
+3. Hỗ trợ nhập, chỉnh sửa trực tiếp Công thức link dữ liệu từ Excel trên thanh công thức của G8
+
+4. Bổ sung thêm "Chi phí khác phục vụ khảo sát" bên 2 sheet: THKP hạng mục và Chiết tính
+    Vào menu "Công trình/ Hệ số chi phí xây lắp" để nhập: Hệ số khác phục vụ KS
+
+5. Mở được khi nháy kép vào file công trình (*.hce) trong thư mục với tên có dấu Tiếng Việt và đường dẫn dài quá 260 ký tự
+
+6. Bố trí lại 3 sheet: THKP hạng mục, TH chi phí XD, TH kinh phí:
++ Đưa cột "KÝ HIỆU" ra ngoài cùng, bên phải cả 3 bảng này.
++ Bên sheet "THKP hạng mục" bỏ 2 dòng:
+   - Cộng chi phí trực tiếp
+   - Cộng chi phí gián tiếp
+
+7. Thêm 3 chức năng:
++ Thêm hạng mục
++ Xóa hạng mục
++ Di chuyển hạng mục
+Vào menu: "Công trình/ Hạng mục"
+Hoặc click mũi tên bên phải nút "Hiện hạng mục" ở thanh công cụ, phía trên cùng màn hình.
+
+8. Thêm chức năng: Hiện, ẩn hạng mục
+Giúp việc quản lý, kiểm soát dữ liệu về hạng mục, công tác, diễn giải KL hiệu quả và dễ dàng hơn
+Trên thanh công cụ, phía trên cùng màn hình có các mục:
++ Chỉ 1 hạng mục: Chỉ hiển thị duy nhất 1 HM trên các sheet
++ Tất cả hạng mục: Hiển thị nhiều HM trên các sheet
++ Hiện hạng mục: Cho phép chọn để hiện, ẩn một số hạng mục
+
+9. Chuyển đổi đơn giá nhưng giữ lại Tên và Giá VL, NC, Máy cũ.
+Vào menu: "Công trình/ Chuyển đổi đơn giá" để chuyển đổi.
+Ví dụ:
+Chuyển đổi công trình dùng đơn giá Hà Nội cũ sang Định mức 38/2026/TT-BXD mới
+thì G8 có thêm các tùy chọn để giữ lại: Tên và Giá VL, NC, Máy cũ.
+
+10. Thêm lựa chọn Tỉnh bên sheet Đầu vào, Nhân công, Máy để chọn các Tỉnh, TP khi tính đơn giá NC, Máy
+Ví dụ: 
++ Bên sheet Công trình chọn "Định mức Bộ XD" để tra các công tác theo Định mức 38/2026/TT-BXD
++ Bên sheet Đầu vào chọn tỉnh "Hà Nội" để tính NC, Máy theo QĐ 14502/SXD-KTXD
+
+11. Tăng tốc độ tính toán các sheet có dữ liệu lớn như: Chiết tính, Đơn giá chi tiết, HaoPhiVatTu,...
+    Nhanh gấp 2 - 3 lần so với phiên bản G8 Version 2020 cũ.
+
+12. Bổ sung Thư viện G8Application giúp cho người dùng hoặc bên thứ 3 có thể Lập trình trên G8
+   Ví dụ:
+   + Lập trình trên G8 để: Thêm công tác, Thêm hạng mục rồi Lưu tệp công trình Dự toán G8 (*.hce).
+   + Mở tệp công trình Dự toán G8 (*.hce), Lấy các Hạng mục, Công tác, Hao phí định mức, Diễn giải KL,...
+   + Áp dụng khi kết nối G8 với AutoCAD, Revit, BIM...
+
+13. Thêm chức năng Đặt mật khẩu cho công trình với độ bảo mật vô cùng cao.
+    Nếu bạn đặt mật khẩu mạnh, dài từ 20 ký tự gồm: chữ, số và các ký tự đặc biệt @, #, $,...
+    thì nếu ai đó không có mật khẩu sẽ không thể giải mã để mở file công trình.
+    Vào menu: "File/ Đặt mật khẩu cho công trình".
+
+14. File công trình G8 (*.hce) hoàn toàn mới: Nhỏ hơn đến 60% so với file G8 cũ và hỗ trợ bảo mật công nghệ cao, rất an toàn.
+
+15. Bổ sung thêm chức năng: Bồi thường, hỗ trợ và tái định cư.
+    Hay còn gọi là: Bồi thường giải phóng mặt bằng
+    Sang sheet "Bồi thường" để nhập KL, Đơn giá và Hệ số điều chỉnh.
+    Sang sheet "TH kinh phí" để thấy link dữ liệu Bồi thường GPMB sang.

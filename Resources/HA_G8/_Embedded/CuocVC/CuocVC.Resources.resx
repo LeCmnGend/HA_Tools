@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Thoat_Sub_Form" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAsQEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAAlw
+SFlzAAAOwwAADsMBx2+oZAAAAUZJREFUOE+tkzFqwzAYhT3mCLlCr9E7dGigJ+hoOpSSJWgqxkMx
+GYrJUFA3ZTCog8FTQB4C7uYOAXXIoKGDhw4aXyXZrR07bdrQBz8G+b1P4v8l718lcgkSZvCvmatm
++bBYKnEz4yYsQFMFreEAWTiCmNfVWIeyRnInECcV2Foje9ZfALXJoN8EiscTWNFcD0HWGKcadKWH
+gBfuAGpN3H/vXH0HMHQLMDvsnsAA3ktEywKjCxM++yOg2maIEtWG+9UCNIJFWTeuC3jN9gc/qwuw
+X6vdHlDwvNwfttUC4EZoR9kFyJyYU1DQhB3XgzK9NBPwUSan4Gb9B4AdI4aApwnUaoJiMXZBB+nL
+Gsm8MBBzkXqA+GoMNq2rsQ8ltxWihwL+tLnKiUTVAIIwQHwfgy1/8S7kRhqjALltHxNPOEQuDoeP
+l+d9AOvY0pOC3siAAAAAAElFTkSuQmCCCw==</value></data><data name="Up" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAFAEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAAlw
+SFlzAAAOwwAADsMBx2+oZAAAAKlJREFUOE9jGAFAwKX8P5RJOgBpPnnv43+yDAFpOnHvw/8jt9/9
+33/9DWmGgDXf/fD/8C2I5l2XX/7feu4ZcYaAFMHwvuuv/++8BNL8FC4GwlCl+AFI4c5LL/5vOfv0
+/7pTj4nXCAMgDZtBmk88/r/iyH3yDFh74tH/FUfv/1984A55Biw/fP//IqDmeXtukWfAov13/s/d
+c/P/zB3XyTMAHUOlBhVgYAAAlPSNifkvEJYAAAAASUVORK5CYIIL</value></data><data name="excel" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA6wAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAAlw
+SFlzAAAOwwAADsMBx2+oZAAAAIBJREFUOE+dkVEOwCAIQzm82bVd+Hikds4530+hFkJitKv1uKKf
+auyElkrzF+bqgsS3K+5XlodEQxp2X73HBagPqQ4ZHoDah1DAGy6A9NDZcFJvBECHvFefevkLhN0f
+PA1qSDXxnvrzAh3SvmoNvOHLUqmnv7BDLdStJ1oXnGnrN5Oqhq0LwWwiAAAAAElFTkSuQmCCCw==</value></data><data name="Down" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAFQEAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAAlw
+SFlzAAAOwwAADsMBx2+oZAAAAKpJREFUOE9jGMZAwKX8PzqGShEHQBoW7b/zf+6em/9n7rhOngHL
+D9//v+jAnf/z9twiz4C1Jx79X3H0/v/FQEPIMmDz2af/1514/H/FkfvkGbDz0ov/W0CGnHpMvAEg
+hTC87/proCEv/2899xQuBsJQpbgBSNGJux/+H7717v/+62/+77oMMuQZcZphAGzIvQ//j9yGGEKS
+ZhgAaTp57yN5mmGAIs10AAwMAP8FjYkBCSpoAAAAAElFTkSuQmCCCw==</value></data><data name="Chon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABVTeXN0
+ZW0uRHJhd2luZy5CaXRtYXABAAAABERhdGEHAgIAAAAJAwAAAA8DAAAAugAAAAKJUE5HDQoaCgAA
+AA1JSERSAAAAEAAAABAIBgAAAB/z/2EAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAAlw
+SFlzAAAOwwAADsMBx2+oZAAAAE9JREFUOE/VjkEKACAIBH26Py8NFraIMKOg6VQ5g/IxxU4alzUb
+gJwKsLwd6GS9IfvQjPDa/jlG4rKthSFEmkzvS3gQEb6HYWlbBkfye0QqcYZYP0nWX/oAAAAASUVO
+RK5CYIIL</value></data></root>

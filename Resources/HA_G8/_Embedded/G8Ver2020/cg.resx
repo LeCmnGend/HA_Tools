@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="$this.Icon" mimetype="application/x-microsoft.net.object.binary.base64"><value>AAEAAAD/////AQAAAAAAAAAMAgAAAFFTeXN0ZW0uRHJhd2luZywgVmVyc2lvbj0yLjAuMC4wLCBD
+dWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAABNTeXN0
+ZW0uRHJhd2luZy5JY29uAgAAAAhJY29uRGF0YQhJY29uU2l6ZQcEAhNTeXN0ZW0uRHJhd2luZy5T
+aXplAgAAAAIAAAAJAwAAAAX8////E1N5c3RlbS5EcmF3aW5nLlNpemUCAAAABXdpZHRoBmhlaWdo
+dAAACAgCAAAAAAAAAAAAAAAPAwAAAH4DAAACAAABAAEAEBAAAAEAGABoAwAAFgAAACgAAAAQAAAA
+IAAAAAEAGAAAAAAAQAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACUJAaUJAaUJAYAAAAAAAAA
+AAAAAACUJAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACUJAYAAAAAAACUJAYAAAAAAAAAAACUJAYA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACUJAYAAAAAAACUJAYAAAAAAAAAAACUJAYAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAACUJAaUJAaUJAYAAAAAAACUJAaUJAaUJAaUJAaUJAYAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAX5v8X5v8X5v8X5v8X5v8AAAAAAAAAAAAAAAAAAAAAAACUJAaUJAaUJAaUJAaUJAYA
+AAAX5v8X5v8X5v8X5v8X5v8AAAAAAAAAAAAAAAAAAAAAAACUJAaUJAaUJAaUJAaUJAYX5v8X5v8X
+5v8X5v8X5v8AAAAAAAAAAAAAAAAAAAAAAACUJAaUJAaUJAaUJAaUJAYX5v8X5v8X5v8X5v8X5v9N
+4OgAAAAAAAAAAAAAAAAAAAAAAACUJAaUJAaUJAaUJAaUJAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAht4Eht4Eht4Eht4Eht4Eht4EAAAAAAAAAAAAAAAAAAAAAVf8AVf8AVf8AVf8A
+Vf8AVf8ht4Eht4Eht4Eht4Eht4EAAAAAAAAAAAAAAAAAAAAAAAAAVf8AVf8AVf8AVf8AVf8ht4Eh
+t4Eht4Eht4Eht4EAAAAAAAAAAAAAAAAAAAAAAAAAVf8AVf8AVf8AVf8AVf8AVP4ht4Eht4Eht4Eh
+t4Eht4EAAAAAAAAAAAAAAAAAAAAAAAAAVf8AVf8AVf8AVf8AVf8AAAAAAAAAAAAAAAAAAAAAAAAA
+AADj3///7d///+3f///jB/////////4P///BB///4Af//+AD///wf/////////4H///AB///4Af/
+/+AD///wf///Cw==</value></data><data name="txtHuongDan.Text" xml:space="preserve"><value>Nhập tạm ứng, thanh toán cho công trình ở bảng dưới đây. Trong đó:
+
+1. Ngày: Ngày mà đơn vị thi công nhận tiền tạm ứng, thanh toán hoặc chuyển tạm ứng sang thanh toán.
+
+2. Giai đoạn: Giai đoạn được tạm ứng, thanh toán tiền.
+
+3. Thanh toán: Số tiền mà đơn vị thi công được thanh toán (không bao gồm: Chuyển tạm ứng và Tạm ứng)
+
+4. Tạm ứng: Số tiền mà đơn vị thi công được tạm ứng
+
+5. Chuyển tạm ứng: Số tiền mà chủ đầu tư chuyển từ Tạm ứng trước đây sang Thanh toán cho đơn vị thi công.
+
+6. Phát sinh: Tạm ứng, thanh toán cho Khối lượng công việc phát sinh.</value></data>
+  </root>

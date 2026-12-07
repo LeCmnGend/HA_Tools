@@ -1,0 +1,1274 @@
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 2020, tõ 09/11/2024. Unicode
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ : B
+Cét chøa m· sè §¬n gi¸ : E
+Cét chøa Tªn c«ng t¸c : F
+Cét chøa §¬n vŞ : G
+Cét Sè CÊu KiÖn : H
+Cét ChiÒu Dµi : I
+Cét ChiÒu Réng : J
+Cét ChiÒu Cao : K
+Cét HÖ sè phô : L
+Cét chøa Khèi l­îng : P
+Cét chøa ®¬n gi¸ VËt LiÖu : Q
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : R
+Cét chøa ®¬n gi¸ Nh©n c«ng : S
+Cét chøa ®¬n gi¸ Ca m¸y : T
+Cét chøa HÖ sè ®iÒu chØnh VL : Y
+Cét chøa HÖ sè ®iÒu chØnh NC : Z
+Cét chøa HÖ sè ®iÒu chØnh M¸y : AA
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gi¸ th¸ng
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng VL ®Çu : 6
+Tªn sheet gi¸ NC : Gi¸ th¸ng
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gi¸ th¸ng
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : HaoPhiVatTu
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : C
+Cét ®¬n vŞ tİnh : D
+Cét m· vËt t­ : B
+Cét ®Şnh møc VL : F
+Cét ®Şnh møc NC : F
+Cét ®Şnh møc Ca m¸y : F
+Cét hÖ sè vËt t­ : G
+Dßng ®Şnh møc ®Çu : 6
+
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 2020, tõ 19/06/2020. Unicode
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ : B
+Cét chøa m· sè §¬n gi¸ : E
+Cét chøa Tªn c«ng t¸c : F
+Cét chøa §¬n vŞ : G
+Cét Sè CÊu KiÖn : H
+Cét ChiÒu Dµi : I
+Cét ChiÒu Réng : J
+Cét ChiÒu Cao : K
+Cét HÖ sè phô : L
+Cét chøa Khèi l­îng : P
+Cét chøa ®¬n gi¸ VËt LiÖu : Q
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : R
+Cét chøa ®¬n gi¸ Nh©n c«ng : S
+Cét chøa ®¬n gi¸ Ca m¸y : T
+Cét chøa HÖ sè ®iÒu chØnh VL : Y
+Cét chøa HÖ sè ®iÒu chØnh NC : Z
+Cét chøa HÖ sè ®iÒu chØnh M¸y : AA
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gi¸ th¸ng
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng VL ®Çu : 6
+Tªn sheet gi¸ NC : Gi¸ th¸ng
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gi¸ th¸ng
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : HaoPhiVatTu
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : C
+Cét ®¬n vŞ tİnh : D
+Cét m· vËt t­ : B
+Cét ®Şnh møc VL : F
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : H
+Cét hÖ sè vËt t­ : I
+Dßng ®Şnh møc ®Çu : 6
+
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 2010, tõ 06/04/2013. Unicode
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : K
+Cét chøa Khèi l­îng : O
+Cét chøa ®¬n gi¸ VËt LiÖu : P
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : Q
+Cét chøa ®¬n gi¸ Nh©n c«ng : R
+Cét chøa ®¬n gi¸ Ca m¸y : S
+Cét chøa HÖ sè ®iÒu chØnh VL : X
+Cét chøa HÖ sè ®iÒu chØnh NC : Y
+Cét chøa HÖ sè ®iÒu chØnh M¸y : Z
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gi¸ th¸ng
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng VL ®Çu : 6
+Tªn sheet gi¸ NC : Gi¸ th¸ng
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gi¸ th¸ng
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : G
+Cét chİnh/phô : H
+Cét m· chuÈn : J
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : HaoPhiVatTu
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : C
+Cét ®¬n vŞ tİnh : D
+Cét m· vËt t­ : B
+Cét ®Şnh møc VL : F
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : H
+Cét hÖ sè vËt t­ : I
+Dßng ®Şnh møc ®Çu : 6
+
+KiÓu dù to¸n : Dù to¸n ACITT phiªn b¶n 2000 trë ®i
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu : 7
+M· hiÖu nhËn biÕt 1 : M· hiÖu
+Cét chøa m· hiÖu 1 : D
+M· hiÖu nhËn biÕt 2 : Néi dung c«ng viÖc
+Cét chøa m· hiÖu 2 : E
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : G
+Cét chøa ®¬n gi¸ VËt LiÖu : H
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : I
+Cét chøa ®¬n gi¸ Nh©n c«ng : J
+Cét chøa ®¬n gi¸ Ca m¸y : K
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Du toan
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Chenh lech vat tu
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 8
+Tªn sheet gi¸ NC : Chenh lech vat tu
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Chenh lech vat tu
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : Phan tich vat tu
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : D
+Cét ®¬n vŞ tİnh : E
+Cét m· vËt t­ : C
+Cét ®Şnh møc VL : G
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : G
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 7
+
+KiÓu dù to¸n : Dù to¸n ADTPro
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· hiÖu
+Cét chøa m· hiÖu 1 : B
+M· hiÖu nhËn biÕt 2 : Néi dung c«ng viÖc
+Cét chøa m· hiÖu 2 : C
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : C
+Cét chøa §¬n vŞ : D
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : E
+Cét chøa ®¬n gi¸ VËt LiÖu : F
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : G
+Cét chøa ®¬n gi¸ Nh©n c«ng : H
+Cét chøa ®¬n gi¸ Ca m¸y : I
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 3 : THKL
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n B¾c Nam
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 4
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : M· HiÖu
+Cét chøa m· hiÖu 2 : D
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : P
+Cét ChiÒu Dµi : Q
+Cét ChiÒu Réng : R
+Cét ChiÒu Cao : S
+Cét HÖ sè phô : T
+Cét chøa Khèi l­îng : G
+Cét chøa ®¬n gi¸ VËt LiÖu : H
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : I
+Cét chøa ®¬n gi¸ Nh©n c«ng : J
+Cét chøa ®¬n gi¸ Ca m¸y : K
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Du toan
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gia tri vat tu
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 8
+Tªn sheet gi¸ NC : Gia tri vat tu
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gia tri vat tu
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : Phan tich vat tu
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : D
+Cét ®¬n vŞ tİnh : E
+Cét m· vËt t­ : C
+Cét ®Şnh møc VL : G
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : G
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 7
+
+KiÓu dù to¸n : Dù to¸n Delta version 8.x
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 8
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : M· CV
+Cét chøa m· hiÖu 2 : B
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : C
+Cét chøa §¬n vŞ : D
+Cét Sè CÊu KiÖn : F
+Cét ChiÒu Dµi : G
+Cét ChiÒu Réng : H
+Cét ChiÒu Cao : I
+Cét HÖ sè phô : J
+Cét chøa Khèi l­îng : L
+Cét chøa ®¬n gi¸ VËt LiÖu : M
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : N
+Cét chøa ®¬n gi¸ Nh©n c«ng : O
+Cét chøa ®¬n gi¸ Ca m¸y : P
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 2 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gi¸ Th«ng b¸o
+Cét m· sè VL : C
+Cét tªn VL : D
+Cét ®¬n vŞ tİnh : E
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè : H
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 6
+Tªn sheet gi¸ NC : Gi¸ Th«ng b¸o
+Cét m· sè NC : C
+Cét tªn NC : D
+Cét ®¬n vŞ tİnh : E
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè : H
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gi¸ Th«ng b¸o
+Cét m· sè M¸y : C
+Cét tªn M¸y : D
+Cét ®¬n vŞ tİnh : E
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè : H
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : Ph©n tİch VT
+Cét STT c«ng t¸c : B
+Cét m· c«ng t¸c : C
+Cét tªn c«ng t¸c : D
+Cét ®¬n vŞ tİnh : E
+Cét m· vËt t­ : C
+Cét ®Şnh møc VL : G
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : G
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 7
+
+KiÓu dù to¸n : Dù to¸n dtPro (dtPro Excellent)
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· hiÖu
+Cét chøa m· hiÖu 1 : C
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc/diÔn gi¶i
+Cét chøa m· hiÖu 2 : D
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : D
+Cét chøa §¬n vŞ : E
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : L
+Cét chøa Khèi l­îng : M
+Cét chøa ®¬n gi¸ VËt LiÖu : T
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : U
+Cét chøa ®¬n gi¸ Ca m¸y : V
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 7 : DuToan
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n ESCON version 15.x
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 7
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : B
+M· hiÖu nhËn biÕt 2 : M· CT
+Cét chøa m· hiÖu 2 : C
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : D
+Cét chøa §¬n vŞ : E
+Cét Sè CÊu KiÖn : F
+Cét ChiÒu Dµi : G
+Cét ChiÒu Réng : H
+Cét ChiÒu Cao : I
+Cét HÖ sè phô : J
+Cét chøa Khèi l­îng : L
+Cét chøa ®¬n gi¸ VËt LiÖu : M
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : N
+Cét chøa ®¬n gi¸ Nh©n c«ng : O
+Cét chøa ®¬n gi¸ Ca m¸y : P
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 2 : Tiªn L­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gi¸ VËt T­
+Cét m· sè VL :
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : G
+Cét ®¬n gi¸ th¸ng : H
+Cét hÖ sè : J
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 6
+Tªn sheet gi¸ NC : Gi¸ VËt T­
+Cét m· sè NC :
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : G
+Cét ®¬n gi¸ th¸ng : H
+Cét hÖ sè : J
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gi¸ VËt T­
+Cét m· sè M¸y :
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : G
+Cét ®¬n gi¸ th¸ng : H
+Cét hÖ sè : J
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : PT VËt T­
+Cét STT c«ng t¸c : B
+Cét m· c«ng t¸c : C
+Cét tªn c«ng t¸c : D
+Cét ®¬n vŞ tİnh : E
+Cét m· vËt t­ :
+Cét ®Şnh møc VL : F
+Cét ®Şnh møc NC : F
+Cét ®Şnh møc Ca m¸y : F
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 6
+
+KiÓu dù to¸n : Dù to¸n Eta
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : MSCV
+Cét chøa m· hiÖu 1 : C
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc
+Cét chøa m· hiÖu 2 : D
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : D
+Cét chøa §¬n vŞ : E
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : K
+Cét chøa Khèi l­îng : M
+Cét chøa ®¬n gi¸ VËt LiÖu : N
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : O
+Cét chøa ®¬n gi¸ Nh©n c«ng : P
+Cét chøa ®¬n gi¸ Ca m¸y : Q
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 0
+Tªn sheet gi¸ VL : Gi¸ VL
+Cét m· sè VL : C
+Cét tªn VL : E
+Cét ®¬n vŞ tİnh : F
+Cét ®¬n gi¸ gèc : G
+Cét ®¬n gi¸ th¸ng : J
+Cét hÖ sè : K
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 5
+Tªn sheet gi¸ NC : Gi¸ NC
+Cét m· sè NC : C
+Cét tªn NC : E
+Cét ®¬n vŞ tİnh : F
+Cét ®¬n gi¸ gèc : G
+Cét ®¬n gi¸ th¸ng : H
+Cét hÖ sè : I
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu : 5
+Tªn sheet gi¸ M¸y : Gi¸ M¸y
+Cét m· sè M¸y : C
+Cét tªn M¸y : E
+Cét ®¬n vŞ tİnh : F
+Cét ®¬n gi¸ gèc : G
+Cét ®¬n gi¸ th¸ng : H
+Cét hÖ sè : I
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu : 5
+Tªn sheet §Şnh møc : PTVT
+Cét STT c«ng t¸c : B
+Cét m· c«ng t¸c : C
+Cét tªn c«ng t¸c : D
+Cét ®¬n vŞ tİnh : E
+Cét m· vËt t­ : C
+Cét ®Şnh møc VL : G
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : G
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 6
+
+KiÓu dù to¸n : Dù to¸n F1
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 7
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ : B
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : D
+Cét chøa §¬n vŞ : E
+Cét Sè CÊu KiÖn : F
+Cét ChiÒu Dµi : G
+Cét ChiÒu Réng : H
+Cét ChiÒu Cao : I
+Cét HÖ sè phô : J
+Cét chøa Khèi l­îng : L
+Cét chøa ®¬n gi¸ VËt LiÖu : M
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : N
+Cét chøa ®¬n gi¸ Nh©n c«ng : O
+Cét chøa ®¬n gi¸ Ca m¸y : P
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 0
+Tªn sheet gi¸ VL : VËt liÖu
+Cét m· sè VL : B
+Cét tªn VL : E
+Cét ®¬n vŞ tİnh : F
+Cét ®¬n gi¸ gèc : J
+Cét ®¬n gi¸ th¸ng : M
+Cét hÖ sè : O
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 8
+Tªn sheet gi¸ NC : Nh©n c«ng
+Cét m· sè NC : B
+Cét tªn NC : E
+Cét ®¬n vŞ tİnh : H
+Cét ®¬n gi¸ gèc : K
+Cét ®¬n gi¸ th¸ng : N
+Cét hÖ sè : I
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu : 6
+Tªn sheet gi¸ M¸y : M¸y thi c«ng
+Cét m· sè M¸y : B
+Cét tªn M¸y : D
+Cét ®¬n vŞ tİnh : E
+Cét ®¬n gi¸ gèc : H
+Cét ®¬n gi¸ th¸ng : K
+Cét hÖ sè : F
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu : 6
+Tªn sheet §Şnh møc : Hao phİ vËt t­
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : D
+Cét ®¬n vŞ tİnh : E
+Cét m· vËt t­ : B
+Cét ®Şnh møc VL : G
+Cét ®Şnh møc NC : H
+Cét ®Şnh møc Ca m¸y : I
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 7
+
+KiÓu dù to¸n : Dù to¸n GXD
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 9
+M· hiÖu nhËn biÕt 1 : M· hiÖu ®¬n gi¸
+Cét chøa m· hiÖu 1 : E
+M· hiÖu nhËn biÕt 2 : Néi dung c«ng viÖc
+Cét chøa m· hiÖu 2 : F
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : E
+Cét chøa Tªn c«ng t¸c : F
+Cét chøa §¬n vŞ : G
+Cét Sè CÊu KiÖn : S
+Cét ChiÒu Dµi : T
+Cét ChiÒu Réng : U
+Cét ChiÒu Cao : V
+Cét HÖ sè phô : W
+Cét chøa Khèi l­îng : H
+Cét chøa ®¬n gi¸ VËt LiÖu : I
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : J
+Cét chøa ®¬n gi¸ Nh©n c«ng : K
+Cét chøa ®¬n gi¸ Ca m¸y : L
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 5 : Du toan XD
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : TH vat tu XD
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 8
+Tªn sheet gi¸ NC : TH vat tu XD
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : TH vat tu XD
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : F
+Cét ®¬n gi¸ th¸ng : G
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : Don gia XD
+Cét STT c«ng t¸c : B
+Cét m· c«ng t¸c : E
+Cét tªn c«ng t¸c : G
+Cét ®¬n vŞ tİnh : H
+Cét m· vËt t­ : F
+Cét ®Şnh møc VL : J
+Cét ®Şnh møc NC : J
+Cét ®Şnh møc Ca m¸y : J
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 7
+
+KiÓu dù to¸n : Dù to¸n Hitosoft
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 8
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : G
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : G
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : I
+Cét chøa Tªn c«ng t¸c : J
+Cét chøa §¬n vŞ : K
+Cét Sè CÊu KiÖn : L
+Cét ChiÒu Dµi : M
+Cét ChiÒu Réng : N
+Cét ChiÒu Cao : O
+Cét HÖ sè phô : P
+Cét chøa Khèi l­îng : R
+Cét chøa ®¬n gi¸ VËt LiÖu : S
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : T
+Cét chøa ®¬n gi¸ Ca m¸y : U
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Bang KL
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 0
+Tªn sheet gi¸ VL : TH Vat tu
+Cét m· sè VL : F
+Cét tªn VL : H
+Cét ®¬n vŞ tİnh : I
+Cét ®¬n gi¸ gèc : K
+Cét ®¬n gi¸ th¸ng : L
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 7
+Tªn sheet gi¸ NC : TH N.Cong
+Cét m· sè NC : F
+Cét tªn NC : H
+Cét ®¬n vŞ tİnh : E
+Cét ®¬n gi¸ gèc : J
+Cét ®¬n gi¸ th¸ng : K
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu : 8
+Tªn sheet gi¸ M¸y : TH MTC
+Cét m· sè M¸y : F
+Cét tªn M¸y : H
+Cét ®¬n vŞ tİnh : E
+Cét ®¬n gi¸ gèc : J
+Cét ®¬n gi¸ th¸ng : K
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu : 8
+Tªn sheet §Şnh møc : Phan tich
+Cét STT c«ng t¸c : G
+Cét m· c«ng t¸c : H
+Cét tªn c«ng t¸c : I
+Cét ®¬n vŞ tİnh : J
+Cét m· vËt t­ : F
+Cét ®Şnh møc VL : L
+Cét ®Şnh møc NC : L
+Cét ®Şnh møc Ca m¸y : L
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 8
+
+KiÓu dù to¸n : Dù to¸n NguyÔn Träng Kim 2010
+Ph«ng ch÷ : VNI
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : C
+Cét chøa §¬n vŞ : D
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô : F
+Cét chøa Khèi l­îng : E
+Cét chøa ®¬n gi¸ VËt LiÖu : G
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : H
+Cét chøa ®¬n gi¸ Ca m¸y : I
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 3 : DTCT
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 0
+Tªn sheet gi¸ VL : DGVL_BUCL
+Cét m· sè VL :
+Cét tªn VL : A
+Cét ®¬n vŞ tİnh : B
+Cét ®¬n gi¸ gèc :
+Cét ®¬n gi¸ th¸ng : D
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng VL ®Çu : 5
+Tªn sheet gi¸ NC : DGR
+Cét m· sè NC :
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc :
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : GIAXM
+Cét m· sè M¸y :
+Cét tªn M¸y : B
+Cét ®¬n vŞ tİnh : C
+Cét ®¬n gi¸ gèc : I
+Cét ®¬n gi¸ th¸ng : J
+Cét hÖ sè :
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : DGR
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : C
+Cét ®¬n vŞ tİnh : D
+Cét m· vËt t­ :
+Cét ®Şnh møc VL : E
+Cét ®Şnh møc NC : E
+Cét ®Şnh møc Ca m¸y : E
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 5
+
+KiÓu dù to¸n : Dù to¸n CT
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 7
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : M· HiÖu
+Cét chøa m· hiÖu 2 : D
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : H
+Cét ChiÒu Dµi :I
+Cét ChiÒu Réng : J
+Cét ChiÒu Cao : K
+Cét HÖ sè phô : L
+Cét chøa Khèi l­îng : P
+Cét chøa ®¬n gi¸ VËt LiÖu : Q
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : R
+Cét chøa ®¬n gi¸ Nh©n c«ng : S
+Cét chøa ®¬n gi¸ Ca m¸y : T
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 1
+Gi¸ VL, NC vµ M¸y trªn 1 sheet : 1
+Tªn sheet gi¸ VL : Gi¸ TB
+Cét m· sè VL : B
+Cét tªn VL : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : K
+Cét chİnh/phô : L
+Cét m· chuÈn :
+Dßng VL ®Çu : 5
+Tªn sheet gi¸ NC : Gi¸ TB
+Cét m· sè NC : B
+Cét tªn NC : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : K
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng NC ®Çu :
+Tªn sheet gi¸ M¸y : Gi¸ TB
+Cét m· sè M¸y : B
+Cét tªn M¸y : C
+Cét ®¬n vŞ tİnh : D
+Cét ®¬n gi¸ gèc : E
+Cét ®¬n gi¸ th¸ng : F
+Cét hÖ sè : K
+Cét chİnh/phô :
+Cét m· chuÈn :
+Dßng M¸y ®Çu :
+Tªn sheet §Şnh møc : Hao phİ VT
+Cét STT c«ng t¸c : A
+Cét m· c«ng t¸c : B
+Cét tªn c«ng t¸c : C
+Cét ®¬n vŞ tİnh : D
+Cét m· vËt t­ : B
+Cét ®Şnh møc VL : F
+Cét ®Şnh møc NC : G
+Cét ®Şnh møc Ca m¸y : H
+Cét hÖ sè vËt t­ :
+Dßng ®Şnh møc ®Çu : 6
+
+KiÓu dù to¸n : Dù to¸n 97 phiªn b¶n n¨m 1997 - Dù to¸n ACITT cò
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu : 7
+M· hiÖu nhËn biÕt 1 : M· hiÖu
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : Néi dung c«ng viÖc
+Cét chøa m· hiÖu 2 : D
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : D
+Cét chøa §¬n vŞ : E
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : F
+Cét chøa ®¬n gi¸ VËt LiÖu : G
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : H
+Cét chøa ®¬n gi¸ Ca m¸y : I
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 4.0 --> 4.7
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : M· CV
+Cét chøa m· hiÖu 1 : C
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc/ C«ng thøc hao phİ
+Cét chøa m· hiÖu 2 : F
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : F
+Cét chøa §¬n vŞ : G
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : N
+Cét chøa ®¬n gi¸ VËt LiÖu : O
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : P
+Cét chøa ®¬n gi¸ Ca m¸y : Q
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 2008
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : §¬n gi¸
+Cét chøa m· hiÖu 1 : D
+M· hiÖu nhËn biÕt 2 : §¬n gi¸
+Cét chøa m· hiÖu 2 : D
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : K
+Cét chøa Khèi l­îng : M
+Cét chøa ®¬n gi¸ VËt LiÖu : N
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : O
+Cét chøa ®¬n gi¸ Ca m¸y : P
+Cét chøa HÖ sè ®iÒu chØnh VL : T
+Cét chøa HÖ sè ®iÒu chØnh NC : U
+Cét chøa HÖ sè ®iÒu chØnh M¸y : V
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 2009. Unicode
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : K
+Cét chøa Khèi l­îng : M
+Cét chøa ®¬n gi¸ VËt LiÖu : N
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : O
+Cét chøa ®¬n gi¸ Ca m¸y : P
+Cét chøa HÖ sè ®iÒu chØnh VL : T
+Cét chøa HÖ sè ®iÒu chØnh NC : U
+Cét chøa HÖ sè ®iÒu chØnh M¸y : V
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n G8 - phiªn b¶n 2010, tõ 12/05/2010. Unicode
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu : 6
+M· hiÖu nhËn biÕt 1 : STT
+Cét chøa m· hiÖu 1 : A
+M· hiÖu nhËn biÕt 2 : STT
+Cét chøa m· hiÖu 2 : A
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : D
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : K
+Cét chøa Khèi l­îng : M
+Cét chøa ®¬n gi¸ VËt LiÖu : N
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : O
+Cét chøa ®¬n gi¸ Nh©n c«ng : P
+Cét chøa ®¬n gi¸ Ca m¸y : Q
+Cét chøa HÖ sè ®iÒu chØnh VL : V
+Cét chøa HÖ sè ®iÒu chØnh NC : W
+Cét chøa HÖ sè ®iÒu chØnh M¸y : X
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : C«ng tr×nh
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n Delta - phiªn b¶n 6.x
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· CV
+Cét chøa m· hiÖu 1 : C
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc/ C«ng thøc hao phİ
+Cét chøa m· hiÖu 2 : F
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : F
+Cét chøa §¬n vŞ : G
+Cét Sè CÊu KiÖn : H
+Cét ChiÒu Dµi : I
+Cét ChiÒu Réng : J
+Cét ChiÒu Cao : K
+Cét HÖ sè phô : L
+Cét chøa Khèi l­îng : N
+Cét chøa ®¬n gi¸ VËt LiÖu : O
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : P
+Cét chøa ®¬n gi¸ Nh©n c«ng : Q
+Cét chøa ®¬n gi¸ Ca m¸y : R
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : ESCON 3.0 - Dù to¸n CIC
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· CT
+Cét chøa m· hiÖu 1 : B
+M· hiÖu nhËn biÕt 2 : Tªn c«ng t¸c
+Cét chøa m· hiÖu 2 : C
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : C
+Cét chøa §¬n vŞ : D
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : E
+Cét chøa ®¬n gi¸ VËt LiÖu : F
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : G
+Cét chøa ®¬n gi¸ Ca m¸y : H
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : ESCON 4.0 - Dù to¸n CIC
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· CV
+Cét chøa m· hiÖu 1 : C
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc/ C«ng thøc hao phİ
+Cét chøa m· hiÖu 2 : F
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : F
+Cét chøa §¬n vŞ : G
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : N
+Cét chøa ®¬n gi¸ VËt LiÖu : O
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : P
+Cét chøa ®¬n gi¸ Ca m¸y : Q
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n ESCON version 8.x
+Ph«ng ch÷ : Unicode
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· CV
+Cét chøa m· hiÖu 1 : C
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc/C«ng thøc hao phİ
+Cét chøa m· hiÖu 2 : E
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : C
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn : G
+Cét ChiÒu Dµi : H
+Cét ChiÒu Réng : I
+Cét ChiÒu Cao : J
+Cét HÖ sè phô : K
+Cét chøa Khèi l­îng : M
+Cét chøa ®¬n gi¸ VËt LiÖu : N
+Cét chøa ®¬n gi¸ VËt LiÖu Phô : O
+Cét chøa ®¬n gi¸ Nh©n c«ng : P
+Cét chøa ®¬n gi¸ Ca m¸y : Q
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tiªn l­îng
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : CE++ Version 5.0 - Dù to¸n Hµi Hßa ( Harmony)
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· hiÖu
+Cét chøa m· hiÖu 1 : B
+M· hiÖu nhËn biÕt 2 : Néi dung c«ng viÖc
+Cét chøa m· hiÖu 2 : C
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : C
+Cét chøa §¬n vŞ : D
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : E
+Cét chøa ®¬n gi¸ VËt LiÖu : F
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : G
+Cét chøa ®¬n gi¸ Ca m¸y : H
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : Dù to¸n CE Pro 7.0 - Dù to¸n Hµi Hßa ( Harmony)
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· hiÖu
+Cét chøa m· hiÖu 1 : B
+M· hiÖu nhËn biÕt 2 : Néi dung
+Cét chøa m· hiÖu 2 : C
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : C
+Cét chøa §¬n vŞ : D
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : E
+Cét chøa ®¬n gi¸ VËt LiÖu : F
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : G
+Cét chøa ®¬n gi¸ Ca m¸y : H
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1
+Cã §Şnh møc, Gi¸ vËt t­ : 0
+
+KiÓu dù to¸n : DKT - Dù to¸n cña Mr B×nh
+Ph«ng ch÷ : TCVN3 - ABC
+Dßng chøa c«ng t¸c ®Çu :
+M· hiÖu nhËn biÕt 1 : M· §G
+Cét chøa m· hiÖu 1 : B
+M· hiÖu nhËn biÕt 2 : Tªn c«ng viÖc
+Cét chøa m· hiÖu 2 : E
+Cét chøa Kı hiÖu b¶n vÏ :
+Cét chøa m· sè §¬n gi¸ : B
+Cét chøa Tªn c«ng t¸c : E
+Cét chøa §¬n vŞ : F
+Cét Sè CÊu KiÖn :
+Cét ChiÒu Dµi :
+Cét ChiÒu Réng :
+Cét ChiÒu Cao :
+Cét HÖ sè phô :
+Cét chøa Khèi l­îng : G
+Cét chøa ®¬n gi¸ VËt LiÖu : H
+Cét chøa ®¬n gi¸ VËt LiÖu Phô :
+Cét chøa ®¬n gi¸ Nh©n c«ng : I
+Cét chøa ®¬n gi¸ Ca m¸y : J
+Cét chøa HÖ sè ®iÒu chØnh VL :
+Cét chøa HÖ sè ®iÒu chØnh NC :
+Cét chøa HÖ sè ®iÒu chØnh M¸y :
+VŞ trİ Sheet chøa Tiªn L­îng : 1 : Tien luong
+Cã §Şnh møc, Gi¸ vËt t­ : 0

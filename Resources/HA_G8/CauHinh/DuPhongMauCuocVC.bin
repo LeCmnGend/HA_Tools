@@ -1,0 +1,29 @@
+﻿Tổng số cột Mẫu cước v/c : 27
+CSTTŒSTTŒŒ0ŒŒ1Œ37Œ0Œ0Œ0
+CMSŒMã sốŒŒ1ŒŒ1Œ83Œ0Œ0Œ0
+CTVLŒTên vật liệu€/€Diễn giải vận chuyểnŒŒ2ŒŒ1Œ146Œ0Œ0Œ0
+CDVŒĐơn€vịŒŒ3ŒŒ1Œ55Œ0Œ0Œ0
+CKLŒKhối€lượngŒŒ4ŒŒ0Œ79Œ0Œ0Œ0
+CTLDVŒTrọng€lượng€đơn€vị€(Tấn)ŒŒ5ŒŒ1Œ48Œ0Œ0Œ0
+CNMŒNguồn€muaŒŒ6ŒŒ1Œ87Œ0Œ0Œ0
+CPTVCŒPhương€tiện€vận€chuyển€/ Loại€hìnhŒŒ7ŒŒ1Œ58Œ0Œ0Œ0
+CBHŒBậc€hàngŒŒ8ŒŒ1Œ37Œ0Œ0Œ0
+CHSBHŒHệ€số€bậc€hàngŒŒ9ŒŒ1Œ39Œ0Œ0Œ0
+CCLTŒCự€ly€tổng€(km)ŒŒ10ŒŒ1Œ37Œ0Œ0Œ0
+CCLŒCung€đườngŒCự€ly€(km)Œ11ŒŒ1Œ34Œ0Œ0Œ0
+CLDŒŒLoại€đg`Œ12ŒŒ1Œ37Œ0Œ0Œ0
+CHSBBDŒH.số€đổ€ben€hoặc€bốc€dỡŒŒ13ŒŒ0Œ46Œ1Œ1Œ1
+CXTNŒH.số€sử€dụng€xe€tải€nhỏŒŒ14ŒŒ0Œ42Œ1Œ1Œ1
+CGCB1ŒGiá cước€hàng€bậc 1€€(đ/T.km)ŒŒ15ŒŒ1Œ70Œ0Œ0Œ0
+CGCŒGiá cước€€(đ/T.km)ŒŒ16ŒJ14*N14*O14*P14Œ1Œ70Œ0Œ0Œ0
+CCPCTŒThành tiền€Chi phí€có thuế€(đ)ŒŒ17ŒF14*L14*Q14Œ1Œ79Œ0Œ0Œ0
+ŒCước V/C€sau khi€điều€chỉnh€có thuế€(đ)ŒŒ18ŒR14*1Œ0Œ70Œ0Œ1Œ0
+CXBENŒBốc xếp€+ vận€chuyển€bằng xe€ben€(đ)ŒŒ19ŒŒ0Œ66Œ0Œ1Œ0
+CTCŒChi phí€bốc dỡ€bằng thủ€công€(đ)ŒŒ20ŒŒ0Œ66Œ0Œ1Œ0
+CHSHHŒHệ€số€hao€hụtŒŒ21ŒŒ0Œ66Œ0Œ1Œ0
+CCPHHŒChi€phí€hao€hụt€(đ)ŒŒ22ŒV14*Z14Œ0Œ66Œ0Œ1Œ0
+CGVCŒGiá V/C€trước€thuế€(đ)ŒŒ23Œ(S14+T14+U14)/1.05+W14Œ1Œ70Œ0Œ0Œ0
+CTIENVCŒThành tiền€Vận chuyển€(đ)ŒŒ24ŒE14*X14Œ0Œ102Œ0Œ1Œ0
+CGIAGOCŒGiá vật€liệu gốc€trước thuế€(đ)ŒŒ25ŒŒ0Œ79Œ0Œ0Œ0
+CGIAHTŒGiá hiện€trường€trước€thuế€(đ)ŒŒ26ŒX14+Z14Œ0Œ79Œ0Œ1Œ0
+CTIENHTŒThành tiền€hiện trường€(đ)ŒŒ27ŒE14*AA14Œ0Œ102Œ0Œ1Œ0

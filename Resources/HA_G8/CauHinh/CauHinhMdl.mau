@@ -1,0 +1,363 @@
+Attribute VB_Name = "mdlDuToanG8"
+' Day la Macro do cong ty Hoang Ha (nha san xuat phan mem Du toan G8) tao ra.
+' Macro nay chua mot so cong cu de tinh du toan.
+' Thong tin chi tiet ve chung toi xin ban vui long truy cap trang web: www.dutoang8.com
+
+' LUU Y :
+                ' 1.   Neu ban khong ro ve lap trinh thi khong nen chinh sua ma nguon (code) duoi day.
+                ' 2.   Cong ty Hoang Ha khong chiu trach nhiem ve viec sua doi ma nguon cua ban.
+
+Dim DongTieuDeDau As Byte ' Dong tieu de bang dau tien tren sheet Cong trinh
+Dim DongDau As Byte ' Dong dau tien chua cong tac trong cong trinh
+Const CotSTT As Byte = 1 ' Cot STT
+Dim CotMaDG As Byte ' Cot ma hieu cong tac (cot Ma so don gia)
+Dim CotTen As Byte ' Cot ten cong tac / Dien giai khoi luong
+Dim CotSoCK As Byte ' Cot so cau kien
+Dim CotDai As Byte ' Cot chieu dai
+Dim CotRong As Byte ' Cot chieu rong
+Dim CotCao As Byte ' Cot chieu cao
+Dim CotHsPhu As Byte ' Cot he so phu
+Dim CotTongDai As Byte ' Cot tong chieu dai (m)
+Dim CotSoM2 As Byte ' Cot tong dien tich (m2)
+Dim CotKLCK As Byte ' Cot khoi luong cau kien
+Dim CotKL As Byte ' Cot khoi luong
+Dim TronKL As Long ' Lam tron khoi luong, thong thuong la 3 hoac 4
+Dim SttShCT As Byte ' Vi tri sheet Cong trinh hien tai
+Public Sub TinhKhoiLuongDienGiai()
+Dim CoMaDG As Boolean
+Dim BD As Byte
+Dim j As Integer, DoDai As Integer
+Dim i As Long, KT As Long, KQ As Long
+Dim GiaTri As Double
+Dim Text As String, CT As String, DienGiai As String, TenCotDau As String * 1, TenCotCuoi As String * 1, MotKT As String * 1
+Dim Cell As Range, CellTen As Range, CellNhap As Range
+Dim shCT As Worksheet
+Const HaiCham As String * 1 = ":"
+Const Bang As String * 1 = "="
+Const Trong As String * 1 = " "
+Const Phay As String * 1 = ","
+Const Cham As String * 1 = "."
+Const LamTronMax As Byte = 4
+
+' Xac dinh sheet Cong trinh, Vi tri cac Dong va Cot tren sheet Cong trinh
+Call XacDinhSheetDongCot(shCT)
+TenCotDau = Chr(64 + CotSoCK)
+TenCotCuoi = Chr(64 + CotHsPhu)
+' Xac dinh lam tron Khoi luong
+Set Cell = shCT.Cells(DongDau, CotKLCK)
+Text = Cell.Value
+If Trim(Text) <> vbNullString Then
+    TronKL = Cell.Value
+    If TronKL < 0 Or TronKL > 9 Then TronKL = LamTronMax
+Else
+    TronKL = LamTronMax
+End If
+' Tao Cell nhap
+Set CellNhap = shCT.Cells(DongDau, 1)
+' Xac dinh dong cuoi cung co du lieu tren sheet Cong trinh
+KT = XacDinhDongCuoi(shCT) ' shCT.Rows.Count
+' Bat dau tinh toan Khoi luong cua dien giai cau kien
+BD = DongDau + 1
+For i = BD To KT
+    Set Cell = shCT.Cells(i, CotMaDG)
+    Text = Cell.Value
+    CoMaDG = (Trim(Text) <> vbNullString)
+    ' Kiem tra xem co So CK, Dai, Rong, Cao khong ?
+    For j = CotSoCK To CotHsPhu
+        Set Cell = shCT.Cells(i, j)
+        Text = Cell.Value
+        If Trim(Text) <> vbNullString Then
+            ' Cong thuc khoi luong cau kien
+            Set Cell = shCT.Cells(i, CotKLCK)
+            Cell.Formula = "=Round(Product(" & TenCotDau & i & ":" & TenCotCuoi & i & ")," & TronKL & ")"
+            If Not CoMaDG Then ' Dong dien giai Dai x Rong x Cao thi moi doi sang mau xanh
+                Set Cell = shCT.Cells(i, CotTen)
+                Cell.Font.Color = vbBlue
+            End If
+            GoTo DongTiep
+        End If
+    Next ' j
+    ' Xoa du lieu trong cell cho an toan
+    Set Cell = shCT.Cells(i, CotKLCK)
+    Call XoaCell(Cell)
+    ' Dong chua ma cong tac thi thoat
+    If CoMaDG Then GoTo DongTiep
+    ' Lay dien giai
+    Set CellTen = shCT.Cells(i, CotTen)
+    DienGiai = CellTen.Value: DienGiai = Trim(DienGiai)
+    If DienGiai = vbNullString Then GoTo DongTiep ' Khong co ten cong tac / Dien giai KL
+    ' Tach dau " = "
+    DoDai = Len(DienGiai)
+    For j = DoDai To 1 Step -1
+        If Mid(DienGiai, j, 1) = Bang Then
+            DienGiai = Trim(Mid(DienGiai, 1, j - 1))
+            Exit For ' j
+        End If
+    Next ' j
+    CT = DienGiai
+    ' Tach dau " : " hoac dau " = "
+    DoDai = Len(CT)
+    For j = DoDai To 1 Step -1
+        MotKT = Mid(CT, j, 1)
+        If MotKT = HaiCham Or MotKT = Bang Then
+            CT = Mid(CT, j + 1)
+            Exit For ' j
+        End If
+    Next ' j
+    ' Xu ly cong thuc truoc khi gan
+    Call KiemTraCongThuc(CT)
+    If CT = vbNullString Then GoTo DongTiep
+    ' Gan cong thuc
+    KQ = GanCongThuc(CellNhap, CT, TronKL, GiaTri)
+    Call XoaCell(CellNhap)
+    If KQ <> 0 Then ' Xay ra loi khi gan cong thuc do cong thuc ko hop le
+        CellTen.Font.Color = vbRed
+        GoTo DongTiep
+    End If
+    CellTen.Font.Color = vbBlue
+    ' Gan gia tri cho o KL cau kien
+    Set Cell = shCT.Cells(i, CotKLCK)
+    Call XoaCell(Cell): Cell.Value = GiaTri
+    ' Gan lai Dien giai
+    Text = CStr(GiaTri): Text = Replace(Text, Cham, Phay)
+    DienGiai = DienGiai & " = " & Text
+    Call XoaCell(CellTen): CellTen.Value = DienGiai
+DongTiep:
+Next ' i
+
+' Gan cong thuc Tong KL
+For i = BD To KT
+    Set Cell = shCT.Cells(i, CotMaDG)
+    Text = Cell.Value: Text = Trim(Text)
+    CoMaDG = (Text <> vbNullString)
+    ' Gan cong thuc Tong KL
+    If CoMaDG And DungCongTac(Text) Then Call GanCongThucTongKhoiLuong(shCT, i, KT) ' Kiem tra neu dung la Cong tac thi moi gan cong thuc Tong KL.
+Next ' i
+
+' Giai phong cac Objects
+Set Cell = Nothing
+Set CellTen = Nothing
+Set CellNhap = Nothing
+Set shCT = Nothing
+
+' Thong bao da xong
+KQ = MsgBox("Da tinh lai toan bo Dien giai khoi luong." & vbCrLf & "Thong tin ve phan mem Du toan G8 xin xem trang web: www.dutoang8.com", vbInformation, "Du toan G8  -  www.dutoang8.com")
+End Sub
+Public Sub DanhLaiSTTCongTac()
+Dim Hien As Boolean
+Dim BD As Byte
+Dim i As Long, j As Long, KT As Long, STT As Long
+Dim Text As String
+Dim Cell As Range
+Dim shCT As Worksheet
+Const Khong As String * 1 = "0"
+Const MaHM As String * 2 = "HM" ' Ma hieu Hang muc
+Const MaTHM As String * 3 = "THM" ' Ma hieu Tong Hang muc
+Const MaNhom As String * 1 = "*" ' Ma hieu Nhom
+Const MaTongNhom As String * 2 = "T*" ' Ma hieu Tong nhom
+
+' 1. Xac dinh sheet Cong trinh, Vi tri cac Dong va Cot tren sheet Cong trinh
+Call XacDinhSheetDongCot(shCT)
+' Xac dinh dong cuoi cung co du lieu tren sheet Cong trinh
+KT = XacDinhDongCuoi(shCT) ' shCT.Rows.Count
+
+' 2. Danh lai STT cong tac
+STT = 0
+BD = DongDau + 1
+For i = BD To KT
+    ' Kiem tra theo Ma hieu cong tac
+    Set Cell = shCT.Cells(i, CotMaDG)
+    Text = Cell.Value: Text = Trim(Text)
+    If Text = vbNullString Then ' Ko phai dong chua cong tac
+        Set Cell = shCT.Cells(i, CotSTT)
+        Cell.FormulaR1C1 = vbNullString: Cell.Value = vbNullString ' Xoa STT cong tac di
+        GoTo DongTiep
+    Else ' If Text <> vbNullString Then ' Dong chua cong tac
+        Text = UCase(Text)
+        If Text = MaHM Then STT = 0: GoTo DongTiep ' Gap HM moi thi danh lai STT tu 1 va xuong dong tiep theo
+        If Text = MaTHM Or Text = MaNhom Or Text = MaTongNhom Then GoTo DongTiep  ' Neu la THM, *, T* thi xuong dong tiep theo
+    End If
+    ' Kiem tra theo KL
+    Set Cell = shCT.Cells(i, CotKL)
+    Text = Cell.Value: Text = Trim(Text)
+    Hien = (Text <> vbNullString And Text <> Khong) ' Chi hien cong tac khi co KL
+    Set Cell = shCT.Cells(i, CotSTT)
+    Cell.FormulaR1C1 = vbNullString
+    If Hien Then ' Cong tac co KL
+        STT = STT + 1
+        Cell.Value = STT ' Danh lai STT cho cong tac
+        shCT.Rows(i).Hidden = False ' Hien dong cua cong tac len
+    Else ' If Hien = False Then ' Cong tac ko co KL
+        Cell.Value = vbNullString ' Xoa STT cong tac di
+        shCT.Rows(i).Hidden = True   ' An dong cua cong tac di
+    End If
+    For j = i + 1 To KT
+        Set Cell = shCT.Cells(j, CotMaDG)
+        Text = Cell.Value: Text = Trim(Text)
+        If Text <> vbNullString Then ' Sang cong tac khac
+            ' Nhay xuong dong chua cong tac tiep theo
+            i = j - 1: GoTo DongTiep
+        Else ' If Text = vbNullString Then
+            Set Cell = shCT.Cells(j, CotSTT)
+            Cell.FormulaR1C1 = vbNullString: Cell.Value = vbNullString ' Xoa STT cong tac di
+            shCT.Rows(j).Hidden = Not Hien  ' Hien/ An dong dien giai KL cua cong tac
+        End If
+    Next ' j
+DongTiep:
+Next ' i
+
+' Giai phong cac Objects
+Set Cell = Nothing: Set shCT = Nothing
+' Thong bao da xong
+i = MsgBox("Da danh lai STT cho cac cong tac trong cong trinh." & vbCrLf & "Thong tin ve phan mem Du toan G8 xin xem trang web: www.dutoang8.com", vbInformation, "Du toan G8  -  www.dutoang8.com")
+End Sub
+Private Sub XacDinhSheetDongCot(ByRef shCT As Worksheet)
+Dim CoCotTongSoCK As Boolean
+Dim ThemCot As Byte
+
+' Tao doi tuong sheet Cong trinh
+SttShCT = 1 ' Vi tri sheet Cong trinh hien tai
+Set shCT = ThisWorkbook.Sheets.Item(SttShCT)
+
+' Gan vi tri cac Dong thuc te tren sheet Cong trinh
+DongTieuDeDau = 4
+DongDau = 6
+
+' Xac dinh STT cac cot tren sheet Cong trinh
+CotMaDG = 5
+CotTen = 6
+CotSoCK = 8 ' Tam gan cot So CK = 8 de tim cot Tong so CK
+CoCotTongSoCK = TimCotTongSoCK(shCT)
+ThemCot = IIf(CoCotTongSoCK, 1, 0)
+CotSoCK = 8 + ThemCot
+CotDai = 9 + ThemCot
+CotRong = 10 + ThemCot
+CotCao = 11 + ThemCot
+CotHsPhu = 12 + ThemCot
+CotTongDai = 13 + ThemCot
+CotSoM2 = 14 + ThemCot
+CotKLCK = 15 + ThemCot
+CotKL = 16 + ThemCot
+End Sub
+Private Function DungCongTac(ByRef MaSo As String) As Boolean
+Dim Dung As Boolean
+Dim MaSoP As String
+' Cac hang so lien quan den cac ma dac biet nhu ma Hang muc, Nhom ...
+Const KyHieuHM As String = "HM"
+Const KyHieuTHM As String = "THM"
+Const KyHieuNhom As String = "*"
+Const KyHieuTongNhom As String = "T*"
+    
+MaSoP = UCase(MaSo)
+Select Case MaSoP
+    Case KyHieuHM, KyHieuTHM, KyHieuNhom, KyHieuTongNhom, vbNullString
+        Dung = False
+    Case Else
+        Dung = True
+End Select
+DungCongTac = Dung
+End Function
+Private Sub GanCongThucTongKhoiLuong(ByRef shCT As Worksheet, ByRef Dong As Long, ByRef KT As Long)
+Dim CoDienGiai As Boolean, GanCT As Boolean
+Dim i As Long, DongCT As Long, Dong2 As Long
+Dim TenCotKLCK As String, Text As String
+Dim Cell As Range
+
+DongCT = Dong
+Dong2 = Dong
+GanCT = False
+For i = DongCT To KT
+    If i = Dong Then ' Trung voi dong chua cong tac thi kiem tra Kich thuoc: So CK x Dai x Rong x Cao
+        GoTo KiemTraDG
+    Else
+        Set Cell = shCT.Cells(i, CotMaDG)
+        Text = Cell.Value: Text = Trim(Text)
+    End If
+    If Text <> vbNullString Then ' Co ma don gia
+        Dong2 = i - 1
+        Dong = Dong2 ' Gan Dong de nhay qua nhung dong Dien giai, xuong cong tac tiep theo cho nhanh
+        Exit For ' i
+    Else ' Ko co ma don gia
+KiemTraDG:
+        Set Cell = shCT.Cells(i, CotKLCK)
+        Text = Cell.Value: Text = Trim(Text)
+        CoDienGiai = (Text <> vbNullString)
+        If Not GanCT Then GanCT = CoDienGiai
+        If CoDienGiai Then Dong2 = i ' Co dien giai KL
+    End If
+Next ' i
+' Gan cong thuc
+If GanCT Then
+    TenCotKLCK = Chr(65 + CotKLCK - 1)
+    Set Cell = shCT.Cells(DongCT, CotKL)
+    Cell.Formula = "=Round(Sum(" & TenCotKLCK & DongCT & ":" & TenCotKLCK & Dong2 & ")," & TronKL & ")"
+End If
+
+Set Cell = Nothing
+End Sub
+Private Sub KiemTraCongThuc(ByRef CT As String)
+Const Pi As String = "PI()/180"
+
+CT = Replace(CT, " ", vbNullString)
+CT = Replace(CT, "***", "*")
+CT = Replace(CT, "**", "*")
+CT = Replace(CT, "x", "*", 1, -1, vbTextCompare)
+CT = Replace(CT, "-+", "-")
+CT = Replace(CT, "+-", "-")
+CT = Replace(CT, "...", ".")
+CT = Replace(CT, "..", ".")
+CT = Replace(CT, ",", ".")
+CT = Replace(CT, "Sin(", "Sin(" & Pi & "*", 1, -1, vbTextCompare) ' Doi do sang Radian.
+CT = Replace(CT, "Cos(", "Cos(" & Pi & "*", 1, -1, vbTextCompare)
+CT = Replace(CT, "Tan(", "Tan(" & Pi & "*", 1, -1, vbTextCompare)
+CT = Replace(CT, "Tg(", "Tan(" & Pi & "*", 1, -1, vbTextCompare)
+End Sub
+Private Function GanCongThuc(ByRef Cell As Range, ByRef CongThuc As String, ByRef LamTron As Long, ByRef GiaTri As Double) As Long
+On Error GoTo Loi
+Dim Text As String
+Const MaLoi As Long = 9999
+
+Cell.FormulaR1C1 = "=Round(" & CongThuc & "," & LamTron & ")"
+Text = Cell.FormulaR1C1
+If Trim(Text) = vbNullString Then ' Khong gan duoc cong thuc vi cong thuc loi
+    GiaTri = 0
+    GanCongThuc = MaLoi
+    GoTo Loi
+End If
+GiaTri = Cell.Value
+GanCongThuc = 0
+
+Loi:
+If Err.Number <> 0 Then
+    GanCongThuc = MaLoi
+    Call Err.Clear
+End If
+End Function
+Private Sub XoaCell(ByRef Cell As Range)
+Cell.FormulaR1C1 = vbNullString
+Cell.Value = vbNullString
+End Sub
+Private Function TimCotTongSoCK(ByRef shCT As Worksheet) As Boolean
+Dim TenCot As String
+Dim Cell As Range
+
+TenCot = "T" & ChrW(7893) & "ng s" & ChrW(7889) & " C.K" ' Tong so C.K
+Set Cell = shCT.Cells(DongTieuDeDau, CotSoCK)
+If Trim$(Cell.Text) = TenCot Then TimCotTongSoCK = True
+
+Set Cell = Nothing
+End Function
+Private Function XacDinhDongCuoi(ByRef Sheet As Worksheet) As Long
+Dim Dong As Long
+Dim Cell As Range
+
+Set Cell = Sheet.Cells.Find("*", , , , XlSearchOrder.xlByRows, XlSearchDirection.xlPrevious, False)
+If Not Cell Is Nothing Then
+    Dong = Cell.Row
+Else
+    Dong = 0   'Sheet không có du lieu
+End If
+XacDinhDongCuoi = Dong
+
+Set Cell = Nothing
+End Function

@@ -1,0 +1,26 @@
+﻿Tổng số cột Mẫu cước bộ : 24
+CSTTŒSTTŒŒ0ŒŒ1Œ40Œ0Œ0Œ0
+CMSŒMã sốŒŒ1ŒŒ1Œ79Œ0Œ0Œ0
+CTVLŒTên vật liệuŒŒ2ŒŒ1Œ95Œ0Œ0Œ0
+CDVŒĐơn€vịŒŒ3ŒŒ1Œ40Œ0Œ0Œ0
+CKLŒKhối€lượngŒŒ4ŒŒ0Œ80Œ0Œ0Œ0
+CPTVCŒPhương€tiện€vận€chuyểnŒŒ5ŒŒ1Œ67Œ0Œ0Œ0
+CCBDŒCó€bốc€dỡŒŒ6ŒŒ1Œ35Œ0Œ0Œ0
+CCLŒCự ly€vận€chuyển€(m)ŒŒ7ŒŒ1Œ57Œ0Œ0Œ0
+CHSCLŒHệ€số€cự€lyŒŒ8ŒŒ1Œ36Œ1Œ1Œ0
+CCLQDŒCự ly€quy€đổi€(m)ŒŒ9ŒH14*I14Œ1Œ57Œ0Œ0Œ0
+CCBDOŒSố công bốc dỡ / V.C€(công/km)ŒBốc dỡŒ10ŒŒ1Œ80Œ0Œ0Œ0
+CCDAUŒŒ10m đầuŒ11ŒŒ1Œ80Œ0Œ0Œ0
+CCTIEPŒŒ10m tiếpŒ12ŒŒ1Œ80Œ0Œ0Œ0
+CGBDŒĐơn giá bốc dỡ / V.C€(đồng)ŒBốc dỡŒ13ŒŒ1Œ80Œ0Œ0Œ0
+CGDAUŒŒ10m đầuŒ14ŒŒ1Œ80Œ0Œ0Œ0
+CGTIEPŒŒ10m tiếpŒ15ŒŒ1Œ80Œ0Œ0Œ0
+CHSDDŒHệ€số€độ€dốcŒŒ16ŒŒ1Œ45Œ1Œ0Œ0
+CGC1CŒGiá€cước€1 cung€đg`€(đ)ŒŒ17ŒŒ1Œ79Œ0Œ0Œ0
+CHSKVŒHệ€số€khu€vựcŒŒ18ŒŒ1Œ45Œ1Œ1Œ0
+CHSDCCŒHệ€số€điều€chỉnh€cướcŒŒ19ŒŒ1Œ45Œ1Œ1Œ0
+CGCŒGiá€cước bộ€(đ)ŒŒ20ŒŒ1Œ79Œ0Œ0Œ0
+CTVCŒThành tiền€vận€chuyển€(đ)ŒŒ21ŒE14*U14Œ0Œ108Œ0Œ0Œ0
+CGIAGOCŒGiá vật€liệu gốc€trước thuế€(đ)ŒŒ22ŒŒ0Œ80Œ0Œ0Œ0
+CGIAHTŒGiá hiện€trường€trước€thuế€(đ)ŒŒ23ŒU14+W14Œ0Œ80Œ0Œ1Œ0
+CTIENHTŒThành tiền€hiện trường€(đ)ŒŒ24ŒE14*X14Œ0Œ80Œ0Œ1Œ0
