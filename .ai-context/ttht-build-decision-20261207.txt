@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ttht-build-deploy-current: Build and deploy HA_TTHT to C:\HA_TOOL\HA_TTHT under the project protocol. | user (English translation): "Build and deploy TTHT according to the protocol." | why: user explicitly authorized the current TTHT build and deployment.

@@ -2,12 +2,12 @@
   "active_task": "Restore HA EQL UI from original XAML dimensions",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
   "last_completed_item": "Reconnected post-export output-folder opening in source",
-  "next_step": "Continue source-only parity review",
+  "next_step": "User can test deployed HA_TTHT",
   "open_problem_count": 1,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
-  "status": "IN_PROGRESS",
-  "updated_at": "2026-12-07T18:14:10+07:00",
+  "status": "PASS_WITH_EVIDENCE_LIMITATION",
+  "updated_at": "2026-12-07T21:16:46+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }
