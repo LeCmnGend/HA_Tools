@@ -17,6 +17,7 @@ using System.Windows.Shapes;
 using System.Windows.Data;
 using System.Runtime.InteropServices;
 using Path = System.IO.Path;
+using MessageBox = HA_TTHT.TmtMessageBox;
 
 namespace HA_TTHT;
 
@@ -987,7 +988,7 @@ public partial class MainWindow : Window
             if (!TryParseStoryNumber(heightInput.Text, out var height) ||
                 !TryParseStoryNumber(openingInput.Text, out var openingFactor))
             {
-                MessageBox.Show(dialog, "Nhập chiều cao và hệ số lỗ mở bằng số hợp lệ.", title, MessageBoxButton.OK, MessageBoxImage.Warning);
+                ShowStoryValidationWarning(dialog, title, "Nhập chiều cao và hệ số lỗ mở bằng số hợp lệ.");
                 return;
             }
 
@@ -2934,6 +2935,31 @@ public partial class MainWindow : Window
         return dialog;
     }
 
+    private static void ShowStoryValidationWarning(Window owner, string title, string message)
+    {
+        var dialog = new CompactDialog(owner, title, 390, 155)
+        {
+            WindowStartupLocation = WindowStartupLocation.CenterOwner
+        };
+        var ok = new Button
+        {
+            Content = "OK",
+            IsDefault = true,
+            IsCancel = true,
+            Style = (Style)Application.Current.FindResource("TmtConstructionButton"),
+            Background = new SolidColorBrush(Color.FromRgb(50, 108, 243)),
+            Foreground = Brushes.White,
+            HorizontalAlignment = HorizontalAlignment.Right,
+            Margin = new Thickness(0, 16, 0, 0)
+        };
+        ok.Click += (_, _) => dialog.Close();
+        var content = new StackPanel { Margin = new Thickness(20) };
+        content.Children.Add(new TextBlock { Text = message, TextWrapping = TextWrapping.Wrap });
+        content.Children.Add(ok);
+        dialog.ContentHost.Child = content;
+        dialog.ShowDialog();
+    }
+
     private void WallLoadSummary_Click(object sender, RoutedEventArgs e)
     {
         var summaryGrid = BuildWallLoadSummaryGrid();
@@ -3170,8 +3196,8 @@ public partial class MainWindow : Window
     {
         var open = new OpenFileDialog { Filter = "Material Files  (*.txt)|*.txt", Multiselect = false, CheckFileExists = true };
         if (open.ShowDialog(this) != true) return;
-        var answer = HandyControl.Controls.MessageBox.Show(this,
-            "Phần mềm sẽ khởi động lại để hoàn tất quá trình nhập dữ liệu", "Xác nhận", MessageBoxButton.YesNoCancel);
+        var answer = MessageBox.Show(this,
+            "Phần mềm sẽ khởi động lại để hoàn tất quá trình nhập dữ liệu", "Xác nhận", MessageBoxButton.YesNoCancel, MessageBoxImage.Question);
         if (answer != MessageBoxResult.Yes) return;
         if (!ValidateCatalogFile(open.FileName, "Material Custom.txt"))
         {

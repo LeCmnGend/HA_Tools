@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T22:28:29+07:00",
-  "last_event_id": "ttht-remove-main-live-edit-20261207",
+  "created_at": "2026-12-07T22:32:04+07:00",
+  "last_event_id": "ttht-embed-dll-20261207",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -19,8 +19,8 @@
       "size": 40933
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "59a69e47062eceb6c881c671fcbf1b16afe60c22bbb410a90be80fb8ddb59017",
-      "size": 7547
+      "sha256": "b5cb8ddf7c08ac4843631cd24c8604409c09af620c7ff8c10c49a493f7125c31",
+      "size": 7566
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "1c50bb04da9e324d452b2c51de4ab9b3f0ad0438065b9773ccce9a92fa8d1f23",
@@ -31,12 +31,12 @@
       "size": 11273
     },
     "STATE.json": {
-      "sha256": "6ccc8ae8f966f5c1496713585a25033ba64c6cbd292f9f7de5579a8220e82a35",
-      "size": 473
+      "sha256": "a8f5b5ebb5cdf6d1fe9eb0b67e4b65f9ea07c0c06b8c98cd625869fd4061b4bd",
+      "size": 492
     },
     "WORK_LOG.md": {
-      "sha256": "820a464347da9bf3a879acdcd75f8d9ee1f53d5e7c84828aef8c30fc84ba4f8f",
-      "size": 240441
+      "sha256": "f4630bbe2538eca158d72b9b004328094bca6086d8c5667729bd95601cad685b",
+      "size": 241070
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T22:28:29+07:00"
+  "state_updated_at": "2026-12-07T22:32:04+07:00"
 }

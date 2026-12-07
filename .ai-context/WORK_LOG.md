@@ -614,3 +614,6 @@
 - TTHT converted-load grid now uses left-aligned flat headers and rectangular rows based on the supplied reference; selected-row appearance remains provisional pending direct comparison. [event:ttht-converted-grid-style-20261207]
 - TTHT temporary-load grid uses flat left-aligned headers and data values; edit button remains available because no main-grid double-click edit route was verified. [event:ttht-temporary-grid-style-20261207]
 - Removed the main temporary-load list edit button and its handler branch after the user reported that the original lacks this action; catalog editing remains separate. [event:ttht-remove-main-live-edit-20261207]
+- TTHT story validation warning uses the existing compact dialog and application button style; behavior and runtime appearance remain to be verified. [event:ttht-story-warning-style-20261207]
+- TTHT message calls use a shared styled WPF dialog with OK and confirmation outcomes; runtime behavior and appearance have not been verified. [event:ttht-unified-message-dialog-20261207]
+- TTHT Release build embeds managed dependencies using Costura; resource inventory confirms HandyControl and System.Text.Json in the EXE. Deployment copy was blocked by the running application and remains incomplete. [event:ttht-embed-dll-20261207]
