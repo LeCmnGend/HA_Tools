@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2214adeaaa3945bdfdd59dc0c3a161a0568bce60d99230fdfaeab0e70b6be7f9",
+    "MEMORY_SNAPSHOT.md": "6b1e7e93ed435fb9b9f72685808b28c8158db9febd4a635bb7efa5069ea9fb7b",
+    "STATE.json": "5ea247e1237ae00a18998ddb0cbd22ca8ddcb9fcdd3087e96995d7b63f3d733c",
+    "WORK_LOG.md": "cd3aab280771edce273466328c1702a6fec6c3dc405b11c5328c703dce89d4be"
+  },
+  "approval_reason": "Reviewed recovered library handler and parsed source",
+  "before": {
+    "CHECKPOINT.json": "9c37326ad48e403c75879d15658fbcca4202bebc253557969aef7764e90bded5",
+    "MEMORY_SNAPSHOT.md": "5cf772642004d62c917976a148475ce4dfd2a7b680949ce3c22389813efd6433",
+    "STATE.json": "0567856d906d4ea3a0b873708de5ab5d8b35c268f25010aa32466530c34bed2c",
+    "WORK_LOG.md": "f176ebe4fd0f2b0a56c4c4950523068c8c84c485e0199f204c6e2be7fb834d5c"
+  },
+  "created_at": "2026-12-07T16:53:40+07:00",
+  "event_id": "ttht-material-library-double-20261207",
+  "finished_at": "2026-12-07T16:53:40+07:00",
+  "status": "COMMITTED",
+  "token": "7af3b66042f3400eb93e48f469a1b375"
+}

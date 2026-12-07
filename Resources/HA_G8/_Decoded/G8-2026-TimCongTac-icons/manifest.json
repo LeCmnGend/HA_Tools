@@ -1,0 +1,61 @@
+{
+  "source_sha256": "169fe6206e629e0049738160842ab7acae9240f37fb9e724cc732bcd567c51a0",
+  "entries": [
+    {
+      "resource": "TimCongTac.frmTimCongTac.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "TimCongTac_frmTimCongTac_resources\\_this_Icon.png",
+      "sha256": "39eddbdbe1f97b591e5d0d6828b16c19b0b202633cd5cc69c20d9d8a0a33b5fa"
+    },
+    {
+      "resource": "TimCongTac.frmTimCongTac.resources",
+      "name": "cmdThayThe.Image",
+      "status": "extracted",
+      "path": "TimCongTac_frmTimCongTac_resources\\cmdThayThe_Image.png",
+      "sha256": "2002243e432c58491430d7c82cf3ec7054be88a37ade9f59f783d139e4bf494d"
+    },
+    {
+      "resource": "TimCongTac.frmTimCongTac.resources",
+      "name": "cmdThayToanBo.Image",
+      "status": "extracted",
+      "path": "TimCongTac_frmTimCongTac_resources\\cmdThayToanBo_Image.png",
+      "sha256": "a987c6d87ce270e2ec29eab9e9f1dbd1fe708b7a1d94dd3d8a6177c7210f870d"
+    },
+    {
+      "resource": "TimCongTac.frmTimCongTac.resources",
+      "name": "cmdTimKiem.Image",
+      "status": "extracted",
+      "path": "TimCongTac_frmTimCongTac_resources\\cmdTimKiem_Image.png",
+      "sha256": "39eddbdbe1f97b591e5d0d6828b16c19b0b202633cd5cc69c20d9d8a0a33b5fa"
+    },
+    {
+      "resource": "TimCongTac.Resources.resources",
+      "name": "Filter_New",
+      "status": "extracted",
+      "path": "TimCongTac_Resources_resources\\Filter_New.png",
+      "sha256": "3e1137962965af519666c515284de220da9ffc068633d5b7be2955424b294d6e"
+    },
+    {
+      "resource": "TimCongTac.Resources.resources",
+      "name": "Thoat_Sub_Form",
+      "status": "extracted",
+      "path": "TimCongTac_Resources_resources\\Thoat_Sub_Form.png",
+      "sha256": "18f81ac50c85e7ce044f11aa53187bdd3b488404fd0935a3fa2986aa5011cf7f"
+    },
+    {
+      "resource": "TimCongTac.Resources.resources",
+      "name": "XoaFilter",
+      "status": "extracted",
+      "path": "TimCongTac_Resources_resources\\XoaFilter.png",
+      "sha256": "554bce1a481d861f38ce5e29a35684003b8ae52c4226c604278495c3e5aaa9db"
+    },
+    {
+      "resource": "TimCongTac.frmLocDuLieu.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "TimCongTac_frmLocDuLieu_resources\\_this_Icon.png",
+      "sha256": "3e1137962965af519666c515284de220da9ffc068633d5b7be2955424b294d6e"
+    }
+  ]
+}

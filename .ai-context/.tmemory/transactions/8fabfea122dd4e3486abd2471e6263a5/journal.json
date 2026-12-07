@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e87f7fcb2fb27259b9635e8e85c88a91ad1b792a52cbcbcb92420316285667f8",
+    "MEMORY_SNAPSHOT.md": "11937fb17db6ad42a28c08148b8ed5420daf1e90d3524936549b6c1a41495c4a",
+    "STATE.json": "69dea960108fdc20de6c971a7290e143fb7f0bec6dae435c06f7e9edf3b32c0b",
+    "WORK_LOG.md": "a0f1490e86ee43883522b06e44f7b3531d90a03a0ceca0a5548bacc439fa5825"
+  },
+  "approval_reason": "Reviewed binding formats and parsed source",
+  "before": {
+    "CHECKPOINT.json": "2214adeaaa3945bdfdd59dc0c3a161a0568bce60d99230fdfaeab0e70b6be7f9",
+    "MEMORY_SNAPSHOT.md": "6b1e7e93ed435fb9b9f72685808b28c8158db9febd4a635bb7efa5069ea9fb7b",
+    "STATE.json": "5ea247e1237ae00a18998ddb0cbd22ca8ddcb9fcdd3087e96995d7b63f3d733c",
+    "WORK_LOG.md": "cd3aab280771edce273466328c1702a6fec6c3dc405b11c5328c703dce89d4be"
+  },
+  "created_at": "2026-12-07T16:53:56+07:00",
+  "event_id": "ttht-material-format-20261207",
+  "finished_at": "2026-12-07T16:53:56+07:00",
+  "status": "COMMITTED",
+  "token": "8fabfea122dd4e3486abd2471e6263a5"
+}

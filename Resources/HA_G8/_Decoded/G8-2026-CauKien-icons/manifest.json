@@ -1,0 +1,34 @@
+{
+  "source_sha256": "e8d54a56e24d9a6f213f00e7adcb147d1706df1762d86673797ffd217a505ff1",
+  "entries": [
+    {
+      "resource": "CauKien.FCauKien.resources",
+      "name": "LinkChonCauKien.Image",
+      "status": "extracted",
+      "path": "CauKien_FCauKien_resources\\LinkChonCauKien_Image.png",
+      "sha256": "60eb85fd72feda3e9f5a02ad7e74256b0147107b543ccb5963109859ba38fadd"
+    },
+    {
+      "resource": "CauKien.Resources.resources",
+      "name": "add+",
+      "status": "unresolved"
+    },
+    {
+      "resource": "CauKien.Resources.resources",
+      "name": "dead",
+      "status": "unresolved"
+    },
+    {
+      "resource": "CauKien.Resources.resources",
+      "name": "edit",
+      "status": "unresolved"
+    },
+    {
+      "resource": "CauKien.Resources.resources",
+      "name": "windows_vista",
+      "status": "extracted",
+      "path": "CauKien_Resources_resources\\windows_vista.png",
+      "sha256": "ec58201668b6654c967d4260c5b8601af61a9db48a5444403a8883eab6b150aa"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bd7f4ae39a537a2f56d81479d24f0a68b311bef5c9dd061cc7d8d25966fad8af",
+    "MEMORY_SNAPSHOT.md": "ecfd23f22c2f05683cd16f5552ba4337fd2f42cd68adbb40c1e2909460828602",
+    "STATE.json": "1d1394c4035fac2efc0e9d9fd0f5865db2415adb4433d2cd3156621b41ef8735",
+    "WORK_LOG.md": "515aca46a566adf38d055938b207b2ab6e0c724573b8f76806a298060cf83af1"
+  },
+  "approval_reason": "Extracted original resources from hash-matched assembly; verified image hashes and XAML",
+  "before": {
+    "CHECKPOINT.json": "4fe6d203d9a9e71067b1268715e762512d95ce7cb1cb67d81e2c26dd26cd2dfc",
+    "MEMORY_SNAPSHOT.md": "0d6fa409ef6d584f11481e9f94ad7a99f5754db3d29d766452133cc5b9b879e5",
+    "STATE.json": "039c4ec6d1c7d15b50974391ea00ecc0ed3af57f9fe330d771dec07b933ef9d8",
+    "WORK_LOG.md": "a32392e09d695031b1c0de660ecf80d6067a4e109ffda66a64031ea702ad1784"
+  },
+  "created_at": "2026-12-07T16:57:29+07:00",
+  "event_id": "ttht-menu-icons-recovered-20261207",
+  "finished_at": "2026-12-07T16:57:30+07:00",
+  "status": "COMMITTED",
+  "token": "821d6f67e7f546f69e8414fafa6fefff"
+}

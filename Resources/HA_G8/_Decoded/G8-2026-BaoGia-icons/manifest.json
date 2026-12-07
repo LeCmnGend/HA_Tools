@@ -1,0 +1,33 @@
+{
+  "source_sha256": "1608896ebfd4e9245cf488b070288f3d36eba611961354669eeafe830f96693f",
+  "entries": [
+    {
+      "resource": "BaoGia.Resources.resources",
+      "name": "Chon",
+      "status": "extracted",
+      "path": "BaoGia_Resources_resources\\Chon.png",
+      "sha256": "efbb32b6e70592fa4ddb82fcc30cf82e410ef08116ae353861102c0d0d0a2ca9"
+    },
+    {
+      "resource": "BaoGia.Resources.resources",
+      "name": "Down",
+      "status": "extracted",
+      "path": "BaoGia_Resources_resources\\Down.png",
+      "sha256": "815cbb6fd68e2a6e251a9abdc8df115d2de846fff245379c65b2dbfa8c08a366"
+    },
+    {
+      "resource": "BaoGia.Resources.resources",
+      "name": "Thoat_Sub_Form",
+      "status": "extracted",
+      "path": "BaoGia_Resources_resources\\Thoat_Sub_Form.png",
+      "sha256": "18f81ac50c85e7ce044f11aa53187bdd3b488404fd0935a3fa2986aa5011cf7f"
+    },
+    {
+      "resource": "BaoGia.frmBaoGia.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "BaoGia_frmBaoGia_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    }
+  ]
+}

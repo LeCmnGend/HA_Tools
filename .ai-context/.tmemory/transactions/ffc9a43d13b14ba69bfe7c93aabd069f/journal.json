@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b977ac1cc6e4a6dea2135111c0c8c75f963d86e0744dafddaa3ac9060a845b77",
+    "MEMORY_SNAPSHOT.md": "2be90378d18ed5cd546003eeaa7b9e3896c03c972ec6b2ba7eacd969cbb7cd17",
+    "STATE.json": "8d790ddca29e0d56a49b1b74965262bb7ce84d17a1a2dd5edb91d365c47c62eb",
+    "WORK_LOG.md": "58b6f9c2280bedf61374bd14a22134dc9b30d679e67b69747f0639006e85c13d"
+  },
+  "approval_reason": "Compared source-backed location layout and velocity label; XML parsed",
+  "before": {
+    "CHECKPOINT.json": "f59042f6efb43b8851f61c7fb458fe01184a617808c9f2d430357ce54c8325e4",
+    "MEMORY_SNAPSHOT.md": "f8ffbf4748c6bce29f975536d687de2d552b0c97a3bcdab173e89806ab63ab28",
+    "STATE.json": "c34e81c5434a427a7010f5665a288f4d71c7beca9c9457ea6f4ccf3f351391c7",
+    "WORK_LOG.md": "43f75aba80dc4ebe19988e1dc6e03c71ae4656ed5f41461a4b1cef5a9b0c4745"
+  },
+  "created_at": "2026-12-07T16:47:54+07:00",
+  "event_id": "ttht-location-ui-parity-20261207",
+  "finished_at": "2026-12-07T16:47:54+07:00",
+  "status": "COMMITTED",
+  "token": "ffc9a43d13b14ba69bfe7c93aabd069f"
+}

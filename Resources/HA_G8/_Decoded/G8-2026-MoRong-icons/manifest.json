@@ -1,0 +1,110 @@
+{
+  "source_sha256": "f9863c491455ee2a141dfbe48fb6ea40338f2a2329076f83c2e52cd5f22614ea",
+  "entries": [
+    {
+      "resource": "MoRong.frmDoiXiCatDat.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmDoiXiCatDat_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.frmAutoUpdate.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmAutoUpdate_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "BoChon",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\BoChon.png",
+      "sha256": "f4574213f0f6d793ffb806b4b80747af2fb6b2d6c6535d4a259acd5fe97159d3"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "Chon",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\Chon.png",
+      "sha256": "efbb32b6e70592fa4ddb82fcc30cf82e410ef08116ae353861102c0d0d0a2ca9"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "ChonCauKien",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\ChonCauKien.png",
+      "sha256": "60eb85fd72feda3e9f5a02ad7e74256b0147107b543ccb5963109859ba38fadd"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "Delete",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\Delete.png",
+      "sha256": "18c0230c589af01e4454c0ee1c4ac764f45ec8549d449c6dc63d9148cfba54d0"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "Down",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\Down.png",
+      "sha256": "815cbb6fd68e2a6e251a9abdc8df115d2de846fff245379c65b2dbfa8c08a366"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "Thoat_Sub_Form",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\Thoat_Sub_Form.png",
+      "sha256": "18f81ac50c85e7ce044f11aa53187bdd3b488404fd0935a3fa2986aa5011cf7f"
+    },
+    {
+      "resource": "MoRong.Resources.resources",
+      "name": "Up",
+      "status": "extracted",
+      "path": "MoRong_Resources_resources\\Up.png",
+      "sha256": "57ca350a33207fbba266316dc94954d0ac73ac2136e2b9564a95e4a8b0683ae6"
+    },
+    {
+      "resource": "MoRong.frmHienHM.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmHienHM_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.frmNoiSuyLapDatXa.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmNoiSuyLapDatXa_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.frmCapNhatDinhMuc.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmCapNhatDinhMuc_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.frmMatKhau.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmMatKhau_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.frmTachVT.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmTachVT_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "MoRong.frmMatKhauMoi.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "MoRong_frmMatKhauMoi_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    }
+  ]
+}

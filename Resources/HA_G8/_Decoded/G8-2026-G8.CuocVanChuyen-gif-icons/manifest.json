@@ -1,0 +1,40 @@
+{
+  "source_sha256": "21ccc6f3a8f18abd51674350412517f4f3a8c701a08c5c776aa66d006123364c",
+  "entries": [
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources/add",
+      "name": "add",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\add.png",
+      "sha256": "cd2eb33b9d0c116f0ddd9a5cf229823e1b70a1d2b93fa6f197dae0bfed67533f"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources/add_",
+      "name": "add_",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\add_.png",
+      "sha256": "65fee352358bf7ec208ae3bc76aa850386314bf6b467122ee5059331d314f001"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources/dead",
+      "name": "dead",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\dead.png",
+      "sha256": "b757dc428d91212837eb992de36a67339adb98656a57d425274941d242dfd4d6"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources/del",
+      "name": "del",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\del.png",
+      "sha256": "a0cedfd995a483f7e5741c559f574cf4b8559a51f486f2de65be3d567bece31d"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources/edit",
+      "name": "edit",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\edit.png",
+      "sha256": "2b2422219199e6d9e93968ed1907506cc57e2d94ed025cd386043a53baf2ea23"
+    }
+  ]
+}

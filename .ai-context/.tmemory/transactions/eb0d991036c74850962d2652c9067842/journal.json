@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "263be67edf4fc66b7eb7f41f73f81d826129092373c706dc8be166287e1ffa84",
+    "MEMORY_SNAPSHOT.md": "0fb20134de15875c1636bf7e130e457955e8f1af7278f629ee46a217d1029789",
+    "STATE.json": "af88f7e7b417df13f1c1fd6d0b423e1d6008798493c4963873224379e7c57293",
+    "WORK_LOG.md": "eb0f613d2d60d7d71a92ff11e02c92515e01909fec5969ce3c5a21c688070071"
+  },
+  "approval_reason": "Scanned MainWindow XAML event attributes against C sharp method names",
+  "before": {
+    "CHECKPOINT.json": "bd7f4ae39a537a2f56d81479d24f0a68b311bef5c9dd061cc7d8d25966fad8af",
+    "MEMORY_SNAPSHOT.md": "ecfd23f22c2f05683cd16f5552ba4337fd2f42cd68adbb40c1e2909460828602",
+    "STATE.json": "1d1394c4035fac2efc0e9d9fd0f5865db2415adb4433d2cd3156621b41ef8735",
+    "WORK_LOG.md": "515aca46a566adf38d055938b207b2ab6e0c724573b8f76806a298060cf83af1"
+  },
+  "created_at": "2026-12-07T16:58:00+07:00",
+  "event_id": "ttht-main-event-presence-20261207",
+  "finished_at": "2026-12-07T16:58:00+07:00",
+  "status": "COMMITTED",
+  "token": "eb0d991036c74850962d2652c9067842"
+}

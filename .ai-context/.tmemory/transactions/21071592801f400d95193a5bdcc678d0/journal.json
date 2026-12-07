@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a2ba38c8d268ed4b1b0ddff7477c5e045cb4fb4134777facd39c8c4a2b037894",
+    "MEMORY_SNAPSHOT.md": "96289635992a5d04532d1c98b8192f04dad503583f6d012f8d2c8014317a096e",
+    "STATE.json": "16d5669e0d978ce26a33f63ac549ccab34dac7dfdce8eb6b5ee51e06e72a941c",
+    "WORK_LOG.md": "86fb09f63dad309ac2719d3d11908a5ff93f5e753cd051ce120c461c0c878420"
+  },
+  "approval_reason": "Compared original soil panel XAML; parsed edited XAML",
+  "before": {
+    "CHECKPOINT.json": "b977ac1cc6e4a6dea2135111c0c8c75f963d86e0744dafddaa3ac9060a845b77",
+    "MEMORY_SNAPSHOT.md": "2be90378d18ed5cd546003eeaa7b9e3896c03c972ec6b2ba7eacd969cbb7cd17",
+    "STATE.json": "8d790ddca29e0d56a49b1b74965262bb7ce84d17a1a2dd5edb91d365c47c62eb",
+    "WORK_LOG.md": "58b6f9c2280bedf61374bd14a22134dc9b30d679e67b69747f0639006e85c13d"
+  },
+  "created_at": "2026-12-07T16:48:11+07:00",
+  "event_id": "ttht-soil-ui-parity-20261207",
+  "finished_at": "2026-12-07T16:48:11+07:00",
+  "status": "COMMITTED",
+  "token": "21071592801f400d95193a5bdcc678d0"
+}

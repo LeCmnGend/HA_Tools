@@ -1,0 +1,33 @@
+{
+  "source_sha256": "91c405d81a4783d1889bde7b653b444caee10bbce5c7e64b3b9a430b21d91fc8",
+  "entries": [
+    {
+      "resource": "DauTu.Resources.resources",
+      "name": "PrintPreview",
+      "status": "extracted",
+      "path": "DauTu_Resources_resources\\PrintPreview.png",
+      "sha256": "69b5a0f1d79eaae5ec1aa6134bdbc507e84ec5897a34e2b8b9b88818b2d99e3a"
+    },
+    {
+      "resource": "DauTu.Resources.resources",
+      "name": "Save",
+      "status": "extracted",
+      "path": "DauTu_Resources_resources\\Save.png",
+      "sha256": "6d338b2ca928125086b7d5e80670fd67c77b95a009b3645a74d51213412f9029"
+    },
+    {
+      "resource": "DauTu.Resources.resources",
+      "name": "open",
+      "status": "extracted",
+      "path": "DauTu_Resources_resources\\open.png",
+      "sha256": "b660516346a11de6b6a142ca2e2d9e93287a17982833d15c37193bf5a5e05e12"
+    },
+    {
+      "resource": "DauTu.frmBDS.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DauTu_frmBDS_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    }
+  ]
+}

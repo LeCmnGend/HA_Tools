@@ -1,0 +1,12 @@
+{
+  "source_sha256": "1f0a11db3ee79fa7b150b083337c87e9c190c4e56f351ec5d0089f60fb4ad1be",
+  "entries": [
+    {
+      "resource": "G8Base.Resources.resources",
+      "name": "Delete",
+      "status": "extracted",
+      "path": "G8Base_Resources_resources\\Delete.png",
+      "sha256": "18c0230c589af01e4454c0ee1c4ac764f45ec8549d449c6dc63d9148cfba54d0"
+    }
+  ]
+}

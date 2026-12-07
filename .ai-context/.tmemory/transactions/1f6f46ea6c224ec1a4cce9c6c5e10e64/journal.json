@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2dcda38065fcaec8e18ae6f0427e0a4874455f86f2bf7fa3921b58d3dcdcedfc",
+    "MEMORY_SNAPSHOT.md": "63cc83dd4619df0c33b0387388504474d9cc95e20db175caf1f389cdb5fee7f8",
+    "STATE.json": "e7f3d00a237fd30a1bfeaac8afc0bd2fb13fe2530645d968469de545b2101ed7",
+    "WORK_LOG.md": "5ff4a1b0584e4a5beb64eaf632aae7a997e7d0c8fd138a6e1179d178b4c4827f"
+  },
+  "approval_reason": "Release build succeeded; verified deployment SHA256 and running process",
+  "before": {
+    "CHECKPOINT.json": "b7dc5029274fd192b85fb74869047b47c1730a90e3ab7c6797b1e2b0132eab31",
+    "MEMORY_SNAPSHOT.md": "44f2197455c311790d4f6601c86a9c9c4c53f2c3c6950c9293c8a47365325e24",
+    "STATE.json": "06c5ea784ea3dbbb3985fa7d6d9c9cdd6956a066fc3453eabcc38fcc5d1d011d",
+    "WORK_LOG.md": "af45a2a3832305ccafdbe70dc15bdf884f7b4466325e61def5e42e415daa92fa"
+  },
+  "created_at": "2026-12-07T17:00:33+07:00",
+  "event_id": "ttht-audit-build-deploy-20261207",
+  "finished_at": "2026-12-07T17:00:33+07:00",
+  "status": "COMMITTED",
+  "token": "1f6f46ea6c224ec1a4cce9c6c5e10e64"
+}

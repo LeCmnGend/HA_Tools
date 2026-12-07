@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bbccca58acee04117fd5a19ee05dfe95bcc23073d76170f8641c5d824a0f5944",
+    "MEMORY_SNAPSHOT.md": "35eedc5406354d4ba71efd7ef63b74b160305042e6f289d742daa4455b910317",
+    "STATE.json": "ece2cd795d82cfafc098f41068b34ac5b08c0751e58cd1a5aba7d09144f6e6db",
+    "WORK_LOG.md": "f4ef5ed8949bbd45c9c7390081dac30519ae775dc92d51e1d8d198a8f6a7dea6"
+  },
+  "approval_reason": "Ran hash-matched managed metadata inventory and reviewed Microsoft documentation",
+  "before": {
+    "CHECKPOINT.json": "ed6e1ead03d3b64cb8192bf278cd41e52fdcc1a4d8fd670f910e60dd7c524ea1",
+    "MEMORY_SNAPSHOT.md": "a131575c93d21760274cce6ea3ce9798780a94ab30336350bf941b18d769a5d7",
+    "STATE.json": "2bd10446b51f1ddeb077b25cc5ed8b34453953f3d2d502bcf8725c66a9d45cae",
+    "WORK_LOG.md": "2c340f7917cb3570c786241769a0984f4995f9da78d594f4dc8dc81891c1afd9"
+  },
+  "created_at": "2026-12-07T16:56:04+07:00",
+  "event_id": "ttht-microsoft-inventory-20261207",
+  "finished_at": "2026-12-07T16:56:04+07:00",
+  "status": "COMMITTED",
+  "token": "3a7c739586d147e9b095e5f232b7a163"
+}

@@ -1,0 +1,33 @@
+{
+  "source_sha256": "6fe24192ffee5bad9e6ccf39571dcc1dfb007639cbbf994683d9ec08af3ea789",
+  "entries": [
+    {
+      "resource": "LinkExcel.frmLinkExcel.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "LinkExcel_frmLinkExcel_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "LinkExcel.Resources.resources",
+      "name": "Chon",
+      "status": "extracted",
+      "path": "LinkExcel_Resources_resources\\Chon.png",
+      "sha256": "efbb32b6e70592fa4ddb82fcc30cf82e410ef08116ae353861102c0d0d0a2ca9"
+    },
+    {
+      "resource": "LinkExcel.Resources.resources",
+      "name": "Thoat_Sub_Form",
+      "status": "extracted",
+      "path": "LinkExcel_Resources_resources\\Thoat_Sub_Form.png",
+      "sha256": "18f81ac50c85e7ce044f11aa53187bdd3b488404fd0935a3fa2986aa5011cf7f"
+    },
+    {
+      "resource": "LinkExcel.Resources.resources",
+      "name": "open",
+      "status": "extracted",
+      "path": "LinkExcel_Resources_resources\\open.png",
+      "sha256": "b660516346a11de6b6a142ca2e2d9e93287a17982833d15c37193bf5a5e05e12"
+    }
+  ]
+}

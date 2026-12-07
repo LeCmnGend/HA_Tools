@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0cc865029036610eac0ef850e5c9e6135538b8c9118c885ba632559dc1ff7fb9",
+    "DECISIONS.md": "2ef3d4bd85c9f7db25c3fec3af392d65e0121b4d04d1c929b16e7b939e72ac70",
+    "MEMORY_SNAPSHOT.md": "fd48a2b2ac0d533ed7b81373669b4e01545978b06e2ec4c9099c8defbb41b1dd",
+    "STATE.json": "b6048dc8683d5437cbedc9147479b021c221586cf52d7911764e0e65f5949a4b",
+    "WORK_LOG.md": "8263223545b23bb50b082a082113f60222f8092a0d8a182ef9d7053751bd0572"
+  },
+  "approval_reason": "User clarified scope",
+  "before": {
+    "CHECKPOINT.json": "b3f6bc489f013aecd1e0d53abd1b26cd900b78c7f9cf19b99d6d9fb39915b607",
+    "DECISIONS.md": "f310fa0f4646c372e14e19e9121e38d816e7990a53307fdf8bbaf30202ecaff7",
+    "MEMORY_SNAPSHOT.md": "f23417ea28c73cd47a8138b96c7083f60ee77c9a62ab9493d9ae0df08eef8222",
+    "STATE.json": "78c01704daeffc87558429ff04cfc4bd2b583733f1670f713b4a582e37cbda34",
+    "WORK_LOG.md": "f8542276e3c4a9918b221ec8d83d93d9157f7c4d73f9a8ec9822c41581c188b8"
+  },
+  "created_at": "2026-12-07T16:48:55+07:00",
+  "event_id": "ttht-full-audit-user-20261207",
+  "finished_at": "2026-12-07T16:48:55+07:00",
+  "status": "COMMITTED",
+  "token": "63550123f72048c4908b9ad548fe07f3"
+}

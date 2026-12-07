@@ -1,0 +1,1 @@
+! DECISION 2026-12-07 ttht-full-audit: Continue the complete TTHT audit; the reported double-click issue is only one issue. | user: "đã xong đâu, trên kia mới chỉ là 1 vấn đề tao phát hiện được, mày cần rà toàn bộ chứ" | why: user corrected the scope and requested the entire audit.

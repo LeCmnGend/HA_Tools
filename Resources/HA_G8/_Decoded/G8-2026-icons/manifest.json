@@ -1,0 +1,285 @@
+{
+  "source_sha256": "7f76cc5b8e591bd4acc84761eb1f219adf95d20f865b13a34f549e38ca39e621",
+  "entries": [
+    {
+      "resource": "G8.Resources.resources",
+      "name": "AcrobatReader",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\AcrobatReader.png",
+      "sha256": "f4afbc2bd625e671af39f01419903e157e0d116f87edbf7df96af43be21d88b0"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "BoChon",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\BoChon.png",
+      "sha256": "f4574213f0f6d793ffb806b4b80747af2fb6b2d6c6535d4a259acd5fe97159d3"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Chon",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Chon.png",
+      "sha256": "efbb32b6e70592fa4ddb82fcc30cf82e410ef08116ae353861102c0d0d0a2ca9"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "ClearGoup",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\ClearGoup.png",
+      "sha256": "f2bb80402aa3230d3d3e1eba96d16fc108cd492a9a370e714ce13cea8b3e1d35"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Down",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Down.png",
+      "sha256": "815cbb6fd68e2a6e251a9abdc8df115d2de846fff245379c65b2dbfa8c08a366"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "ELeaning",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\ELeaning.png",
+      "sha256": "a53eea24553f2480fefabd8e33660b9659afa1ec847876368868de8284986bf3"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "FillColor",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\FillColor.png",
+      "sha256": "991d5299d6d241cbccaa434f52290d290e056ad80b9be55c77046d1b5ec2190c"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Filter_New",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Filter_New.png",
+      "sha256": "3e1137962965af519666c515284de220da9ffc068633d5b7be2955424b294d6e"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Find",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Find.png",
+      "sha256": "d50074c17d7180c2e437ceda9fca61b50732d3df1c2a7e35988f353510ababae"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "GoogleChrome",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\GoogleChrome.png",
+      "sha256": "4499bed74ee08bfe84d5dd85aeb94c58670d3aef77bf60424c23c30ba96e1c59"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "HyperLink",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\HyperLink.png",
+      "sha256": "bc60c5df8df1f75f975cd9f4af4cf1fd57e7a1b91584570d0237c0aa3eb480d2"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "InternetExplorer 16x16 256 Color",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\InternetExplorer_16x16_256_Color.png",
+      "sha256": "51887833dd60001156750cfd9a0cb48fa8b3ce25803dc4c0f20c006cc83a14d8"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Key",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Key.png",
+      "sha256": "30f2eac6be1a238116704e4137e84dbe585e03062dfe0727d302db69da92ba65"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Left",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Left.png",
+      "sha256": "42756d2d8e4a35fdfd5287ccc33f39f54e6b28709a09887b5f5fc38d7b0ab228"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "PDF_FoxitReader_2",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\PDF_FoxitReader_2.png",
+      "sha256": "aa06b9f39196d2836688b4cbbb300b90aa6d43e03551b7b3ac37e066a020f14b"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Paste",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Paste.png",
+      "sha256": "4d9e6445930fea7201bfbd9dda57a1114a39634b115f2aff89ae4bb55f4fafc9"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "PasteValue",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\PasteValue.png",
+      "sha256": "04d7cbe7755a970e37ffbd3443a539c8f366b65e7f52755c7cc55a74c854d1e9"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Print",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Print.png",
+      "sha256": "56a03a2d16b8988d7878273cd62b12597ecb40a7cb736ed179c44deb3ac008b3"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Refresh",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Refresh.png",
+      "sha256": "a46a07c87079d348a19b319856bc4f2682fe9a3260a7bcad122c8f64906f6688"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Right",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Right.png",
+      "sha256": "ee6d933ad12c6a904903a6687c9724bc715f9aa83664a4ff56528437f9c5d904"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Save",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Save.png",
+      "sha256": "6d338b2ca928125086b7d5e80670fd67c77b95a009b3645a74d51213412f9029"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Search",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Search.png",
+      "sha256": "bcfd1ca4cdda10a56e38a06c5beacb8ab99f8037d35593d319133046129b79b2"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "SelectAll",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\SelectAll.png",
+      "sha256": "96e10dca49ff97b39d6260ed5fe82858863b6008f8f284582a08bca26561e000"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Show All Files",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Show_All_Files.png",
+      "sha256": "66013c6c8152d4ba74919dbe17dac3501ada9e04fad796fa38da687b82eb0c05"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Sua",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Sua.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Them",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Them.png",
+      "sha256": "c7ae3fbff8389502ba4cc72e4c86529bad16359d84e47719c777a3473626f9b4"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Thoat",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Thoat.png",
+      "sha256": "575888f9eda8f4f3c74f97f234b6ea3d57366de86da7f14c9333bfd7d6de44e3"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Thoat_Sub_Form",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Thoat_Sub_Form.png",
+      "sha256": "18f81ac50c85e7ce044f11aa53187bdd3b488404fd0935a3fa2986aa5011cf7f"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Tools",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Tools.png",
+      "sha256": "7da0a65ab2f763c78f0460c815c9c1b677f1754c281b82178a341e51763d59b9"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "UkFlag",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\UkFlag.png",
+      "sha256": "c3c359baa2ce241e17366458fa3c6c9ed7ac31c74b017bc2aaf4c29a80d9c761"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "UltraViewer",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\UltraViewer.png",
+      "sha256": "f5d5b63d371e1bb60d443c84dc5849bb199f57433197109f3af9f9654418b48c"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Unikey",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Unikey.png",
+      "sha256": "6871e3bbc331dfe014d0473b1294723c893615ced4f149f8116d9fbb62c3240c"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Up",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Up.png",
+      "sha256": "57ca350a33207fbba266316dc94954d0ac73ac2136e2b9564a95e4a8b0683ae6"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Word",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Word.png",
+      "sha256": "3394f513bc0f8dd1972fa802cdd60aa38db26351d4f6c9f8653dc72c55887e3d"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Xoa",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Xoa.png",
+      "sha256": "2d184b7d57cfc863aaf5322b92be61022dcaac51dba315a3d02d5c9c502e2716"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Xoa0",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Xoa0.png",
+      "sha256": "642f23bbc019b48f09e375ad0d93e9818883f574cfac74f620aeb45a3be585c7"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "Youtube",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\Youtube.png",
+      "sha256": "98c365862604658e914e98d8504e9ec61d5f374c13ac07a1faa1063b237d29f8"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "excel",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\excel.png",
+      "sha256": "cdb403291ff9fffe3a0f7c2622bb5a52e582d06358c8aa3a9cd17db123e3e42c"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "open",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\open.png",
+      "sha256": "b660516346a11de6b6a142ca2e2d9e93287a17982833d15c37193bf5a5e05e12"
+    },
+    {
+      "resource": "G8.Resources.resources",
+      "name": "user",
+      "status": "extracted",
+      "path": "G8_Resources_resources\\user.png",
+      "sha256": "b3c8902591e50ac791ce4a2729318d787d1b3ee1b871acf974c1a38026f04a35"
+    }
+  ]
+}

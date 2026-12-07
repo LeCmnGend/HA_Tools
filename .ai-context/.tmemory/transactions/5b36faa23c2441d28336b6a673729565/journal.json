@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f59042f6efb43b8851f61c7fb458fe01184a617808c9f2d430357ce54c8325e4",
+    "MEMORY_SNAPSHOT.md": "f8ffbf4748c6bce29f975536d687de2d552b0c97a3bcdab173e89806ab63ab28",
+    "STATE.json": "c34e81c5434a427a7010f5665a288f4d71c7beca9c9457ea6f4ccf3f351391c7",
+    "WORK_LOG.md": "43f75aba80dc4ebe19988e1dc6e03c71ae4656ed5f41461a4b1cef5a9b0c4745"
+  },
+  "approval_reason": "Compared hash verified original XAML and icon assets; XML and paths checked",
+  "before": {
+    "CHECKPOINT.json": "e094f08a045bdaf70efe55ea4359d85cf6e0437a03d57178e2821a5f98e9bae5",
+    "MEMORY_SNAPSHOT.md": "69703b3bd1c03ae85b3b778ceae37546fdaf5a90432bff38604ae8de4c7bdc0a",
+    "STATE.json": "a2c597e51db43e41f1a215a6d966fc801ebb94355581eb224140c6bb1fcadd71",
+    "WORK_LOG.md": "c79c380266813207cc5810038c3f3f276b870baad1ad5f20f4fa119702994f92"
+  },
+  "created_at": "2026-12-07T16:47:35+07:00",
+  "event_id": "ttht-menu-parity-20261207",
+  "finished_at": "2026-12-07T16:47:35+07:00",
+  "status": "COMMITTED",
+  "token": "5b36faa23c2441d28336b6a673729565"
+}

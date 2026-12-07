@@ -1,0 +1,58 @@
+{
+  "source_sha256": "21ccc6f3a8f18abd51674350412517f4f3a8c701a08c5c776aa66d006123364c",
+  "entries": [
+    {
+      "resource": "G8.CuocVanChuyen.cEditCuocDacBiet.resources",
+      "name": "Button2.Image",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_cEditCuocDacBiet_resources\\Button2_Image.png",
+      "sha256": "0c7a99527963a101cb3772fc5cc84010d343c620e0703604976b3095de1da244"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "An",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\An.png",
+      "sha256": "4e2dd631e0042b2e15554901476af62638920fbc8eb9d71fcc14158ab9bd6bd6"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "Hien",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\Hien.png",
+      "sha256": "81cdc6dfb2d9a593b1c562be854d023f65c934cd2b640e4af00d3728f0016afd"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "Refresh",
+      "status": "extracted",
+      "path": "G8_CuocVanChuyen_Resources_resources\\Refresh.png",
+      "sha256": "0c7a99527963a101cb3772fc5cc84010d343c620e0703604976b3095de1da244"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "add",
+      "status": "unresolved"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "add_",
+      "status": "unresolved"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "dead",
+      "status": "unresolved"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "del",
+      "status": "unresolved"
+    },
+    {
+      "resource": "G8.CuocVanChuyen.Resources.resources",
+      "name": "edit",
+      "status": "unresolved"
+    }
+  ]
+}

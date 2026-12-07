@@ -1,0 +1,369 @@
+{
+  "source_sha256": "6de11d7079b398071f467eb4cdb535807aad39a3eedb9bc1ef985bd3c8eebb9b",
+  "entries": [
+    {
+      "resource": "DuToanEx60.frmMaDG.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmMaDG_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmDG.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmDG_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmDG.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmDG_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmChuyenDoiDoSut.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmChuyenDoiDoSut_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmDM.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmDM_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmDM.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmDM_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmTDVT.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmTDVT_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmTDVT.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmTDVT_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmTDN.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmTDN_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmNC.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmNC_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmNC.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmNC_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Bold",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Bold.png",
+      "sha256": "6c47e92c7a5c50aaeb6b76d23215cce309084453029149617fb82c21d11d29c2"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "ChenDong",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\ChenDong.png",
+      "sha256": "18719955db66c41daf8465a40575e9feb8d3fa1c82dd5ca42dbf2d6c8f45b28e"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Chon",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Chon.png",
+      "sha256": "efbb32b6e70592fa4ddb82fcc30cf82e410ef08116ae353861102c0d0d0a2ca9"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "ChonCauKien",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\ChonCauKien.png",
+      "sha256": "60eb85fd72feda3e9f5a02ad7e74256b0147107b543ccb5963109859ba38fadd"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Delete",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Delete.png",
+      "sha256": "18c0230c589af01e4454c0ee1c4ac764f45ec8549d449c6dc63d9148cfba54d0"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "DinhMuc",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\DinhMuc.png",
+      "sha256": "038950d2bbbcafe1ee23b59ff141b4d9f798a5d7ac3d33383610cbfe4410e28b"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Down",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Down.png",
+      "sha256": "815cbb6fd68e2a6e251a9abdc8df115d2de846fff245379c65b2dbfa8c08a366"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Filter",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Filter.png",
+      "sha256": "c84eee8e8716782780a2a44253a526bbc36707052faa409c087008dd53318563"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Gop",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Gop.png",
+      "sha256": "9eb6802d26ac9d029465f53a9a5bbd8ab43fab62fe8ce27809be16bb36908ee4"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "HienAnDM1",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\HienAnDM1.png",
+      "sha256": "f4f72c62663313eba749fd72032025c48470b63d4a32822067b667543da48351"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Italic",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Italic.png",
+      "sha256": "b73e13e0094dc8dfb3cdc08b78b50179de8556b926397419fe112d97d6a91293"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "KiemTra",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\KiemTra.png",
+      "sha256": "5837e5294a8622f9887cf9b42db30a253ce5e1fa2f6d9ca01965deb7400e8c45"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "May",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\May.png",
+      "sha256": "019c7be690eaa9189030b5e6c437f1d2d963557b73fb402b6f952b32dabe87d1"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "New",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\New.png",
+      "sha256": "a10529d2a898958fd83e56a6dde84df6fb8e25f5c2e539d1e94302552d5a90cc"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "NhanCong1",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\NhanCong1.png",
+      "sha256": "65e9a18032716220b3a0916cf97dcb1ff7f01bb314345b34c2ce41cb4e1171bf"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "PLVua",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\PLVua.png",
+      "sha256": "eac564d7adc5085a519541681451a5455433dfda02966cf59a0ef5fe3e9e9490"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Refresh",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Refresh.png",
+      "sha256": "a46a07c87079d348a19b319856bc4f2682fe9a3260a7bcad122c8f64906f6688"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Run",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Run.png",
+      "sha256": "4fea994133004d65e8b45c54a567b70567f1505afea78a0c35f28dc516b73844"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Sua",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Sua.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Them",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Them.png",
+      "sha256": "c7ae3fbff8389502ba4cc72e4c86529bad16359d84e47719c777a3473626f9b4"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Thoat_Sub_Form",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Thoat_Sub_Form.png",
+      "sha256": "18f81ac50c85e7ce044f11aa53187bdd3b488404fd0935a3fa2986aa5011cf7f"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Underline",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Underline.png",
+      "sha256": "ca53c3b7e3246d36696558dfbb995abbfe04f480b0219e98e4835f3c2192b713"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Up",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Up.png",
+      "sha256": "57ca350a33207fbba266316dc94954d0ac73ac2136e2b9564a95e4a8b0683ae6"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "VatLieu",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\VatLieu.png",
+      "sha256": "dc084b48ca4e86814a546adbcca20cc0b1f0550c27a21e251a459cf481539aea"
+    },
+    {
+      "resource": "DuToanEx60.Resources.resources",
+      "name": "Xoa",
+      "status": "extracted",
+      "path": "DuToanEx60_Resources_resources\\Xoa.png",
+      "sha256": "2d184b7d57cfc863aaf5322b92be61022dcaac51dba315a3d02d5c9c502e2716"
+    },
+    {
+      "resource": "DuToanEx60.frmDsDinhMuc.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmDsDinhMuc_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmMay.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmMay_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmMay.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmMay_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmGopDM.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmGopDM_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmTinh.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmTinh_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmTinh.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmTinh_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmTen.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmTen_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmVL.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmVL_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmVL.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmVL_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmPLV.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmPLV_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmPLV.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmPLV_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    },
+    {
+      "resource": "DuToanEx60.frmMucLuc.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmMucLuc_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmThemTinh.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmThemTinh_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmMaChuan.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmMaChuan_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmChon.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "DuToanEx60_frmChon_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "DuToanEx60.frmCM.resources",
+      "name": "cmdSua.Image",
+      "status": "extracted",
+      "path": "DuToanEx60_frmCM_resources\\cmdSua_Image.png",
+      "sha256": "2b34638b9fde8c681f8ed116fb2c408982c2840404844a1932165f12575120fe"
+    }
+  ]
+}

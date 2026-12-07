@@ -1,0 +1,26 @@
+{
+  "source_sha256": "61e8267364af76e82cb58ccff37352113db93a4036506e36a1593505a59355ba",
+  "entries": [
+    {
+      "resource": "NhienLieu.frmGiaNL.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "NhienLieu_frmGiaNL_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "NhienLieu.frmTuyChon.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "NhienLieu_frmTuyChon_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "NhienLieu.frmPhuCap.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "NhienLieu_frmPhuCap_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    }
+  ]
+}

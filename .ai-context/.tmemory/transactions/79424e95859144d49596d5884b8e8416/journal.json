@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b48cb54ebd770d3b0c01d6ba0f77739e1fdbbcd780d8bf4c913693caddafd5ab",
+    "MEMORY_SNAPSHOT.md": "785f05bfcaf08a31eafb74d515d342dd6330c2e18c539c58c53900bc3dc5c275",
+    "STATE.json": "52a497bcb6e6d127fd0ee63f3079938b99cd3a6faa1857003f233790934d497d",
+    "WORK_LOG.md": "d966a0a4ece3c061e2d4668c7213e0506930c0dbb048d8875ac61facf62b75d1"
+  },
+  "approval_reason": "Reviewed recovered handler and parsed source",
+  "before": {
+    "CHECKPOINT.json": "f6a69da793bcf35a61c5abd6856bcfd5460f3e2f21cf58d8a38295f9fbd0b0b7",
+    "MEMORY_SNAPSHOT.md": "3837600f0203ea476c1a5f1f16d8d2d3b700ae4427bd8b00075dd6234f6fbb81",
+    "STATE.json": "79884621eb807a2e716de9cd5d2eb6837b302db7c278721b39a3591a6ac8be2a",
+    "WORK_LOG.md": "7a4eca51594d41716e1ec483d32caa810d308001caeb8dcf9df7f61a3958c4b5"
+  },
+  "created_at": "2026-12-07T16:55:12+07:00",
+  "event_id": "ttht-converted-load-double-click-20261207",
+  "finished_at": "2026-12-07T16:55:12+07:00",
+  "status": "COMMITTED",
+  "token": "79424e95859144d49596d5884b8e8416"
+}

@@ -111,10 +111,10 @@ public partial class MainWindow
         MarkProjectModified();
     }
 
-    private Window CreateLoadCaseWindow(string title, double width, double height) => new()
+    private Window CreateLoadCaseWindow(string title, double width, double height, Window? owner = null) => new()
     {
         Title = title,
-        Owner = this,
+        Owner = owner ?? this,
         Width = width,
         Height = height,
         ResizeMode = ResizeMode.NoResize,
@@ -157,9 +157,9 @@ public partial class MainWindow
         IsDefault = isDefault, IsCancel = isCancel, FontWeight = FontWeights.DemiBold
     };
 
-    private int? SelectLoadGroupType()
+    private int? SelectLoadGroupType(Window owner)
     {
-        var dialog = CreateLoadCaseWindow("Chọn nhóm tải trọng", 350, 220);
+        var dialog = CreateLoadCaseWindow("Chọn nhóm tải trọng", 350, 220, owner);
         var panel = new Grid();
         panel.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
         for (var i = 0; i < 3; i++) panel.RowDefinitions.Add(new RowDefinition { Height = new GridLength(32) });
@@ -184,9 +184,9 @@ public partial class MainWindow
         return dialog.ShowDialog() == true ? Array.FindIndex(radios, radio => radio.IsChecked == true) : null;
     }
 
-    private LoadCaseEntry? EditLoadCase(LoadCaseEntry? existing)
+    private LoadCaseEntry? EditLoadCase(Window owner, LoadCaseEntry? existing)
     {
-        var dialog = CreateLoadCaseWindow("Lớp cấu tạo sàn", 350, 220);
+        var dialog = CreateLoadCaseWindow("Lớp cấu tạo sàn", 350, 220, owner);
         var name = new TextBox { Text = existing?.Name ?? "", Margin = new Thickness(2, 2, 15, 2) };
         var type = new ComboBox { ItemsSource = LoadTypeNames, SelectedIndex = existing?.Type ?? 0, Margin = new Thickness(2, 2, 15, 2) };
         var factor = new TextBox { Text = (existing?.Reliability ?? 1.0).ToString("G", CultureInfo.CurrentCulture), Margin = new Thickness(2, 2, 15, 2) };
@@ -215,9 +215,9 @@ public partial class MainWindow
         return dialog.ShowDialog() == true ? result : null;
     }
 
-    private LoadCaseGroup? EditLoadCaseGroup(int groupType, LoadCaseGroup? existing)
+    private LoadCaseGroup? EditLoadCaseGroup(Window owner, int groupType, LoadCaseGroup? existing)
     {
-        var dialog = CreateLoadCaseWindow("Lớp cấu tạo sàn", 350, 380);
+        var dialog = CreateLoadCaseWindow("Lớp cấu tạo sàn", 350, 380, owner);
         var name = new TextBox { Text = existing?.Name ?? "", Margin = new Thickness(2, 2, 15, 2) };
         var alreadyAssigned = new HashSet<LoadCaseEntry>(_loadCaseGroups
             .Where(group => !ReferenceEquals(group, existing) && group.Type == groupType)
@@ -315,10 +315,10 @@ public partial class MainWindow
         Button Action(string text) => new() { Content = text, Margin = new Thickness(4), Padding = new Thickness(6, 2, 6, 2) };
         var addCase = Action("Thêm tải"); var editCase = Action("Sửa tải");
         var addGroup = Action("Thêm nhóm"); var editGroup = Action("Sửa nhóm"); var close = Action("Thoát");
-        addCase.Click += (_, _) => { if (EditLoadCase(null) is { } item) { _loadCases.Add(item); MarkLoadCaseStateChanged(); } };
+        addCase.Click += (_, _) => { if (EditLoadCase(dialog, null) is { } item) { _loadCases.Add(item); MarkLoadCaseStateChanged(); } };
         editCase.Click += (_, _) =>
         {
-            if (cases.SelectedItem is not LoadCaseEntry old || EditLoadCase(old) is not { } item) return;
+            if (cases.SelectedItem is not LoadCaseEntry old || EditLoadCase(dialog, old) is not { } item) return;
             if (item.Type != old.Type && _loadCaseGroups.Any(group => group.Loads.Contains(old)))
             {
                 MessageBox.Show(dialog, "Không đổi nhóm của tải trọng đang có trong nhóm.", "Loại tải trọng", MessageBoxButton.OK, MessageBoxImage.Warning);
@@ -333,8 +333,8 @@ public partial class MainWindow
             }
             MarkLoadCaseStateChanged();
         };
-        addGroup.Click += (_, _) => { if (SelectLoadGroupType() is int type && EditLoadCaseGroup(type, null) is { } item) { _loadCaseGroups.Add(item); MarkLoadCaseStateChanged(); } };
-        editGroup.Click += (_, _) => { if (groups.SelectedItem is LoadCaseGroup old && EditLoadCaseGroup(old.Type, old) is { } item) { _loadCaseGroups[_loadCaseGroups.IndexOf(old)] = item; MarkLoadCaseStateChanged(); } };
+        addGroup.Click += (_, _) => { if (SelectLoadGroupType(dialog) is int type && EditLoadCaseGroup(dialog, type, null) is { } item) { _loadCaseGroups.Add(item); MarkLoadCaseStateChanged(); } };
+        editGroup.Click += (_, _) => { if (groups.SelectedItem is LoadCaseGroup old && EditLoadCaseGroup(dialog, old.Type, old) is { } item) { _loadCaseGroups[_loadCaseGroups.IndexOf(old)] = item; MarkLoadCaseStateChanged(); } };
         close.Click += (_, _) => dialog.Close();
         actions.Children.Add(addCase); actions.Children.Add(editCase); actions.Children.Add(addGroup); actions.Children.Add(editGroup); actions.Children.Add(close);
         Grid.SetRow(actions, 2); Grid.SetColumnSpan(actions, 2); panel.Children.Add(actions);

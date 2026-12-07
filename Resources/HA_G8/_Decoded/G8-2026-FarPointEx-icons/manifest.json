@@ -1,0 +1,320 @@
+{
+  "source_sha256": "c6a16015aac7a958157c67dccf5d61fe5a8159f48e1df3d4a493cc9d3291c02b",
+  "entries": [
+    {
+      "resource": "FarPointEx.Print.fChiTietTieuDe.resources",
+      "name": "Button3.Image",
+      "status": "extracted",
+      "path": "FarPointEx_Print_fChiTietTieuDe_resources\\Button3_Image.png",
+      "sha256": "e1adeffe3046ab3b08ca810605b82f7df2f2562573744f2f3642a1b16fcf4eb1"
+    },
+    {
+      "resource": "FarPointEx.Print.fChiTietTieuDe.resources",
+      "name": "Button5.Image",
+      "status": "extracted",
+      "path": "FarPointEx_Print_fChiTietTieuDe_resources\\Button5_Image.png",
+      "sha256": "ea564c624a14fafc62f46fadc4a907dff925cca7b065dede6b67e07ecc546bd0"
+    },
+    {
+      "resource": "FarPointEx.Print.fPageSetup.resources",
+      "name": "PictureBox1.Image",
+      "status": "extracted",
+      "path": "FarPointEx_Print_fPageSetup_resources\\PictureBox1_Image.png",
+      "sha256": "16a369b46af10501d1c3796a83fb12b005b6b2f5a7736e62ae21d3daf0d476cd"
+    },
+    {
+      "resource": "FarPointEx.Print.fPrintDialog.resources",
+      "name": "PicCollate.Image",
+      "status": "extracted",
+      "path": "FarPointEx_Print_fPrintDialog_resources\\PicCollate_Image.png",
+      "sha256": "f29cf25808030e0c010a4a8667cbc63270d22f8b5ff9cc7ea5ac3a5adbf555b5"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "A",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\A.png",
+      "sha256": "e1adeffe3046ab3b08ca810605b82f7df2f2562573744f2f3642a1b16fcf4eb1"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "D",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\D.png",
+      "sha256": "e38fc488cc286685ec1c18c5cf39a596305e1a41482a544ea09c4edc46ee8c7e"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "DB",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\DB.png",
+      "sha256": "0d03aade01e00fc55058bf2acd0981256c28867bad809b4d7c8926e684dfdedd"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "DFoo",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\DFoo.png",
+      "sha256": "dd31ba9742830e270abf1964d153455157b4c4da5ff8c1f3bc0f38795057cca4"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "DHeader",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\DHeader.png",
+      "sha256": "0cde91409d7b15109561762d20b73a6622592201a210cec6aa354fae3f541319"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "DL",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\DL.png",
+      "sha256": "d95f450ff680cdbcf95cb3ac3f4f1aa669f08ef1de860c9ba873d3955e95b649"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "DR",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\DR.png",
+      "sha256": "ec05ab4baa1bd0794cb021c00f852119fc1439708443b69a5ede61dd2c5f4edc"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "DT",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\DT.png",
+      "sha256": "bb853d23905c246ce73c8ae3735884ae846aad79c0d208342c95598101ae1c27"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "Day",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\Day.png",
+      "sha256": "8410799c8230eef11ffbb890c6de78792f0f32d70246c6ff540fe2e2652f165d"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "Down",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\Down.png",
+      "sha256": "a370677e33cc34d07a35cec0e58bed9db5400065e722d8d59c5ed5ad9a7e4b0f"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "H",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\H.png",
+      "sha256": "5b5c9954815c8097db09e20afb26c18e50e309eee24519f0439ec48ff6786bef"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HB",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HB.png",
+      "sha256": "e27ec98d460e59c0caac69943091a923c8472520b4f810a734045228f6e3cc89"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HFoo",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HFoo.png",
+      "sha256": "ae387c3fe66e96c65ee69eebaa545ffaeb116f50114ef87b9b05154451d790bb"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HHeader",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HHeader.png",
+      "sha256": "db77426df20a0cb75999d13839b9fa934219dbcce9925a75dd18280a55a3a70e"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HL",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HL.png",
+      "sha256": "a96ad5f9034b556c47e89b01aea7d739fd5ed35f8c6ce4870831a9b444fa901f"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HR",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HR.png",
+      "sha256": "d8b3925a1e8e4471e28909e2589f0195358c2836f35a931faeacd2dc3dae8660"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HT",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HT.png",
+      "sha256": "f1d62fce57ccab6231a719dc19cefc2856962117cf4e06c2b83652cfd2375c02"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HV",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HV.png",
+      "sha256": "a13e8a2b5d61fc3c4555e60efc1c1d97da82d5549f13cae5d0cccb364d27a762"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HVB",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HVB.png",
+      "sha256": "28e6f9b39d9aa80fda262b989d6b01d4f2bcb303c3902142607db5627893c358"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HVFoo",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HVFoo.png",
+      "sha256": "18978878670302c173eefbc8203feddffe392f0983f89141f8f263a8f3c57d34"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HVHeader",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HVHeader.png",
+      "sha256": "84bb6bd3f34a5ad7b252665c0dc12ebdcc5e2541f70c3ecab3d4bd3706cf7a66"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HVL",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HVL.png",
+      "sha256": "a39aa54be4f23009d1eedc8e5d72833ffc5499f3d588adf7d4b1746ec15cc60a"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HVR",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HVR.png",
+      "sha256": "c69641b5434bf538dd60e2ced03fe2e17e52d86fb2c35675fb67cf04f92cf9f0"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "HVT",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\HVT.png",
+      "sha256": "acd53a44d3ba7afdc22f3472a6b26c7d4b492f24ddb75c5f0dd1962442f2e0f3"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "Nocollate",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\Nocollate.png",
+      "sha256": "5659d83d5e7624110094e92f42674b409b537b6fb5bf68b74fc52577381a6630"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "Over",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\Over.png",
+      "sha256": "844ac045d64d7fe195ad0c33fbe68c3530c0a2f3b27999c203402f6171fa3ede"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "PNumber",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\PNumber.png",
+      "sha256": "7b039fc64f51e34acadbb80b0ad0f5affe525991dad3437037f8006c48b4225a"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "PNumbers",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\PNumbers.png",
+      "sha256": "ea564c624a14fafc62f46fadc4a907dff925cca7b065dede6b67e07ecc546bd0"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "PictureBox1.Image",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\PictureBox1_Image.png",
+      "sha256": "e4b540691bae8d66795d89034010c4a944a7351dc4293952e3c65cf322419cd7"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "SheetName",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\SheetName.png",
+      "sha256": "8550be2816f9f219328a49652297191bcf6c2870a5bbe7ea38673fe7fc54c1fc"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "Time",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\Time.png",
+      "sha256": "a426848184c3f827176df8c712a2c521733da7a3ebf5fcffdc060777c1f8cf2f"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "V",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\V.png",
+      "sha256": "ca44817fc3631f60e8926409b3cb123520f2182a26e110cd551d75059a7a1d10"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VB",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VB.png",
+      "sha256": "0a5530ca4ade09329bbc287e9f6a7dcc966b5734adfd98022f8d2580db99ef8a"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VFoo",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VFoo.png",
+      "sha256": "3bb35dd342db9809e1ea99a7a184d753a9ce717ebad6a296397df68c8a42f759"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VHeader",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VHeader.png",
+      "sha256": "1466646f577f58f6b3dca0d86925edd42e1319dfcd26503a6e318a24218d3988"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VL",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VL.png",
+      "sha256": "990ff89d2f2fb93c122cdf11204c71fd28ce90bffb0a4d61d8b88c6c451dd69c"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VR",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VR.png",
+      "sha256": "205cecb10af2c4a963129bee305f91c335f3db41097d7027dc7c5cfc68435e51"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VT",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VT.png",
+      "sha256": "d03622e115862654855c63164346826bdbc1df84368aaf3223a2408f03ec3e03"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VungInDong",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VungInDong.png",
+      "sha256": "c15bcc8878f4e5b7655d6925da4635b2391f233c66e10f316ed62cc77b7afe30"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "VungInMo",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\VungInMo.png",
+      "sha256": "ed5f66f2eb05bb41d9587e31644e9faaaf839d29e5bc5ce6f9f624ccd47d760c"
+    },
+    {
+      "resource": "FarPointEx.Resources.resources",
+      "name": "collate",
+      "status": "extracted",
+      "path": "FarPointEx_Resources_resources\\collate.png",
+      "sha256": "f29cf25808030e0c010a4a8667cbc63270d22f8b5ff9cc7ea5ac3a5adbf555b5"
+    }
+  ]
+}

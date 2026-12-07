@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f6a69da793bcf35a61c5abd6856bcfd5460f3e2f21cf58d8a38295f9fbd0b0b7",
+    "MEMORY_SNAPSHOT.md": "3837600f0203ea476c1a5f1f16d8d2d3b700ae4427bd8b00075dd6234f6fbb81",
+    "STATE.json": "79884621eb807a2e716de9cd5d2eb6837b302db7c278721b39a3591a6ac8be2a",
+    "WORK_LOG.md": "7a4eca51594d41716e1ec483d32caa810d308001caeb8dcf9df7f61a3958c4b5"
+  },
+  "approval_reason": "Compared recovered material manager XAML and parsed source",
+  "before": {
+    "CHECKPOINT.json": "937c684c522f259b11ee93d91eab26c3b5bfd5cadd33e4527e38327cc15a22a7",
+    "MEMORY_SNAPSHOT.md": "dc3f8a9cc7beec956f12c37362d1731e4fb499ebcf5228004fbfd10a754fd5fb",
+    "STATE.json": "b6a082395823f5133f594ee5c05498867163735b0bd1963f8490d9fb6f0fb3a8",
+    "WORK_LOG.md": "e789fc158f14b3720c307cdb7b3ff9ac7cfc473f879923a9eecf869b478cc0ed"
+  },
+  "created_at": "2026-12-07T16:54:36+07:00",
+  "event_id": "ttht-material-manager-layout-20261207",
+  "finished_at": "2026-12-07T16:54:37+07:00",
+  "status": "COMMITTED",
+  "token": "86eb43fcf91b4cec976e0dec0888a1a9"
+}

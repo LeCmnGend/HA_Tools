@@ -1,0 +1,26 @@
+{
+  "source_sha256": "e8d54a56e24d9a6f213f00e7adcb147d1706df1762d86673797ffd217a505ff1",
+  "entries": [
+    {
+      "resource": "CauKien.Resources.resources/add+",
+      "name": "add+",
+      "status": "extracted",
+      "path": "CauKien_Resources_resources\\add_.png",
+      "sha256": "65fee352358bf7ec208ae3bc76aa850386314bf6b467122ee5059331d314f001"
+    },
+    {
+      "resource": "CauKien.Resources.resources/dead",
+      "name": "dead",
+      "status": "extracted",
+      "path": "CauKien_Resources_resources\\dead.png",
+      "sha256": "b757dc428d91212837eb992de36a67339adb98656a57d425274941d242dfd4d6"
+    },
+    {
+      "resource": "CauKien.Resources.resources/edit",
+      "name": "edit",
+      "status": "extracted",
+      "path": "CauKien_Resources_resources\\edit.png",
+      "sha256": "2b2422219199e6d9e93968ed1907506cc57e2d94ed025cd386043a53baf2ea23"
+    }
+  ]
+}

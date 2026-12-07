@@ -1,0 +1,19 @@
+{
+  "source_sha256": "bf138d87da85868ea37ea969f7292a0dd022026c86fdd9b34d89677741081786",
+  "entries": [
+    {
+      "resource": "ColorPicker.Resources.resources",
+      "name": "ColorIcon",
+      "status": "extracted",
+      "path": "ColorPicker_Resources_resources\\ColorIcon.png",
+      "sha256": "cb99f96969ef53aaa9fe392b0a7009d7a649474133ff2e13081c1439149c58cf"
+    },
+    {
+      "resource": "ColorPicker.Resources.resources",
+      "name": "ToolStripColorPicker",
+      "status": "extracted",
+      "path": "ColorPicker_Resources_resources\\ToolStripColorPicker.png",
+      "sha256": "26486e99ba1e4119f518adf01d741630bf971643654377718a9cbd191dcf453e"
+    }
+  ]
+}

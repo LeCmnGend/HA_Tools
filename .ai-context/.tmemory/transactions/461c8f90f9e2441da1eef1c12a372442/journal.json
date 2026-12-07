@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b9e35818fcdfba9e20b168feea5f686fbdd881216fb1842c81ec3d0dbb3978d5",
+    "MEMORY_SNAPSHOT.md": "82d138cabc767857db5d03aa616b56c4606923ea7935edd6e96978eef6067c7b",
+    "STATE.json": "d47b7eaf6f6cad4664ba31eec3eacf44ee4b71ade136089f61c9cde666467b02",
+    "WORK_LOG.md": "6460c04d0395052687197b221745cfe430d9e23592fa31700cbaaedb76c06cab"
+  },
+  "approval_reason": "Compared recovered handler calls and parsed source",
+  "before": {
+    "CHECKPOINT.json": "0cc865029036610eac0ef850e5c9e6135538b8c9118c885ba632559dc1ff7fb9",
+    "MEMORY_SNAPSHOT.md": "fd48a2b2ac0d533ed7b81373669b4e01545978b06e2ec4c9099c8defbb41b1dd",
+    "STATE.json": "b6048dc8683d5437cbedc9147479b021c221586cf52d7911764e0e65f5949a4b",
+    "WORK_LOG.md": "8263223545b23bb50b082a082113f60222f8092a0d8a182ef9d7053751bd0572"
+  },
+  "created_at": "2026-12-07T16:49:37+07:00",
+  "event_id": "ttht-extra-double-click-audit-20261207",
+  "finished_at": "2026-12-07T16:49:37+07:00",
+  "status": "COMMITTED",
+  "token": "461c8f90f9e2441da1eef1c12a372442"
+}

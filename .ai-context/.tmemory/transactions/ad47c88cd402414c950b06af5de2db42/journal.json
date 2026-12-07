@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "4fe6d203d9a9e71067b1268715e762512d95ce7cb1cb67d81e2c26dd26cd2dfc",
+    "MEMORY_SNAPSHOT.md": "0d6fa409ef6d584f11481e9f94ad7a99f5754db3d29d766452133cc5b9b879e5",
+    "STATE.json": "039c4ec6d1c7d15b50974391ea00ecc0ed3af57f9fe330d771dec07b933ef9d8",
+    "WORK_LOG.md": "a32392e09d695031b1c0de660ecf80d6067a4e109ffda66a64031ea702ad1784"
+  },
+  "approval_reason": "Reviewed nested manager dialog call paths and parsed source",
+  "before": {
+    "CHECKPOINT.json": "bbccca58acee04117fd5a19ee05dfe95bcc23073d76170f8641c5d824a0f5944",
+    "MEMORY_SNAPSHOT.md": "35eedc5406354d4ba71efd7ef63b74b160305042e6f289d742daa4455b910317",
+    "STATE.json": "ece2cd795d82cfafc098f41068b34ac5b08c0751e58cd1a5aba7d09144f6e6db",
+    "WORK_LOG.md": "f4ef5ed8949bbd45c9c7390081dac30519ae775dc92d51e1d8d198a8f6a7dea6"
+  },
+  "created_at": "2026-12-07T16:56:33+07:00",
+  "event_id": "ttht-load-case-window-owner-20261207",
+  "finished_at": "2026-12-07T16:56:33+07:00",
+  "status": "COMMITTED",
+  "token": "ad47c88cd402414c950b06af5de2db42"
+}

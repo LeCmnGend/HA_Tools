@@ -1,0 +1,313 @@
+{
+  "source_sha256": "7f76cc5b8e591bd4acc84761eb1f219adf95d20f865b13a34f549e38ca39e621",
+  "entries": [
+    {
+      "resource": "ap.resources",
+      "name": "$this.Icon",
+      "status": "extracted",
+      "path": "ap_resources\\_this_Icon.png",
+      "sha256": "b303eb67fd5cc3789b2dda8d5b7c28ae24acbc01b11238bcb11a2a025855c345"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuCat.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuCat_Image.png",
+      "sha256": "55a4d91f4404da7f8ca8117c3ad69503f32e777dd7791882a8c49676c53a3e4c"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuDaiLy.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuDaiLy_Image.png",
+      "sha256": "425a253f2976dbba13a29841511c753076694a881ba919e36f68d2fe763abd69"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuDuyetTruocKhiIn.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuDuyetTruocKhiIn_Image.png",
+      "sha256": "dc99c24f045cd5a9b6e6e50810508d6efe5dfb1c1037c05b1e94767d7debc5f4"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuHelp1001Question.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuHelp1001Question_Image.png",
+      "sha256": "9e915661add31f82c5b5a9d7f4fd24d29ef326792596227ce54fb1b9901210eb"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuHelpText.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuHelpText_Image.png",
+      "sha256": "c8e327789033439e97a28a2c0e11671e80d6562961bc70657a5a59ed592ff856"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuHelpVideo.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuHelpVideo_Image.png",
+      "sha256": "a5391e12fb7f6492e68f95a90f7f8ace5022c3c2d9884bd2d05a8c2f6f9ad816"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuHuongDanBangHT.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuHuongDanBangHT_Image.png",
+      "sha256": "98c365862604658e914e98d8504e9ec61d5f374c13ac07a1faa1063b237d29f8"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuIn.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuIn_Image.png",
+      "sha256": "54ee24e6c40d609ea4abd9081c35c91b7b368c2655acd55f0ee67f2d1e4e3af4"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuLapTDTC.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuLapTDTC_Image.png",
+      "sha256": "6a4888a41e70e6cd0f30e68d29150d4afefa631320f52578a2d234d5bc66eb39"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuRedo.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuRedo_Image.png",
+      "sha256": "1a967738a9cc8c9ac2efc91752ddb387008b4bd2159782ec8c14ce8112ad4468"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuSaoChep.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuSaoChep_Image.png",
+      "sha256": "3e988210e8f9ffb3d3df19bcaa6ea4aa3ab25de932976c52d0ab5a5d67cc7f51"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuTaoMoi.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuTaoMoi_Image.png",
+      "sha256": "f8aee71344e6d5840473154a095cf17e820ce040a32daf8828909ceba33bb07e"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuThoat.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuThoat_Image.png",
+      "sha256": "5bdc02cf84fbc5f9df07fab7db93b4741f8e9bd1f61233fc1c181fb776adbd54"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuUndo.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuUndo_Image.png",
+      "sha256": "a572afab762c0adb09c4d401057905f7b0483e337b2cb4293a67f6bf42949f7a"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuUpdate.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuUpdate_Image.png",
+      "sha256": "500ed65cd1f03909314d31b98877ea0a982db787df3e150453a7c1674f4806a3"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "mnuYKien.Image",
+      "status": "extracted",
+      "path": "ap_resources\\mnuYKien_Image.png",
+      "sha256": "a5e2dcdda635ab892ab0ae253e11b2c4a0a123a891dc9558854f2307ee8792ec"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsBold.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsBold_Image.png",
+      "sha256": "6c47e92c7a5c50aaeb6b76d23215cce309084453029149617fb82c21d11d29c2"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsCanGiua.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsCanGiua_Image.png",
+      "sha256": "9a3264a22a453dc846ecdc330345130a25c6bb85c8c5121071f0b69c3a4ea5e7"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsCanPhai.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsCanPhai_Image.png",
+      "sha256": "6d0732febc9876e1a6048d4b356a544a4da4c3b337f2356e634cfccfe7072c71"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsCanTrai.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsCanTrai_Image.png",
+      "sha256": "2fe066cd437465e988d778f5d52a25661a930b952595e5e5f0ab794a112e7302"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsCat.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsCat_Image.png",
+      "sha256": "55a4d91f4404da7f8ca8117c3ad69503f32e777dd7791882a8c49676c53a3e4c"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsDuyetTruocIn.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsDuyetTruocIn_Image.png",
+      "sha256": "dc99c24f045cd5a9b6e6e50810508d6efe5dfb1c1037c05b1e94767d7debc5f4"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsGhepO.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsGhepO_Image.png",
+      "sha256": "8b326f80d69082472fabf5ac4f8df405a1cfbfc943f4c20f4778315b74b6195f"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsGhiChu.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsGhiChu_Image.png",
+      "sha256": "812232bbce28ac1ac8b4c698809176e3810fa38146f9b65c584d2ab243798dfa"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsGiamChinhXac.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsGiamChinhXac_Image.png",
+      "sha256": "27b8d5e7baae2cd057b392af15727ade44b1e359d1fc54809cecd2263950d9a5"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsHienThiCongThuc.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsHienThiCongThuc_Image.png",
+      "sha256": "5ad4f99a9e4b4d50870bfdde3c7d68922742fb2c69c9b997bc898718f0508487"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsHienThiDinhMuc.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsHienThiDinhMuc_Image.png",
+      "sha256": "d7e704a79e4b435bab526ce169856d104431af2d99b20fb83cb979568a137e4e"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsIn.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsIn_Image.png",
+      "sha256": "54ee24e6c40d609ea4abd9081c35c91b7b368c2655acd55f0ee67f2d1e4e3af4"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsItalic.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsItalic_Image.png",
+      "sha256": "b73e13e0094dc8dfb3cdc08b78b50179de8556b926397419fe112d97d6a91293"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsMauChu.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsMauChu_Image.png",
+      "sha256": "3d3676e3a0e33f943a9780724dd61762203b86c5c0ae712fe3f6555683882148"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsMayTinh.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsMayTinh_Image.png",
+      "sha256": "1c7a407a83c6b02939ff8b7ea9311588e2d42c9c23aa31b887c12f3c2713700c"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsPhanTich.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsPhanTich_Image.png",
+      "sha256": "8bc155e945db634f0d7f597089b21cae42b0e392c9db11be4948c80914497a3b"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsPhanTram.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsPhanTram_Image.png",
+      "sha256": "9ec7eb519fa4ecb3d0d0e7b508f2eb6ebc44efb381bee41d9851f1b6f777ddb7"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsPhay.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsPhay_Image.png",
+      "sha256": "6e7c7539ba33a31d07552266feef42ff401dd982b1d28760837681422d00ff20"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsRedo.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsRedo_Image.png",
+      "sha256": "1a967738a9cc8c9ac2efc91752ddb387008b4bd2159782ec8c14ce8112ad4468"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsSaoChep.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsSaoChep_Image.png",
+      "sha256": "205f6e25fefbd96ccc636f11e8ecaec132d5e04abd6042d5c4a4f1f737bbcaae"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsStrikeThrough.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsStrikeThrough_Image.png",
+      "sha256": "797c4cb28eda1327c45960ce2979ca2f6d83cfe9a3f6ba883bfa81b3d11f2a81"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsTangChinhXac.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsTangChinhXac_Image.png",
+      "sha256": "6bfef6234d78d994772a6a2efc660bb0818f864e184e84d62eb682875b8e912d"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsTaoMoi.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsTaoMoi_Image.png",
+      "sha256": "f8aee71344e6d5840473154a095cf17e820ce040a32daf8828909ceba33bb07e"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsThemDienGiaiCK.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsThemDienGiaiCK_Image.png",
+      "sha256": "e6fa8ee2c46ccb54d15dc820bbd05202143da345d8f71dbd41c3a6b6475e9ada"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsTienDo.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsTienDo_Image.png",
+      "sha256": "6a4888a41e70e6cd0f30e68d29150d4afefa631320f52578a2d234d5bc66eb39"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsUnderLine.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsUnderLine_Image.png",
+      "sha256": "ca53c3b7e3246d36696558dfbb995abbfe04f480b0219e98e4835f3c2192b713"
+    },
+    {
+      "resource": "ap.resources",
+      "name": "tsUndo.Image",
+      "status": "extracted",
+      "path": "ap_resources\\tsUndo_Image.png",
+      "sha256": "a572afab762c0adb09c4d401057905f7b0483e337b2cb4293a67f6bf42949f7a"
+    }
+  ]
+}
