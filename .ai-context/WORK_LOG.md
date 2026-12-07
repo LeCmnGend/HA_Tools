@@ -603,3 +603,5 @@
 - TTHT QC area selector no longer auto-selects the first area; blank area uses a single unambiguous district row only, while multi-area or unmatched state shows unavailable values. [event:ha-ttht-remove-unproven-qc-area-default-20261207]
 - TTHT built successfully with 0 warnings and 0 errors; HA TTHT — New Project launched visibly and accessibility snapshot completed. [event:ha-ttht-build-open-20261207]
 - TTHT now forces WPF software rendering at startup; build passes with 0 warnings and 0 errors, and the visible window renders all controls and loaded data. [event:ha-ttht-fix-white-wpf-render-20261207]
+- Exit confirmation uses native WPF MessageBox to avoid blank HandyControl rendering. [event:ha-ttht-ui-parity-20261207]
+- Standard and isolated UIReview3 builds pass with 0 warnings and 0 errors; UIReview3 process remains open. [event:ha-ttht-ui-parity-20261207-r2]

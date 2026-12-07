@@ -3577,18 +3577,11 @@ public partial class MainWindow : Window
 
     private static MessageBoxResult ShowExitConfirmation(string message)
     {
-        var info = new HandyControl.Data.MessageBoxInfo
-        {
-            Message = message,
-            Caption = "Xác nhận",
-            Button = MessageBoxButton.YesNoCancel,
-            IconBrushKey = "AccentBrush",
-            IconKey = "AskGeometry",
-            ConfirmContent = "OK",
-            StyleKey = "MessageBoxCustom"
-        };
-
-        return HandyControl.Controls.MessageBox.Show(info);
+        return MessageBox.Show(
+            message,
+            "Xác nhận",
+            MessageBoxButton.YesNoCancel,
+            MessageBoxImage.Question);
     }
 
     private void ShutdownApplication()
@@ -3604,7 +3597,10 @@ public partial class MainWindow : Window
         }
     }
 
-    private sealed record ProvinceOption(int Id, string Name);
+    private sealed record ProvinceOption(int Id, string Name)
+    {
+        public override string ToString() => Name;
+    }
 
     private sealed record ExportOptions(string TemplateFolder, bool OpenFile, bool OpenFolder);
 
@@ -3624,7 +3620,10 @@ public partial class MainWindow : Window
         string GroundAcceleration,
         string WindPressure,
         string WindVelocity,
-        bool HasExplicitWindVelocity = false);
+        bool HasExplicitWindVelocity = false)
+    {
+        public override string ToString() => Name;
+    }
 
     private sealed record MaterialOption(int Id, string Name, double Weight, string UnitCode, string Unit, double Reliability);
 
