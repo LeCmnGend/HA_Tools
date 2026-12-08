@@ -130,20 +130,12 @@ public partial class MainWindow : Window
         var customPath = Path.Combine(AssetsRoot, "Material Custom.txt");
         var legacyPath = Path.Combine(AssetsRoot, "Material Custom.mat");
         if (File.Exists(customPath))
-        {
             ReadMaterialCatalogFile(customPath, _customMaterialCatalog, legacyDefault: false);
-            _materialCatalog.AddRange(_customMaterialCatalog);
-        }
         else if (File.Exists(legacyPath) && new FileInfo(legacyPath).Length > 0)
-        {
             ReadMaterialCatalogFile(legacyPath, _customMaterialCatalog, legacyDefault: true);
-            var legacyDefaults = new List<MaterialOption>();
-            ReadMaterialCatalogFile(Path.Combine(AssetsRoot, "Material Default.mat"), legacyDefaults, legacyDefault: true);
-            _materialCatalog.AddRange(legacyDefaults);
-            _materialCatalog.AddRange(_customMaterialCatalog.Where(item => !legacyDefaults.Any(original => SameMaterial(original, item))));
-        }
-        else
-            _materialCatalog.AddRange(_defaultMaterialCatalog);
+        _materialCatalog.AddRange(_defaultMaterialCatalog);
+        _materialCatalog.AddRange(_customMaterialCatalog.Where(custom =>
+            !_defaultMaterialCatalog.Any(original => SameMaterial(original, custom))));
         _materialCatalog.Sort((a, b) => StringComparer.CurrentCulture.Compare(a.Name, b.Name));
     }
 
@@ -482,10 +474,6 @@ public partial class MainWindow : Window
             ItemsSource = rows
         };
         ApplyDialogGridStyle(grid);
-        grid.ColumnHeaderStyle = (Style)Application.Current.FindResource("TmtConstructionHeader");
-        grid.RowStyle = (Style)Application.Current.FindResource("TmtConstructionRow");
-        grid.RowHeaderStyle = (Style)Application.Current.FindResource("TmtConstructionRowHeader");
-        grid.LoadingRow += (_, e) => e.Row.Header = (e.Row.GetIndex() + 1).ToString(CultureInfo.CurrentCulture);
         grid.Columns.Add(new DataGridTextColumn { Header = "Loại vật liệu", Binding = new Binding(nameof(MaterialLayerRow.Name)), Width = isWall ? new DataGridLength(200) : new DataGridLength(200, DataGridLengthUnitType.Star) });
         grid.Columns.Add(new DataGridTextColumn { Header = "Trọng lượng đơn vị", Binding = new Binding(nameof(MaterialLayerRow.Weight)), Width = isWall ? new DataGridLength(120) : new DataGridLength(120, DataGridLengthUnitType.Star) });
         grid.Columns.Add(new DataGridTextColumn { Header = "Chiều dày (mm)", Binding = new Binding(nameof(MaterialLayerRow.Thickness)), Width = isWall ? new DataGridLength(100) : new DataGridLength(100, DataGridLengthUnitType.Star) });
@@ -515,7 +503,7 @@ public partial class MainWindow : Window
         var cancel = new Button { Content = "Thoát", IsCancel = true, Margin = new Thickness(10), Style = (Style)Application.Current.FindResource("TmtConstructionButton") };
         var dialog = new Window
         {
-            Title = isWall ? "Hiệu chỉnh cấu tạo sàn" : "Hiệu chỉnh các lớp cấu tạo sàn",
+            Title = "Hiệu chỉnh cấu tạo sàn",
             Owner = this,
             Width = isWall ? 630 : 900,
             Height = isWall ? 400 : 448,
@@ -523,6 +511,29 @@ public partial class MainWindow : Window
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
         };
+        dialog.Resources.MergedDictionaries.Add(new HandyControl.Themes.ThemeResources());
+        dialog.Resources.MergedDictionaries.Add(new ResourceDictionary
+        {
+            Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
+        });
+        grid.ClearValue(Control.BackgroundProperty);
+        grid.ClearValue(Control.BorderThicknessProperty);
+        grid.ClearValue(DataGrid.RowHeightProperty);
+        grid.ClearValue(DataGrid.ColumnHeaderHeightProperty);
+        grid.ClearValue(DataGrid.GridLinesVisibilityProperty);
+        grid.ClearValue(DataGrid.AlternationCountProperty);
+        grid.Style = (Style)dialog.FindResource("DataGrid.Small");
+        HandyControl.Controls.DataGridAttach.SetShowRowNumber(grid, true);
+        save.ClearValue(FrameworkElement.HeightProperty);
+        save.ClearValue(Control.PaddingProperty);
+        save.ClearValue(Control.BackgroundProperty);
+        save.ClearValue(Control.ForegroundProperty);
+        save.Style = (Style)dialog.FindResource("ButtonPrimary");
+        cancel.ClearValue(FrameworkElement.HeightProperty);
+        cancel.ClearValue(Control.PaddingProperty);
+        cancel.ClearValue(Control.BackgroundProperty);
+        cancel.Style = (Style)dialog.FindResource(typeof(Button));
+        cancel.BorderBrush = new SolidColorBrush(Color.FromRgb(0x32, 0x6C, 0xF3));
 
         add.Click += (_, _) =>
         {
@@ -580,6 +591,10 @@ public partial class MainWindow : Window
             }
             data["Name"] = editedName;
             data["ListVatLieuCauTao"] = saved;
+            if (!isWall)
+            {
+                RefreshConvertedLoadsForSlab(itemName, editedName, data);
+            }
             dialog.DialogResult = true;
         };
 
@@ -701,6 +716,12 @@ public partial class MainWindow : Window
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
         };
+        dialog.Resources.MergedDictionaries.Add(new HandyControl.Themes.ThemeResources());
+        dialog.Resources.MergedDictionaries.Add(new ResourceDictionary
+        {
+            Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
+        });
+        material.Style = (Style)dialog.FindResource("ComboBoxExtend");
         var ok = LoadCaseButton("OK", isDefault: true);
         var cancel = LoadCaseButton("Thoát", isCancel: true);
         ok.Click += (_, _) =>
@@ -759,7 +780,7 @@ public partial class MainWindow : Window
         list.Columns.Add(new DataGridTextColumn { Header = "Hệ số độ tin cậy", Binding = new Binding(nameof(MaterialOption.Reliability)) { StringFormat = "{0:N2}" }, Width = 110 });
         var dialog = new Window
         {
-            Title = "Chọn vật liệu",
+            Title = "Thư viện vật liệu mặc định",
             Owner = this,
             Width = 800,
             Height = 450,
@@ -767,16 +788,48 @@ public partial class MainWindow : Window
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
         };
-        var add = new Button { Content = "Thêm", IsDefault = true, MinWidth = 80, Margin = new Thickness(0, 0, 8, 0) };
-        var cancel = new Button { Content = "Hủy", IsCancel = true, MinWidth = 80 };
+        dialog.Resources.MergedDictionaries.Add(new HandyControl.Themes.ThemeResources());
+        dialog.Resources.MergedDictionaries.Add(new ResourceDictionary
+        {
+            Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
+        });
+        list.ClearValue(Control.BackgroundProperty);
+        list.ClearValue(Control.BorderThicknessProperty);
+        list.ClearValue(DataGrid.RowHeightProperty);
+        list.ClearValue(DataGrid.ColumnHeaderHeightProperty);
+        list.ClearValue(DataGrid.GridLinesVisibilityProperty);
+        list.ClearValue(FrameworkElement.MinWidthProperty);
+        list.ClearValue(FrameworkElement.MinHeightProperty);
+        list.Style = (Style)dialog.FindResource("DataGrid.Small");
+        HandyControl.Controls.DataGridAttach.SetShowRowNumber(list, true);
+        var add = LoadCaseButton("Thêm", isDefault: true);
+        var cancel = LoadCaseButton("Thoát", isCancel: true);
+        add.ClearValue(FrameworkElement.HeightProperty);
+        add.ClearValue(Control.PaddingProperty);
+        add.ClearValue(Control.BackgroundProperty);
+        add.ClearValue(Control.ForegroundProperty);
+        add.Style = (Style)dialog.FindResource("ButtonPrimary");
+        cancel.ClearValue(FrameworkElement.HeightProperty);
+        cancel.ClearValue(Control.PaddingProperty);
+        cancel.ClearValue(Control.BackgroundProperty);
+        cancel.Style = (Style)dialog.FindResource(typeof(Button));
+        cancel.BorderBrush = new SolidColorBrush(Color.FromRgb(0x32, 0x6C, 0xF3));
         add.Click += (_, _) => { if (list.SelectedItem is MaterialOption) dialog.DialogResult = true; };
-        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 10, 0, 0) };
+        var buttons = new Grid();
+        buttons.ColumnDefinitions.Add(new ColumnDefinition());
+        buttons.ColumnDefinitions.Add(new ColumnDefinition());
+        add.HorizontalAlignment = HorizontalAlignment.Right;
+        cancel.HorizontalAlignment = HorizontalAlignment.Left;
+        Grid.SetColumn(cancel, 1);
         buttons.Children.Add(add);
         buttons.Children.Add(cancel);
-        var content = new DockPanel { Margin = new Thickness(12) };
-        DockPanel.SetDock(buttons, Dock.Bottom);
-        content.Children.Add(buttons);
+        var content = new Grid();
+        content.RowDefinitions.Add(new RowDefinition());
+        content.RowDefinitions.Add(new RowDefinition { Height = new GridLength(52) });
+        Grid.SetRow(list, 0);
+        Grid.SetRow(buttons, 1);
         content.Children.Add(list);
+        content.Children.Add(buttons);
         dialog.Content = content;
         return dialog.ShowDialog() == true ? list.SelectedItem as MaterialOption : null;
     }
@@ -812,7 +865,16 @@ public partial class MainWindow : Window
         var weight = new TextBox { Text = current.Weight.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(2, 2, 15, 2) };
         var unit = new ComboBox { ItemsSource = new[] { "kN/m³", "kN/m²" }, Text = current.Unit, IsEditable = false, Margin = new Thickness(2, 2, 15, 2) };
         var reliability = new TextBox { Text = current.Reliability.ToString(CultureInfo.CurrentCulture), Margin = new Thickness(2, 2, 15, 2) };
-        var dialog = new Window { Title = "Sửa vật liệu", Owner = owner ?? this, Width = 350, Height = 250, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterScreen, ShowInTaskbar = false };
+        var dialog = new Window { Title = "vHieuChinhVatLieu", Owner = owner ?? this, Width = 350, Height = 250, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterScreen, ShowInTaskbar = false };
+        dialog.Resources.MergedDictionaries.Add(new HandyControl.Themes.ThemeResources());
+        dialog.Resources.MergedDictionaries.Add(new ResourceDictionary
+        {
+            Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
+        });
+        name.Style = (Style)dialog.FindResource("TextBoxExtend");
+        weight.Style = (Style)dialog.FindResource("TextBoxExtend");
+        unit.Style = (Style)dialog.FindResource("ComboBoxExtend");
+        reliability.Style = (Style)dialog.FindResource("TextBoxExtend");
         var save = LoadCaseButton("Lưu", isDefault: true);
         var cancel = LoadCaseButton("Thoát", isCancel: true);
         save.Click += (_, _) =>
@@ -820,6 +882,11 @@ public partial class MainWindow : Window
             if (string.IsNullOrWhiteSpace(name.Text) || !TryParseCatalogNumber(weight.Text, out _) || !TryParseCatalogNumber(reliability.Text, out _))
             {
                 MessageBox.Show(dialog, "Tên, trọng lượng và hệ số tin cậy phải hợp lệ.", "Sửa vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+            if (unit.Text == "kN/m³" && !TryParseCatalogNumber(current.Thickness, out _))
+            {
+                MessageBox.Show(dialog, "Chiều dày phải là số hợp lệ với vật liệu kN/m³.", "Sửa vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
             }
             dialog.DialogResult = true;
@@ -848,8 +915,11 @@ public partial class MainWindow : Window
         material["DonVi"] = unit.Text.Trim();
         material["HSDoTinCay"] = savedReliability;
         edited["VatLieu"] = material;
-        edited["TaiTieuChuan"] = savedWeight;
-        edited["TaiTinhToan"] = savedWeight * savedReliability;
+        var standard = savedWeight;
+        if (unit.Text == "kN/m³" && TryParseCatalogNumber(current.Thickness, out var thicknessValue))
+            standard = savedWeight * thicknessValue / 1000d;
+        edited["TaiTieuChuan"] = standard;
+        edited["TaiTinhToan"] = standard * savedReliability;
         return new MaterialLayerRow(edited);
     }
 
@@ -973,7 +1043,7 @@ public partial class MainWindow : Window
         };
         var dialog = new Window
         {
-            Title = title,
+            Title = "Lớp cấu tạo sàn",
             Owner = this,
             Width = 300,
             Height = 200,
@@ -986,7 +1056,9 @@ public partial class MainWindow : Window
         save.Click += (_, _) =>
         {
             if (!TryParseStoryNumber(heightInput.Text, out var height) ||
-                !TryParseStoryNumber(openingInput.Text, out var openingFactor))
+                height < 0 ||
+                !TryParseStoryNumber(openingInput.Text, out var openingFactor) ||
+                openingFactor <= 0 || openingFactor > 1)
             {
                 ShowStoryValidationWarning(dialog, title, "Nhập chiều cao và hệ số lỗ mở bằng số hợp lệ.");
                 return;
@@ -1114,6 +1186,17 @@ public partial class MainWindow : Window
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
         };
+        dialog.Resources.MergedDictionaries.Add(new HandyControl.Themes.ThemeResources());
+        dialog.Resources.MergedDictionaries.Add(new ResourceDictionary
+        {
+            Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
+        });
+        list.ClearValue(Control.BackgroundProperty);
+        list.ClearValue(Control.BorderThicknessProperty);
+        list.ClearValue(DataGrid.RowHeightProperty);
+        list.ClearValue(DataGrid.ColumnHeaderHeightProperty);
+        list.ClearValue(DataGrid.GridLinesVisibilityProperty);
+        list.Style = (Style)dialog.FindResource("DataGrid.Small");
         Button Icon(string file, string tooltip, double left) => new()
         {
             Width = 25, Height = 25, Margin = new Thickness(left, 0, 0, 0),
@@ -1219,11 +1302,11 @@ public partial class MainWindow : Window
             : [];
     }
 
-    private LiveLoadRow? PromptLiveLoadEdit(LiveLoadRow current, Window? owner = null)
+    private LiveLoadRow? PromptLiveLoadEdit(LiveLoadRow current, Window? owner = null, bool isNew = false)
     {
         var categoryPath = Path.Combine(AssetsRoot, "Categories.txt");
         var categories = File.Exists(categoryPath)
-            ? File.ReadAllLines(categoryPath).Where(line => line.StartsWith("Khu vực ", StringComparison.OrdinalIgnoreCase) && line.Length > "Khu vực ".Length).ToArray()
+            ? File.ReadAllLines(categoryPath).Where(line => !string.IsNullOrWhiteSpace(line)).ToArray()
             : Array.Empty<string>();
         var category = new ComboBox { ItemsSource = categories, SelectedIndex = current.ID >= 0 && current.ID < categories.Length ? current.ID : -1, Margin = new Thickness(2, 2, 15, 2) };
         var area = new TextBox { Text = current.TenKhuVuc, Margin = new Thickness(0, 2, 15, 2) };
@@ -1252,9 +1335,8 @@ public partial class MainWindow : Window
                 return;
             }
             var edited = (JsonObject)current.Data.DeepClone();
-            edited["ID"] = category.SelectedIndex;
-            // The shipped category labels and default catalog map each selected index to its area letter.
-            edited["KyHieuKhuVuc"] = categories[category.SelectedIndex].Substring("Khu vực ".Length, 1);
+            // TMT initializes new rows with ID=0 and preserves the stored area code.
+            if (!isNew) edited["ID"] = category.SelectedIndex;
             edited["TenKhuVuc"] = area.Text.Trim();
             edited["PhanLoai"] = kind.Text.Trim();
             edited["TaiPhanBoTieuChuan"] = standardValue;
@@ -1267,11 +1349,22 @@ public partial class MainWindow : Window
         var form = new Grid();
         form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(150) });
         form.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(1, GridUnitType.Star) });
-        var fields = new (string Label, UIElement Control)[]
+        var reliabilityLabel = new TextBlock { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) };
+        reliabilityLabel.Inlines.Add(new Run("Hệ số độ tin cậy "));
+        reliabilityLabel.Inlines.Add(new Run("g") { FontFamily = new System.Windows.Media.FontFamily("Symbol"), FontSize = 15 });
+        reliabilityLabel.Inlines.Add(new Run("f") { BaselineAlignment = BaselineAlignment.Subscript, FontSize = 9 });
+        var reductionLabel = new TextBlock { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) };
+        reductionLabel.Inlines.Add(new Run("Hệ số giảm hoạt tải "));
+        reductionLabel.Inlines.Add(new Run("y") { FontFamily = new System.Windows.Media.FontFamily("Symbol"), FontSize = 13 });
+        var fields = new (UIElement Label, UIElement Control)[]
         {
-            ("Ký hiệu", category), ("Khu vực", area), ("Phân loại", kind),
-            ("Tải tiêu chuẩn (kN/m²)", standard), ("Hệ số độ tin cậy γf", reliability),
-            ("Hệ số giảm hoạt tải ψ", longTerm), ("Tải tính toán (kN/m²)", calculated)
+            (new TextBlock { Text = "Ký hiệu", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) }, category),
+            (new TextBlock { Text = "Khu vực", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) }, area),
+            (new TextBlock { Text = "Phân loại", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) }, kind),
+            (new TextBlock { Text = "Tải tiêu chuẩn (kN/m²)", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) }, standard),
+            (reliabilityLabel, reliability),
+            (reductionLabel, longTerm),
+            (new TextBlock { Text = "Tải tính toán (kN/m²)", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(15, 0, 0, 0) }, calculated)
         };
         form.RowDefinitions.Add(new RowDefinition { Height = new GridLength(15) });
         for (var i = 0; i < fields.Length; i++)
@@ -1425,7 +1518,7 @@ public partial class MainWindow : Window
         var cancel = LoadCaseButton("Thoát", isCancel: true);
         var dialog = new Window
         {
-            Title = existing is null ? "Thêm tải trọng quy đổi" : "Hiệu chỉnh tải trọng quy đổi",
+            Title = "vHieuChinhVatLieu",
             Owner = this,
             Width = 500,
             Height = 250,
@@ -1504,6 +1597,16 @@ public partial class MainWindow : Window
         Grid.SetRow(text, row);
         Grid.SetColumn(text, 0);
         form.Children.Add(text);
+        Grid.SetRow(control, row);
+        Grid.SetColumn(control, 1);
+        form.Children.Add(control);
+    }
+
+    private static void AddFormRow(Grid form, int row, UIElement label, UIElement control)
+    {
+        Grid.SetRow(label, row);
+        Grid.SetColumn(label, 0);
+        form.Children.Add(label);
         Grid.SetRow(control, row);
         Grid.SetColumn(control, 1);
         form.Children.Add(control);
@@ -3238,18 +3341,14 @@ public partial class MainWindow : Window
             MessageBox.Show(this, $"Không xuất được danh mục.\n{ex.Message}", "HA TTHT — Xuất danh mục", MessageBoxButton.OK, MessageBoxImage.Error);
         }
     }
-    private void ImportLiveLoads_Click(object sender, RoutedEventArgs e) => ImportCatalog("Danh mục hoạt tải (*.lld)|*.lld", "Live Load Custom.lld", LoadLiveLoadCatalog, EditLiveLoadCatalog);
-    private void ExportLiveLoads_Click(object sender, RoutedEventArgs e)
+    private void ImportLiveLoads_Click(object sender, RoutedEventArgs e)
     {
-        LoadLiveLoadCatalog();
-        SaveCatalogFile("Danh mục hoạt tải (*.lld)|*.lld", "Live Load.lld", _customLiveLoadCatalog.Select((x, i) => new LiveLoadEditorRow(x).ToLine(i + 1)));
-    }
-
-    private void ImportCatalog(string filter, string assetName, Action reload, Action edit)
-    {
-        var open = new OpenFileDialog { Filter = filter, Multiselect = false, CheckFileExists = true };
+        var open = new OpenFileDialog { Filter = "Danh mục hoạt tải (*.lld)|*.lld", Multiselect = false, CheckFileExists = true };
         if (open.ShowDialog(this) != true) return;
-        if (!ValidateCatalogFile(open.FileName, assetName))
+        var answer = HandyControl.Controls.MessageBox.Show(this,
+            "Phần mềm sẽ khởi động lại để hoàn tất quá trình nhập dữ liệu", "Xác nhận", MessageBoxButton.YesNoCancel);
+        if (answer != MessageBoxResult.Yes) return;
+        if (!ValidateCatalogFile(open.FileName, "Live Load Custom.lld"))
         {
             MessageBox.Show(this, "Tệp không có dòng dữ liệu đúng định dạng danh mục TMT.", "HA TTHT — Nhập danh mục", MessageBoxButton.OK, MessageBoxImage.Warning);
             return;
@@ -3257,15 +3356,21 @@ public partial class MainWindow : Window
         try
         {
             Directory.CreateDirectory(AssetsRoot);
-            File.Copy(open.FileName, Path.Combine(AssetsRoot, assetName), true);
-            reload();
-            edit();
-            SetStatus($"Đã nhập danh mục vào Assets: {assetName}");
+            File.Copy(open.FileName, Path.Combine(AssetsRoot, "Live Load Custom.lld"), true);
+            var executable = Process.GetCurrentProcess().MainModule?.FileName;
+            if (string.IsNullOrWhiteSpace(executable)) throw new InvalidOperationException("Không xác định được đường dẫn ứng dụng.");
+            Process.Start(executable);
+            Application.Current.Shutdown();
         }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException or System.ComponentModel.Win32Exception)
         {
             MessageBox.Show(this, $"Không nhập được danh mục.\n{ex.Message}", "HA TTHT — Nhập danh mục", MessageBoxButton.OK, MessageBoxImage.Error);
         }
+    }
+    private void ExportLiveLoads_Click(object sender, RoutedEventArgs e)
+    {
+        LoadLiveLoadCatalog();
+        SaveCatalogFile("Danh mục hoạt tải (*.lld)|*.lld", "Live Load.lld", _customLiveLoadCatalog.Select((x, i) => new LiveLoadEditorRow(x).ToLine(i + 1)));
     }
 
     private static bool ValidateCatalogFile(string path, string assetName)
@@ -3310,6 +3415,18 @@ public partial class MainWindow : Window
         grid.Columns.Add(new DataGridTextColumn { Header = "Hệ số độ tin cậy", Binding = new Binding(nameof(MaterialOption.Reliability)) { StringFormat = "{0:N2}" }, Width = new DataGridLength(110) });
         grid.LoadingRow += (_, e) => e.Row.Header = (e.Row.GetIndex() + 1).ToString(CultureInfo.CurrentCulture);
         var dialog = new Window { Title = "Thiết lập vật liệu", Owner = this, Width = 700, Height = 500, ResizeMode = ResizeMode.NoResize, WindowStartupLocation = WindowStartupLocation.CenterScreen, ShowInTaskbar = false };
+        dialog.Resources.MergedDictionaries.Add(new HandyControl.Themes.ThemeResources());
+        dialog.Resources.MergedDictionaries.Add(new ResourceDictionary
+        {
+            Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
+        });
+        grid.ClearValue(Control.BackgroundProperty);
+        grid.ClearValue(Control.BorderThicknessProperty);
+        grid.ClearValue(DataGrid.RowHeightProperty);
+        grid.ClearValue(DataGrid.ColumnHeaderHeightProperty);
+        grid.ClearValue(DataGrid.GridLinesVisibilityProperty);
+        grid.Style = (Style)dialog.FindResource("DataGrid.Small");
+        HandyControl.Controls.DataGridAttach.SetShowRowNumber(grid, true);
         Button IconButton(string file, string tooltip) => new() { Width = 25, Height = 25, Margin = new Thickness(6, 0, 0, 0), ToolTip = tooltip, BorderThickness = new Thickness(0), Background = new ImageBrush(new System.Windows.Media.Imaging.BitmapImage(new Uri(Path.Combine(AssetsRoot, "icons", file), UriKind.Absolute))) };
         var add = IconButton("add-48.png", "Thêm");
         var remove = IconButton("cancel-48.png", "Xóa");
@@ -3331,9 +3448,12 @@ public partial class MainWindow : Window
         void EditSelected()
         {
             if (grid.SelectedItem is not MaterialOption item) return;
-            if (IsUsed(item)) { MessageBox.Show(dialog, "Vật liệu đang được sử dụng trong cấu tạo sàn hoặc tường.", "Thiết lập vật liệu", MessageBoxButton.OK, MessageBoxImage.Warning); return; }
             var replacement = Prompt(item);
-            if (replacement is not null) rows[rows.IndexOf(item)] = replacement;
+            if (replacement is not null)
+            {
+                if (ReplaceMaterialReferences(item, replacement)) MarkProjectModified();
+                rows[rows.IndexOf(item)] = replacement;
+            }
         }
         // Evidence: TMT vmHieuChinhVatLieu initializes a new material weight to 2.5
         // and reliability to 1.1 before the editor opens.
@@ -3369,6 +3489,79 @@ public partial class MainWindow : Window
         var path = Path.Combine(AssetsRoot, "Material Custom.txt");
         var rows = items.Select(m => string.Join("$", m.Id.ToString(CultureInfo.InvariantCulture), m.Name, m.Weight.ToString("G", CultureInfo.InvariantCulture), m.UnitCode, m.Reliability.ToString("G", CultureInfo.InvariantCulture)));
         File.WriteAllLines(path, rows, new UTF8Encoding(false));
+    }
+
+    private bool ReplaceMaterialReferences(MaterialOption oldMaterial, MaterialOption replacement)
+    {
+        var changed = false;
+        foreach (var owner in _slabRows.Select(row => row.Data).Concat(_wallRows.Select(row => row.Data)))
+        {
+            foreach (var layer in GetLayerRows(owner, "ListVatLieuCauTao"))
+            {
+                if (layer["VatLieu"] is not JsonObject material || !SameMaterial(material, oldMaterial)) continue;
+                ApplyMaterialToLayer(layer, replacement);
+                changed = true;
+            }
+        }
+
+        if (!changed) return false;
+        foreach (var converted in _convertedLoadRows)
+        {
+            if (!IsRegularConvertedGroup(ReadString(converted.Data, "NhomTaiTrong"))) continue;
+            var slab = _slabRows.FirstOrDefault(row => row.Name == ReadString(converted.Data, "TenTaiTrong"));
+            if (slab is null) continue;
+            var totals = GetSlabTotals(slab.Data);
+            converted.Data["LoadCase"] = slab.Data.DeepClone();
+            converted.Data["TaiTieuChuanTrenDienTich"] = totals.Standard;
+            converted.Data["TaiTinhToanTrenDienTich"] = totals.Calculated;
+            var factor = ReadDouble(converted.Data, "GiaTriQuyDoi");
+            converted.Data["TaiTieuChuan"] = totals.Standard * factor;
+            converted.Data["TaiTinhToan"] = totals.Calculated * factor;
+        }
+        return true;
+    }
+
+    private static bool SameMaterial(JsonObject material, MaterialOption option) =>
+        ReadString(material, "Name") == option.Name &&
+        ReadDouble(material, "TrongLuong").Equals(option.Weight) &&
+        ReadString(material, "DonVi") == option.Unit &&
+        ReadDouble(material, "HSDoTinCay").Equals(option.Reliability);
+
+    private static void ApplyMaterialToLayer(JsonObject layer, MaterialOption option)
+    {
+        var material = layer["VatLieu"] as JsonObject ?? new JsonObject();
+        material["Name"] = option.Name;
+        material["TrongLuong"] = option.Weight;
+        material["DonVi"] = option.Unit;
+        material["HSDoTinCay"] = option.Reliability;
+        layer["VatLieu"] = material;
+        var standard = option.Weight;
+        if (option.Unit == "kN/m³" && TryParseStoryNumber(ReadString(layer, "ChieuDay"), out var thickness))
+            standard = option.Weight * thickness / 1000d;
+        layer["TaiTieuChuan"] = standard;
+        layer["TaiTinhToan"] = standard * option.Reliability;
+    }
+
+    private void RefreshConvertedLoadsForSlab(string previousName, string currentName, JsonObject slab)
+    {
+        var totals = GetSlabTotals(slab);
+        foreach (var converted in _convertedLoadRows)
+        {
+            if (!IsRegularConvertedGroup(ReadString(converted.Data, "NhomTaiTrong"))) continue;
+            var loadName = ReadString(converted.Data, "TenTaiTrong");
+            var sourceName = converted.Data["LoadCase"] is JsonObject source
+                ? ReadString(source, "Name")
+                : ReadString(converted.Data, "LoadCase");
+            if (loadName != previousName && sourceName != previousName && loadName != currentName && sourceName != currentName) continue;
+
+            converted.Data["TenTaiTrong"] = currentName;
+            converted.Data["LoadCase"] = slab.DeepClone();
+            converted.Data["TaiTieuChuanTrenDienTich"] = totals.Standard;
+            converted.Data["TaiTinhToanTrenDienTich"] = totals.Calculated;
+            var factor = ReadDouble(converted.Data, "GiaTriQuyDoi");
+            converted.Data["TaiTieuChuan"] = totals.Standard * factor;
+            converted.Data["TaiTinhToan"] = totals.Calculated * factor;
+        }
     }
 
     private void EditLiveLoadCatalog()

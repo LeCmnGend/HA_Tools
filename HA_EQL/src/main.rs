@@ -7,6 +7,7 @@ use std::{
     io::{Cursor, Read, Write},
     path::{Path, PathBuf},
     process::Command,
+    time::{Duration, Instant},
 };
 
 const QC02_PATH: &str = r"C:\HA_TOOL\HA_CONFIG\QC022022 Default.txt";
@@ -107,6 +108,8 @@ struct App {
     tables: Option<Vec<(String, Vec<String>)>>,
     model: Option<StructuralModel>,
     status: String,
+    toast_seen: String,
+    toast_started: Option<Instant>,
     icons: Vec<egui::TextureHandle>,
 }
 impl Default for App {
@@ -137,7 +140,9 @@ impl Default for App {
             path: None,
             tables: None,
             model: None,
+            toast_seen: status.clone(),
             status,
+            toast_started: None,
             icons: Vec::new(),
         }
     }
@@ -765,17 +770,68 @@ impl App {
     }
 }
 
+fn combo_style(ui: &mut egui::Ui) {
+    ui.spacing_mut().button_padding.x = 10.0;
+    let widgets = &mut ui.style_mut().visuals.widgets;
+    widgets.inactive.bg_fill = Color32::WHITE;
+    widgets.inactive.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(85, 85, 85));
+    widgets.inactive.corner_radius = egui::CornerRadius::same(6);
+    widgets.hovered.bg_fill = Color32::WHITE;
+    widgets.hovered.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(85, 85, 85));
+    widgets.hovered.corner_radius = egui::CornerRadius::same(6);
+    widgets.active.bg_fill = Color32::WHITE;
+    widgets.active.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(85, 85, 85));
+    widgets.active.corner_radius = egui::CornerRadius::same(6);
+    widgets.noninteractive.bg_fill = Color32::from_rgb(238, 238, 238);
+    widgets.noninteractive.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(187, 187, 187));
+    widgets.noninteractive.corner_radius = egui::CornerRadius::same(6);
+}
+
+fn text_edit_style(ui: &mut egui::Ui) {
+    let style = ui.style_mut();
+    style.visuals.text_edit_bg_color = Some(Color32::WHITE);
+    style.visuals.widgets.inactive.bg_stroke =
+        egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51));
+    style.visuals.widgets.hovered.bg_stroke =
+        egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51));
+    style.visuals.widgets.active.bg_stroke =
+        egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51));
+    style.visuals.widgets.noninteractive.bg_fill = Color32::from_rgb(238, 238, 238);
+    style.visuals.widgets.noninteractive.bg_stroke =
+        egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51));
+}
+
+fn checkbox_style(ui: &mut egui::Ui) {
+    let widgets = &mut ui.style_mut().visuals.widgets;
+    widgets.inactive.bg_fill = Color32::WHITE;
+    widgets.inactive.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(146, 146, 146));
+    widgets.inactive.corner_radius = egui::CornerRadius::same(2);
+    widgets.hovered.bg_fill = Color32::WHITE;
+    widgets.hovered.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(146, 146, 146));
+    widgets.hovered.corner_radius = egui::CornerRadius::same(2);
+    widgets.active.bg_fill = Color32::WHITE;
+    widgets.active.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(22, 143, 255));
+    widgets.active.corner_radius = egui::CornerRadius::same(2);
+    widgets.noninteractive.bg_fill = Color32::from_rgb(238, 238, 238);
+    widgets.noninteractive.bg_stroke = egui::Stroke::new(1.0, Color32::from_rgb(197, 197, 197));
+    widgets.noninteractive.corner_radius = egui::CornerRadius::same(2);
+}
+
 fn combo(ui: &mut egui::Ui, id: &str, idx: &mut usize, labels: &[&str]) -> bool {
     let mut changed = false;
-    egui::ComboBox::from_id_salt(id)
-        .selected_text(labels[*idx])
-        .width(170.)
-        .truncate()
-        .show_ui(ui, |ui| {
-            for (i, label) in labels.iter().enumerate() {
-                changed |= ui.selectable_value(idx, i, *label).changed();
-            }
-        });
+    ui.scope(|ui| {
+        combo_style(ui);
+        egui::ComboBox::from_id_salt(id)
+            .selected_text(labels[*idx])
+            .width(189.)
+            .height(25.)
+            .truncate()
+            .show_ui(ui, |ui| {
+                for (i, label) in labels.iter().enumerate() {
+                    changed |= ui.selectable_value(idx, i, *label).changed();
+                }
+            });
+    });
     changed
 }
 fn icon_button(
@@ -785,12 +841,24 @@ fn icon_button(
     label: &str,
 ) -> egui::Response {
     if let Some(icon) = icons.get(index) {
-        ui.add_sized(
-            [36.0, 32.0],
-            egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(24., 24.)))
-                .frame(false),
-        )
-        .on_hover_text(label)
+        let icon_size = if index == 7 { 22.0 } else { 24.0 };
+        ui.scope(|ui| {
+            let visuals = &mut ui.style_mut().visuals.widgets;
+            visuals.inactive.bg_fill = Color32::TRANSPARENT;
+            visuals.hovered.bg_fill = Color32::from_rgb(221, 235, 247);
+            visuals.active.bg_fill = Color32::from_rgb(191, 215, 234);
+            visuals.inactive.corner_radius = egui::CornerRadius::same(2);
+            visuals.hovered.corner_radius = egui::CornerRadius::same(2);
+            visuals.active.corner_radius = egui::CornerRadius::same(2);
+            ui.add_sized(
+                [36.0, 32.0],
+                egui::Button::image(
+                    egui::Image::new(icon).fit_to_exact_size(egui::vec2(icon_size, icon_size)),
+                ),
+            )
+            .on_hover_text(label)
+        })
+        .inner
     } else {
         ui.button(label)
     }
@@ -808,8 +876,9 @@ fn open_export_location(path: &Path) -> Result<(), String> {
 fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip: &str) {
     if let Some(icon) = icons.get(9) {
         if ui
-            .add(
-                egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(16., 16.)))
+            .add_sized(
+                [24.0, 27.0],
+                egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(18., 18.)))
                     .frame(false),
             )
             .on_hover_text(tip)
@@ -822,11 +891,10 @@ fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip:
 fn group_box(ui: &mut egui::Ui, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
     let frame = egui::Frame::new()
         .stroke(egui::Stroke::new(1.0, Color32::from_rgb(203, 213, 225)))
-        .corner_radius(3)
         .inner_margin(egui::Margin {
             left: 10,
             right: 10,
-            top: 13,
+            top: 8,
             bottom: 10,
         });
     let width = ui.available_width();
@@ -852,7 +920,10 @@ fn group_box(ui: &mut egui::Ui, title: &str, contents: impl FnOnce(&mut egui::Ui
         galley,
         Color32::from_gray(34),
     );
-    ui.add_space(10.0);
+    // XAML GroupBox mặc định Margin="0,0,0,10"; hai bảng tổng hợp/kết quả ghi đè Margin="0".
+    if title != "Tổng hợp các thông số" && title != "Kết quả tính toán" {
+        ui.add_space(10.0);
+    }
 }
 // Exact path data from MaterialDesignThemes.Wpf.PackIconDataFactory used by the archived WPF view.
 fn wpf_icon(ctx: &egui::Context, name: &str, path: &str, color: &str) -> egui::TextureHandle {
@@ -926,14 +997,18 @@ impl eframe::App for App {
         }
         egui::Panel::top("top").show(ui, |ui| {
             egui::Frame::new()
-                .fill(Color32::from_rgb(56, 142, 60))
-                .inner_margin(egui::Margin::symmetric(7, 3))
+                .fill(Color32::from_rgb(60, 150, 62))
+                .inner_margin(egui::Margin::symmetric(0, 0))
                 .show(ui, |ui| {
+                    ui.set_min_height(27.0);
                     ui.set_min_width(ui.available_width());
                     ui.horizontal(|ui| {
+                        ui.spacing_mut().item_spacing.x = 0.0;
+                        ui.add_space(6.0);
                         if let Some(logo) = self.icons.get(6) {
-                            ui.add(egui::Image::new(logo).fit_to_exact_size(egui::vec2(17., 17.)));
+                            ui.add(egui::Image::new(logo).fit_to_exact_size(egui::vec2(16., 16.)));
                         }
+                        ui.add_space(6.0);
                         let title = self
                             .path
                             .as_ref()
@@ -941,7 +1016,7 @@ impl eframe::App for App {
                             .map(|n| n.to_string_lossy().into_owned())
                             .unwrap_or_else(|| "Unsaved File".into());
                         let response = ui.add_sized(
-                            [(ui.available_width() - 55.0).max(0.0), 20.0],
+                            [(ui.available_width() - 56.0).max(0.0), 20.0],
                             egui::Label::new(
                                 egui::RichText::new(format!("HA EQL - File = [{title}]"))
                                     .color(Color32::WHITE),
@@ -954,11 +1029,17 @@ impl eframe::App for App {
                             ui.ctx().send_viewport_cmd(egui::ViewportCommand::StartDrag);
                         }
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                            ui.spacing_mut().item_spacing.x = 0.0;
                             if ui
                                 .add_sized(
                                     [28.0, 30.0],
                                     egui::Button::new(
-                                        egui::RichText::new("✕").color(Color32::WHITE).size(14.0),
+                                        egui::RichText::new("✕")
+                                            .color(Color32::WHITE)
+                                            .font(egui::FontId::new(
+                                                14.0,
+                                                egui::FontFamily::Name("Segoe UI Symbol".into()),
+                                            )),
                                     )
                                     .frame(false),
                                 )
@@ -970,7 +1051,12 @@ impl eframe::App for App {
                                 .add_sized(
                                     [28.0, 30.0],
                                     egui::Button::new(
-                                        egui::RichText::new("—").color(Color32::WHITE).size(14.0),
+                                        egui::RichText::new("—")
+                                            .color(Color32::WHITE)
+                                            .font(egui::FontId::new(
+                                                14.0,
+                                                egui::FontFamily::Name("Segoe UI Symbol".into()),
+                                            )),
                                     )
                                     .frame(false),
                                 )
@@ -982,13 +1068,18 @@ impl eframe::App for App {
                         });
                     });
                 });
-            egui::MenuBar::new().ui(ui, |ui| {
-                ui.menu_button("File", |ui| {
-                    if ui.button("New").clicked() {
+            let menu_response = egui::Frame::new()
+                .fill(Color32::from_rgb(250, 250, 250))
+                .inner_margin(egui::Margin::symmetric(4, 0))
+                .show(ui, |ui| {
+                    ui.set_min_height(30.0);
+                    egui::MenuBar::new().ui(ui, |ui| {
+                    ui.menu_button("File", |ui| {
+                    if ui.button("New").shortcut_text("Ctrl+N").clicked() {
                         *self = Self::default();
                         ui.close();
                     }
-                    if ui.button("Open").clicked() {
+                    if ui.button("Open").shortcut_text("Ctrl+O").clicked() {
                         if let Some(p) = rfd::FileDialog::new()
                             .add_filter("EQL 2026", &["eql26"])
                             .pick_file()
@@ -999,7 +1090,8 @@ impl eframe::App for App {
                         }
                         ui.close();
                     }
-                    if ui.button("Save").clicked() {
+                    ui.separator();
+                    if ui.button("Save").shortcut_text("Ctrl+S").clicked() {
                         let path = self.path.clone().or_else(|| {
                             rfd::FileDialog::new()
                                 .add_filter("EQL 2026", &["eql26"])
@@ -1014,7 +1106,7 @@ impl eframe::App for App {
                         }
                         ui.close();
                     }
-                    if ui.button("Save As").clicked() {
+                    if ui.button("Save As").shortcut_text("Ctrl+Shift+S").clicked() {
                         if let Some(path) = rfd::FileDialog::new()
                             .add_filter("EQL 2026", &["eql26"])
                             .set_file_name("Untitled.eql26")
@@ -1027,11 +1119,12 @@ impl eframe::App for App {
                         }
                         ui.close();
                     }
-                    if ui.button("Thoát").clicked() {
+                    ui.separator();
+                    if ui.button("Exit").shortcut_text("Alt+F4").clicked() {
                         ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
                     }
                 });
-                ui.menu_button("Trợ giúp", |ui| {
+                    ui.menu_button("Trợ giúp", |ui| {
                     if ui.button("Hướng dẫn sử dụng").clicked() {
                         let guide = std::env::current_exe().ok().and_then(|p| {
                             p.parent().map(|p| {
@@ -1057,17 +1150,26 @@ impl eframe::App for App {
                             .show();
                         ui.close();
                     }
-                });
-            });
-            egui::Frame::new()
+                    });
+                })
+                .response;
+            ui.painter().line_segment(
+                [menu_response.rect.left_bottom(), menu_response.rect.right_bottom()],
+                egui::Stroke::new(1.0, Color32::from_rgb(215, 221, 229)),
+            );
+            let toolbar_response = egui::Frame::new()
                 .fill(Color32::from_rgb(238, 244, 251))
                 .show(ui, |ui| {
+                    ui.set_min_height(35.0);
                     ui.set_min_width(ui.available_width());
+                    ui.add_space(1.0);
                     ui.horizontal(|ui| {
-                        if icon_button(ui, &self.icons, 0, "Tạo file mới").clicked() {
+                        ui.spacing_mut().item_spacing.x = 0.0;
+                        ui.add_space(10.0);
+                        if icon_button(ui, &self.icons, 0, "New").clicked() {
                             *self = Self::default();
                         }
-                        if icon_button(ui, &self.icons, 1, "Mở file cũ").clicked() {
+                        if icon_button(ui, &self.icons, 1, "Open").clicked() {
                             if let Some(p) = rfd::FileDialog::new()
                                 .add_filter("EQL 2026", &["eql26"])
                                 .pick_file()
@@ -1077,7 +1179,7 @@ impl eframe::App for App {
                                 }
                             }
                         }
-                        if icon_button(ui, &self.icons, 2, "Lưu file").clicked() {
+                        if icon_button(ui, &self.icons, 2, "Save").clicked() {
                             let path = self.path.clone().or_else(|| {
                                 rfd::FileDialog::new()
                                     .add_filter("EQL 2026", &["eql26"])
@@ -1091,14 +1193,20 @@ impl eframe::App for App {
                                 };
                             }
                         }
+                        ui.add_space(4.0);
                         ui.separator();
-                        // TODO: implement independent ETABS/SAP2000 and MDB/ACCDB imports.
-                        ui.add_enabled_ui(false, |ui| {
-                            icon_button(ui, &self.icons, 7, "Đọc dữ liệu từ ETABS - SAP2000");
-                            icon_button(ui, &self.icons, 8, "Đọc dữ liệu từ MDB / ACCDB");
-                        });
+                        ui.add_space(4.0);
+                        // Original XAML keeps both import buttons enabled.
+                        if icon_button(ui, &self.icons, 7, "Đọc dữ liệu từ Etabs - SAP2000").clicked() {
+                            self.status = "Chức năng ETABS/SAP2000 chưa nối trong bản Rust".into();
+                        }
+                        if icon_button(ui, &self.icons, 8, "Đọc dữ liệu từ MDB / ACCDB").clicked() {
+                            self.status = "Chức năng MDB/ACCDB chưa nối trong bản Rust".into();
+                        }
+                        ui.add_space(4.0);
                         ui.separator();
-                        if icon_button(ui, &self.icons, 3, "Tính toán").clicked() {
+                        ui.add_space(4.0);
+                        if icon_button(ui, &self.icons, 3, "Run").clicked() {
                             self.status = match self.calculate() {
                                 Ok(()) => "Đã tính phổ".into(),
                                 Err(e) => e,
@@ -1136,28 +1244,55 @@ impl eframe::App for App {
                                 self.status = "Hãy tính giá trị phổ trước khi sao chép".into();
                             }
                         }
-                    });
-                });
+                    })
+                    .response;
+            ui.painter().line_segment(
+                [toolbar_response.rect.left_bottom(), toolbar_response.rect.right_bottom()],
+                egui::Stroke::new(1.0, Color32::from_rgb(215, 225, 236)),
+            );
         });
-        egui::CentralPanel::default().show(ui, |ui| {
-            ui.columns(2, |cols| {
-                let left = &mut cols[0];
-                group_box(left, "Địa điểm xây dựng công trình", |ui| {
+        egui::CentralPanel::default()
+            .frame(
+                egui::Frame::central_panel().inner_margin(egui::Margin {
+                    left: 15,
+                    right: 15,
+                    top: 10,
+                    bottom: 14,
+                }),
+            )
+            .show(ui, |ui| {
+            let content_width = ui.available_width();
+            let content_height = ui.available_height();
+            let left_width = (content_width - 12.0) * 1.06 / 2.0;
+            let right_width = (content_width - 12.0) * 0.94 / 2.0;
+            let origin = ui.cursor().min;
+            ui.allocate_space(egui::vec2(content_width, content_height));
+            let mut left = ui.new_child(
+                egui::UiBuilder::new()
+                    .max_rect(egui::Rect::from_min_size(origin, egui::vec2(left_width, content_height)))
+                    .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
+            );
+            {
+                group_box(&mut left, "Địa điểm xây dựng công trình", |ui| {
+                    ui.spacing_mut().item_spacing.y = 0.0;
                     egui::Grid::new("location")
                         .num_columns(3)
-                        .spacing([5., 5.])
+                        .spacing([0., 0.])
                         .show(ui, |ui| {
-                            ui.add_sized([165., 22.], egui::Label::new("Tỉnh, thành phố"));
+                            ui.add_sized([186., 27.], egui::Label::new("Tỉnh, thành phố"));
                             let title = self
                                 .provinces
                                 .iter()
                                 .find(|p| p.id == self.province)
                                 .map(|p| p.name.as_str())
                                 .unwrap_or("Chọn tỉnh");
-                            egui::ComboBox::from_id_salt("province")
-                                .selected_text(title)
-                                .width(170.)
-                                .show_ui(ui, |ui| {
+                            ui.scope(|ui| {
+                                combo_style(ui);
+                                egui::ComboBox::from_id_salt("province")
+                                    .selected_text(title)
+                                    .width(189.)
+                                    .height(25.)
+                                    .show_ui(ui, |ui| {
                                     for p in &self.provinces {
                                         if ui
                                             .selectable_value(&mut self.province, p.id, &p.name)
@@ -1172,19 +1307,23 @@ impl eframe::App for App {
                                             self.results.clear();
                                         }
                                     }
-                                });
+                                    });
+                            });
                             ui.label(""); ui.end_row();
-                            ui.label("Quận, Huyện");
+                            ui.add_sized([186., 27.], egui::Label::new("Quận, Huyện"));
                             let title = self
                                 .districts
                                 .iter()
                                 .find(|d| d.id == self.district)
                                 .map(|d| d.name.as_str())
                                 .unwrap_or("Chọn huyện");
-                            egui::ComboBox::from_id_salt("district")
-                                .selected_text(title)
-                                .width(170.)
-                                .show_ui(ui, |ui| {
+                            ui.scope(|ui| {
+                                combo_style(ui);
+                                egui::ComboBox::from_id_salt("district")
+                                    .selected_text(title)
+                                    .width(189.)
+                                    .height(25.)
+                                    .show_ui(ui, |ui| {
                                     for d in self
                                         .districts
                                         .iter()
@@ -1197,7 +1336,8 @@ impl eframe::App for App {
                                             self.results.clear();
                                         }
                                     }
-                                });
+                                    });
+                            });
                             ui.label(""); ui.end_row();
                             ui.label("Loại phổ áp dụng");
                             let mut spectrum = self.provinces
@@ -1205,16 +1345,21 @@ impl eframe::App for App {
                                     .find(|p| p.id == self.province)
                                     .map(|p| p.spectrum.to_string())
                                     .unwrap_or_default();
-                            ui.add_enabled(false, egui::TextEdit::singleline(&mut spectrum).desired_width(170.));
+                            ui.scope(|ui| {
+                                text_edit_style(ui);
+                                ui.add_enabled_ui(false, |ui| {
+                                    ui.add_sized([189.0, 27.0], egui::TextEdit::singleline(&mut spectrum));
+                                });
+                            });
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/danh-sach-tinh-thanh-moi","Danh sách tỉnh, thành phố");
                             ui.end_row();
-                            ui.label("Loại nền đất");
+                            ui.add_sized([186., 27.], egui::Label::new("Loại nền đất"));
                             if combo(ui, "soil", &mut self.soil, &SOILS) {
                                 self.results.clear();
                             }
                             info_button(ui,&self.icons,"https://ketcausoft.com/huong-dan/posts/loai-nen-dat-trong-thiet-ke-khang-chan?soft=3","Loại nền đất");
                             ui.end_row();
-                            ui.label("Gia tốc nền");
+                            ui.add_sized([186., 27.], egui::Label::new("Gia tốc nền"));
                             if ui
                                 .link(
                                     self.acceleration_g
@@ -1233,71 +1378,102 @@ impl eframe::App for App {
                             ui.end_row();
                         });
                 });
-                group_box(left, "Đặc điểm công trình", |ui| {
+                group_box(&mut left, "Đặc điểm công trình", |ui| {
+                    ui.spacing_mut().item_spacing.y = 0.0;
+                    ui.spacing_mut().icon_width = 14.0;
+                    ui.spacing_mut().icon_spacing = 5.0;
                     egui::Grid::new("building")
                         .num_columns(3)
-                        .spacing([5., 5.])
+                        .spacing([0., 0.])
                         .show(ui, |ui| {
-                            ui.add_sized([165., 22.], egui::Label::new("Cấp hậu quả công trình"));
-                            ui.allocate_ui_with_layout(egui::vec2(170.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
-                                egui::ComboBox::from_id_salt("consequence").selected_text(CONSEQUENCES[self.consequence]).width(66.).show_ui(ui,|ui|{for (i,label) in CONSEQUENCES.iter().enumerate(){if ui.selectable_value(&mut self.consequence,i,*label).changed(){self.results.clear();}}});
-                                ui.add_enabled(false,egui::TextEdit::singleline(&mut [0.8,1.,1.2,1.4][self.consequence].to_string()).desired_width(55.));
+                            ui.add_sized([186., 27.], egui::Label::new("Cấp hậu quả công trình"));
+                            ui.allocate_ui_with_layout(egui::vec2(189.,27.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                                ui.scope(|ui| {
+                                    combo_style(ui);
+                                    egui::ComboBox::from_id_salt("consequence").selected_text(CONSEQUENCES[self.consequence]).width(86.).height(25.).show_ui(ui,|ui|{for (i,label) in CONSEQUENCES.iter().enumerate(){if ui.selectable_value(&mut self.consequence,i,*label).changed(){self.results.clear();}}});
+                                });
+                                let mut factor = [0.8, 1.0, 1.2, 1.4][self.consequence].to_string();
+                                ui.scope(|ui| {
+                                    text_edit_style(ui);
+                                    ui.add_enabled_ui(false, |ui| {
+                                        ui.add_sized([55.0, 27.0], egui::TextEdit::singleline(&mut factor));
+                                    });
+                                });
                             });
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/cap-hau-qua-cong-trinh-xay-dung","Cấp hậu quả công trình xây dựng");
                             ui.end_row();
-                            ui.label("Cấp dẻo công trình");
+                            ui.add_sized([186., 27.], egui::Label::new("Cấp dẻo công trình"));
                             if combo(ui, "ductility", &mut self.ductility, &DUCTILITIES) {
                                 self.results.clear();
                             }
                             ui.label("");
                             ui.end_row();
-                            ui.label("Đặc điểm hệ kết cấu");
-                            ui.allocate_ui_with_layout(egui::vec2(170.,22.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                            ui.add_sized([186., 27.], egui::Label::new("Đặc điểm hệ kết cấu"));
+                            ui.allocate_ui_with_layout(egui::vec2(189.,27.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
                                 ui.add_enabled_ui(self.ductility > 0, |ui| {
                                     if combo(ui, "structural", &mut self.structural, &STRUCTURES) {self.results.clear();}
                                 });
                             });
                             ui.label("");
                             ui.end_row();
-                            ui.label("Hệ số phản ánh dạng phá hoại, kw");
-                            if ui
-                                .add_enabled(
-                                    self.ductility > 0,
-                                    egui::TextEdit::singleline(&mut self.kw).desired_width(170.),
-                                )
-                                .changed()
-                            {
+                            ui.add_sized([186., 27.], egui::Label::new("Hệ số phản ánh dạng phá hoại, kw"));
+                            let kw_changed = ui
+                                .scope(|ui| {
+                                    text_edit_style(ui);
+                                    ui.add_enabled_ui(self.ductility > 0, |ui| {
+                                        ui.add_sized([189.0, 27.0], egui::TextEdit::singleline(&mut self.kw))
+                                    })
+                                })
+                                .inner
+                                .inner
+                                .changed();
+                            if kw_changed {
                                 self.results.clear();
                             }
                             ui.label("");
                             ui.end_row();
                         });
-                    if ui
-                        .add_enabled(
-                            self.ductility > 0,
-                            egui::Checkbox::new(
-                                &mut self.regular_elevation,
-                                "Công trình đều đặn theo mặt đứng",
-                            ),
-                        )
-                        .changed()
-                    {
+                    let elevation_changed = ui
+                        .scope(|ui| {
+                            checkbox_style(ui);
+                            ui.add_enabled_ui(self.ductility > 0, |ui| {
+                                ui.add_sized(
+                                    [ui.available_width(), 20.0],
+                                    egui::Checkbox::new(
+                                        &mut self.regular_elevation,
+                                        "Công trình đều đặn theo mặt đứng",
+                                    ),
+                                )
+                            })
+                        })
+                        .inner
+                        .inner
+                        .changed();
+                    if elevation_changed {
                         self.results.clear();
                     }
-                    if ui
-                        .add_enabled(
-                            self.ductility > 0,
-                            egui::Checkbox::new(
-                                &mut self.regular_plan,
-                                "Công trình đều đặn theo mặt bằng",
-                            ),
-                        )
-                        .changed()
-                    {
+                    let plan_changed = ui
+                        .scope(|ui| {
+                            checkbox_style(ui);
+                            ui.add_enabled_ui(self.ductility > 0, |ui| {
+                                ui.add_sized(
+                                    [ui.available_width(), 20.0],
+                                    egui::Checkbox::new(
+                                        &mut self.regular_plan,
+                                        "Công trình đều đặn theo mặt bằng",
+                                    ),
+                                )
+                            })
+                        })
+                        .inner
+                        .inner
+                        .changed();
+                    if plan_changed {
                         self.results.clear();
                     }
                 });
-                group_box(left, "Tổng hợp các thông số", |ui| {
+                group_box(&mut left, "Tổng hợp các thông số", |ui| {
+                    ui.spacing_mut().item_spacing.y = 0.0;
                     if let Ok((ag, g, s, tb, tc, td, q)) = self.parameters() {
                         let rows = [
                             ("Gia tốc nền quy đổi", ag / 9.81, "g"),
@@ -1314,15 +1490,18 @@ impl eframe::App for App {
                         let column = (width - 190.0).max(120.0);
                         let value_width: f32 = 120.0;
                         let unit_width: f32 = 70.0;
-                        egui::Frame::new().fill(Color32::from_rgb(232, 232, 232)).show(ui, |ui| {
+                        egui::Frame::new()
+                            .fill(Color32::from_rgb(232, 232, 232))
+                            .stroke(egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51)))
+                            .show(ui, |ui| {
                             ui.set_min_width(width);
                             ui.horizontal(|ui| {
-                                let (_, rect) = ui.allocate_space(egui::vec2(column, 26.0));
-                                ui.put(rect, egui::Label::new("Thông số").halign(egui::Align::LEFT));
-                                let (_, rect) = ui.allocate_space(egui::vec2(value_width, 26.0));
-                                ui.put(rect, egui::Label::new("Giá trị").halign(egui::Align::LEFT));
-                                let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 26.0));
-                                ui.put(rect, egui::Label::new("Đơn vị").halign(egui::Align::LEFT));
+                                let (_, rect) = ui.allocate_space(egui::vec2(column, 30.0));
+                                ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new("Thông số").halign(egui::Align::LEFT));
+                                let (_, rect) = ui.allocate_space(egui::vec2(value_width, 30.0));
+                                ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new("Giá trị").halign(egui::Align::LEFT));
+                                let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 30.0));
+                                ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new("Đơn vị").halign(egui::Align::LEFT));
                             });
                         });
                         for (name, value, unit) in rows {
@@ -1331,19 +1510,31 @@ impl eframe::App for App {
                                 ui.set_min_width(width);
                                 ui.horizontal(|ui| {
                                     let (_, rect) = ui.allocate_space(egui::vec2(column, 27.0));
-                                    ui.put(rect, egui::Label::new(name).halign(egui::Align::LEFT));
+                                    ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new(name).halign(egui::Align::LEFT));
                                     let text = format!("{value:.4}").trim_end_matches('0').trim_end_matches('.').to_owned();
                                     let (_, rect) = ui.allocate_space(egui::vec2(value_width, 27.0));
-                                    ui.put(rect, egui::Label::new(text).halign(egui::Align::LEFT));
+                                    ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new(text).halign(egui::Align::LEFT));
                                     let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 27.0));
-                                    ui.put(rect, egui::Label::new(unit).halign(egui::Align::LEFT));
+                                    ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new(unit).halign(egui::Align::LEFT));
                                 });
                             });
                         }
                     }
                 });
-                let right = &mut cols[1];
-                group_box(right, "Phương pháp tính toán", |ui| {
+            }
+            let mut right = ui.new_child(
+                egui::UiBuilder::new()
+                    .max_rect(egui::Rect::from_min_size(
+                        origin + egui::vec2(left_width + 12.0, 0.0),
+                        egui::vec2(right_width, content_height),
+                    ))
+                    .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
+            );
+            {
+                group_box(&mut right, "Phương pháp tính toán", |ui| {
+                    ui.spacing_mut().item_spacing.y = 0.0;
+                    ui.spacing_mut().icon_width = 16.0;
+                    ui.spacing_mut().icon_spacing = 5.0;
                     for (i, label) in [
                         "Tính giá trị phổ phản ứng",
                         "Tĩnh lực ngang tương đương",
@@ -1352,50 +1543,147 @@ impl eframe::App for App {
                     .iter()
                     .enumerate()
                     {
+                        ui.add_space(2.0);
                         if ui.radio_value(&mut self.method, i, *label).changed() {
                             self.results.clear();
                         }
+                        ui.add_space(if i < 2 { 8.0 } else { 3.0 });
                     }
                 });
-                group_box(right, "Kết quả tính toán", |ui| {
-                    ui.set_min_height(550.);
+                group_box(&mut right, "Kết quả tính toán", |ui| {
+                    ui.spacing_mut().item_spacing.y = 0.0;
+                    let available_height = ui.available_height();
+                    ui.set_min_height(available_height);
                     if self.method == 0 { egui::ScrollArea::vertical()
-                        .max_height(510.)
+                        .max_height(available_height.max(0.0))
                         .show(ui, |ui| {
                             let col = (ui.available_width() - 12.0).max(120.0) / 2.0;
-                            egui::Frame::new().fill(Color32::from_rgb(232, 232, 234))
-                                .stroke(egui::Stroke::new(1.0, Color32::from_gray(51)))
+                            let header_response = egui::Frame::new()
+                                .fill(Color32::from_rgb(232, 232, 234))
                                 .show(ui, |ui| {
                                     ui.horizontal(|ui| {
-                                        ui.add_sized([col, 29.0], egui::Label::new("Chu kỳ (s)"));
-                                        ui.add_sized([col, 29.0], egui::Label::new("Sd (m/s²)"));
+                                        let (_, rect) = ui.allocate_space(egui::vec2(col, 30.0));
+                                        ui.put(rect.translate(egui::vec2(6.0, 0.0)), egui::Label::new("Chu kỳ (s)"));
+                                        let (_, rect) = ui.allocate_space(egui::vec2(col, 30.0));
+                                        ui.put(rect.translate(egui::vec2(6.0, 0.0)), egui::Label::new("Sd (m/s²)"));
                                     });
-                                });
+                                })
+                                .response;
+                            let header_stroke = egui::Stroke::new(1.0, Color32::from_gray(51));
+                            ui.painter().line_segment(
+                                [header_response.rect.left_bottom(), header_response.rect.right_bottom()],
+                                header_stroke,
+                            );
+                            ui.painter().line_segment(
+                                [
+                                    egui::pos2(header_response.rect.left() + col, header_response.rect.top()),
+                                    egui::pos2(header_response.rect.left() + col, header_response.rect.bottom()),
+                                ],
+                                header_stroke,
+                            );
                             for (t, v) in &self.results {
                                 ui.add_space(2.0);
                                 egui::Frame::new().fill(Color32::from_rgb(199, 230, 200))
                                     .corner_radius(5).show(ui, |ui| {
                                         ui.horizontal(|ui| {
-                                            ui.add_sized([col, 27.0], egui::Label::new(format!("{t:.1}")));
-                                            ui.add_sized([col, 27.0], egui::Label::new(spectrum_display(*v)));
+                                            let (_, rect) = ui.allocate_space(egui::vec2(col, 31.0));
+                                            ui.put(rect.translate(egui::vec2(8.0, 0.0)), egui::Label::new(format!("{t:.1}")));
+                                            let (_, rect) = ui.allocate_space(egui::vec2(col, 31.0));
+                                            ui.put(
+                                                rect.translate(egui::vec2(8.0, 0.0)),
+                                                egui::Label::new(spectrum_display(*v))
+                                                    .halign(egui::Align::Center),
+                                            );
                                         });
                                     });
+                                ui.add_space(2.0);
                             }
                         }); } else {
-                        egui::Frame::new().fill(Color32::from_rgb(232, 232, 234))
-                            .stroke(egui::Stroke::new(1.0, Color32::from_gray(51)))
+                        let width = ui.available_width();
+                        let fixed = 70.0 + 60.0 + 100.0 + 100.0;
+                        let columns = [
+                            (width - fixed).max(0.0),
+                            70.0,
+                            60.0,
+                            100.0,
+                            100.0,
+                        ];
+                        let header_response = egui::Frame::new()
+                            .fill(Color32::from_rgb(232, 232, 234))
                             .show(ui, |ui| {
                                 ui.horizontal(|ui| {
-                                    for name in ["Tầng", "Phương", "Mode", "Khối lượng", "Lực tầng"] {
-                                        ui.label(name);
+                                    for (name, column) in [
+                                        "Tầng", "Phương", "Mode", "Khối lượng", "Lực tầng",
+                                    ]
+                                    .into_iter()
+                                    .zip(columns)
+                                    {
+                                        let (_, rect) = ui.allocate_space(egui::vec2(column, 30.0));
+                                        ui.put(rect.translate(egui::vec2(6.0, 0.0)), egui::Label::new(name));
                                     }
                                 });
-                            });
+                            })
+                            .response;
+                        let header_stroke = egui::Stroke::new(1.0, Color32::from_gray(51));
+                        ui.painter().line_segment(
+                            [header_response.rect.left_bottom(), header_response.rect.right_bottom()],
+                            header_stroke,
+                        );
+                        let mut offset = header_response.rect.left();
+                        for column in columns.iter().take(columns.len() - 1) {
+                            offset += *column;
+                            ui.painter().line_segment(
+                                [
+                                    egui::pos2(offset, header_response.rect.top()),
+                                    egui::pos2(offset, header_response.rect.bottom()),
+                                ],
+                                header_stroke,
+                            );
+                        }
                     }
                 });
-            });
-            ui.label(&self.status);
+            }
         });
+        if self.status != self.toast_seen {
+            self.toast_seen.clone_from(&self.status);
+            self.toast_started = Some(Instant::now());
+        }
+        let toast_active = self
+            .toast_started
+            .map(|started| started.elapsed() < Duration::from_secs(3))
+            .unwrap_or(false);
+        if toast_active && !self.status.is_empty() {
+            ui.ctx().request_repaint_after(Duration::from_millis(100));
+            egui::Area::new(egui::Id::new("toast_stack"))
+                .order(egui::Order::Foreground)
+                .anchor(egui::Align2::RIGHT_TOP, egui::vec2(-5.0, 37.0))
+                .show(ui.ctx(), |ui| {
+                    egui::Frame::new()
+                        .fill(Color32::from_rgb(23, 162, 184))
+                        .corner_radius(5)
+                        .inner_margin(egui::Margin {
+                            left: 8,
+                            right: 8,
+                            top: 5,
+                            bottom: 5,
+                        })
+                        .show(ui, |ui| {
+                            ui.set_min_width(200.0);
+                            ui.set_min_height(48.0);
+                            ui.horizontal(|ui| {
+                                ui.label(egui::RichText::new("i").strong().size(16.0).color(Color32::WHITE));
+                                ui.add_space(10.0);
+                                ui.add_sized(
+                                    [150.0, 38.0],
+                                    egui::Label::new(egui::RichText::new(&self.status)
+                                        .size(11.0)
+                                        .color(Color32::WHITE))
+                                        .wrap(),
+                                );
+                            });
+                        });
+                });
+        }
         if self.acceleration_dialog {
             egui::Window::new("Tùy chọn gia tốc nền tham chiếu")
                 .title_bar(false)
@@ -1563,6 +1851,16 @@ fn main() -> eframe::Result {
                         .get_mut(&egui::FontFamily::Proportional)
                         .unwrap()
                         .insert(0, "windows-ui".into());
+                    if let Ok(symbol_bytes) = fs::read(PathBuf::from(root).join("Fonts/seguisym.ttf")) {
+                        fonts.font_data.insert(
+                            "windows-ui-symbol".into(),
+                            egui::FontData::from_owned(symbol_bytes).into(),
+                        );
+                        fonts.families.insert(
+                            egui::FontFamily::Name("Segoe UI Symbol".into()),
+                            vec!["windows-ui-symbol".into()],
+                        );
+                    }
                     cc.egui_ctx.set_fonts(fonts);
                 }
             }
