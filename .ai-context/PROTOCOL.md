@@ -15,6 +15,10 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 ! Store shared tools under `D:\Dropbox\00.AI\Scripts output\scripts\utilities\`. Search and reuse the canonical tools and follow the general protocol's tool maintenance, validation, and documentation rules.
 - Reuse matching existing evidence before creating more; preserve existing evidence and references. This routing does not authorize moving or deleting previously stored evidence.
 - Project decisions, handovers, work logs, and other project-memory records remain in HA TOOLS `.ai-context/`; this section routes evidence and shared tools.
+- Per-machine evidence folder: the home machine uses `F:\hackathon-kcs\.ai-context\`; the work machine (drive D) uses `D:\hackaton-kcs\.ai-context\` (see DECISION ha-eql-local-resources, 2026-12-07). Both folders hold the same layout: `evidence\` below the folder. Use only the folder of the drive the current machine has; never write to the other machine's path.
+- Read order before creating evidence: look in `<local hackaton folder>\.ai-context\evidence\` for matching files, then reuse or extend them. Record the evidence file name and its folder in HA TOOLS memory (`WORK_LOG.md` or `DECISIONS.md`), not the full drive path.
+- Evidence files are not part of this Git repository. `git pull` brings this rule, not the files; copy the evidence folder between machines separately.
+- Evidence restored from commit `13e1211` (2295 TMT files) now lives only in `D:\hackaton-kcs\.ai-context\evidence\` on the work machine (DECISION ha-evidence-location-keep-current, 2026-12-09).
 
 ## Resource editing (all clients)
 ! @resources All apps/AI clients editing, creating, exporting, or replacing HA Tools resource assets MUST use `F:\HA TOOLS\Resources` as the canonical source directory. Save resource changes there; do not use the legacy `F:\Resources` directory or another project-local resource folder. In Git, this is `<project-root>\Resources`. Applies to XAML forms, images, drawings, CUIX/MNR, configuration/templates, and other static assets; source code remains in its source project folder.

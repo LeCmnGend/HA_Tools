@@ -95,6 +95,7 @@
     <Style x:Key="TmtDialogCell" TargetType="DataGridCell">
       <Setter Property="BorderThickness" Value="0" />
       <Setter Property="Background" Value="Transparent" />
+      <Setter Property="Foreground" Value="#222222" />
       <Setter Property="VerticalContentAlignment" Value="Center" />
       <Setter Property="Template">
         <Setter.Value>
@@ -105,6 +106,9 @@
           </ControlTemplate>
         </Setter.Value>
       </Setter>
+      <Style.Triggers>
+        <Trigger Property="IsSelected" Value="True"><Setter Property="Foreground" Value="#222222" /></Trigger>
+      </Style.Triggers>
     </Style>
     <Style TargetType="Button">
       <Setter Property="FontSize" Value="14" />

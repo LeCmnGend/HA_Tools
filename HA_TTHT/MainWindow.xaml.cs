@@ -506,7 +506,9 @@ public partial class MainWindow : Window
             Title = "Hiệu chỉnh cấu tạo sàn",
             Owner = this,
             Width = isWall ? 630 : 900,
-            Height = isWall ? 400 : 448,
+            Height = 400,
+            Background = Brushes.White,
+            Foreground = new SolidColorBrush(Color.FromRgb(0x22, 0x22, 0x22)),
             ResizeMode = ResizeMode.NoResize,
             WindowStartupLocation = WindowStartupLocation.CenterScreen,
             ShowInTaskbar = false
@@ -522,6 +524,7 @@ public partial class MainWindow : Window
         grid.ClearValue(DataGrid.ColumnHeaderHeightProperty);
         grid.ClearValue(DataGrid.GridLinesVisibilityProperty);
         grid.ClearValue(DataGrid.AlternationCountProperty);
+        ApplyLightDialogTheme(dialog);
         grid.Style = (Style)dialog.FindResource("DataGrid.Small");
         HandyControl.Controls.DataGridAttach.SetShowRowNumber(grid, true);
         save.ClearValue(FrameworkElement.HeightProperty);
@@ -641,14 +644,22 @@ public partial class MainWindow : Window
             totals.Children.Add(totalLabel);
             totals.Children.Add(standardTotal);
             totals.Children.Add(designTotal);
+            var totalFrame = new Border { Margin = new Thickness(5, 6, 5, 2), Background = Brushes.White, BorderBrush = new SolidColorBrush(Color.FromRgb(220, 220, 220)), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(4), Child = totals };
             void AlignTotals()
             {
+                if (grid.ActualWidth <= 0 || totalFrame.ActualWidth <= 0)
+                {
+                    return;
+                }
                 var widths = new[] { grid.RowHeaderActualWidth, grid.Columns.Take(4).Sum(column => column.ActualWidth), grid.Columns[4].ActualWidth, grid.Columns[5].ActualWidth };
                 for (var i = 0; i < widths.Length; i++)
                 {
                     if (widths[i] > 0 && (!totals.ColumnDefinitions[i].Width.IsAbsolute || Math.Abs(totals.ColumnDefinitions[i].Width.Value - widths[i]) > 0.1))
                         totals.ColumnDefinitions[i].Width = new GridLength(widths[i]);
                 }
+                // Start the totals row exactly where the DataGrid's first column starts, so each total sits under its column.
+                var innerLeft = grid.TranslatePoint(new Point(grid.BorderThickness.Left + grid.Padding.Left, 0), totalFrame).X - totalFrame.BorderThickness.Left;
+                totals.Margin = new Thickness(Math.Max(0, innerLeft), 0, 0, 0);
             }
             grid.LayoutUpdated += (_, _) => AlignTotals();
             void RefreshTotals()
@@ -658,7 +669,6 @@ public partial class MainWindow : Window
             }
             rows.CollectionChanged += (_, _) => RefreshTotals();
             RefreshTotals();
-            var totalFrame = new Border { Margin = new Thickness(5, 6, 5, 2), Background = Brushes.White, BorderBrush = new SolidColorBrush(Color.FromRgb(220, 220, 220)), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(4), Child = totals };
             Grid.SetRow(totalFrame, 4);
             content.Children.Add(totalFrame);
         }
@@ -721,6 +731,7 @@ public partial class MainWindow : Window
         {
             Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml", UriKind.Absolute)
         });
+        ApplyLightDialogTheme(dialog);
         material.Style = (Style)dialog.FindResource("ComboBoxExtend");
         var ok = LoadCaseButton("OK", isDefault: true);
         var cancel = LoadCaseButton("Thoát", isCancel: true);
@@ -1622,6 +1633,15 @@ public partial class MainWindow : Window
             return leftHasId && rightHasId && ReadInt(left, "ID", int.MinValue) == ReadInt(right, "ID", int.MaxValue) &&
                    string.Equals(ReadString(left, "TenKhuVuc"), ReadString(right, "TenKhuVuc"), StringComparison.Ordinal);
         return string.Equals(ReadString(left, "Name"), ReadString(right, "Name"), StringComparison.Ordinal);
+    }
+
+    // Dialogs merge HandyControl's theme locally; the original app uses a light app-level theme.
+    // Without these overrides the window and the ComboBox popup render black or transparent.
+    private static void ApplyLightDialogTheme(Window dialog)
+    {
+        dialog.Background = Brushes.White;
+        dialog.Foreground = new SolidColorBrush(Color.FromRgb(0x22, 0x22, 0x22));
+        dialog.Resources["RegionBrush"] = Brushes.White;
     }
 
     private static void ApplyDialogGridStyle(DataGrid grid)

@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-07T22:33:12+07:00",
-  "last_event_id": "ttht-build-deploy-open-font12-20261207",
+  "created_at": "2026-12-09T18:09:38+07:00",
+  "last_event_id": "baseline-reviewed",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -15,28 +15,28 @@
       "size": 565
     },
     "DECISIONS.md": {
-      "sha256": "b8c20140dbfc1a97c82a1405195a3d9fc81fca138fc725d4a12e0ba3a87582c3",
-      "size": 40933
+      "sha256": "d3449c6d980cbf4a8052aecae069854e59868d33ec1ec4bb000e34690187f433",
+      "size": 41419
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "6f1527e042da4563ede958e7aa4b44256d16993e4146d7141386346403e44d66",
-      "size": 7555
+      "sha256": "ca0290e0fb98bff7022d6f3387900a2a97bc217709d255055d5f1f1df21e6cdb",
+      "size": 7404
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "1c50bb04da9e324d452b2c51de4ab9b3f0ad0438065b9773ccce9a92fa8d1f23",
       "size": 6148
     },
     "PROTOCOL.md": {
-      "sha256": "c2d19f1a8b234cf0326a0816646f2c7545b506f7d8db04cf83fc14af8c954895",
-      "size": 11273
+      "sha256": "8982b5565b066ac6b6254d3ebf50973c65d93c8b424103dca7749f4c74326a25",
+      "size": 12250
     },
     "STATE.json": {
-      "sha256": "9274285c2a83df62d2c21aaa2d47283a798f9c3a201b8dca3a81e8245dbbcb3d",
-      "size": 468
+      "sha256": "b6a12a7b0d3cc857d147aca1af4c0606066edf6a6127c9ff4cd760c3cb7bccd1",
+      "size": 469
     },
     "WORK_LOG.md": {
-      "sha256": "5734542a045ee3fb31e94cbaf768291117e387d55eb30a6ad4da30db30001d0e",
-      "size": 241463
+      "sha256": "75320ee9dce2d67226cfcd1f5c4e98a25ff590d9534a2cff9981b1461dfef7d3",
+      "size": 242813
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-07T22:33:12+07:00"
+  "state_updated_at": "2026-12-09T18:08:45+07:00"
 }
