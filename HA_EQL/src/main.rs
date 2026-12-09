@@ -844,7 +844,7 @@ fn combo(ui: &mut egui::Ui, id: &str, idx: &mut usize, labels: &[&str]) -> bool 
         combo_style(ui);
         egui::ComboBox::from_id_salt(id)
             .selected_text(labels[*idx])
-            .width(189.)
+            .width(187.)
             .height(25.)
             .truncate()
             .show_ui(ui, |ui| {
@@ -919,7 +919,7 @@ fn label_cell(ui: &mut egui::Ui, text: &str) {
             .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
             .layout(egui::Layout::left_to_right(egui::Align::Center)),
     );
-    child.label(text);
+    child.add(egui::Label::new(text).truncate());
 }
 fn table_cell(ui: &mut egui::Ui, rect: egui::Rect, text: impl Into<egui::WidgetText>) {
     let mut child = ui.new_child(
@@ -927,24 +927,33 @@ fn table_cell(ui: &mut egui::Ui, rect: egui::Rect, text: impl Into<egui::WidgetT
             .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
             .layout(egui::Layout::left_to_right(egui::Align::Center)),
     );
-    child.label(text);
+    child.add(egui::Label::new(text).truncate());
 }
-fn group_box(ui: &mut egui::Ui, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
-    let frame = egui::Frame::new()
-        .stroke(egui::Stroke::new(1.0, Color32::from_rgb(203, 213, 225)))
-        .inner_margin(egui::Margin {
-            left: 10,
-            right: 10,
-            top: 8,
-            bottom: 10,
-        });
-    let width = ui.available_width();
+fn group_box(ui: &mut egui::Ui, width: f32, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
+    // Frame stroke is painted by hand at the column width: egui's Frame stroke drew
+    // about 16px wider than the frame rect, overlapping the right column.
+    let frame = egui::Frame::new().inner_margin(egui::Margin {
+        left: 11,
+        right: 11,
+        top: 8,
+        bottom: 10,
+    });
     let response = frame
         .show(ui, |ui| {
-            ui.set_min_width((width - 20.0).max(0.0));
+            ui.set_min_width((width - 22.0).max(0.0));
             contents(ui);
         })
         .response;
+    let box_rect = egui::Rect::from_min_max(
+        response.rect.min,
+        egui::pos2(response.rect.min.x + width, response.rect.max.y),
+    );
+    ui.painter().rect_stroke(
+        box_rect,
+        0,
+        egui::Stroke::new(1.0, Color32::from_rgb(203, 213, 225)),
+        egui::StrokeKind::Inside,
+    );
     let pos = response.rect.left_top() + egui::vec2(8.0, 0.0);
     let galley = ui.painter().layout_no_wrap(
         title.to_owned(),
@@ -1307,7 +1316,7 @@ impl eframe::App for App {
                     .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
             );
             {
-                group_box(&mut left, "Địa điểm xây dựng công trình", |ui| {
+                group_box(&mut left, left_width, "Địa điểm xây dựng công trình", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     egui::Grid::new("location")
                         .num_columns(3)
@@ -1324,7 +1333,7 @@ impl eframe::App for App {
                                 combo_style(ui);
                                 egui::ComboBox::from_id_salt("province")
                                     .selected_text(title)
-                                    .width(189.)
+                                    .width(187.)
                                     .height(25.)
                                     .show_ui(ui, |ui| {
                                     for p in &self.provinces {
@@ -1355,7 +1364,7 @@ impl eframe::App for App {
                                 combo_style(ui);
                                 egui::ComboBox::from_id_salt("district")
                                     .selected_text(title)
-                                    .width(189.)
+                                    .width(187.)
                                     .height(25.)
                                     .show_ui(ui, |ui| {
                                     for d in self
@@ -1412,7 +1421,7 @@ impl eframe::App for App {
                             ui.end_row();
                         });
                 });
-                group_box(&mut left, "Đặc điểm công trình", |ui| {
+                group_box(&mut left, left_width, "Đặc điểm công trình", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     ui.spacing_mut().icon_width = 14.0;
                     ui.spacing_mut().icon_spacing = 5.0;
@@ -1455,7 +1464,7 @@ impl eframe::App for App {
                                 .scope(|ui| {
                                     text_edit_style(ui);
                                     ui.add_enabled_ui(self.ductility > 0, |ui| {
-                                        ui.add_sized([189.0, 27.0], egui::TextEdit::singleline(&mut self.kw))
+                                        ui.add_sized([187.0, 27.0], egui::TextEdit::singleline(&mut self.kw))
                                     })
                                 })
                                 .inner
@@ -1506,8 +1515,10 @@ impl eframe::App for App {
                         self.results.clear();
                     }
                 });
-                group_box(&mut left, "Tổng hợp các thông số", |ui| {
+                group_box(&mut left, left_width, "Tổng hợp các thông số", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
+                    // Cells are placed by exact width; item_spacing.x would add 16px per row.
+                    ui.spacing_mut().item_spacing.x = 0.0;
                     if let Ok((ag, g, s, tb, tc, td, q)) = self.parameters() {
                         let rows = [
                             ("Gia tốc nền quy đổi", ag / 9.81, "g"),
@@ -1520,7 +1531,7 @@ impl eframe::App for App {
                             ("Thông số xác định phổ, TD", td, "s"),
                             ("Hệ số ứng xử, q", q, "-"),
                         ];
-                        let width = ui.available_width() - 20.0;
+                        let width = ui.available_width() - 9.0; // keep table inside the 420px group box (frame margin + stroke)
                         let column = (width - 200.0).max(120.0);
                         let value_width: f32 = 120.0;
                         let unit_width: f32 = 80.0;
@@ -1565,7 +1576,7 @@ impl eframe::App for App {
                     .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
             );
             {
-                group_box(&mut right, "Phương pháp tính toán", |ui| {
+                group_box(&mut right, right_width, "Phương pháp tính toán", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     ui.spacing_mut().icon_width = 16.0;
                     ui.spacing_mut().icon_spacing = 5.0;
@@ -1595,7 +1606,7 @@ impl eframe::App for App {
                         });
                     }
                 });
-                group_box(&mut right, "Kết quả tính toán", |ui| {
+                group_box(&mut right, right_width, "Kết quả tính toán", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     let available_height = ui.available_height();
                     ui.set_min_height(available_height);
@@ -1778,7 +1789,7 @@ impl eframe::App for App {
                         "Mặc định theo địa danh hành chính",
                     );
                     ui.radio_value(&mut self.acceleration_custom, true, "Giá trị tuỳ chỉnh");
-                    group_box(ui, "Giá trị tuỳ chỉnh", |ui| {
+                    group_box(ui, ui.available_width(), "Giá trị tuỳ chỉnh", |ui| {
                         ui.set_min_width(345.0);
                         ui.add_enabled_ui(self.acceleration_custom, |ui| {
                             ui.radio_value(&mut self.acceleration_real, true, "Giá trị thực");
