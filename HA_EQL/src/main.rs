@@ -162,8 +162,8 @@ impl App {
     }
     fn run_calculation(&mut self) {
         match self.calculate() {
-            Ok(()) => self.notify(format!("Đã tính toán xong{}", dotnet_now()), ToastKind::Success),
-            Err(_) => self.notify(format!("Lỗi khi tính toán{}", dotnet_now()), ToastKind::Error),
+            Ok(()) => self.notify(format!("Đã tính toán xong\n{}", dotnet_now()), ToastKind::Success),
+            Err(_) => self.notify(format!("Lỗi khi tính toán\n{}", dotnet_now()), ToastKind::Error),
         }
     }
 }
@@ -466,7 +466,7 @@ impl App {
         self.model = model;
         self.path = Some(path);
         self.results.clear();
-        self.notify(format!("Đã mở file{}", dotnet_now()), ToastKind::Success);
+        self.notify(format!("Đã mở file\n{}", dotnet_now()), ToastKind::Success);
         if self.method == 0 {
             self.calculate()?;
         }
@@ -1162,7 +1162,7 @@ impl eframe::App for App {
                     ui.menu_button("File", |ui| {
                     if ui.add(egui::Button::new("New").shortcut_text("Ctrl+N")).clicked() {
                         *self = Self::default();
-                        self.notify(format!("Đã tạo mới{}", dotnet_now()), ToastKind::Success);
+                        self.notify(format!("Đã tạo mới\n{}", dotnet_now()), ToastKind::Success);
                         ui.close();
                     }
                     if ui.add(egui::Button::new("Open").shortcut_text("Ctrl+O")).clicked() {
@@ -1171,7 +1171,7 @@ impl eframe::App for App {
                             .pick_file()
                         {
                             if let Err(e) = self.load(p) {
-                                self.notify(format!("Lỗi mở file{e}"), ToastKind::Error);
+                                self.notify(format!("Lỗi mở file\n{e}"), ToastKind::Error);
                             }
                         }
                         ui.close();
@@ -1186,7 +1186,7 @@ impl eframe::App for App {
                         });
                         if let Some(path) = path {
                             match self.save(path) {
-                                Ok(()) => self.notify(format!("Đã lưu{}", dotnet_now()), ToastKind::Success),
+                                Ok(()) => self.notify(format!("Đã lưu\n{}", dotnet_now()), ToastKind::Success),
                                 Err(e) => self.notify(e, ToastKind::Error),
                             }
                         }
@@ -1199,7 +1199,7 @@ impl eframe::App for App {
                             .save_file()
                         {
                             match self.save(path) {
-                                Ok(()) => self.notify(format!("Đã lưu{}", dotnet_now()), ToastKind::Success),
+                                Ok(()) => self.notify(format!("Đã lưu\n{}", dotnet_now()), ToastKind::Success),
                                 Err(e) => self.notify(e, ToastKind::Error),
                             }
                         }
@@ -1263,7 +1263,7 @@ impl eframe::App for App {
                                 .pick_file()
                             {
                                 if let Err(e) = self.load(p) {
-                                    self.notify(format!("Lỗi mở file{e}"), ToastKind::Error);
+                                    self.notify(format!("Lỗi mở file\n{e}"), ToastKind::Error);
                                 }
                             }
                         }
@@ -1276,7 +1276,7 @@ impl eframe::App for App {
                             });
                             if let Some(path) = path {
                                 match self.save(path) {
-                                    Ok(()) => self.notify(format!("Đã lưu{}", dotnet_now()), ToastKind::Success),
+                                    Ok(()) => self.notify(format!("Đã lưu\n{}", dotnet_now()), ToastKind::Success),
                                     Err(e) => self.notify(e, ToastKind::Error),
                                 }
                             }
@@ -1301,8 +1301,8 @@ impl eframe::App for App {
                             {
                                 match self.export_spectrum(&path) {
                                     Ok(()) => match open_export_location(&path) {
-                                        Ok(()) => self.notify(format!("Xuất dữ liệu thành công{}", dotnet_now()), ToastKind::Success),
-                                        Err(_) => self.notify(format!("Có lỗi trong quá trình xuất{}", dotnet_now()), ToastKind::Error),
+                                        Ok(()) => self.notify(format!("Xuất dữ liệu thành công\n{}", dotnet_now()), ToastKind::Success),
+                                        Err(_) => self.notify(format!("Có lỗi trong quá trình xuất\n{}", dotnet_now()), ToastKind::Error),
                                     },
                                     Err(e) => self.notify(e, ToastKind::Error),
                                 }
@@ -1318,7 +1318,7 @@ impl eframe::App for App {
                                         .collect::<Vec<_>>()
                                         .join("\n"),
                                 );
-                                self.notify(format!("Copy xong{}", dotnet_now()), ToastKind::Success);
+                                self.notify(format!("Copy xong\n{}", dotnet_now()), ToastKind::Success);
                             } else {
                                 self.notify("Chưa có kết quả tính toán để copy. Vui lòng tính toán trước.", ToastKind::Error);
                             }
