@@ -12,3 +12,6 @@ zip = { version = "2.4", default-features = false, features = ["deflate"] }
 regex = "1"
 image = { version = "0.25.10", default-features = false, features = ["png", "ico", "bmp"] }
 resvg = { version = "0.45", default-features = false }
+
+[build-dependencies]
+winresource = "0.1"
