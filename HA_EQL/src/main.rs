@@ -1198,16 +1198,6 @@ impl eframe::App for App {
                         ui.add_space(4.0);
                         ui.separator();
                         ui.add_space(4.0);
-                        // Original XAML keeps both import buttons enabled.
-                        if icon_button(ui, &self.icons, 7, "Đọc dữ liệu từ Etabs - SAP2000").clicked() {
-                            self.status = "Chức năng ETABS/SAP2000 chưa nối trong bản Rust".into();
-                        }
-                        if icon_button(ui, &self.icons, 8, "Đọc dữ liệu từ MDB / ACCDB").clicked() {
-                            self.status = "Chức năng MDB/ACCDB chưa nối trong bản Rust".into();
-                        }
-                        ui.add_space(4.0);
-                        ui.separator();
-                        ui.add_space(4.0);
                         if icon_button(ui, &self.icons, 3, "Run").clicked() {
                             self.status = match self.calculate() {
                                 Ok(()) => "Đã tính phổ".into(),
