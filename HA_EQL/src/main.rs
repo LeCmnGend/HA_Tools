@@ -1285,7 +1285,8 @@ impl eframe::App for App {
                         ui.separator();
                         ui.add_space(4.0);
                         if icon_button(ui, &self.icons, 3, "Run").clicked() {
-                            if self.model.is_none() {
+                            // Spectrum method (GIA_TRI_PHO) needs no structural model; archive RunCalculation_Click does not check it.
+                            if self.method != 0 && self.model.is_none() {
                                 self.notify("Vui lòng đọc dữ liệu từ ETABS hoặc MDB", ToastKind::Error);
                             } else if Self::kw_below_half(&self.kw) {
                                 self.kw_confirm = true;
