@@ -963,7 +963,8 @@ fn label_cell(ui: &mut egui::Ui, text: &str) {
 }
 // Row height per original Auto row of the location grid (measured: pitch 30/28/26/28).
 fn label_cell_h(ui: &mut egui::Ui, text: &str, height: f32) {
-    let (_, rect) = ui.allocate_space(egui::vec2(188.0, height));
+    // Label column: content starts at x=27, combo must start at x=220 (measured) => 193 wide.
+    let (_, rect) = ui.allocate_space(egui::vec2(193.0, height));
     let mut child = ui.new_child(
         egui::UiBuilder::new()
             .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
@@ -1618,8 +1619,9 @@ impl eframe::App for App {
                         egui::Frame::new()
                             .inner_margin(egui::Margin { left: 5, right: 0, top: 0, bottom: 0 })
                             .show(ui, |ui| {
-                        let width = ui.available_width();
-                        let column = (width - 200.0).max(120.0);
+                        // Measured original DataGrid width 391 (fixed, not available width: the table overflowed the box by 18px).
+                        let width: f32 = 391.0;
+                        let column = width - 200.0;
                         let value_width: f32 = 120.0;
                         let unit_width: f32 = 80.0;
                         // Original DataGrid: BorderThickness 0; each header cell has its own 1px border (kcs_datagridstyle.xaml).
