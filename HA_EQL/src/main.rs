@@ -1845,7 +1845,8 @@ impl eframe::App for App {
                 .title_bar(false)
                 .collapsible(false)
                 .resizable(false)
-                .default_width(400.0)
+                // Measured original vSet_Agr: 400x304 window.
+                .fixed_size([400.0, 304.0])
                 .anchor(egui::Align2::CENTER_CENTER, egui::Vec2::ZERO)
                 .show(ui.ctx(), |ui| {
                     egui::Frame::new()
@@ -1882,15 +1883,18 @@ impl eframe::App for App {
                                 },
                             );
                         });
-                    ui.add_space(8.0);
+                    // Measured: radios at y=45 and y=73 (pitch 28), group box at y=99, height 109.
+                    ui.add_space(13.0);
                     ui.radio_value(
                         &mut self.acceleration_custom,
                         false,
                         "Mặc định theo địa danh hành chính",
                     );
+                    ui.add_space(12.0);
                     ui.radio_value(&mut self.acceleration_custom, true, "Giá trị tuỳ chỉnh");
-                    group_box(ui, ui.available_width(), "Giá trị tuỳ chỉnh", |ui| {
-                        ui.set_min_width(345.0);
+                    ui.add_space(10.0);
+                    group_box_h(ui, 368.0, 109.0, "Giá trị tuỳ chỉnh", |ui| {
+                        ui.spacing_mut().item_spacing.y = 5.0;
                         ui.add_enabled_ui(self.acceleration_custom, |ui| {
                             ui.radio_value(&mut self.acceleration_real, true, "Giá trị thực");
                             ui.radio_value(
@@ -1899,17 +1903,20 @@ impl eframe::App for App {
                                 "Giá trị quy đổi (đã chia cho g)",
                             );
                             ui.horizontal(|ui| {
-                                ui.label("Giá trị");
-                                ui.add(
-                                    egui::TextEdit::singleline(&mut self.acceleration_input)
-                                        .desired_width(100.0),
+                                // Measured: label x=32 (w 32), textbox x=69, 100x24.
+                                ui.add_sized([37.0, 24.0], egui::Label::new("Giá trị"));
+                                ui.add_sized(
+                                    [100.0, 24.0],
+                                    egui::TextEdit::singleline(&mut self.acceleration_input),
                                 );
                             });
                         });
                     });
-                    ui.add_space(12.0);
+                    // Measured: buttons at y=240 (72x36 at x=131, 60x36 at x=209, 6px gap).
+                    ui.add_space(32.0);
                     ui.horizontal(|ui| {
-                        ui.add_space(115.0);
+                        ui.spacing_mut().item_spacing.x = 6.0;
+                        ui.add_space(125.0);
                         if ui
                             .add_sized(
                                 [72.0, 36.0],
