@@ -109,6 +109,7 @@ struct App {
     acceleration_real: bool,
     acceleration_input: String,
     method: usize,
+    mode: usize,
     results: Vec<(f64, f64)>,
     path: Option<PathBuf>,
     tables: Option<Vec<(String, Vec<String>)>>,
@@ -124,6 +125,30 @@ enum ToastKind {
     Success,
     Error,
     Warning,
+}
+/// Local time as .NET DateTime.ToString() on the en-US machine culture: "M/d/yyyy h:mm:ss tt".
+/// Original toasts append this with no separator ("Đã lưu" + time).
+fn dotnet_now() -> String {
+    #[repr(C)]
+    #[derive(Default)]
+    struct SystemTime {
+        year: u16,
+        month: u16,
+        day_of_week: u16,
+        day: u16,
+        hour: u16,
+        minute: u16,
+        second: u16,
+        milliseconds: u16,
+    }
+    unsafe extern "system" {
+        fn GetLocalTime(time: *mut SystemTime);
+    }
+    let mut t = SystemTime::default();
+    unsafe { GetLocalTime(&mut t) };
+    let hour12 = if t.hour % 12 == 0 { 12 } else { t.hour % 12 };
+    let marker = if t.hour < 12 { "AM" } else { "PM" };
+    format!("{}/{}/{} {}:{:02}:{:02} {}", t.month, t.day, t.year, hour12, t.minute, t.second, marker)
 }
 impl App {
     fn notify(&mut self, message: impl Into<String>, kind: ToastKind) {
@@ -159,6 +184,7 @@ impl Default for App {
             path: None,
             tables: None,
             model: None,
+            mode: 0,
             toast_seen: status.clone(),
             status,
             toast_started: None,
@@ -428,11 +454,7 @@ impl App {
         self.model = model;
         self.path = Some(path);
         self.results.clear();
-        let (message, kind) = match &self.model {
-            Some(m) => (format!("Đã đọc {} tầng và {} mode", m.stories.len(), m.modes.len()), ToastKind::Success),
-            None => ("Đã đọc tệp; chưa có dữ liệu tầng và mode".to_owned(), ToastKind::Warning),
-        };
-        self.notify(message, kind);
+        self.notify(format!("Đã mở file{}", dotnet_now()), ToastKind::Success);
         if self.method == 0 {
             self.calculate()?;
         }
@@ -1068,7 +1090,7 @@ impl eframe::App for App {
                         let response = ui.add_sized(
                             [(ui.available_width() - 56.0).max(0.0), 20.0],
                             egui::Label::new(
-                                egui::RichText::new(if self.path.is_some() { format!("EQL - Tính toán tải trọng Động đất - {title}") } else { "EQL - Tính toán tải trọng Động đất".to_owned() })
+                                egui::RichText::new(format!("EQL 2026 - File := [{title}]"))
                                     .color(Color32::WHITE),
                             )
                             .halign(egui::Align::LEFT)
@@ -1128,6 +1150,7 @@ impl eframe::App for App {
                     ui.menu_button("File", |ui| {
                     if ui.add(egui::Button::new("New").shortcut_text("Ctrl+N")).clicked() {
                         *self = Self::default();
+                        self.notify(format!("Đã tạo mới{}", dotnet_now()), ToastKind::Success);
                         ui.close();
                     }
                     if ui.add(egui::Button::new("Open").shortcut_text("Ctrl+O")).clicked() {
@@ -1136,7 +1159,7 @@ impl eframe::App for App {
                             .pick_file()
                         {
                             if let Err(e) = self.load(p) {
-                                self.notify(e, ToastKind::Error);
+                                self.notify(format!("Lỗi mở file{e}"), ToastKind::Error);
                             }
                         }
                         ui.close();
@@ -1151,7 +1174,7 @@ impl eframe::App for App {
                         });
                         if let Some(path) = path {
                             match self.save(path) {
-                                Ok(()) => self.notify("Đã lưu tệp", ToastKind::Success),
+                                Ok(()) => self.notify(format!("Đã lưu{}", dotnet_now()), ToastKind::Success),
                                 Err(e) => self.notify(e, ToastKind::Error),
                             }
                         }
@@ -1164,7 +1187,7 @@ impl eframe::App for App {
                             .save_file()
                         {
                             match self.save(path) {
-                                Ok(()) => self.notify("Đã lưu tệp", ToastKind::Success),
+                                Ok(()) => self.notify(format!("Đã lưu{}", dotnet_now()), ToastKind::Success),
                                 Err(e) => self.notify(e, ToastKind::Error),
                             }
                         }
@@ -1228,7 +1251,7 @@ impl eframe::App for App {
                                 .pick_file()
                             {
                                 if let Err(e) = self.load(p) {
-                                    self.notify(e, ToastKind::Error);
+                                    self.notify(format!("Lỗi mở file{e}"), ToastKind::Error);
                                 }
                             }
                         }
@@ -1241,7 +1264,7 @@ impl eframe::App for App {
                             });
                             if let Some(path) = path {
                                 match self.save(path) {
-                                    Ok(()) => self.notify("Đã lưu tệp", ToastKind::Success),
+                                    Ok(()) => self.notify(format!("Đã lưu{}", dotnet_now()), ToastKind::Success),
                                     Err(e) => self.notify(e, ToastKind::Error),
                                 }
                             }
@@ -1251,8 +1274,8 @@ impl eframe::App for App {
                         ui.add_space(4.0);
                         if icon_button(ui, &self.icons, 3, "Run").clicked() {
                             match self.calculate() {
-                                Ok(()) => self.notify("Đã tính phổ", ToastKind::Success),
-                                Err(e) => self.notify(e, ToastKind::Error),
+                                Ok(()) => self.notify(format!("Đã tính toán xong{}", dotnet_now()), ToastKind::Success),
+                                Err(_) => self.notify(format!("Lỗi khi tính toán{}", dotnet_now()), ToastKind::Error),
                             }
                         }
                         if icon_button(ui, &self.icons, 4, "Xuất thuyết minh").clicked() {
@@ -1263,8 +1286,8 @@ impl eframe::App for App {
                             {
                                 match self.export_spectrum(&path) {
                                     Ok(()) => match open_export_location(&path) {
-                                        Ok(()) => self.notify("Đã xuất thuyết minh phổ và mở thư mục kết quả", ToastKind::Success),
-                                        Err(error) => self.notify(error, ToastKind::Error),
+                                        Ok(()) => self.notify(format!("Xuất dữ liệu thành công{}", dotnet_now()), ToastKind::Success),
+                                        Err(_) => self.notify(format!("Có lỗi trong quá trình xuất{}", dotnet_now()), ToastKind::Error),
                                     },
                                     Err(e) => self.notify(e, ToastKind::Error),
                                 }
@@ -1280,9 +1303,9 @@ impl eframe::App for App {
                                         .collect::<Vec<_>>()
                                         .join("\n"),
                                 );
-                                self.notify("Đã sao chép", ToastKind::Success);
+                                self.notify(format!("Copy xong{}", dotnet_now()), ToastKind::Success);
                             } else {
-                                self.notify("Hãy tính giá trị phổ trước khi sao chép", ToastKind::Warning);
+                                self.notify("Chưa có kết quả tính toán để copy. Vui lòng tính toán trước.", ToastKind::Error);
                             }
                         }
                     })
@@ -1576,6 +1599,7 @@ impl eframe::App for App {
                     .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
             );
             {
+                let mode_labels: Vec<String> = self.model.as_ref().map(|m| (1..=m.modes.len()).map(|i| format!("Mode {i}")).collect()).unwrap_or_default();
                 group_box(&mut right, right_width, "Phương pháp tính toán", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     ui.spacing_mut().icon_width = 16.0;
@@ -1595,11 +1619,15 @@ impl eframe::App for App {
                             }
                             if i == 2 {
                                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                    ui.add_enabled_ui(false, |ui| {
+                                    ui.add_enabled_ui(!mode_labels.is_empty(), |ui| {
                                         egui::ComboBox::from_id_salt("cbo_mode")
                                             .width(90.0)
-                                            .selected_text("")
-                                            .show_ui(ui, |_| {});
+                                            .selected_text(mode_labels.get(self.mode).cloned().unwrap_or_default())
+                                            .show_ui(ui, |ui| {
+                                                for (k, label) in mode_labels.iter().enumerate() {
+                                                    ui.selectable_value(&mut self.mode, k, label.as_str());
+                                                }
+                                            });
                                     });
                                 });
                             }
