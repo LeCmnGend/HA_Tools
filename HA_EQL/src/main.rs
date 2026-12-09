@@ -924,7 +924,7 @@ fn label_cell(ui: &mut egui::Ui, text: &str) {
 fn table_cell(ui: &mut egui::Ui, rect: egui::Rect, text: impl Into<egui::WidgetText>) {
     let mut child = ui.new_child(
         egui::UiBuilder::new()
-            .max_rect(rect.translate(egui::vec2(7.0, 0.0)))
+            .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
             .layout(egui::Layout::left_to_right(egui::Align::Center)),
     );
     child.label(text);
@@ -1038,16 +1038,16 @@ impl eframe::App for App {
         }
         egui::Panel::top("top").show(ui, |ui| {
             egui::Frame::new()
-                .fill(Color32::from_rgb(60, 150, 62))
+                .fill(Color32::from_rgb(56, 142, 60))
                 .inner_margin(egui::Margin::symmetric(0, 0))
                 .show(ui, |ui| {
-                    ui.set_min_height(27.0);
+                    ui.set_min_height(26.0);
                     ui.set_min_width(ui.available_width());
                     ui.horizontal(|ui| {
                         ui.spacing_mut().item_spacing.x = 0.0;
                         ui.add_space(6.0);
                         if let Some(logo) = self.icons.get(6) {
-                            ui.add(egui::Image::new(logo).fit_to_exact_size(egui::vec2(16., 16.)));
+                            ui.add(egui::Image::new(logo).fit_to_exact_size(egui::vec2(18., 18.)));
                         }
                         ui.add_space(6.0);
                         let title = self
@@ -1059,7 +1059,7 @@ impl eframe::App for App {
                         let response = ui.add_sized(
                             [(ui.available_width() - 56.0).max(0.0), 20.0],
                             egui::Label::new(
-                                egui::RichText::new(format!("HA EQL - File = [{title}]"))
+                                egui::RichText::new(if self.path.is_some() { format!("EQL - Tính toán tải trọng Động đất - {title}") } else { "EQL - Tính toán tải trọng Động đất".to_owned() })
                                     .color(Color32::WHITE),
                             )
                             .halign(egui::Align::LEFT)
@@ -1290,15 +1290,15 @@ impl eframe::App for App {
                 egui::Frame::central_panel(&ui.style()).inner_margin(egui::Margin {
                     left: 15,
                     right: 15,
-                    top: 10,
-                    bottom: 14,
+                    top: 15,
+                    bottom: 15,
                 }),
             )
             .show(ui, |ui| {
             let content_width = ui.available_width();
             let content_height = ui.available_height();
-            let left_width = (content_width - 12.0) * 1.06 / 2.0;
-            let right_width = (content_width - 12.0) * 0.94 / 2.0;
+            let left_width = content_width - 380.0;
+            let right_width = 370.0;
             let origin = ui.cursor().min;
             ui.allocate_space(egui::vec2(content_width, content_height));
             let mut left = ui.new_child(
@@ -1521,11 +1521,11 @@ impl eframe::App for App {
                             ("Hệ số ứng xử, q", q, "-"),
                         ];
                         let width = ui.available_width() - 20.0;
-                        let column = (width - 190.0).max(120.0);
+                        let column = (width - 200.0).max(120.0);
                         let value_width: f32 = 120.0;
-                        let unit_width: f32 = 70.0;
+                        let unit_width: f32 = 80.0;
                         egui::Frame::new()
-                            .fill(Color32::from_rgb(232, 232, 232))
+                            .fill(Color32::from_rgb(235, 236, 240))
                             .stroke(egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51)))
                             .show(ui, |ui| {
                             ui.set_min_width(width);
@@ -1539,16 +1539,16 @@ impl eframe::App for App {
                             });
                         });
                         for (name, value, unit) in rows {
-                            ui.add_space(2.0);
-                            egui::Frame::new().fill(Color32::from_rgb(199, 230, 200)).corner_radius(5).show(ui, |ui| {
+                            ui.add_space(4.0);
+                            egui::Frame::new().fill(Color32::from_rgb(200, 230, 200)).corner_radius(5).show(ui, |ui| {
                                 ui.set_min_width(width);
                                 ui.horizontal(|ui| {
-                                    let (_, rect) = ui.allocate_space(egui::vec2(column, 27.0));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(column, 28.0));
                                     table_cell(ui, rect, name);
                                     let text = format!("{value:.4}").trim_end_matches('0').trim_end_matches('.').to_owned();
-                                    let (_, rect) = ui.allocate_space(egui::vec2(value_width, 27.0));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(value_width, 28.0));
                                     table_cell(ui, rect, text);
-                                    let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 27.0));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 28.0));
                                     table_cell(ui, rect, unit);
                                 });
                             });
@@ -1559,7 +1559,7 @@ impl eframe::App for App {
             let mut right = ui.new_child(
                 egui::UiBuilder::new()
                     .max_rect(egui::Rect::from_min_size(
-                        origin + egui::vec2(left_width + 12.0, 0.0),
+                        origin + egui::vec2(left_width + 10.0, 0.0),
                         egui::vec2(right_width, content_height),
                     ))
                     .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
@@ -1577,11 +1577,22 @@ impl eframe::App for App {
                     .iter()
                     .enumerate()
                     {
-                        ui.add_space(2.0);
-                        if ui.radio_value(&mut self.method, i, *label).changed() {
-                            self.results.clear();
-                        }
-                        ui.add_space(if i < 2 { 8.0 } else { 3.0 });
+                        ui.horizontal(|ui| {
+                            ui.set_min_height(30.0);
+                            if ui.radio_value(&mut self.method, i, *label).changed() {
+                                self.results.clear();
+                            }
+                            if i == 2 {
+                                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                                    ui.add_enabled_ui(false, |ui| {
+                                        egui::ComboBox::from_id_salt("cbo_mode")
+                                            .width(90.0)
+                                            .selected_text("")
+                                            .show_ui(ui, |_| {});
+                                    });
+                                });
+                            }
+                        });
                     }
                 });
                 group_box(&mut right, "Kết quả tính toán", |ui| {
@@ -1593,7 +1604,7 @@ impl eframe::App for App {
                         .show(ui, |ui| {
                             let col = (ui.available_width() - 12.0).max(120.0) / 2.0;
                             let header_response = egui::Frame::new()
-                                .fill(Color32::from_rgb(232, 232, 234))
+                                .fill(Color32::from_rgb(235, 236, 240))
                                 .show(ui, |ui| {
                                     ui.horizontal(|ui| {
                                         let (_, rect) = ui.allocate_space(egui::vec2(col, 30.0));
@@ -1603,7 +1614,7 @@ impl eframe::App for App {
                                     });
                                 })
                                 .response;
-                            let header_stroke = egui::Stroke::new(1.0, Color32::from_gray(51));
+                            let header_stroke = egui::Stroke::new(1.0, Color32::from_gray(33));
                             ui.painter().line_segment(
                                 [header_response.rect.left_bottom(), header_response.rect.right_bottom()],
                                 header_stroke,
@@ -1617,12 +1628,12 @@ impl eframe::App for App {
                             );
                             for (t, v) in &self.results {
                                 ui.add_space(2.0);
-                                egui::Frame::new().fill(Color32::from_rgb(199, 230, 200))
+                                egui::Frame::new().fill(Color32::from_rgb(200, 230, 200))
                                     .corner_radius(5).show(ui, |ui| {
                                         ui.horizontal(|ui| {
-                                            let (_, rect) = ui.allocate_space(egui::vec2(col, 31.0));
+                                            let (_, rect) = ui.allocate_space(egui::vec2(col, 28.0));
                                             table_cell(ui, rect, format!("{t:.1}"));
-                                            let (_, rect) = ui.allocate_space(egui::vec2(col, 31.0));
+                                            let (_, rect) = ui.allocate_space(egui::vec2(col, 28.0));
                                             ui.put(
                                                 rect.translate(egui::vec2(8.0, 0.0)),
                                                 egui::Label::new(spectrum_display(*v))
@@ -1643,7 +1654,7 @@ impl eframe::App for App {
                             100.0,
                         ];
                         let header_response = egui::Frame::new()
-                            .fill(Color32::from_rgb(232, 232, 234))
+                            .fill(Color32::from_rgb(235, 236, 240))
                             .show(ui, |ui| {
                                 ui.horizontal(|ui| {
                                     for (name, column) in [
@@ -1658,7 +1669,7 @@ impl eframe::App for App {
                                 });
                             })
                             .response;
-                        let header_stroke = egui::Stroke::new(1.0, Color32::from_gray(51));
+                        let header_stroke = egui::Stroke::new(1.0, Color32::from_gray(33));
                         ui.painter().line_segment(
                             [header_response.rect.left_bottom(), header_response.rect.right_bottom()],
                             header_stroke,
@@ -1728,15 +1739,14 @@ impl eframe::App for App {
                 .title_bar(false)
                 .collapsible(false)
                 .resizable(false)
-                .default_width(385.0)
-                .default_height(303.0)
+                .default_width(400.0)
                 .anchor(egui::Align2::CENTER_CENTER, egui::Vec2::ZERO)
                 .show(ui.ctx(), |ui| {
                     egui::Frame::new()
-                        .fill(Color32::from_rgb(60, 150, 62))
+                        .fill(Color32::from_rgb(56, 142, 60))
                         .inner_margin(egui::Margin::symmetric(8, 5))
                         .show(ui, |ui| {
-                            ui.set_min_width(369.0);
+                            ui.set_min_width(384.0);
                             ui.horizontal(|ui| {
                                 ui.label(
                                     egui::RichText::new("Tùy chọn gia tốc nền tham chiếu")
@@ -1767,8 +1777,8 @@ impl eframe::App for App {
                         false,
                         "Mặc định theo địa danh hành chính",
                     );
-                    ui.radio_value(&mut self.acceleration_custom, true, "Giá trị tùy chỉnh");
-                    group_box(ui, "Giá trị tùy chỉnh", |ui| {
+                    ui.radio_value(&mut self.acceleration_custom, true, "Giá trị tuỳ chỉnh");
+                    group_box(ui, "Giá trị tuỳ chỉnh", |ui| {
                         ui.set_min_width(345.0);
                         ui.add_enabled_ui(self.acceleration_custom, |ui| {
                             ui.radio_value(&mut self.acceleration_real, true, "Giá trị thực");
