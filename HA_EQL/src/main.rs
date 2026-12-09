@@ -10,7 +10,12 @@ use std::{
     time::{Duration, Instant},
 };
 
-const QC02_PATH: &str = r"C:\HA_TOOL\HA_CONFIG\QC022022 Default.txt";
+fn qc02_path() -> Result<PathBuf, String> {
+    std::env::current_exe()
+        .ok()
+        .and_then(|p| p.parent().map(|d| d.join("Assets").join("original").join("data").join("QC022022 Default.txt")))
+        .ok_or_else(|| "Không xác định được thư mục ứng dụng".to_owned())
+}
 const EMPTY_PROJECT: &str =
     include_str!("../../Resources/HA_EQL/Assets/original/data/forms/default-project.eql26");
 const SPECTRUM_TEMPLATE: &[u8] =
@@ -48,8 +53,9 @@ struct StructuralModel {
     modes: Vec<StructuralMode>,
 }
 fn locations() -> Result<(Vec<Province>, Vec<District>), String> {
-    let qc02 = fs::read_to_string(QC02_PATH)
-        .map_err(|e| format!("Không đọc được dữ liệu địa danh {QC02_PATH}: {e}"))?;
+    let path = qc02_path()?;
+    let qc02 = fs::read_to_string(&path)
+        .map_err(|e| format!("Không đọc được dữ liệu địa danh {}: {e}", path.display()))?;
     let (mut ps, mut ds, mut section) = (Vec::new(), Vec::new(), "");
     for line in qc02.lines() {
         let line = line.trim_start_matches('\u{feff}');
@@ -121,8 +127,8 @@ impl Default for App {
         Self {
             provinces,
             districts,
-            province: 1,
-            district: 1,
+            province: 56,
+            district: 667,
             soil: 2,
             consequence: 3,
             ductility: 0,
@@ -845,6 +851,9 @@ fn icon_button(
         ui.scope(|ui| {
             let visuals = &mut ui.style_mut().visuals.widgets;
             visuals.inactive.bg_fill = Color32::TRANSPARENT;
+            visuals.inactive.bg_stroke = egui::Stroke::NONE;
+            visuals.hovered.bg_stroke = egui::Stroke::NONE;
+            visuals.active.bg_stroke = egui::Stroke::NONE;
             visuals.hovered.bg_fill = Color32::from_rgb(221, 235, 247);
             visuals.active.bg_fill = Color32::from_rgb(191, 215, 234);
             visuals.inactive.corner_radius = egui::CornerRadius::same(2);
@@ -887,6 +896,23 @@ fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip:
             ui.ctx().open_url(egui::OpenUrl::new_tab(url));
         }
     }
+}
+fn label_cell(ui: &mut egui::Ui, text: &str) {
+    let (_, rect) = ui.allocate_space(egui::vec2(186.0, 27.0));
+    let mut child = ui.new_child(
+        egui::UiBuilder::new()
+            .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
+            .layout(egui::Layout::left_to_right(egui::Align::Center)),
+    );
+    child.label(text);
+}
+fn table_cell(ui: &mut egui::Ui, rect: egui::Rect, text: impl Into<egui::WidgetText>) {
+    let mut child = ui.new_child(
+        egui::UiBuilder::new()
+            .max_rect(rect.translate(egui::vec2(7.0, 0.0)))
+            .layout(egui::Layout::left_to_right(egui::Align::Center)),
+    );
+    child.label(text);
 }
 fn group_box(ui: &mut egui::Ui, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
     let frame = egui::Frame::new()
@@ -1021,6 +1047,7 @@ impl eframe::App for App {
                                 egui::RichText::new(format!("HA EQL - File = [{title}]"))
                                     .color(Color32::WHITE),
                             )
+                            .halign(egui::Align::LEFT)
                             .sense(egui::Sense::click_and_drag()),
                         );
                         if response.is_pointer_button_down_on()
@@ -1273,7 +1300,7 @@ impl eframe::App for App {
                         .num_columns(3)
                         .spacing([0., 0.])
                         .show(ui, |ui| {
-                            ui.add_sized([186., 27.], egui::Label::new("Tỉnh, thành phố"));
+                            label_cell(ui, "Tỉnh, thành phố");
                             let title = self
                                 .provinces
                                 .iter()
@@ -1304,7 +1331,7 @@ impl eframe::App for App {
                                     });
                             });
                             ui.label(""); ui.end_row();
-                            ui.add_sized([186., 27.], egui::Label::new("Quận, Huyện"));
+                            label_cell(ui, "Quận, Huyện");
                             let title = self
                                 .districts
                                 .iter()
@@ -1333,7 +1360,7 @@ impl eframe::App for App {
                                     });
                             });
                             ui.label(""); ui.end_row();
-                            ui.label("Loại phổ áp dụng");
+                            label_cell(ui, "Loại phổ áp dụng");
                             let mut spectrum = self.provinces
                                     .iter()
                                     .find(|p| p.id == self.province)
@@ -1347,13 +1374,13 @@ impl eframe::App for App {
                             });
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/danh-sach-tinh-thanh-moi","Danh sách tỉnh, thành phố");
                             ui.end_row();
-                            ui.add_sized([186., 27.], egui::Label::new("Loại nền đất"));
+                            label_cell(ui, "Loại nền đất");
                             if combo(ui, "soil", &mut self.soil, &SOILS) {
                                 self.results.clear();
                             }
                             info_button(ui,&self.icons,"https://ketcausoft.com/huong-dan/posts/loai-nen-dat-trong-thiet-ke-khang-chan?soft=3","Loại nền đất");
                             ui.end_row();
-                            ui.add_sized([186., 27.], egui::Label::new("Gia tốc nền"));
+                            label_cell(ui, "Gia tốc nền");
                             if ui
                                 .link(
                                     self.acceleration_g
@@ -1380,7 +1407,7 @@ impl eframe::App for App {
                         .num_columns(3)
                         .spacing([0., 0.])
                         .show(ui, |ui| {
-                            ui.add_sized([186., 27.], egui::Label::new("Cấp hậu quả công trình"));
+                            label_cell(ui, "Cấp hậu quả công trình");
                             ui.allocate_ui_with_layout(egui::vec2(189.,27.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
                                 ui.scope(|ui| {
                                     combo_style(ui);
@@ -1396,13 +1423,13 @@ impl eframe::App for App {
                             });
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/cap-hau-qua-cong-trinh-xay-dung","Cấp hậu quả công trình xây dựng");
                             ui.end_row();
-                            ui.add_sized([186., 27.], egui::Label::new("Cấp dẻo công trình"));
+                            label_cell(ui, "Cấp dẻo công trình");
                             if combo(ui, "ductility", &mut self.ductility, &DUCTILITIES) {
                                 self.results.clear();
                             }
                             ui.label("");
                             ui.end_row();
-                            ui.add_sized([186., 27.], egui::Label::new("Đặc điểm hệ kết cấu"));
+                            label_cell(ui, "Đặc điểm hệ kết cấu");
                             ui.allocate_ui_with_layout(egui::vec2(189.,27.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
                                 ui.add_enabled_ui(self.ductility > 0, |ui| {
                                     if combo(ui, "structural", &mut self.structural, &STRUCTURES) {self.results.clear();}
@@ -1410,7 +1437,7 @@ impl eframe::App for App {
                             });
                             ui.label("");
                             ui.end_row();
-                            ui.add_sized([186., 27.], egui::Label::new("Hệ số phản ánh dạng phá hoại, kw"));
+                            label_cell(ui, "Hệ số phản ánh dạng phá hoại, kw");
                             let kw_changed = ui
                                 .scope(|ui| {
                                     text_edit_style(ui);
@@ -1480,7 +1507,7 @@ impl eframe::App for App {
                             ("Thông số xác định phổ, TD", td, "s"),
                             ("Hệ số ứng xử, q", q, "-"),
                         ];
-                        let width = ui.available_width().max(380.0);
+                        let width = ui.available_width() - 20.0;
                         let column = (width - 190.0).max(120.0);
                         let value_width: f32 = 120.0;
                         let unit_width: f32 = 70.0;
@@ -1491,11 +1518,11 @@ impl eframe::App for App {
                             ui.set_min_width(width);
                             ui.horizontal(|ui| {
                                 let (_, rect) = ui.allocate_space(egui::vec2(column, 30.0));
-                                ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new("Thông số").halign(egui::Align::LEFT));
+                                table_cell(ui, rect, "Thông số");
                                 let (_, rect) = ui.allocate_space(egui::vec2(value_width, 30.0));
-                                ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new("Giá trị").halign(egui::Align::LEFT));
+                                table_cell(ui, rect, "Giá trị");
                                 let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 30.0));
-                                ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new("Đơn vị").halign(egui::Align::LEFT));
+                                table_cell(ui, rect, "Đơn vị");
                             });
                         });
                         for (name, value, unit) in rows {
@@ -1504,12 +1531,12 @@ impl eframe::App for App {
                                 ui.set_min_width(width);
                                 ui.horizontal(|ui| {
                                     let (_, rect) = ui.allocate_space(egui::vec2(column, 27.0));
-                                    ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new(name).halign(egui::Align::LEFT));
+                                    table_cell(ui, rect, name);
                                     let text = format!("{value:.4}").trim_end_matches('0').trim_end_matches('.').to_owned();
                                     let (_, rect) = ui.allocate_space(egui::vec2(value_width, 27.0));
-                                    ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new(text).halign(egui::Align::LEFT));
+                                    table_cell(ui, rect, text);
                                     let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 27.0));
-                                    ui.put(rect.translate(egui::vec2(7.0, 5.0)), egui::Label::new(unit).halign(egui::Align::LEFT));
+                                    table_cell(ui, rect, unit);
                                 });
                             });
                         }
