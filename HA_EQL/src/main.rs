@@ -1075,11 +1075,11 @@ impl eframe::App for App {
                     ui.set_min_height(30.0);
                     egui::MenuBar::new().ui(ui, |ui| {
                     ui.menu_button("File", |ui| {
-                    if ui.button("New").shortcut_text("Ctrl+N").clicked() {
+                    if ui.add(egui::Button::new("New").shortcut_text("Ctrl+N")).clicked() {
                         *self = Self::default();
                         ui.close();
                     }
-                    if ui.button("Open").shortcut_text("Ctrl+O").clicked() {
+                    if ui.add(egui::Button::new("Open").shortcut_text("Ctrl+O")).clicked() {
                         if let Some(p) = rfd::FileDialog::new()
                             .add_filter("EQL 2026", &["eql26"])
                             .pick_file()
@@ -1091,7 +1091,7 @@ impl eframe::App for App {
                         ui.close();
                     }
                     ui.separator();
-                    if ui.button("Save").shortcut_text("Ctrl+S").clicked() {
+                    if ui.add(egui::Button::new("Save").shortcut_text("Ctrl+S")).clicked() {
                         let path = self.path.clone().or_else(|| {
                             rfd::FileDialog::new()
                                 .add_filter("EQL 2026", &["eql26"])
@@ -1106,7 +1106,7 @@ impl eframe::App for App {
                         }
                         ui.close();
                     }
-                    if ui.button("Save As").shortcut_text("Ctrl+Shift+S").clicked() {
+                    if ui.add(egui::Button::new("Save As").shortcut_text("Ctrl+Shift+S")).clicked() {
                         if let Some(path) = rfd::FileDialog::new()
                             .add_filter("EQL 2026", &["eql26"])
                             .set_file_name("Untitled.eql26")
@@ -1120,7 +1120,7 @@ impl eframe::App for App {
                         ui.close();
                     }
                     ui.separator();
-                    if ui.button("Exit").shortcut_text("Alt+F4").clicked() {
+                    if ui.add(egui::Button::new("Exit").shortcut_text("Alt+F4")).clicked() {
                         ui.ctx().send_viewport_cmd(egui::ViewportCommand::Close);
                     }
                 });
@@ -1152,7 +1152,9 @@ impl eframe::App for App {
                     }
                     });
                 })
-                .response;
+                .response
+            })
+            .response;
             ui.painter().line_segment(
                 [menu_response.rect.left_bottom(), menu_response.rect.right_bottom()],
                 egui::Stroke::new(1.0, Color32::from_rgb(215, 221, 229)),
@@ -1246,6 +1248,8 @@ impl eframe::App for App {
                         }
                     })
                     .response;
+                })
+                .response;
             ui.painter().line_segment(
                 [toolbar_response.rect.left_bottom(), toolbar_response.rect.right_bottom()],
                 egui::Stroke::new(1.0, Color32::from_rgb(215, 225, 236)),
@@ -1253,7 +1257,7 @@ impl eframe::App for App {
         });
         egui::CentralPanel::default()
             .frame(
-                egui::Frame::central_panel().inner_margin(egui::Margin {
+                egui::Frame::central_panel(&ui.style()).inner_margin(egui::Margin {
                     left: 15,
                     right: 15,
                     top: 10,
@@ -1839,8 +1843,8 @@ fn main() -> eframe::Result {
                 .text_styles
                 .insert(egui::TextStyle::Button, egui::FontId::proportional(12.));
             cc.egui_ctx.set_style_of(egui::Theme::Light, style);
-            if let Some(root) = std::env::var_os("SystemRoot") {
-                if let Ok(bytes) = fs::read(PathBuf::from(root).join("Fonts/segoeui.ttf")) {
+            if let Some(root) = std::env::var_os("SystemRoot").map(PathBuf::from) {
+                if let Ok(bytes) = fs::read(root.join("Fonts/segoeui.ttf")) {
                     let mut fonts = egui::FontDefinitions::default();
                     fonts.font_data.insert(
                         "windows-ui".into(),
@@ -1851,7 +1855,7 @@ fn main() -> eframe::Result {
                         .get_mut(&egui::FontFamily::Proportional)
                         .unwrap()
                         .insert(0, "windows-ui".into());
-                    if let Ok(symbol_bytes) = fs::read(PathBuf::from(root).join("Fonts/seguisym.ttf")) {
+                    if let Ok(symbol_bytes) = fs::read(root.join("Fonts/seguisym.ttf")) {
                         fonts.font_data.insert(
                             "windows-ui-symbol".into(),
                             egui::FontData::from_owned(symbol_bytes).into(),
