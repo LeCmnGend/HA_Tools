@@ -878,7 +878,7 @@ fn combo(ui: &mut egui::Ui, id: &str, idx: &mut usize, labels: &[&str]) -> bool 
         combo_style(ui);
         egui::ComboBox::from_id_salt(id)
             .selected_text(labels[*idx])
-            .width(187.)
+            .width(178.)
             .height(25.)
             .truncate()
             .show_ui(ui, |ui| {
@@ -931,12 +931,24 @@ fn open_export_location(path: &Path) -> Result<(), String> {
         .map_err(|error| format!("Không thể mở thư mục kết quả: {error}"))
 }
 
+fn menu_button(ui: &mut egui::Ui, icon: Option<&egui::TextureHandle>, label: &str, shortcut: &str) -> egui::Response {
+    let button = match icon {
+        Some(icon) => egui::Button::image_and_text(
+            egui::Image::new(icon).fit_to_exact_size(egui::vec2(16., 16.)),
+            label,
+        ),
+        None => egui::Button::new(label),
+    };
+    ui.add(button.shortcut_text(shortcut))
+}
+
 fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip: &str) {
     if let Some(icon) = icons.get(9) {
         if ui
             .add_sized(
-                [24.0, 27.0],
-                egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(18., 18.)))
+                // Original info button: 20x20 at x=401, 3px after the 178px control.
+                [23.0, 20.0],
+                egui::Button::image(egui::Image::new(icon).fit_to_exact_size(egui::vec2(16., 16.)))
                     .frame(false),
             )
             .on_hover_text(tip)
@@ -947,7 +959,11 @@ fn info_button(ui: &mut egui::Ui, icons: &[egui::TextureHandle], url: &str, tip:
     }
 }
 fn label_cell(ui: &mut egui::Ui, text: &str) {
-    let (_, rect) = ui.allocate_space(egui::vec2(186.0, 27.0));
+    label_cell_h(ui, text, 27.0);
+}
+// Row height per original Auto row of the location grid (measured: pitch 30/28/26/28).
+fn label_cell_h(ui: &mut egui::Ui, text: &str, height: f32) {
+    let (_, rect) = ui.allocate_space(egui::vec2(188.0, height));
     let mut child = ui.new_child(
         egui::UiBuilder::new()
             .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
@@ -963,18 +979,34 @@ fn table_cell(ui: &mut egui::Ui, rect: egui::Rect, text: impl Into<egui::WidgetT
     );
     child.add(egui::Label::new(text).truncate());
 }
+// Header cell: 1px border on each column, like the original DataGridColumnHeader template.
+fn header_cell(ui: &mut egui::Ui, rect: egui::Rect, text: &str) {
+    table_cell(ui, rect, text);
+    ui.painter().rect_stroke(
+        rect,
+        0,
+        egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51)),
+        egui::StrokeKind::Inside,
+    );
+}
 fn group_box(ui: &mut egui::Ui, width: f32, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
+    group_box_h(ui, width, 0.0, title, contents);
+}
+// min_height = outer box height (0 = content height). Original: left-column "Tổng hợp" is a "*" row, so it fills the rest.
+fn group_box_h(ui: &mut egui::Ui, width: f32, min_height: f32, title: &str, contents: impl FnOnce(&mut egui::Ui)) {
     // Frame stroke is painted by hand at the column width: egui's Frame stroke drew
     // about 16px wider than the frame rect, overlapping the right column.
+    // Measured in original MainWindow: group content starts 27px below box top, ends 11px above box bottom.
     let frame = egui::Frame::new().inner_margin(egui::Margin {
         left: 11,
         right: 11,
-        top: 8,
-        bottom: 10,
+        top: 27,
+        bottom: 11,
     });
     let response = frame
         .show(ui, |ui| {
             ui.set_min_width((width - 22.0).max(0.0));
+            ui.set_min_height((min_height - 38.0).max(0.0));
             contents(ui);
         })
         .response;
@@ -991,7 +1023,7 @@ fn group_box(ui: &mut egui::Ui, width: f32, title: &str, contents: impl FnOnce(&
     let pos = response.rect.left_top() + egui::vec2(8.0, 0.0);
     let galley = ui.painter().layout_no_wrap(
         title.to_owned(),
-        egui::FontId::proportional(12.0),
+        egui::FontId::proportional(13.0),
         Color32::from_gray(34),
     );
     let rect = egui::Rect::from_min_size(
@@ -1004,9 +1036,9 @@ fn group_box(ui: &mut egui::Ui, width: f32, title: &str, contents: impl FnOnce(&
         galley,
         Color32::from_gray(34),
     );
-    // XAML GroupBox mặc định Margin="0,0,0,10"; hai bảng tổng hợp/kết quả ghi đè Margin="0".
+    // Measured gap between stacked boxes in original MainWindow: 5px (e.g. 280 -> 285, 484 -> 489).
     if title != "Tổng hợp các thông số" && title != "Kết quả tính toán" {
-        ui.add_space(10.0);
+        ui.add_space(5.0);
     }
 }
 // Exact path data from MaterialDesignThemes.Wpf.PackIconDataFactory used by the archived WPF view.
@@ -1078,6 +1110,8 @@ impl eframe::App for App {
                     "../../Resources/HA_EQL/Assets/embedded/assets/images/button/info-32.png"
                 ),
             ));
+            // Menu-only icon: original MenuItem Kind ContentSaveAdd, path data read from MaterialDesignThemes.Wpf.dll.
+            self.icons.push(wpf_icon(ctx,"save_as","M17 3H5C3.89 3 3 3.9 3 5V19C3 20.11 3.9 21 5 21H12.81C12.45 20.38 12.2 19.7 12.08 19L12 19C10.34 19 9 17.66 9 16S10.34 13 12 13C12.68 13 13.34 13.23 13.87 13.65C15 12.59 16.46 12 18 12C19.05 12 20.09 12.28 21 12.81V7L17 3M15 9H5V5H15V9M17 14V17H14V19H17V22H19V19H22V17H19V14H17Z","#094bac"));
         }
         egui::Panel::top("top").show(ui, |ui| {
             egui::Frame::new()
@@ -1099,15 +1133,24 @@ impl eframe::App for App {
                             .and_then(|p| p.file_name())
                             .map(|n| n.to_string_lossy().into_owned())
                             .unwrap_or_else(|| "Unsaved File".into());
-                        let response = ui.add_sized(
-                            [(ui.available_width() - 56.0).max(0.0), 20.0],
-                            egui::Label::new(
-                                egui::RichText::new(format!("EQL 2026 - File := [{title}]"))
-                                    .color(Color32::WHITE),
+                        // add_sized centers the label; allocate a left-aligned slot instead, as in the original title bar.
+                        let title_width = (ui.available_width() - 56.0).max(0.0);
+                        let response = ui
+                            .allocate_ui_with_layout(
+                                egui::vec2(title_width, 26.0),
+                                egui::Layout::left_to_right(egui::Align::Center),
+                                |ui| {
+                                    ui.add(
+                                        egui::Label::new(
+                                            egui::RichText::new(format!("HA EQL - File := [{title}]"))
+                                                .color(Color32::WHITE),
+                                        )
+                                        .truncate()
+                                        .sense(egui::Sense::click_and_drag()),
+                                    )
+                                },
                             )
-                            .halign(egui::Align::LEFT)
-                            .sense(egui::Sense::click_and_drag()),
-                        );
+                            .inner;
                         if response.is_pointer_button_down_on()
                             && ui.input(|i| i.pointer.primary_pressed())
                         {
@@ -1160,12 +1203,12 @@ impl eframe::App for App {
                     ui.set_min_height(30.0);
                     egui::MenuBar::new().ui(ui, |ui| {
                     ui.menu_button("File", |ui| {
-                    if ui.add(egui::Button::new("New").shortcut_text("Ctrl+N")).clicked() {
+                    if menu_button(ui, self.icons.first(), "New", "Ctrl+N").clicked() {
                         *self = Self::default();
                         self.notify(format!("Đã tạo mới\n{}", dotnet_now()), ToastKind::Success);
                         ui.close();
                     }
-                    if ui.add(egui::Button::new("Open").shortcut_text("Ctrl+O")).clicked() {
+                    if menu_button(ui, self.icons.get(1), "Open", "Ctrl+O").clicked() {
                         if let Some(p) = rfd::FileDialog::new()
                             .add_filter("EQL 2026", &["eql26"])
                             .pick_file()
@@ -1177,7 +1220,7 @@ impl eframe::App for App {
                         ui.close();
                     }
                     ui.separator();
-                    if ui.add(egui::Button::new("Save").shortcut_text("Ctrl+S")).clicked() {
+                    if menu_button(ui, self.icons.get(2), "Save", "Ctrl+S").clicked() {
                         let path = self.path.clone().or_else(|| {
                             rfd::FileDialog::new()
                                 .add_filter("EQL 2026", &["eql26"])
@@ -1192,7 +1235,7 @@ impl eframe::App for App {
                         }
                         ui.close();
                     }
-                    if ui.add(egui::Button::new("Save As").shortcut_text("Ctrl+Shift+S")).clicked() {
+                    if menu_button(ui, self.icons.get(10), "Save As", "Ctrl+Shift+S").clicked() {
                         if let Some(path) = rfd::FileDialog::new()
                             .add_filter("EQL 2026", &["eql26"])
                             .set_file_name("Untitled.eql26")
@@ -1361,7 +1404,7 @@ impl eframe::App for App {
                         .num_columns(3)
                         .spacing([0., 0.])
                         .show(ui, |ui| {
-                            label_cell(ui, "Tỉnh, thành phố");
+                            label_cell_h(ui, "Tỉnh, thành phố", 30.0);
                             let title = self
                                 .provinces
                                 .iter()
@@ -1372,7 +1415,7 @@ impl eframe::App for App {
                                 combo_style(ui);
                                 egui::ComboBox::from_id_salt("province")
                                     .selected_text(title)
-                                    .width(187.)
+                                    .width(178.)
                                     .height(25.)
                                     .show_ui(ui, |ui| {
                                     for p in &self.provinces {
@@ -1392,7 +1435,7 @@ impl eframe::App for App {
                                     });
                             });
                             ui.label(""); ui.end_row();
-                            label_cell(ui, "Quận, Huyện");
+                            label_cell_h(ui, "Quận, Huyện", 28.0);
                             let title = self
                                 .districts
                                 .iter()
@@ -1403,7 +1446,7 @@ impl eframe::App for App {
                                 combo_style(ui);
                                 egui::ComboBox::from_id_salt("district")
                                     .selected_text(title)
-                                    .width(187.)
+                                    .width(178.)
                                     .height(25.)
                                     .show_ui(ui, |ui| {
                                     for d in self
@@ -1421,7 +1464,7 @@ impl eframe::App for App {
                                     });
                             });
                             ui.label(""); ui.end_row();
-                            label_cell(ui, "Loại phổ áp dụng");
+                            label_cell_h(ui, "Loại phổ áp dụng", 26.0);
                             let mut spectrum = self.provinces
                                     .iter()
                                     .find(|p| p.id == self.province)
@@ -1430,18 +1473,18 @@ impl eframe::App for App {
                             ui.scope(|ui| {
                                 text_edit_style(ui);
                                 ui.add_enabled_ui(false, |ui| {
-                                    ui.add_sized([189.0, 27.0], egui::TextEdit::singleline(&mut spectrum));
+                                    ui.add_sized([178.0, 24.0], egui::TextEdit::singleline(&mut spectrum));
                                 });
                             });
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/danh-sach-tinh-thanh-moi","Danh sách tỉnh, thành phố");
                             ui.end_row();
-                            label_cell(ui, "Loại nền đất");
+                            label_cell_h(ui, "Loại nền đất", 28.0);
                             if combo(ui, "soil", &mut self.soil, &SOILS) {
                                 self.results.clear();
                             }
                             info_button(ui,&self.icons,"https://ketcausoft.com/huong-dan/posts/loai-nen-dat-trong-thiet-ke-khang-chan?soft=3","Loại nền đất");
                             ui.end_row();
-                            label_cell(ui, "Gia tốc nền");
+                            label_cell_h(ui, "Gia tốc nền", 25.0);
                             if ui
                                 .link(
                                     self.acceleration_g
@@ -1503,7 +1546,7 @@ impl eframe::App for App {
                                 .scope(|ui| {
                                     text_edit_style(ui);
                                     ui.add_enabled_ui(self.ductility > 0, |ui| {
-                                        ui.add_sized([187.0, 27.0], egui::TextEdit::singleline(&mut self.kw))
+                                        ui.add_sized([178.0, 24.0], egui::TextEdit::singleline(&mut self.kw))
                                     })
                                 })
                                 .inner
@@ -1554,7 +1597,8 @@ impl eframe::App for App {
                         self.results.clear();
                     }
                 });
-                group_box(&mut left, left_width, "Tổng hợp các thông số", |ui| {
+                let summary_height = left.available_height();
+                group_box_h(&mut left, left_width, summary_height, "Tổng hợp các thông số", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     // Cells are placed by exact width; item_spacing.x would add 16px per row.
                     ui.spacing_mut().item_spacing.x = 0.0;
@@ -1570,39 +1614,45 @@ impl eframe::App for App {
                             ("Thông số xác định phổ, TD", td, "s"),
                             ("Hệ số ứng xử, q", q, "-"),
                         ];
-                        let width = ui.available_width() - 9.0; // keep table inside the 420px group box (frame margin + stroke)
+                        // Original DataGrid sits at x=32 (5px right of the group content edge) and is 391 wide.
+                        egui::Frame::new()
+                            .inner_margin(egui::Margin { left: 5, right: 0, top: 0, bottom: 0 })
+                            .show(ui, |ui| {
+                        let width = ui.available_width();
                         let column = (width - 200.0).max(120.0);
                         let value_width: f32 = 120.0;
                         let unit_width: f32 = 80.0;
+                        // Original DataGrid: BorderThickness 0; each header cell has its own 1px border (kcs_datagridstyle.xaml).
                         egui::Frame::new()
                             .fill(Color32::from_rgb(235, 236, 240))
-                            .stroke(egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51)))
                             .show(ui, |ui| {
                             ui.set_min_width(width);
                             ui.horizontal(|ui| {
                                 let (_, rect) = ui.allocate_space(egui::vec2(column, 30.0));
-                                table_cell(ui, rect, "Thông số");
+                                header_cell(ui, rect, "Thông số");
                                 let (_, rect) = ui.allocate_space(egui::vec2(value_width, 30.0));
-                                table_cell(ui, rect, "Giá trị");
+                                header_cell(ui, rect, "Giá trị");
                                 let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 30.0));
-                                table_cell(ui, rect, "Đơn vị");
+                                header_cell(ui, rect, "Đơn vị");
                             });
                         });
+                        // Original DataGridRow: Height 30, Margin 0,2 => pitch 32.
                         for (name, value, unit) in rows {
-                            ui.add_space(4.0);
+                            ui.add_space(2.0);
                             egui::Frame::new().fill(Color32::from_rgb(200, 230, 200)).corner_radius(5).show(ui, |ui| {
                                 ui.set_min_width(width);
                                 ui.horizontal(|ui| {
-                                    let (_, rect) = ui.allocate_space(egui::vec2(column, 28.0));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(column, 30.0));
                                     table_cell(ui, rect, name);
                                     let text = format!("{value:.4}").trim_end_matches('0').trim_end_matches('.').to_owned();
-                                    let (_, rect) = ui.allocate_space(egui::vec2(value_width, 28.0));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(value_width, 30.0));
                                     table_cell(ui, rect, text);
-                                    let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 28.0));
+                                    let (_, rect) = ui.allocate_space(egui::vec2(unit_width, 30.0));
                                     table_cell(ui, rect, unit);
                                 });
                             });
                         }
+                            });
                     }
                 });
             }
@@ -1615,40 +1665,17 @@ impl eframe::App for App {
                     .layout(egui::Layout::top_down_justified(egui::Align::LEFT)),
             );
             {
-                let mode_labels: Vec<String> = self.model.as_ref().map(|m| (1..=m.modes.len()).map(|i| format!("Mode {i}")).collect()).unwrap_or_default();
                 group_box(&mut right, right_width, "Phương pháp tính toán", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
                     ui.spacing_mut().icon_width = 16.0;
                     ui.spacing_mut().icon_spacing = 5.0;
-                    for (i, label) in [
-                        "Tính giá trị phổ phản ứng",
-                        "Tĩnh lực ngang tương đương",
-                        "Phân tích phổ phản ứng dạng dao động",
-                    ]
-                    .iter()
-                    .enumerate()
-                    {
-                        ui.horizontal(|ui| {
-                            ui.set_min_height(30.0);
-                            if ui.radio_value(&mut self.method, i, *label).changed() {
-                                self.results.clear();
-                            }
-                            if i == 2 {
-                                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                    ui.add_enabled_ui(!mode_labels.is_empty(), |ui| {
-                                        egui::ComboBox::from_id_salt("cbo_mode")
-                                            .width(90.0)
-                                            .selected_text(mode_labels.get(self.mode).cloned().unwrap_or_default())
-                                            .show_ui(ui, |ui| {
-                                                for (k, label) in mode_labels.iter().enumerate() {
-                                                    ui.selectable_value(&mut self.mode, k, label.as_str());
-                                                }
-                                            });
-                                    });
-                                });
-                            }
-                        });
-                    }
+                    // Methods 2 and 3 (static force, modal analysis) dropped by user choice; they need the ETABS import.
+                    ui.horizontal(|ui| {
+                        ui.set_min_height(30.0);
+                        if ui.radio_value(&mut self.method, 0, "Tính giá trị phổ phản ứng").changed() {
+                            self.results.clear();
+                        }
+                    });
                 });
                 group_box(&mut right, right_width, "Kết quả tính toán", |ui| {
                     ui.spacing_mut().item_spacing.y = 0.0;
@@ -1781,7 +1808,7 @@ impl eframe::App for App {
                                 ui.add_sized(
                                     [150.0, 38.0],
                                     egui::Label::new(egui::RichText::new(&self.status)
-                                        .size(11.0)
+                                        .size(12.0)
                                         .color(Color32::WHITE))
                                         .wrap(),
                                 );
@@ -1821,14 +1848,18 @@ impl eframe::App for App {
                 .show(ui.ctx(), |ui| {
                     egui::Frame::new()
                         .fill(Color32::from_rgb(56, 142, 60))
-                        .inner_margin(egui::Margin::symmetric(8, 5))
+                        .inner_margin(egui::Margin::symmetric(8, 0))
                         .show(ui, |ui| {
                             ui.set_min_width(384.0);
-                            ui.horizontal(|ui| {
+                            // Original title row: Height=26, StackPanel VerticalAlignment=Center.
+                            ui.allocate_ui_with_layout(
+                                egui::vec2(384.0, 26.0),
+                                egui::Layout::left_to_right(egui::Align::Center),
+                                |ui| {
                                 ui.label(
                                     egui::RichText::new("Tùy chọn gia tốc nền tham chiếu")
                                         .color(Color32::WHITE)
-                                        .size(12.0),
+                                        .size(13.0),
                                 );
                                 ui.with_layout(
                                     egui::Layout::right_to_left(egui::Align::Center),
@@ -1846,7 +1877,8 @@ impl eframe::App for App {
                                         }
                                     },
                                 );
-                            });
+                                },
+                            );
                         });
                     ui.add_space(8.0);
                     ui.radio_value(
@@ -1961,10 +1993,10 @@ fn main() -> eframe::Result {
             style.visuals.selection.bg_fill = Color32::from_rgb(22, 143, 255);
             style
                 .text_styles
-                .insert(egui::TextStyle::Body, egui::FontId::proportional(12.));
+                .insert(egui::TextStyle::Body, egui::FontId::proportional(13.));
             style
                 .text_styles
-                .insert(egui::TextStyle::Button, egui::FontId::proportional(12.));
+                .insert(egui::TextStyle::Button, egui::FontId::proportional(13.));
             cc.egui_ctx.set_style_of(egui::Theme::Light, style);
             if let Some(root) = std::env::var_os("SystemRoot").map(PathBuf::from) {
                 if let Ok(bytes) = fs::read(root.join("Fonts/segoeui.ttf")) {
