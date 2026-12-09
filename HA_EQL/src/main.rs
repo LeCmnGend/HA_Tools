@@ -116,7 +116,20 @@ struct App {
     status: String,
     toast_seen: String,
     toast_started: Option<Instant>,
+    toast_kind: ToastKind,
     icons: Vec<egui::TextureHandle>,
+}
+#[derive(Clone, Copy)]
+enum ToastKind {
+    Success,
+    Error,
+    Warning,
+}
+impl App {
+    fn notify(&mut self, message: impl Into<String>, kind: ToastKind) {
+        self.status = message.into();
+        self.toast_kind = kind;
+    }
 }
 impl Default for App {
     fn default() -> Self {
@@ -149,6 +162,7 @@ impl Default for App {
             toast_seen: status.clone(),
             status,
             toast_started: None,
+            toast_kind: ToastKind::Success,
             icons: Vec::new(),
         }
     }
@@ -414,10 +428,11 @@ impl App {
         self.model = model;
         self.path = Some(path);
         self.results.clear();
-        self.status = match &self.model {
-            Some(m) => format!("Đã đọc {} tầng và {} mode", m.stories.len(), m.modes.len()),
-            None => "Đã đọc tệp; chưa có dữ liệu tầng và mode".into(),
+        let (message, kind) = match &self.model {
+            Some(m) => (format!("Đã đọc {} tầng và {} mode", m.stories.len(), m.modes.len()), ToastKind::Success),
+            None => ("Đã đọc tệp; chưa có dữ liệu tầng và mode".to_owned(), ToastKind::Warning),
         };
+        self.notify(message, kind);
         if self.method == 0 {
             self.calculate()?;
         }
@@ -1112,7 +1127,7 @@ impl eframe::App for App {
                             .pick_file()
                         {
                             if let Err(e) = self.load(p) {
-                                self.status = e;
+                                self.notify(e, ToastKind::Error);
                             }
                         }
                         ui.close();
@@ -1126,10 +1141,10 @@ impl eframe::App for App {
                                 .save_file()
                         });
                         if let Some(path) = path {
-                            self.status = match self.save(path) {
-                                Ok(()) => "Đã lưu tệp".into(),
-                                Err(e) => e,
-                            };
+                            match self.save(path) {
+                                Ok(()) => self.notify("Đã lưu tệp", ToastKind::Success),
+                                Err(e) => self.notify(e, ToastKind::Error),
+                            }
                         }
                         ui.close();
                     }
@@ -1139,10 +1154,10 @@ impl eframe::App for App {
                             .set_file_name("Untitled.eql26")
                             .save_file()
                         {
-                            self.status = match self.save(path) {
-                                Ok(()) => "Đã lưu tệp".into(),
-                                Err(e) => e,
-                            };
+                            match self.save(path) {
+                                Ok(()) => self.notify("Đã lưu tệp", ToastKind::Success),
+                                Err(e) => self.notify(e, ToastKind::Error),
+                            }
                         }
                         ui.close();
                     }
@@ -1204,7 +1219,7 @@ impl eframe::App for App {
                                 .pick_file()
                             {
                                 if let Err(e) = self.load(p) {
-                                    self.status = e;
+                                    self.notify(e, ToastKind::Error);
                                 }
                             }
                         }
@@ -1216,20 +1231,20 @@ impl eframe::App for App {
                                     .save_file()
                             });
                             if let Some(path) = path {
-                                self.status = match self.save(path) {
-                                    Ok(()) => "Đã lưu tệp".into(),
-                                    Err(e) => e,
-                                };
+                                match self.save(path) {
+                                    Ok(()) => self.notify("Đã lưu tệp", ToastKind::Success),
+                                    Err(e) => self.notify(e, ToastKind::Error),
+                                }
                             }
                         }
                         ui.add_space(4.0);
                         ui.separator();
                         ui.add_space(4.0);
                         if icon_button(ui, &self.icons, 3, "Run").clicked() {
-                            self.status = match self.calculate() {
-                                Ok(()) => "Đã tính phổ".into(),
-                                Err(e) => e,
-                            };
+                            match self.calculate() {
+                                Ok(()) => self.notify("Đã tính phổ", ToastKind::Success),
+                                Err(e) => self.notify(e, ToastKind::Error),
+                            }
                         }
                         if icon_button(ui, &self.icons, 4, "Xuất thuyết minh").clicked() {
                             if let Some(path) = rfd::FileDialog::new()
@@ -1237,15 +1252,13 @@ impl eframe::App for App {
                                 .set_file_name("10 04 Dong Dat.xlsx")
                                 .save_file()
                             {
-                                self.status = match self.export_spectrum(&path) {
+                                match self.export_spectrum(&path) {
                                     Ok(()) => match open_export_location(&path) {
-                                        Ok(()) => {
-                                            "Đã xuất thuyết minh phổ và mở thư mục kết quả".into()
-                                        }
-                                        Err(error) => error,
+                                        Ok(()) => self.notify("Đã xuất thuyết minh phổ và mở thư mục kết quả", ToastKind::Success),
+                                        Err(error) => self.notify(error, ToastKind::Error),
                                     },
-                                    Err(e) => e,
-                                };
+                                    Err(e) => self.notify(e, ToastKind::Error),
+                                }
                             }
                         }
                         if icon_button(ui, &self.icons, 5, "Copy số liệu").clicked() {
@@ -1258,9 +1271,9 @@ impl eframe::App for App {
                                         .collect::<Vec<_>>()
                                         .join("\n"),
                                 );
-                                self.status = "Đã sao chép".into();
+                                self.notify("Đã sao chép", ToastKind::Success);
                             } else {
-                                self.status = "Hãy tính giá trị phổ trước khi sao chép".into();
+                                self.notify("Hãy tính giá trị phổ trước khi sao chép", ToastKind::Warning);
                             }
                         }
                     })
@@ -1584,9 +1597,9 @@ impl eframe::App for App {
                                 .show(ui, |ui| {
                                     ui.horizontal(|ui| {
                                         let (_, rect) = ui.allocate_space(egui::vec2(col, 30.0));
-                                        ui.put(rect.translate(egui::vec2(6.0, 0.0)), egui::Label::new("Chu kỳ (s)"));
+                                        table_cell(ui, rect, "Chu kỳ (s)");
                                         let (_, rect) = ui.allocate_space(egui::vec2(col, 30.0));
-                                        ui.put(rect.translate(egui::vec2(6.0, 0.0)), egui::Label::new("Sd (m/s²)"));
+                                        table_cell(ui, rect, "Sd (m/s2)");
                                     });
                                 })
                                 .response;
@@ -1608,7 +1621,7 @@ impl eframe::App for App {
                                     .corner_radius(5).show(ui, |ui| {
                                         ui.horizontal(|ui| {
                                             let (_, rect) = ui.allocate_space(egui::vec2(col, 31.0));
-                                            ui.put(rect.translate(egui::vec2(8.0, 0.0)), egui::Label::new(format!("{t:.1}")));
+                                            table_cell(ui, rect, format!("{t:.1}"));
                                             let (_, rect) = ui.allocate_space(egui::vec2(col, 31.0));
                                             ui.put(
                                                 rect.translate(egui::vec2(8.0, 0.0)),
@@ -1640,7 +1653,7 @@ impl eframe::App for App {
                                     .zip(columns)
                                     {
                                         let (_, rect) = ui.allocate_space(egui::vec2(column, 30.0));
-                                        ui.put(rect.translate(egui::vec2(6.0, 0.0)), egui::Label::new(name));
+                                        table_cell(ui, rect, name);
                                     }
                                 });
                             })
@@ -1673,6 +1686,11 @@ impl eframe::App for App {
             .toast_started
             .map(|started| started.elapsed() < Duration::from_secs(3))
             .unwrap_or(false);
+        let (toast_fill, toast_glyph) = match self.toast_kind {
+            ToastKind::Success => (Color32::from_rgb(40, 167, 69), "✓"),
+            ToastKind::Error => (Color32::from_rgb(220, 53, 69), "✕"),
+            ToastKind::Warning => (Color32::from_rgb(255, 193, 7), "!"),
+        };
         if toast_active && !self.status.is_empty() {
             ui.ctx().request_repaint_after(Duration::from_millis(100));
             egui::Area::new(egui::Id::new("toast_stack"))
@@ -1680,7 +1698,7 @@ impl eframe::App for App {
                 .anchor(egui::Align2::RIGHT_TOP, egui::vec2(-5.0, 37.0))
                 .show(ui.ctx(), |ui| {
                     egui::Frame::new()
-                        .fill(Color32::from_rgb(23, 162, 184))
+                        .fill(toast_fill)
                         .corner_radius(5)
                         .inner_margin(egui::Margin {
                             left: 8,
@@ -1692,7 +1710,7 @@ impl eframe::App for App {
                             ui.set_min_width(200.0);
                             ui.set_min_height(48.0);
                             ui.horizontal(|ui| {
-                                ui.label(egui::RichText::new("i").strong().size(16.0).color(Color32::WHITE));
+                                ui.label(egui::RichText::new(toast_glyph).strong().size(16.0).color(Color32::WHITE));
                                 ui.add_space(10.0);
                                 ui.add_sized(
                                     [150.0, 38.0],
@@ -1722,7 +1740,8 @@ impl eframe::App for App {
                             ui.horizontal(|ui| {
                                 ui.label(
                                     egui::RichText::new("Tùy chọn gia tốc nền tham chiếu")
-                                        .color(Color32::WHITE),
+                                        .color(Color32::WHITE)
+                                        .size(12.0),
                                 );
                                 ui.with_layout(
                                     egui::Layout::right_to_left(egui::Align::Center),
@@ -1769,7 +1788,7 @@ impl eframe::App for App {
                     });
                     ui.add_space(12.0);
                     ui.horizontal(|ui| {
-                        ui.add_space(105.0);
+                        ui.add_space(115.0);
                         if ui
                             .add_sized(
                                 [72.0, 36.0],
@@ -1794,10 +1813,10 @@ impl eframe::App for App {
                                     self.acceleration_dialog = false;
                                     self.results.clear();
                                 } else {
-                                    self.status = "Gia tốc không hợp lệ".into();
+                                    self.notify("Gia tốc không hợp lệ", ToastKind::Warning);
                                 }
                             } else {
-                                self.status = "Gia tốc không hợp lệ".into();
+                                self.notify("Gia tốc không hợp lệ", ToastKind::Warning);
                             }
                         }
                         if ui
