@@ -105,6 +105,7 @@ struct App {
     regular_plan: bool,
     acceleration_g: Option<f64>,
     acceleration_dialog: bool,
+    kw_confirm: bool,
     acceleration_custom: bool,
     acceleration_real: bool,
     acceleration_input: String,
@@ -155,6 +156,16 @@ impl App {
         self.status = message.into();
         self.toast_kind = kind;
     }
+    /// Original: Kw < 0.5 asks for confirmation before calculating (decoded 13782).
+    fn kw_below_half(kw: &str) -> bool {
+        kw.trim().parse::<f64>().is_ok_and(|k| k.is_finite() && k > 0. && k < 0.5)
+    }
+    fn run_calculation(&mut self) {
+        match self.calculate() {
+            Ok(()) => self.notify(format!("Đã tính toán xong{}", dotnet_now()), ToastKind::Success),
+            Err(_) => self.notify(format!("Lỗi khi tính toán{}", dotnet_now()), ToastKind::Error),
+        }
+    }
 }
 impl Default for App {
     fn default() -> Self {
@@ -176,6 +187,7 @@ impl Default for App {
             regular_plan: true,
             acceleration_g: None,
             acceleration_dialog: false,
+            kw_confirm: false,
             acceleration_custom: false,
             acceleration_real: false,
             acceleration_input: "0.1".into(),
@@ -1273,9 +1285,12 @@ impl eframe::App for App {
                         ui.separator();
                         ui.add_space(4.0);
                         if icon_button(ui, &self.icons, 3, "Run").clicked() {
-                            match self.calculate() {
-                                Ok(()) => self.notify(format!("Đã tính toán xong{}", dotnet_now()), ToastKind::Success),
-                                Err(_) => self.notify(format!("Lỗi khi tính toán{}", dotnet_now()), ToastKind::Error),
+                            if self.model.is_none() {
+                                self.notify("Vui lòng đọc dữ liệu từ ETABS hoặc MDB", ToastKind::Error);
+                            } else if Self::kw_below_half(&self.kw) {
+                                self.kw_confirm = true;
+                            } else {
+                                self.run_calculation();
                             }
                         }
                         if icon_button(ui, &self.icons, 4, "Xuất thuyết minh").clicked() {
@@ -1771,6 +1786,28 @@ impl eframe::App for App {
                                 );
                             });
                         });
+                });
+        }
+        if self.kw_confirm {
+            egui::Window::new("EQL 2026")
+                .title_bar(false)
+                .collapsible(false)
+                .resizable(false)
+                .default_width(400.0)
+                .anchor(egui::Align2::CENTER_CENTER, egui::Vec2::ZERO)
+                .show(ui.ctx(), |ui| {
+                    ui.set_min_width(384.0);
+                    ui.label("Giá trị Kw đang nhập bé hơn 0.5, bạn có muốn tiếp tục ?");
+                    ui.horizontal(|ui| {
+                        if ui.button("Có").clicked() {
+                            self.kw_confirm = false;
+                            self.run_calculation();
+                        }
+                        if ui.button("Không").clicked() {
+                            self.kw_confirm = false;
+                            self.notify("Kiểm tra lại giá trị Kw", ToastKind::Error);
+                        }
+                    });
                 });
         }
         if self.acceleration_dialog {
