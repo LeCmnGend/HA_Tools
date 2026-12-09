@@ -1969,25 +1969,28 @@ public partial class MainWindow : Window
             return;
         }
 
+        // Overlay canvas spans every row and has no desired size, so the toast never pushes menu or toolbar rows.
+        var overlay = new Canvas { IsHitTestVisible = false };
+        Grid.SetRowSpan(overlay, Math.Max(1, root.RowDefinitions.Count));
+        Grid.SetColumnSpan(overlay, Math.Max(1, root.ColumnDefinitions.Count));
+        Panel.SetZIndex(overlay, 1000);
         var toast = new Border
         {
             Background = new SolidColorBrush(Color.FromRgb(40, 167, 69)),
             CornerRadius = new CornerRadius(4),
             Padding = new Thickness(14, 8, 14, 8),
-            Margin = new Thickness(0, 30, 5, 0),
-            HorizontalAlignment = HorizontalAlignment.Right,
-            VerticalAlignment = VerticalAlignment.Top,
-            IsHitTestVisible = false,
             Child = new TextBlock { Text = message, Foreground = Brushes.White, FontSize = 13 },
         };
-        Panel.SetZIndex(toast, 1000);
-        root.Children.Add(toast);
+        Canvas.SetRight(toast, 5);
+        Canvas.SetTop(toast, 30);
+        overlay.Children.Add(toast);
+        root.Children.Add(overlay);
 
         var timer = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(3) };
         timer.Tick += (_, _) =>
         {
             timer.Stop();
-            root.Children.Remove(toast);
+            root.Children.Remove(overlay);
         };
         timer.Start();
     }
