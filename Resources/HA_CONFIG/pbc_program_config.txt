@@ -1,1 +1,1 @@
-C:/HA_TOOL/HA_CONFIG/pbc_program_config.txt
+{"last_file":"F:\\hackathon-kcs\\HA_PBC\\.ai-context\\material-boundary-fixture-20261128.pbc25","input_unit":2,"isExport_SCT_VL":true}
