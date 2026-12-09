@@ -856,6 +856,11 @@ fn text_edit_style(ui: &mut egui::Ui) {
         egui::Stroke::new(1.0, Color32::from_rgb(51, 51, 51));
 }
 
+// Combo and text box text at 12 px, as in the original (the +1 global size made them wider than the original fields).
+fn box_font_12(ui: &mut egui::Ui) {
+    ui.style_mut().text_styles.insert(egui::TextStyle::Body, egui::FontId::proportional(12.0));
+    ui.style_mut().text_styles.insert(egui::TextStyle::Button, egui::FontId::proportional(12.0));
+}
 fn checkbox_style(ui: &mut egui::Ui) {
     let widgets = &mut ui.style_mut().visuals.widgets;
     widgets.inactive.bg_fill = Color32::WHITE;
@@ -971,6 +976,16 @@ fn label_cell_h(ui: &mut egui::Ui, text: &str, height: f32) {
             .layout(egui::Layout::left_to_right(egui::Align::Center)),
     );
     child.add(egui::Label::new(text).truncate());
+}
+// Label that must show in full: 12 px, same as original (183.4 px fits the 188 px slot; 13 px does not).
+fn label_cell_fit(ui: &mut egui::Ui, text: &str, height: f32) {
+    let (_, rect) = ui.allocate_space(egui::vec2(193.0, height));
+    let mut child = ui.new_child(
+        egui::UiBuilder::new()
+            .max_rect(rect.translate(egui::vec2(5.0, 0.0)))
+            .layout(egui::Layout::left_to_right(egui::Align::Center)),
+    );
+    child.add(egui::Label::new(egui::RichText::new(text).size(12.0)));
 }
 fn table_cell(ui: &mut egui::Ui, rect: egui::Rect, text: impl Into<egui::WidgetText>) {
     let mut child = ui.new_child(
@@ -1512,40 +1527,46 @@ impl eframe::App for App {
                         .num_columns(3)
                         .spacing([0., 0.])
                         .show(ui, |ui| {
-                            label_cell(ui, "Cấp hậu quả công trình");
-                            ui.allocate_ui_with_layout(egui::vec2(189.,27.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                            // Measured original Đặc điểm grid: combo tops 314/344/374/404, pitch 30 (not 27).
+                            label_cell_h(ui, "Cấp hậu quả công trình", 30.0);
+                            ui.allocate_ui_with_layout(egui::vec2(189.,30.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                                // Measured original: cboGamma 220 w86.5, txt_gamma 311.5 w86.5 (gap 5).
+                                ui.spacing_mut().item_spacing.x = 5.0;
                                 ui.scope(|ui| {
                                     combo_style(ui);
-                                    egui::ComboBox::from_id_salt("consequence").selected_text(CONSEQUENCES[self.consequence]).width(86.).height(25.).show_ui(ui,|ui|{for (i,label) in CONSEQUENCES.iter().enumerate(){if ui.selectable_value(&mut self.consequence,i,*label).changed(){self.results.clear();}}});
+                                    box_font_12(ui);
+                                    egui::ComboBox::from_id_salt("consequence").selected_text(CONSEQUENCES[self.consequence]).width(86.5).height(25.).show_ui(ui,|ui|{for (i,label) in CONSEQUENCES.iter().enumerate(){if ui.selectable_value(&mut self.consequence,i,*label).changed(){self.results.clear();}}});
                                 });
                                 let mut factor = [0.8, 1.0, 1.2, 1.4][self.consequence].to_string();
                                 ui.scope(|ui| {
                                     text_edit_style(ui);
+                                    box_font_12(ui);
                                     ui.add_enabled_ui(false, |ui| {
-                                        ui.add_sized([55.0, 27.0], egui::TextEdit::singleline(&mut factor));
+                                        ui.add_sized([86.5, 27.0], egui::TextEdit::singleline(&mut factor));
                                     });
                                 });
                             });
                             info_button(ui,&self.icons,"https://www.ketcausoft.com/huong-dan/posts/cap-hau-qua-cong-trinh-xay-dung","Cấp hậu quả công trình xây dựng");
                             ui.end_row();
-                            label_cell(ui, "Cấp dẻo công trình");
-                            if combo(ui, "ductility", &mut self.ductility, &DUCTILITIES) {
+                            label_cell_h(ui, "Cấp dẻo công trình", 30.0);
+                            if ui.scope(|ui| { box_font_12(ui); combo(ui, "ductility", &mut self.ductility, &DUCTILITIES) }).inner {
                                 self.results.clear();
                             }
                             ui.label("");
                             ui.end_row();
-                            label_cell(ui, "Đặc điểm hệ kết cấu");
-                            ui.allocate_ui_with_layout(egui::vec2(189.,27.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
+                            label_cell_h(ui, "Đặc điểm hệ kết cấu", 30.0);
+                            ui.allocate_ui_with_layout(egui::vec2(189.,30.),egui::Layout::left_to_right(egui::Align::Center),|ui| {
                                 ui.add_enabled_ui(self.ductility > 0, |ui| {
-                                    if combo(ui, "structural", &mut self.structural, &STRUCTURES) {self.results.clear();}
+                                    if ui.scope(|ui| { box_font_12(ui); combo(ui, "structural", &mut self.structural, &STRUCTURES) }).inner {self.results.clear();}
                                 });
                             });
                             ui.label("");
                             ui.end_row();
-                            label_cell(ui, "Hệ số phản ánh dạng phá hoại, kw");
+                            label_cell_fit(ui, "Hệ số phản ánh dạng phá hoại, kw", 30.0);
                             let kw_changed = ui
                                 .scope(|ui| {
                                     text_edit_style(ui);
+                                    box_font_12(ui);
                                     ui.add_enabled_ui(self.ductility > 0, |ui| {
                                         ui.add_sized([178.0, 24.0], egui::TextEdit::singleline(&mut self.kw))
                                     })
@@ -1562,14 +1583,20 @@ impl eframe::App for App {
                     let elevation_changed = ui
                         .scope(|ui| {
                             checkbox_style(ui);
+                            // Measured original: checkboxes at y=436 and 457 (pitch 21), x=32, left-aligned.
+                            ui.add_space(4.0);
                             ui.add_enabled_ui(self.ductility > 0, |ui| {
-                                ui.add_sized(
-                                    [ui.available_width(), 20.0],
-                                    egui::Checkbox::new(
-                                        &mut self.regular_elevation,
-                                        "Công trình đều đặn theo mặt đứng",
-                                    ),
+                                ui.allocate_ui_with_layout(
+                                    egui::vec2(ui.available_width(), 21.0),
+                                    egui::Layout::left_to_right(egui::Align::Min),
+                                    |ui| {
+                                        ui.add(egui::Checkbox::new(
+                                            &mut self.regular_elevation,
+                                            "Công trình đều đặn theo mặt đứng",
+                                        ))
+                                    },
                                 )
+                                .inner
                             })
                         })
                         .inner
@@ -1582,13 +1609,17 @@ impl eframe::App for App {
                         .scope(|ui| {
                             checkbox_style(ui);
                             ui.add_enabled_ui(self.ductility > 0, |ui| {
-                                ui.add_sized(
-                                    [ui.available_width(), 20.0],
-                                    egui::Checkbox::new(
-                                        &mut self.regular_plan,
-                                        "Công trình đều đặn theo mặt bằng",
-                                    ),
+                                ui.allocate_ui_with_layout(
+                                    egui::vec2(ui.available_width(), 21.0),
+                                    egui::Layout::left_to_right(egui::Align::Min),
+                                    |ui| {
+                                        ui.add(egui::Checkbox::new(
+                                            &mut self.regular_plan,
+                                            "Công trình đều đặn theo mặt bằng",
+                                        ))
+                                    },
                                 )
+                                .inner
                             })
                         })
                         .inner

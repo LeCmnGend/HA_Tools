@@ -1,0 +1,92 @@
+﻿MainWindow n=frmMain pos=0,0 size=830x866 fs=12 ff=Segoe UI
+  Grid n= pos=0,0 size=830x866 fs= ff=
+    Border n=borMain pos=5,5 size=820x856 fs= ff=
+      Grid n= pos=6,6 size=818x854 fs= ff=
+        Border n= pos=6,6 size=818x26 fs= ff=
+          Grid n= pos=6,6 size=818x26 fs= ff=
+            StackPanel n= pos=6,10 size=818x18 fs= ff=
+              Image n= pos=11,19 size=0x0 fs= ff=
+              TextBlock n=txt_Title pos=21,12 size=170x16 fs=12 ff=Segoe UI
+            StackPanel n= pos=774,6 size=50x26 fs= ff=
+              Button n= pos=774,9 size=20x20 fs=12 ff=Segoe UI
+              Button n= pos=799,9 size=20x20 fs=12 ff=Segoe UI
+        Border n= pos=6,32 size=818x30 fs= ff=
+          Menu n= pos=11,32 size=813x30 fs=12 ff=Segoe UI
+            MenuItem n= pos=11,32 size=30x30 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+              Separator n= pos= size=0x0 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+            MenuItem n= pos=41,32 size=58x30 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+              MenuItem n= pos= size=0x0 fs=12 ff=Segoe UI
+        ToolBarTray n= pos=6,62 size=818x35 fs= ff=
+          ToolBar n= pos=6,62 size=299x35 fs=12 ff=Segoe UI
+            Button n= pos=16,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=19,67 size=24x24 fs=12 ff=Segoe UI
+            Button n= pos=46,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=49,67 size=24x24 fs=12 ff=Segoe UI
+            Button n= pos=76,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=79,67 size=24x24 fs=12 ff=Segoe UI
+            Separator n= pos=108,66 size=1x26 fs=12 ff=Segoe UI
+            Button n= pos=111,65 size=6x28 fs=12 ff=Segoe UI
+              Image n= pos=114,79 size=0x0 fs= ff=
+            Button n=butImportMDB pos=117,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=120,67 size=24x24 fs=12 ff=Segoe UI
+            Separator n= pos=149,66 size=1x26 fs=12 ff=Segoe UI
+            Button n= pos=152,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=155,67 size=24x24 fs=12 ff=Segoe UI
+            Separator n= pos=184,66 size=1x26 fs=12 ff=Segoe UI
+            Button n= pos=187,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=190,67 size=24x24 fs=12 ff=Segoe UI
+            Separator n= pos=219,66 size=1x26 fs=12 ff=Segoe UI
+            Button n= pos=222,64 size=30x30 fs=12 ff=Segoe UI
+              PackIcon n= pos=225,67 size=24x24 fs=12 ff=Segoe UI
+            Separator n= pos=254,66 size=1x26 fs=12 ff=Segoe UI
+            Button n= pos=263,67 size=28x25 fs=12 ff=Segoe UI
+        Grid n= pos=16,107 size=798x743 fs= ff=
+          Grid n= pos=16,107 size=418x743 fs= ff=
+            GroupBox n= pos=16,107 size=418x173 fs=12 ff=Segoe UI
+              Grid n= pos=32,134 size=391x135 fs= ff=
+                TextBlock n= pos=32,141 size=183x16 fs=12 ff=Segoe UI
+                ComboBox n=cboTinhThanhPho pos=220,136 size=178x25 fs=12 ff=Segoe UI
+                TextBlock n= pos=32,171 size=183x16 fs=12 ff=Segoe UI
+                ComboBox n=cboQuanHuyen pos=220,166 size=178x25 fs=12 ff=Segoe UI
+                TextBlock n= pos=32,198 size=183x16 fs=12 ff=Segoe UI
+                TextBox n=txt_loaipho pos=220,194 size=178x24 fs=12 ff=Segoe UI
+                TextBlock n= pos=32,225 size=183x16 fs=12 ff=Segoe UI
+                Button n= pos=401,196 size=20x20 fs=12 ff=Segoe UI
+                ComboBox n=cboLoaiNenDat pos=220,220 size=178x25 fs=12 ff=Segoe UI
+                Button n= pos=401,223 size=20x20 fs=12 ff=Segoe UI
+                TextBlock n= pos=32,250 size=183x16 fs=12 ff=Segoe UI
+                Button n= pos=401,248 size=20x20 fs=12 ff=Segoe UI
+                Button n=butSet_Agr pos=219,248 size=179x21 fs=12 ff=Segoe UI
+            GroupBox n= pos=16,285 size=418x199 fs=12 ff=Segoe UI
+              Grid n= pos=32,312 size=391x161 fs= ff=
+                TextBlock n= pos=32,319 size=183x16 fs=12 ff=Segoe UI
+                Grid n= pos=215,312 size=183x30 fs= ff=
+                  ComboBox n=cboGamma pos=220,314 size=87x25 fs=12 ff=Segoe UI
+                  TextBox n=txt_gamma pos=312,314 size=87x25 fs=12 ff=Segoe UI
+                Button n= pos=401,317 size=20x20 fs=12 ff=Segoe UI
+                TextBlock n= pos=32,349 size=183x16 fs=12 ff=Segoe UI
+                ComboBox n=cboCapDeo pos=220,344 size=178x25 fs=12 ff=Segoe UI
+                TextBlock n=lblDacDiemKetCau pos=32,379 size=183x16 fs=12 ff=Segoe UI
+                ComboBox n=cboDacDiemKetCau pos=220,374 size=178x25 fs=12 ff=Segoe UI
+                TextBlock n=lblKw pos=32,408 size=183x16 fs=12 ff=Segoe UI
+                TextBox n=txtKw pos=220,404 size=178x24 fs=12 ff=Segoe UI
+                CheckBox n=chkDeu_Dan_Theo_Mat_Dung pos=32,436 size=366x16 fs=12 ff=Segoe UI
+                CheckBox n=chkDeu_Dan_Theo_Mat_Bang pos=32,457 size=366x16 fs=12 ff=Segoe UI
+            GroupBox n= pos=16,489 size=418x356 fs=12 ff=Segoe UI
+              DataGrid n=dataPARAMETER pos=32,516 size=391x318 fs=13 ff=Segoe UI
+          Grid n= pos=444,107 size=370x743 fs= ff=
+            GroupBox n= pos=444,107 size=370x128 fs=12 ff=Segoe UI
+              Grid n= pos=460,134 size=343x90 fs= ff=
+                RadioButton n=radMETHOD_Gia_Tri_Pho pos=460,136 size=338x25 fs=12 ff=Segoe UI
+                RadioButton n=radMETHOD_Tinh_Luc pos=460,166 size=338x25 fs=12 ff=Segoe UI
+                StackPanel n= pos=460,194 size=343x30 fs= ff=
+                  RadioButton n=radMETHOD_Phan_Tich_Pho pos=460,196 size=233x25 fs=12 ff=Segoe UI
+                  ComboBox n=cboMode pos=703,196 size=90x25 fs=12 ff=Segoe UI
+            GroupBox n= pos=444,240 size=370x605 fs=12 ff=Segoe UI
+              DataGrid n=data_tinhtoan pos=460,267 size=343x567 fs=13 ff=Segoe UI

@@ -1,0 +1,24 @@
+﻿vSet_Agr n= pos=0,0 size=400x304 fs=12
+  Grid n= pos=0,0 size=400x304 fs=
+    Border n=borMain pos=5,5 size=390x294 fs=
+      Grid n= pos=6,6 size=388x292 fs=
+        Border n= pos=6,6 size=388x26 fs=
+          Grid n= pos=6,6 size=388x26 fs=
+            StackPanel n= pos=6,10 size=388x18 fs=
+              Image n= pos=16,10 size=18x18 fs=
+              TextBlock n=lblForm_Title pos=44,12 size=173x16 fs=12
+            StackPanel n= pos=369,9 size=20x20 fs=
+              Button n= pos=369,9 size=20x20 fs=12
+        Grid n= pos=16,42 size=368x166 fs=
+          RadioButton n=radDefault pos=16,45 size=363x16 fs=12
+          RadioButton n=radUserValue pos=16,73 size=368x16 fs=12
+          GroupBox n= pos=16,99 size=368x109 fs=12
+            Grid n= pos=32,126 size=341x71 fs=
+              RadioButton n=radRealValue pos=32,128 size=336x16 fs=12
+              RadioButton n=radGiaTriQuyDoi pos=32,149 size=336x16 fs=12
+              StackPanel n= pos=32,168 size=341x29 fs=
+                TextBlock n= pos=32,174 size=32x16 fs=12
+                TextBox n=txtValue pos=69,170 size=100x24 fs=12
+        StackPanel n= pos=131,240 size=137x36 fs=
+          Button n= pos=131,240 size=72x36 fs=12
+          Button n= pos=209,240 size=60x36 fs=12
