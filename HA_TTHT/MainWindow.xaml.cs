@@ -291,7 +291,7 @@ public partial class MainWindow : Window
                 if (selected is not null)
                 {
                     if (!ShowConstructionEditor(selected.Name, selected.Data, isWall: false)) return;
-                    _slabRows[selectedIndex] = new SlabRow(selected.Data);
+                    selected.Refresh();
                     SlabListBox.SelectedIndex = selectedIndex;
                     MarkProjectModified();
                     SetStatus($"Đã sửa sàn: {ReadString(selected.Data, "Name")}");
@@ -323,7 +323,7 @@ public partial class MainWindow : Window
             var index = SlabListBox.SelectedIndex;
             if (ShowConstructionEditor(selected.Name, selected.Data, isWall: false))
             {
-                _slabRows[index] = new SlabRow(selected.Data);
+                selected.Refresh();
                 SlabListBox.SelectedIndex = index;
             }
             e.Handled = true;
@@ -370,7 +370,7 @@ public partial class MainWindow : Window
                 if (selected is not null)
                 {
                     if (!ShowConstructionEditor(selected.Name, selected.Data, isWall: true)) return;
-                    _wallRows[selectedIndex] = new WallRow(selected.Data);
+                    selected.Refresh();
                     WallListBox.SelectedIndex = selectedIndex;
                     MarkProjectModified();
                     SetStatus($"Đã sửa tường: {ReadString(selected.Data, "Name")}");
@@ -402,7 +402,7 @@ public partial class MainWindow : Window
             var index = WallListBox.SelectedIndex;
             if (ShowConstructionEditor(selected.Name, selected.Data, isWall: true))
             {
-                _wallRows[index] = new WallRow(selected.Data);
+                selected.Refresh();
                 WallListBox.SelectedIndex = index;
             }
             e.Handled = true;
@@ -660,6 +660,23 @@ public partial class MainWindow : Window
                 // Start the totals row exactly where the DataGrid's first column starts, so each total sits under its column.
                 var innerLeft = grid.TranslatePoint(new Point(grid.BorderThickness.Left + grid.Padding.Left, 0), totalFrame).X - totalFrame.BorderThickness.Left;
                 totals.Margin = new Thickness(Math.Max(0, innerLeft), 0, 0, 0);
+                AlignTotalText(standardTotal, 4, 2);
+                AlignTotalText(designTotal, 5, 3);
+            }
+            // Cell text padding comes from the DataGrid style, so take the x of a real row value instead of a guessed margin.
+            void AlignTotalText(TextBlock text, int columnIndex, int totalsColumn)
+            {
+                if (rows.Count == 0 || grid.Columns[columnIndex].GetCellContent(rows[0]) is not FrameworkElement cell)
+                {
+                    return;
+                }
+                var cellLeft = cell.TranslatePoint(new Point(0, 0), totalFrame).X;
+                var columnLeft = totals.TranslatePoint(new Point(totals.ColumnDefinitions.Take(totalsColumn).Sum(column => column.ActualWidth), 0), totalFrame).X;
+                var left = Math.Max(0, cellLeft - columnLeft);
+                if (Math.Abs(text.Margin.Left - left) > 0.1)
+                {
+                    text.Margin = new Thickness(left, 0, 0, 0);
+                }
             }
             grid.LayoutUpdated += (_, _) => AlignTotals();
             void RefreshTotals()
@@ -972,6 +989,39 @@ public partial class MainWindow : Window
         SetStatus("Đã đổi thứ tự danh sách tường.");
     }
 
+    private void EditStory()
+    {
+        var selectedIndex = HeightGrid.SelectedIndex;
+        if (HeightGrid.SelectedItem is not StoryRow selected)
+        {
+            return;
+        }
+
+        var story = PromptForStory("Sửa tầng", selected);
+        if (story is null)
+        {
+            return;
+        }
+
+        selected.Data["Height"] = story.Height;
+        selected.Data["HSLoMoCua"] = story.HSLoMoCua;
+        selected.Refresh();
+        HeightGrid.SelectedIndex = selectedIndex;
+        MarkProjectModified();
+        SetStatus("Đã sửa thông tin tầng.");
+    }
+
+    private void HeightGrid_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+    {
+        if (e.OriginalSource is DependencyObject source &&
+            ItemsControl.ContainerFromElement(HeightGrid, source) is DataGridRow &&
+            HeightGrid.SelectedItem is StoryRow)
+        {
+            EditStory();
+            e.Handled = true;
+        }
+    }
+
     private void StoryAction_Click(object sender, RoutedEventArgs e)
     {
         if (sender is not Button button || button.Tag is not string action)
@@ -1007,21 +1057,7 @@ public partial class MainWindow : Window
                 }
                 break;
             case "Edit":
-                if (selected is not null)
-                {
-                    var story = PromptForStory("Sửa tầng", selected);
-                    if (story is null)
-                    {
-                        return;
-                    }
-
-                    selected.Data["Height"] = story.Height;
-                    selected.Data["HSLoMoCua"] = story.HSLoMoCua;
-                    _storyRows[selectedIndex] = new StoryRow(selected.Data);
-                    HeightGrid.SelectedIndex = selectedIndex;
-                    MarkProjectModified();
-                    SetStatus("Đã sửa thông tin tầng.");
-                }
+                EditStory();
                 break;
             case "Delete":
                 if (selected is not null)
@@ -1925,6 +1961,37 @@ public partial class MainWindow : Window
         return SaveProjectToPath(_projectPath!);
     }
 
+    // Matches HA PBC ToastManager.Show: green success toast, top-right, 3 seconds, no input capture.
+    private void ShowSaveToast(string message)
+    {
+        if (Content is not Grid root)
+        {
+            return;
+        }
+
+        var toast = new Border
+        {
+            Background = new SolidColorBrush(Color.FromRgb(40, 167, 69)),
+            CornerRadius = new CornerRadius(4),
+            Padding = new Thickness(14, 8, 14, 8),
+            Margin = new Thickness(0, 30, 5, 0),
+            HorizontalAlignment = HorizontalAlignment.Right,
+            VerticalAlignment = VerticalAlignment.Top,
+            IsHitTestVisible = false,
+            Child = new TextBlock { Text = message, Foreground = Brushes.White, FontSize = 13 },
+        };
+        Panel.SetZIndex(toast, 1000);
+        root.Children.Add(toast);
+
+        var timer = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(3) };
+        timer.Tick += (_, _) =>
+        {
+            timer.Stop();
+            root.Children.Remove(toast);
+        };
+        timer.Start();
+    }
+
     private bool SaveProjectToPath(string path)
     {
         try
@@ -1937,6 +2004,7 @@ public partial class MainWindow : Window
             _projectPath = path;
             SetProjectModified(false);
             SetStatus($"Đã lưu: {Path.GetFileName(path)}");
+            ShowSaveToast("Đã lưu!");
             return true;
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException)
@@ -3940,17 +4008,28 @@ public partial class MainWindow : Window
         public double CalculatedLoad => ReadDouble(Data, "TaiTinhToan");
     }
 
-    private sealed record SlabRow(JsonObject Data)
+    // Rows raise PropertyChanged like the original PropertyChangedBase view models, so the list refreshes on edit.
+    private abstract class DataRow(JsonObject data) : INotifyPropertyChanged
+    {
+        public JsonObject Data { get; } = data;
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+
+        // Empty property name tells WPF that every bound property changed.
+        public void Refresh() => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(string.Empty));
+    }
+
+    private sealed class SlabRow(JsonObject data) : DataRow(data)
     {
         public string Name => Data["Name"]?.GetValue<string>() ?? "";
     }
 
-    private sealed record WallRow(JsonObject Data)
+    private sealed class WallRow(JsonObject data) : DataRow(data)
     {
         public string Name => Data["Name"]?.GetValue<string>() ?? "";
     }
 
-    private sealed record StoryRow(JsonObject Data)
+    private sealed class StoryRow(JsonObject data) : DataRow(data)
     {
         public double Height => ReadDouble(Data, "Height");
         public double HSLoMoCua => ReadDouble(Data, "HSLoMoCua");

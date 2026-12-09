@@ -481,7 +481,7 @@
                   <Button Style="{StaticResource MoveActionButton}" Content="↑" ToolTip="Đưa tầng lên" Tag="Up" Click="StoryAction_Click" />
                   <Button Style="{StaticResource MoveActionButton}" Content="↓" ToolTip="Đưa tầng xuống" Tag="Down" Click="StoryAction_Click" />
                 </StackPanel>
-                <DataGrid x:Name="HeightGrid" Grid.Row="1" AutoGenerateColumns="False" HeadersVisibility="Column" IsReadOnly="True" CanUserAddRows="False" CanUserResizeColumns="False" CanUserReorderColumns="False" CanUserSortColumns="False" Margin="5" Background="#EEEEEE" BorderBrush="#DDDDDD" BorderThickness="1" GridLinesVisibility="None" RowHeaderWidth="0" FontSize="12">
+                <DataGrid x:Name="HeightGrid" Grid.Row="1" AutoGenerateColumns="False" HeadersVisibility="Column" IsReadOnly="True" CanUserAddRows="False" CanUserResizeColumns="False" CanUserReorderColumns="False" CanUserSortColumns="False" Margin="5" Background="#EEEEEE" BorderBrush="#DDDDDD" BorderThickness="1" GridLinesVisibility="None" RowHeaderWidth="0" FontSize="12" MouseDoubleClick="HeightGrid_MouseDoubleClick">
                   <DataGrid.ColumnHeaderStyle>
                     <Style TargetType="DataGridColumnHeader">
                       <Setter Property="Height" Value="30" />

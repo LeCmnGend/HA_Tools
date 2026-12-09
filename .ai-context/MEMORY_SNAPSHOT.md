@@ -4,7 +4,7 @@ authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_
 active_task: TTHT UI review
 status: PARTIAL
 next_step: Review the deployed UI and dialog behavior
-updated_at: 2026-12-09T18:08:45+07:00
+updated_at: 2026-12-09T18:23:29+07:00
 updated_by: claude
 NOW: HA TTHT source audit continues; no build or deploy in current pass.
 DECISIONS: Remove KSM; require evidence before closing unknown behavior.

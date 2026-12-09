@@ -50,3 +50,7 @@ Desktop.ini
 .ai-context/.tmemory/
 **/__pycache__/
 *.py[cod]
+
+# Local 7z backups kept outside git
+/HA_CONFIG.7z
+/HA_CTK_lisp.7z
