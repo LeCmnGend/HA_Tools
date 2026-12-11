@@ -20,6 +20,11 @@ clients: Claude=CLAUDE.md; Codex+Muse=AGENTS.md (shared); other clients declare 
 - Evidence files are not part of this Git repository. `git pull` brings this rule, not the files; copy the evidence folder between machines separately.
 - Evidence restored from commit `13e1211` (2295 TMT files) now lives only in `D:\hackaton-kcs\.ai-context\evidence\` on the work machine (DECISION ha-evidence-location-keep-current, 2026-12-09).
 
+## Required working modes (user instruction 2026-12-10)
+- Before project work, and again after session compaction or client restart, each client must check that `brainstorming`, `caveman`, `context-mode`, and `ponytail` at `full` level are available and active for that client's environment. Read the applicable skill instructions and follow them within the user's requested scope; use context-mode tools for large outputs when available.
+- Do not claim that a mode, plugin, or hook is active merely because its files exist. Check the actual client capabilities and report missing or failing components; apply the user's existing authorization for necessary installation or repair. When a client does not support a named skill or plugin, report that limitation and apply the corresponding working principles where possible.
+- Preserve the user's direct instructions and higher-priority rules. This requirement does not itself authorize builds, deployment, extra confirmation requests, or stopping work early. An explicit later user instruction may change the active modes.
+
 ## Resource editing (all clients)
 ! @resources All apps/AI clients editing, creating, exporting, or replacing HA Tools resource assets MUST use `F:\HA TOOLS\Resources` as the canonical source directory. Save resource changes there; do not use the legacy `F:\Resources` directory or another project-local resource folder. In Git, this is `<project-root>\Resources`. Applies to XAML forms, images, drawings, CUIX/MNR, configuration/templates, and other static assets; source code remains in its source project folder.
 
