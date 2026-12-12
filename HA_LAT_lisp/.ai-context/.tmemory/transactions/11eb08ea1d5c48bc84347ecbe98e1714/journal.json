@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c3b42e9c2d751e2aaa5d383555903a95d3486c8c0475826954f58646e2c58c42",
+    "CURRENT_HANDOVER.md": "29f3851ea4dc5213b5bdc58673d448111501cfd30fad8df24b48ec03a25c7740",
+    "MEMORY_SNAPSHOT.md": "3db0d8393fe17800a0cfa2358bc66f5899f44cf96ca1156d93efe1cfabb1c9c1",
+    "OPEN_PROBLEMS.md": "c11d9a01d735a768222c1b5084dc33004c4a509af7497c9ca5fbf0c30739faaa",
+    "STATE.json": "1b76686ea4504c6187247e482793367e16dccecdaec8da339ec259cd1069026a",
+    "WORK_LOG.md": "b628ff81158f83f55a6d11c4563a7f79737979d12b5fca3fe50e11565593efbe"
+  },
+  "approval_reason": "Correct body inspection versus live invocation provenance and retain the bounded opening-length fallback",
+  "before": {
+    "CHECKPOINT.json": "d87d9f0bbf99e740faaeb47fa6426a00d877cd86b5d8328e2b8a7abcb2744cc5",
+    "CURRENT_HANDOVER.md": "ed0a250243fa005421033e3fc64e9b2a8759a0aa7982e81c98a5178eb6240127",
+    "MEMORY_SNAPSHOT.md": "4ee693fe0f789f8e8a7faf4e2e525afd88d4ea46085c074a78793de8390b7c94",
+    "OPEN_PROBLEMS.md": "0cfde908dab7e736980e74830972d47efcf87541f43a61586d1d35c8e6e55bf0",
+    "STATE.json": "c5ee106f57e736db7097200b2dafa8e0a79ca0aeb02339cae8a1129e038e84d4",
+    "WORK_LOG.md": "a6d1f3e27b3b1a261b376e362855639761c971069c7c3b1534beee614d7c2c84"
+  },
+  "created_at": "2026-12-12T20:29:33+07:00",
+  "event_id": "ha-lat-round-body-invocation-correction-20261212",
+  "finished_at": "2026-12-12T20:29:33+07:00",
+  "status": "COMMITTED",
+  "token": "11eb08ea1d5c48bc84347ecbe98e1714"
+}

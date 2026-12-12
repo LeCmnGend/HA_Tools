@@ -1,4 +1,5 @@
-NOW: Same-hash KCS_Round 06001579 outputs 0. The deployed HA_LAT net48 build created an AcDbPolyline whose HOANGVAN XData begins `1^0^150^220^400^0^150` and ends with five empty modification fields.
-NOW: AutoCAD 2024 exposed the complete HA_LAT main control tree and the test entity/XData were read back through COM. The CTK statistics selection flow did not complete; original geometry, XData semantics, labels, quantities, L3, grouping, and full runtime parity remain OPEN or bounded assumptions.
-NOW: The disposable unsaved Drawing1 test was discarded and AutoCAD was closed. Runtime report: parent evidence `evidence/HA_LAT/draw-round-runtime-20261212.md`.
-NEXT: Resolve exact-source gaps for Draw/XData/CTK, locate a valid same-hash XData fixture if available, then repeat the statistics path and update the KCS dictionary only when source evidence changes.
+NOW: HA_LAT Release net48 rebuilt with 0 warnings and 0 errors; all six output files were overwrite-copied to `C:\HA_TOOL\HA_LAT_lisp` and SHA-256 compared against the build output.
+NOW: The deployed source uses nearest-10 opening length only as an explicit ASSUMPTION. Same-hash KCS_Round body inspection is not a live call; Draw_Lanh_To reachability and XData field-2 mapping remain OPEN.
+NOW: AutoCAD runtime test of this build is pending. Existing report covers the prior deployed build; its KCS_Round wording still needs append-only correction.
+NOW: Canonical `dsg.md` correction remains blocked: parent tMemory is BLOCKED by missing `.ai-context/WORK_LOG.md`, and Dropbox was indexing 94 files.
+NEXT: Open AutoCAD 2024, verify the deployed UI and test draw/XData/grouping/CTK on a disposable drawing; update the canonical shared record when parent memory and sync gates clear.

@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-12T20:04:15+07:00",
-  "last_event_id": "ha-lat-autocad-runtime-draw-xdata-20261212",
+  "created_at": "2026-12-12T20:30:55+07:00",
+  "last_event_id": "ha-lat-assumption-fallback-build-deploy-20261212",
   "manifest": {
     "AGENTS.md": {
       "sha256": "42d6ba1d1d8c4ce5216cbbfa3a10d1c3cde6fbf350bd3d60d1c4ab3c5caa1434",
@@ -11,35 +11,35 @@
       "size": 763
     },
     "CURRENT_HANDOVER.md": {
-      "sha256": "ed0a250243fa005421033e3fc64e9b2a8759a0aa7982e81c98a5178eb6240127",
-      "size": 863
+      "sha256": "f4ac7699043c3c3ff20c2e43d0e52356284af02e1b010dc9d0ccebc4051f32c9",
+      "size": 883
     },
     "DECISIONS.md": {
       "sha256": "e711bfa94468ea67dc7c5acdc429d2ddaba601bc30dda4cbd4456719ed3fe387",
       "size": 2278
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "4ee693fe0f789f8e8a7faf4e2e525afd88d4ea46085c074a78793de8390b7c94",
-      "size": 3494
+      "sha256": "46835cd0716c2e4f2ee8b87772d89dbe4a1fae51c89386c231b213892dde04cf",
+      "size": 3554
     },
     "OPEN_PROBLEMS.md": {
-      "sha256": "0cfde908dab7e736980e74830972d47efcf87541f43a61586d1d35c8e6e55bf0",
-      "size": 1621
+      "sha256": "c11d9a01d735a768222c1b5084dc33004c4a509af7497c9ca5fbf0c30739faaa",
+      "size": 2614
     },
     "PROTOCOL.md": {
       "sha256": "a876ce03b031f386a82f8971405cda8c37892515d1840430ee5173dbec83a18b",
       "size": 50993
     },
     "STATE.json": {
-      "sha256": "c5ee106f57e736db7097200b2dafa8e0a79ca0aeb02339cae8a1129e038e84d4",
-      "size": 582
+      "sha256": "c793a354b2687cbaa8c246078606c140b4debbba5c09a998f418bdf6da409275",
+      "size": 593
     },
     "WORK_LOG.md": {
-      "sha256": "d17ea723e5e39c96823b3a315e06403bbb85e6b325ce837722ea42f18f144429",
-      "size": 75329
+      "sha256": "15f61ae636379cddc89caaf83b38c3734027df7ac8e72174fb77ae6775d30504",
+      "size": 76766
     }
   },
   "protocol_version": "3.3.0.0",
   "shared_rules": null,
-  "state_updated_at": "2026-12-12T20:04:15+07:00"
+  "state_updated_at": "2026-12-12T20:30:55+07:00"
 }

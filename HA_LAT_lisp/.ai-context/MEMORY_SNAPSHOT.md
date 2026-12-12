@@ -3,13 +3,14 @@ cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
 active_task: Resolve HA_LAT drawing and CTK parity items
 status: PARTIAL
-next_step: Resolve exact-source gaps and retry CTK with a valid same-hash XData fixture
-updated_at: 2026-12-12T20:04:15+07:00
+next_step: Test the deployed UI and draw/XData/grouping/CTK routes in AutoCAD 2024; correct shared dictionary after gates clear
+updated_at: 2026-12-12T20:30:55+07:00
 updated_by: codex
-NOW: Same-hash KCS_Round 06001579 outputs 0. The deployed HA_LAT net48 build created an AcDbPolyline whose HOANGVAN XData begins `1^0^150^220^400^0^150` and ends with five empty modification fields.
-NOW: AutoCAD 2024 exposed the complete HA_LAT main control tree and the test entity/XData were read back through COM. The CTK statistics selection flow did not complete; original geometry, XData semantics, labels, quantities, L3, grouping, and full runtime parity remain OPEN or bounded assumptions.
-NOW: The disposable unsaved Drawing1 test was discarded and AutoCAD was closed. Runtime report: parent evidence `evidence/HA_LAT/draw-round-runtime-20261212.md`.
-NEXT: Resolve exact-source gaps for Draw/XData/CTK, locate a valid same-hash XData fixture if available, then repeat the statistics path and update the KCS dictionary only when source evidence changes.
+NOW: HA_LAT Release net48 rebuilt with 0 warnings and 0 errors; all six output files were overwrite-copied to `C:\HA_TOOL\HA_LAT_lisp` and SHA-256 compared against the build output.
+NOW: The deployed source uses nearest-10 opening length only as an explicit ASSUMPTION. Same-hash KCS_Round body inspection is not a live call; Draw_Lanh_To reachability and XData field-2 mapping remain OPEN.
+NOW: AutoCAD runtime test of this build is pending. Existing report covers the prior deployed build; its KCS_Round wording still needs append-only correction.
+NOW: Canonical `dsg.md` correction remains blocked: parent tMemory is BLOCKED by missing `.ai-context/WORK_LOG.md`, and Dropbox was indexing 94 files.
+NEXT: Open AutoCAD 2024, verify the deployed UI and test draw/XData/grouping/CTK on a disposable drawing; update the canonical shared record when parent memory and sync gates clear.
 rules_full (global, 5 of 5):
 ! DECISION 2026-12-12 retain-evidence-backed-assumptions: Do not remove or downgrade the user's assumptions when supporting evidence exists. Preserve the assumption, artifact identity, evidence path, scope and limitations; only correct or supersede it when contrary evidence or an artifact mismatch is established. | user: "sao lai loai asum cua tao di. da co eviden dau" | why: Preserve user-provided evidence-backed routes for bounded source completion and prevent later clients from deleting reusable assumptions merely because they are not fully verified behavior.
 ! DECISION 2026-12-03 ha-lat-no-original-dsg: HA_LAT must not connect to or depend on original DSG for operation. | user: "không nối vào dsg gốc, làm thế vớ vẩn, client kia làm sai rồi" | why: user rejects the original DSG bridge.

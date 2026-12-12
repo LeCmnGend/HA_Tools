@@ -28,10 +28,10 @@ namespace HA_LAT
             {
                 P1 = p1,
                 P2 = p2,
-                // Diagnostic 3D input-point distance; the current KCS_Round body returns 0.
+                // Diagnostic 3D input-point distance; it is not an observed live KCS_Round invocation.
                 RawDistance = p1.DistanceTo(p2),
-                // Same-hash static IL and runtime capture: KCS_Round returns 0.
-                RoundedLengthSource = "molKCS_Extentions.KCS_Round(...) => 0",
+                // The call-plan rounding link is an assumption; the stored body is 0 if executed.
+                RoundedLengthSource = "ASSUMPTION: distance rounded to 10; 06001579 body => 0 if executed; live call NOT_CAPTURED",
                 SupportLengthSource = "SYS_CONFIG.Config_Lke (04000714)",
                 SupportBranchEnabled = supportBranchEnabled,
                 // IL_02CC/02E4 and IL_02F8/03F3/0449: P1 -= Lke*(cos,sin),

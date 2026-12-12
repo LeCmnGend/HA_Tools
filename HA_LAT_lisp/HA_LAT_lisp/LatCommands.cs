@@ -97,8 +97,8 @@ namespace HA_LAT
             PendingEndpointTrace = LatEndpointTransform.Capture(first.Value, second.Value, showSupport);
             try
             {
-                int openingLength = LatOriginalCtkBridge.GetOriginalOpeningLength(first.Value, second.Value);
-                if (CreateLintelPolyline(document, lineStart, lineEnd, input, width, thickness, openingLength))
+                int assumedOpeningLength = LatOriginalCtkBridge.GetOpeningLengthAssumption(first.Value, second.Value);
+                if (CreateLintelPolyline(document, lineStart, lineEnd, input, width, thickness, assumedOpeningLength))
                     document.Editor.WriteMessage("\nHA_LAT: Đã tạo polyline lanh tô và ghi XData HOANGVAN.");
             }
             catch (System.Exception ex)
@@ -132,7 +132,7 @@ namespace HA_LAT
         // clsFunc.Add_PLine_with_XData; same-hash Draw_Lanh_To is stub-only,
         // so original vertex order and dispatcher reachability remain OPEN.
         private static bool CreateLintelPolyline(Document document, Point2d start, Point2d end,
-            LatMainWindow.DrawInput input, int width, int thickness, int openingLength)
+            LatMainWindow.DrawInput input, int width, int thickness, int assumedOpeningLength)
         {
             Vector2d axis = end - start;
             if (axis.Length <= Tolerance.Global.EqualPoint) return false;
@@ -142,7 +142,9 @@ namespace HA_LAT
             polyline.AddVertexAt(1, start, 0, 0, 0);
             if (int.TryParse(input.PolylineWidth, out int polylineWidth) && polylineWidth > 0)
                 polyline.ConstantWidth = polylineWidth;
-            string length = openingLength.ToString(System.Globalization.CultureInfo.InvariantCulture);
+            // ASSUMPTION: this bounded opening-length value occupies XData field 2;
+            // the original Draw_Lanh_To producer mapping/order remains OPEN.
+            string length = assumedOpeningLength.ToString(System.Globalization.CultureInfo.InvariantCulture);
             string xdata = LatXData.SerializeFields(
                 ((int)input.ElementType).ToString(), length, input.SupportLength ?? "0", width.ToString(),
                 input.L1 ?? "0", thickness.ToString(), input.BeamLength ?? "0", "", "", "", "", "");
@@ -338,10 +340,10 @@ namespace HA_LAT
             DrawSelectedObjects(document, command);
         }
 
-        // The original protected DLL reaches Draw_Lanh_To after the selection helpers.
-        // The exact steel/section construction remains unavailable; this keeps the
-        // verified selection axes and routes both selection modes through the same
-        // XData-writing drawing path as the two-point command.
+        // ASSUMPTION: the retained call-plan places Draw_Lanh_To after the selection
+        // helpers. Its same-hash body is stub-only, so caller reachability and exact
+        // steel/section construction remain OPEN. Keep both selection modes connected
+        // to the bounded XData-writing path used by the two-point command.
         private static void DrawSelectedObjects(Document document, string command)
         {
             var input = LatMainWindow.PendingDrawInput;
@@ -366,7 +368,7 @@ namespace HA_LAT
                     PendingEndpointTrace = LatEndpointTransform.Capture(segment.Item1, segment.Item2, showSupport);
                     axes.Add(System.Tuple.Create(start, end));
                     if (CreateLintelPolyline(document, start, end, input, width, thickness,
-                        LatOriginalCtkBridge.GetOriginalOpeningLength(segment.Item1, segment.Item2)))
+                        LatOriginalCtkBridge.GetOpeningLengthAssumption(segment.Item1, segment.Item2)))
                         created++;
                 }
             }
@@ -382,7 +384,7 @@ namespace HA_LAT
                     PendingEndpointTrace = LatEndpointTransform.Capture(first, second, showSupport);
                     axes.Add(System.Tuple.Create(start, end));
                     if (CreateLintelPolyline(document, start, end, input, width, thickness,
-                        LatOriginalCtkBridge.GetOriginalOpeningLength(first, second)))
+                        LatOriginalCtkBridge.GetOpeningLengthAssumption(first, second)))
                         created++;
                 }
             }

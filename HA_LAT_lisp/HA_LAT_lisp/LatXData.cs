@@ -6,7 +6,8 @@ using System.Text.RegularExpressions;
 
 namespace HA_LAT
 {
-    // DSG molFunc.Return_XData_String and STR_ELEMENT_INFO.WGet_xData_String.
+    // Bounded XData route associated with DSG molFunc.Return_XData_String and
+    // STR_ELEMENT_INFO.WGet_xData_String; same-hash bodies are stub-only.
     internal static class LatXData
     {
         internal const string ApplicationName = "HOANGVAN";

@@ -19,10 +19,17 @@ namespace HA_LAT
     // remain fallback paths for machines without D:\HA_TOOLS.
     internal static class LatOriginalCtkBridge
     {
-        internal static int GetOriginalOpeningLength(Point3d first, Point3d second)
+        internal static int GetOpeningLengthAssumption(Point3d first, Point3d second)
         {
-            // Preserve the same-hash KCS_Round (06001579) result seen in static IL and runtime capture.
-            return 0;
+            // ASSUMPTION: the retained call-plan associates Return_Khoang_Cach(P1,P2)
+            // with KCS_Round(distance,10); nearest-10 keeps the drawing route usable.
+            // Same-hash token 06001579 stores ldc.i4.0; ret, but capture read the body,
+            // not a live call. Draw_Lanh_To (0600153F) is stub-only, so call reachability
+            // and mapping to XData Kichthuoc_L remain OPEN; this is not original parity.
+            double distance = first.DistanceTo(second);
+            if (double.IsNaN(distance) || double.IsInfinity(distance) || distance < 0.0)
+                return 0;
+            return checked((int)(Math.Round(distance / 10.0, MidpointRounding.AwayFromZero) * 10.0));
         }
 
         internal static bool TryGetOriginalDefaults(int typeId, int width, int length,
