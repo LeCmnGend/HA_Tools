@@ -1,14 +1,14 @@
 {
-  "created_at": "2026-12-12T18:38:10+07:00",
-  "last_event_id": "ha-lat-ctk-component-symbol-correction-20261212",
+  "created_at": "2026-12-12T18:49:03+07:00",
+  "last_event_id": "baseline-reviewed",
   "manifest": {
     "AGENTS.md": {
-      "sha256": "b781f904cf8f2e19093b695ba24df964c16c2a73dd4d9b25d2e60671b055805b",
-      "size": 600
+      "sha256": "42d6ba1d1d8c4ce5216cbbfa3a10d1c3cde6fbf350bd3d60d1c4ab3c5caa1434",
+      "size": 763
     },
     "CLAUDE.md": {
-      "sha256": "b781f904cf8f2e19093b695ba24df964c16c2a73dd4d9b25d2e60671b055805b",
-      "size": 600
+      "sha256": "42d6ba1d1d8c4ce5216cbbfa3a10d1c3cde6fbf350bd3d60d1c4ab3c5caa1434",
+      "size": 763
     },
     "CURRENT_HANDOVER.md": {
       "sha256": "8b0f051e151e38264a0fbd6889bd39cd4aac99b1e0bf4dc7f487ea0c77ff02c4",

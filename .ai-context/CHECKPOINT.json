@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-09T18:30:00+07:00",
-  "last_event_id": "ttht-save-toast-overlay-20261209",
+  "created_at": "2026-12-12T18:49:14+07:00",
+  "last_event_id": "drive-resolution-20261212",
   "manifest": {
     "AGENTS.md": {
       "sha256": "d00480079a7759460479117ca29a24e21267904f5be2f4de8480060c9b893d3e",
@@ -15,28 +15,28 @@
       "size": 1884
     },
     "DECISIONS.md": {
-      "sha256": "d3449c6d980cbf4a8052aecae069854e59868d33ec1ec4bb000e34690187f433",
-      "size": 41419
+      "sha256": "b8ccbbfb731b802a8a6ecdce0216c1f3912a4149ada7cde5ad873e12e78fc3f4",
+      "size": 41982
     },
     "MEMORY_SNAPSHOT.md": {
-      "sha256": "fd96d89bb9985aca7fb8fa1424ff84f3e41283c051b06b414800859482df4d93",
-      "size": 7514
+      "sha256": "5f1d890d70cae31443a8087a3e99529f0b5be6bc40a7848b88c66a4c7d1ad0a3",
+      "size": 7500
     },
     "OPEN_PROBLEMS.md": {
       "sha256": "1c50bb04da9e324d452b2c51de4ab9b3f0ad0438065b9773ccce9a92fa8d1f23",
       "size": 6148
     },
     "PROTOCOL.md": {
-      "sha256": "8982b5565b066ac6b6254d3ebf50973c65d93c8b424103dca7749f4c74326a25",
-      "size": 12250
+      "sha256": "9b49f1be21647ff0a0f90c8625e2d55174157e4170b34e8efb652d3d27bdf13f",
+      "size": 13324
     },
     "STATE.json": {
-      "sha256": "4090973df9945a3dc9060a281e4f68feb9f4c7399e1852186778c8e2a54ad978",
-      "size": 469
+      "sha256": "3fed58cc78c289af450019114b8b0e01bd8515a679eae9b8d393d15f34aa9489",
+      "size": 468
     },
     "WORK_LOG.md": {
-      "sha256": "33516195037be8ffde93e7faeae3db711f45bdafd56c17179778b25079b43b6f",
-      "size": 244447
+      "sha256": "7bc64ce310745d425ee7e9c5364f7ff6c352ce7aa353155d0a9771272bfdc5b7",
+      "size": 244717
     }
   },
   "protocol_version": "3.3.0.0",
@@ -50,5 +50,5 @@
       "CLAUDE.md": "f7910fd88125011c5332886042ea0498fcee0aa293370a70ff528bc999ce212f"
     }
   },
-  "state_updated_at": "2026-12-09T18:30:00+07:00"
+  "state_updated_at": "2026-12-12T18:49:14+07:00"
 }
