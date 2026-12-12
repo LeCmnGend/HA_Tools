@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2610776c519917e1c62065f37fbfa953fa63eefc9f5ba010ba28a9b7913a6f8a",
+    "CURRENT_HANDOVER.md": "2532658c4e0c55fea6b19328977a8b2b58e3b15ab614d968cfabc7684e5a9f47",
+    "MEMORY_SNAPSHOT.md": "7f1298f17546dbf8f831a477e08b70def826519301cd593788675a8116603a6b",
+    "STATE.json": "40640d34ad26cef3185e5f4b411347cf6af07ff8c64351f2a5180931d3018848",
+    "WORK_LOG.md": "a007d76ae4910c03e5a33559d06fb02eab493e98ec32188e3372b28c8e8a7c15"
+  },
+  "approval_reason": "Record successful HA_LAT net48 build and deployment before CAD runtime validation",
+  "before": {
+    "CHECKPOINT.json": "83df42d4c674ebfd926bab20f4ae9591debd8d67647a81e3a136a75f88e85b25",
+    "CURRENT_HANDOVER.md": "226c1839e5310ef2e806d4d7c675de70104955dc845dc56f0ca11b814a97a504",
+    "MEMORY_SNAPSHOT.md": "3b23cf08e48b9678079cb723ff8129136f79ea39bbab8e9d15a596ac934604bf",
+    "STATE.json": "5f58983fbc02cee41c948c9cfb8c748b1678fb9bf0b53d045af7b9ca49aadad0",
+    "WORK_LOG.md": "0f716fee05940d44394e3556b2bc8e6e4f9d46451b034bdbd876d7750044234c"
+  },
+  "created_at": "2026-12-12T19:52:03+07:00",
+  "event_id": "ha-lat-build-deploy-net48-kcs-round-20261212",
+  "finished_at": "2026-12-12T19:52:03+07:00",
+  "status": "COMMITTED",
+  "token": "2ac8526ebc854ffb84247da09e1f0819"
+}

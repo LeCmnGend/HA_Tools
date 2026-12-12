@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "83df42d4c674ebfd926bab20f4ae9591debd8d67647a81e3a136a75f88e85b25",
+    "CURRENT_HANDOVER.md": "226c1839e5310ef2e806d4d7c675de70104955dc845dc56f0ca11b814a97a504",
+    "MEMORY_SNAPSHOT.md": "3b23cf08e48b9678079cb723ff8129136f79ea39bbab8e9d15a596ac934604bf",
+    "STATE.json": "5f58983fbc02cee41c948c9cfb8c748b1678fb9bf0b53d045af7b9ca49aadad0",
+    "WORK_LOG.md": "0f716fee05940d44394e3556b2bc8e6e4f9d46451b034bdbd876d7750044234c"
+  },
+  "approval_reason": "Corrected source and shared dictionary from same-hash DSG static IL and controlled runtime capture",
+  "before": {
+    "CHECKPOINT.json": "c5ff570f519c70a08d37ae7f2f3df35472ab91ca3b1706bb63bac4202aa3f059",
+    "CURRENT_HANDOVER.md": "8b0f051e151e38264a0fbd6889bd39cd4aac99b1e0bf4dc7f487ea0c77ff02c4",
+    "MEMORY_SNAPSHOT.md": "9114c116ba2fb8f30eba34c11dcf84cb2c497906ad585324068958c7f5a093b6",
+    "STATE.json": "18d4d56bf2a334fad42ecf1f1c033c45b779849b6d1d3ac826bffb1e23f7b469",
+    "WORK_LOG.md": "33428cfaa26a0522055f713f369dcbd0b8dfc2baa1fc303841dceb343e83f324"
+  },
+  "created_at": "2026-12-12T19:40:30+07:00",
+  "event_id": "ha-lat-kcs-round-stub-correction-20261212",
+  "finished_at": "2026-12-12T19:40:30+07:00",
+  "status": "COMMITTED",
+  "token": "e1658c7eb6844571a08729a49a3274b8"
+}

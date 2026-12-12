@@ -128,15 +128,16 @@ namespace HA_LAT
             return TryReadPositive(input.ParameterT, out thickness);
         }
 
-        // DSG Draw_Lanh_To adds P2 then P1 to an ArrayList, then calls
-        // clsFunc.Add_PLine_with_XData. It does not construct a closed rectangle.
+        // ASSUMPTION: the retained call-plan trace associates P2 then P1 with
+        // clsFunc.Add_PLine_with_XData; same-hash Draw_Lanh_To is stub-only,
+        // so original vertex order and dispatcher reachability remain OPEN.
         private static bool CreateLintelPolyline(Document document, Point2d start, Point2d end,
             LatMainWindow.DrawInput input, int width, int thickness, int openingLength)
         {
             Vector2d axis = end - start;
             if (axis.Length <= Tolerance.Global.EqualPoint) return false;
             var polyline = new Polyline(2);
-            // Preserve the original ArrayList order observed before 06003DDC.
+            // Keep the provisional P2/P1 order associated with 06003DDC.
             polyline.AddVertexAt(0, end, 0, 0, 0);
             polyline.AddVertexAt(1, start, 0, 0, 0);
             if (int.TryParse(input.PolylineWidth, out int polylineWidth) && polylineWidth > 0)
@@ -216,8 +217,9 @@ namespace HA_LAT
         internal static Autodesk.AutoCAD.Geometry.Point2d? PendingLineEnd { get; private set; }
         internal static LatEndpointTrace PendingEndpointTrace { get; private set; }
 
-        // DSG 0600153F: angle=atan2(dY,dX); when Config_TheHienDoanKe is true,
-        // P1 -= Config_Lke*(cos(angle),sin(angle)); P2 += the same vector.
+        // ASSUMPTION: the retained 0600153F geometry trace associates support
+        // extension with atan2(dY,dX), P1 -= Lke*(cos,sin), P2 += that vector.
+        // The same-hash method is stub-only; runtime endpoint parity is OPEN.
         private static void CalculateDrawLine(Autodesk.AutoCAD.Geometry.Point3d first,
             Autodesk.AutoCAD.Geometry.Point3d second, int support, bool showSupport,
             out Autodesk.AutoCAD.Geometry.Point2d start, out Autodesk.AutoCAD.Geometry.Point2d end)

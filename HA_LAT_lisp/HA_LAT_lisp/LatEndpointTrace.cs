@@ -28,11 +28,10 @@ namespace HA_LAT
             {
                 P1 = p1,
                 P2 = p2,
-                // IL_075C: Return_Khoang_Cach(P1.X,P1.Y,P2.X,P2.Y).
+                // Diagnostic 3D input-point distance; the current KCS_Round body returns 0.
                 RawDistance = p1.DistanceTo(p2),
-                // IL_0706: KCS_Round(distance, 10); exact rounding body is
-                // not substituted here.
-                RoundedLengthSource = "molKCS_Extentions.KCS_Round(Return_Khoang_Cach(P1,P2),10)",
+                // Same-hash static IL and runtime capture: KCS_Round returns 0.
+                RoundedLengthSource = "molKCS_Extentions.KCS_Round(...) => 0",
                 SupportLengthSource = "SYS_CONFIG.Config_Lke (04000714)",
                 SupportBranchEnabled = supportBranchEnabled,
                 // IL_02CC/02E4 and IL_02F8/03F3/0449: P1 -= Lke*(cos,sin),

@@ -21,15 +21,8 @@ namespace HA_LAT
     {
         internal static int GetOriginalOpeningLength(Point3d first, Point3d second)
         {
-            // ASSUMPTION: the observed call KCS_Round(distance, 10) means
-            // nearest 10-unit rounding for the opening distance. The same-hash
-            // helper body is stub-only and returns zero, so keep that evidence
-            // note but connect the drawing/XData route with the bounded geometric
-            // fallback until a stronger body is recovered.
-            double distance = first.DistanceTo(second);
-            if (double.IsNaN(distance) || double.IsInfinity(distance) || distance < 0.0)
-                return 0;
-            return checked((int)(Math.Round(distance / 10.0, MidpointRounding.AwayFromZero) * 10.0));
+            // Preserve the same-hash KCS_Round (06001579) result seen in static IL and runtime capture.
+            return 0;
         }
 
         internal static bool TryGetOriginalDefaults(int typeId, int width, int length,

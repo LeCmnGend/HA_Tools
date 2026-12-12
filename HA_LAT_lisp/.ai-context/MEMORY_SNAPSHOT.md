@@ -1,18 +1,14 @@
 # tMemory 3.3.0.0 derived snapshot
 cache_only: true; byte_cap: 8000; rules may be index-only
 authoritative: STATE.json; CURRENT_HANDOVER.md; DECISIONS.md; WORK_LOG.md; OPEN_PROBLEMS.md
-active_task: Process HA_LAT goal items 2-8 with assumption provenance
+active_task: Resolve HA_LAT drawing and CTK parity items
 status: PARTIAL
-next_step: Audit remaining notes and connect any still-locked source route by bounded inference
-updated_at: 2026-12-12T19:17:46+07:00
+next_step: Reopen AutoCAD 2024, load deployed HA_LAT, verify controls, then check drawing/XData/CTK using disposable CAD data
+updated_at: 2026-12-12T19:52:03+07:00
 updated_by: codex
-NOW: HA_LAT_lisp memory initialized; completion claim NOT_CHECKED.
-NOW: Source and local build exist; deployed DLL differs from local build.
-NOW: Source uses installed DSG functions and original KCS resources.
-NOW: Prior history: ../../.ai-context/WORK_LOG.md; ../../.ai-context/kcs-denoise-split-20261117/DENOISECALLS-appended-reports.md.
-NOW: Machine-specific history after 2026-12-01 not located; imported root history checked.
-NOW: Shared dictionary ../../kcs-denoise/DENOISECALLS.md not updated in this review.
-NEXT: Locate other-machine HA_LAT evidence; compare source, deployment and runtime behavior.
+NOW: HA_LAT preserves same-hash KCS_Round 06001579 output 0; Draw_Lanh_To, exact XData field order, labels, quantity helpers, L3, and grouping semantics remain OPEN or bounded assumptions.
+NOW: Release net48 built with 0 warnings/errors and all six output files deployed to C:\HA_TOOL\HA_LAT_lisp with matching SHA-256. AutoCAD 2024 was closed after confirming Drawing1.dwg was saved and empty.
+NEXT: Reopen AutoCAD 2024, load the deployed HA_LAT, verify the controls render, then run a disposable drawing/XData/CTK check. Record only observed runtime results; do not claim parity beyond the same-hash evidence.
 rules_full (global, 5 of 5):
 ! DECISION 2026-12-12 retain-evidence-backed-assumptions: Do not remove or downgrade the user's assumptions when supporting evidence exists. Preserve the assumption, artifact identity, evidence path, scope and limitations; only correct or supersede it when contrary evidence or an artifact mismatch is established. | user: "sao lai loai asum cua tao di. da co eviden dau" | why: Preserve user-provided evidence-backed routes for bounded source completion and prevent later clients from deleting reusable assumptions merely because they are not fully verified behavior.
 ! DECISION 2026-12-03 ha-lat-no-original-dsg: HA_LAT must not connect to or depend on original DSG for operation. | user: "không nối vào dsg gốc, làm thế vớ vẩn, client kia làm sai rồi" | why: user rejects the original DSG bridge.

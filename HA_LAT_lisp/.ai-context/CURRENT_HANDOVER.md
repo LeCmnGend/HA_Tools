@@ -1,8 +1,3 @@
-# Handover
-NOW: HA_LAT_lisp memory initialized; completion claim NOT_CHECKED.
-NOW: Source and local build exist; deployed DLL differs from local build.
-NOW: Source uses installed DSG functions and original KCS resources.
-NOW: Prior history: ../../.ai-context/WORK_LOG.md; ../../.ai-context/kcs-denoise-split-20261117/DENOISECALLS-appended-reports.md.
-NOW: Machine-specific history after 2026-12-01 not located; imported root history checked.
-NOW: Shared dictionary ../../kcs-denoise/DENOISECALLS.md not updated in this review.
-NEXT: Locate other-machine HA_LAT evidence; compare source, deployment and runtime behavior.
+NOW: HA_LAT preserves same-hash KCS_Round 06001579 output 0; Draw_Lanh_To, exact XData field order, labels, quantity helpers, L3, and grouping semantics remain OPEN or bounded assumptions.
+NOW: Release net48 built with 0 warnings/errors and all six output files deployed to C:\HA_TOOL\HA_LAT_lisp with matching SHA-256. AutoCAD 2024 was closed after confirming Drawing1.dwg was saved and empty.
+NEXT: Reopen AutoCAD 2024, load the deployed HA_LAT, verify the controls render, then run a disposable drawing/XData/CTK check. Record only observed runtime results; do not claim parity beyond the same-hash evidence.

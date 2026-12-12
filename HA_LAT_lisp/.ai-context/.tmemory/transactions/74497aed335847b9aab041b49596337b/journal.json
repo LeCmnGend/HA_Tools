@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c5ff570f519c70a08d37ae7f2f3df35472ab91ca3b1706bb63bac4202aa3f059",
+    "MEMORY_SNAPSHOT.md": "9114c116ba2fb8f30eba34c11dcf84cb2c497906ad585324068958c7f5a093b6",
+    "STATE.json": "18d4d56bf2a334fad42ecf1f1c033c45b779849b6d1d3ac826bffb1e23f7b469",
+    "WORK_LOG.md": "33428cfaa26a0522055f713f369dcbd0b8dfc2baa1fc303841dceb343e83f324"
+  },
+  "approval_reason": "Reconciled source comments with existing same-hash stub audit and shared dictionary correction",
+  "before": {
+    "CHECKPOINT.json": "2e9d4e518ca90816c9ada9e6cb6632aa19c018ee20751d99e7cd54474a524901",
+    "MEMORY_SNAPSHOT.md": "0bfc547790fb60a4ae7ca3d433ba460096d53992b2dc4b90defd561f5e107dc3",
+    "STATE.json": "e21c97f2542caaebf88c50eb969b05b422db1f5b84396e45852071f9d2eeff05",
+    "WORK_LOG.md": "454c18b77815d3d12516ae7baea474525666d76751412f11f22b1c0f111b3f9e"
+  },
+  "created_at": "2026-12-12T19:26:54+07:00",
+  "event_id": "ha-lat-draw-source-provenance-20261212",
+  "finished_at": "2026-12-12T19:26:54+07:00",
+  "status": "COMMITTED",
+  "token": "74497aed335847b9aab041b49596337b"
+}
