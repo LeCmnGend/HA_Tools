@@ -427,27 +427,61 @@ namespace HA_LAT
             {
                 Title = "Chọn cốt thép",
                 Width = 240,
-                SizeToContent = SizeToContent.Height,
+                Height = 235,
                 WindowStartupLocation = WindowStartupLocation.CenterScreen,
                 ResizeMode = ResizeMode.NoResize,
-                Background = Brushes.White
+                WindowStyle = WindowStyle.None,
+                AllowsTransparency = true,
+                Background = Brushes.Transparent
             };
-            var root = new StackPanel { Margin = new Thickness(12) };
-            var fiRow = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 0, 0, 8) };
-            fiRow.Children.Add(new TextBlock { Text = "Đường kính", Width = 90, VerticalAlignment = VerticalAlignment.Center });
-            var fiBox = new ComboBox { Width = 110, ItemsSource = diameters };
+            var root = new Grid();
+            root.RowDefinitions.Add(new RowDefinition { Height = new GridLength(26) });
+            root.RowDefinitions.Add(new RowDefinition());
+            root.RowDefinitions.Add(new RowDefinition { Height = new GridLength(60) });
+            var frame = new Border { Margin = new Thickness(5), Background = Brushes.White,
+                BorderBrush = (Brush)current.FindResource("KCS_DarkPrimaryColor"),
+                BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(5),
+                Effect = (System.Windows.Media.Effects.Effect)current.FindResource("KCS_DropShadow"), Child = root };
+            var header = new Border { Background = (Brush)current.FindResource("KCS_DarkPrimaryColor"),
+                CornerRadius = new CornerRadius(3, 3, 0, 0) };
+            var headerGrid = new Grid();
+            var title = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+            title.Children.Add(new Image { Height = 18, Margin = new Thickness(10, 0, 0, 0),
+                Source = new BitmapImage(new Uri("pack://application:,,,/HA_LAT;component/Original/Images/favicon.ico", UriKind.Absolute)) });
+            title.Children.Add(new TextBlock { Text = "Chọn cốt thép", Margin = new Thickness(10, 1, 0, 0), Foreground = Brushes.White });
+            headerGrid.Children.Add(title);
+            var close = new Button { Width = 20, Height = 20, Margin = new Thickness(0, 0, 5, 0),
+                HorizontalAlignment = HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Center,
+                IsCancel = true, Style = (Style)current.FindResource("KCS_CloseButton") };
+            headerGrid.Children.Add(close);
+            header.Child = headerGrid;
+            header.MouseLeftButtonDown += (s, e) => { if (e.ButtonState == MouseButtonState.Pressed) dialog.DragMove(); };
+            root.Children.Add(header);
+            var body = new Border { Padding = new Thickness(10) };
+            Grid.SetRow(body, 1);
+            var bodyPanel = new StackPanel();
+            var group = new GroupBox();
+            var fields = new StackPanel { Margin = new Thickness(10, 20, 5, 15) };
+            var fiRow = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 0, 0, 4) };
+            fiRow.Children.Add(new TextBlock { Text = "Đường kính", Width = 74, VerticalAlignment = VerticalAlignment.Center });
+            var fiBox = new ComboBox { Width = 108, Height = 25, Background = Brushes.White, ItemsSource = diameters };
             fiBox.SelectedItem = diameters.Contains(defaultValue.Fi) ? defaultValue.Fi : diameters[0];
             fiRow.Children.Add(fiBox);
-            root.Children.Add(fiRow);
+            fields.Children.Add(fiRow);
             bool useCount = defaultValue.A == 0;
-            var valueRow = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 0, 0, 10) };
-            valueRow.Children.Add(new TextBlock { Text = useCount ? "Số lượng" : "Khoảng rải", Width = 90, VerticalAlignment = VerticalAlignment.Center });
-            var valueBox = new TextBox { Width = 110, Text = (useCount ? defaultValue.N : defaultValue.A).ToString(CultureInfo.InvariantCulture) };
+            var valueRow = new StackPanel { Orientation = Orientation.Horizontal };
+            valueRow.Children.Add(new TextBlock { Text = useCount ? "Số lượng" : "Khoảng cách", Width = 74, VerticalAlignment = VerticalAlignment.Center });
+            var valueBox = new TextBox { Width = 108, Height = 25, Text = (useCount ? defaultValue.N : defaultValue.A).ToString(CultureInfo.InvariantCulture) };
             valueRow.Children.Add(valueBox);
-            root.Children.Add(valueRow);
-            var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center };
-            var done = new Button { Content = "Hoàn thành", IsDefault = true, Width = 90, Margin = new Thickness(0, 0, 4, 0) };
-            var cancel = new Button { Content = "Hủy bỏ", IsCancel = true, Width = 70 };
+            fields.Children.Add(valueRow);
+            group.Content = fields;
+            bodyPanel.Children.Add(group);
+            body.Child = bodyPanel;
+            root.Children.Add(body);
+            var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center };
+            Grid.SetRow(buttons, 2);
+            var done = new Button { Content = "Hoàn thành", IsDefault = true, Width = 80, Height = 36, Padding = new Thickness(5), Style = (Style)current.FindResource("KCS_SuccessButton") };
+            var cancel = new Button { Content = "Hủy bỏ", IsCancel = true, Width = 60, Height = 36, Padding = new Thickness(5), Margin = new Thickness(2, 0, 0, 0), Style = (Style)current.FindResource("KCS_DangerButton") };
             buttons.Children.Add(done);
             buttons.Children.Add(cancel);
             root.Children.Add(buttons);
@@ -467,7 +501,7 @@ namespace HA_LAT
                 };
                 dialog.DialogResult = true;
             };
-            dialog.Content = root;
+            dialog.Content = frame;
             dialog.ShowDialog();
             return result;
         }
