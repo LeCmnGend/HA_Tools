@@ -1,3 +1,4 @@
-NOW: HA_LAT preserves same-hash KCS_Round 06001579 output 0; Draw_Lanh_To, exact XData field order, labels, quantity helpers, L3, and grouping semantics remain OPEN or bounded assumptions.
-NOW: Release net48 built with 0 warnings/errors and all six output files deployed to C:\HA_TOOL\HA_LAT_lisp with matching SHA-256. AutoCAD 2024 was closed after confirming Drawing1.dwg was saved and empty.
-NEXT: Reopen AutoCAD 2024, load the deployed HA_LAT, verify the controls render, then run a disposable drawing/XData/CTK check. Record only observed runtime results; do not claim parity beyond the same-hash evidence.
+NOW: Same-hash KCS_Round 06001579 outputs 0. The deployed HA_LAT net48 build created an AcDbPolyline whose HOANGVAN XData begins `1^0^150^220^400^0^150` and ends with five empty modification fields.
+NOW: AutoCAD 2024 exposed the complete HA_LAT main control tree and the test entity/XData were read back through COM. The CTK statistics selection flow did not complete; original geometry, XData semantics, labels, quantities, L3, grouping, and full runtime parity remain OPEN or bounded assumptions.
+NOW: The disposable unsaved Drawing1 test was discarded and AutoCAD was closed. Runtime report: parent evidence `evidence/HA_LAT/draw-round-runtime-20261212.md`.
+NEXT: Resolve exact-source gaps for Draw/XData/CTK, locate a valid same-hash XData fixture if available, then repeat the statistics path and update the KCS dictionary only when source evidence changes.

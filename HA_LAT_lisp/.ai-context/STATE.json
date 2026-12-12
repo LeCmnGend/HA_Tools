@@ -1,13 +1,13 @@
 {
   "active_task": "Resolve HA_LAT drawing and CTK parity items",
   "handover": ".ai-context/CURRENT_HANDOVER.md",
-  "last_completed_item": "Built and deployed Release net48 successfully; all six output hashes match",
-  "next_step": "Reopen AutoCAD 2024, load deployed HA_LAT, verify controls, then check drawing/XData/CTK using disposable CAD data",
+  "last_completed_item": "Verified deployed UI presence and two-point polyline/XData output in AutoCAD; CTK runtime remains unchecked",
+  "next_step": "Resolve exact-source gaps and retry CTK with a valid same-hash XData fixture",
   "open_problem_count": 5,
   "open_problems": ".ai-context/OPEN_PROBLEMS.md",
   "schema_version": 1,
   "status": "PARTIAL",
-  "updated_at": "2026-12-12T19:52:03+07:00",
+  "updated_at": "2026-12-12T20:04:15+07:00",
   "updated_by": "codex",
   "work_log": ".ai-context/WORK_LOG.md"
 }

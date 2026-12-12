@@ -1,0 +1,25 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d87d9f0bbf99e740faaeb47fa6426a00d877cd86b5d8328e2b8a7abcb2744cc5",
+    "CURRENT_HANDOVER.md": "ed0a250243fa005421033e3fc64e9b2a8759a0aa7982e81c98a5178eb6240127",
+    "MEMORY_SNAPSHOT.md": "4ee693fe0f789f8e8a7faf4e2e525afd88d4ea46085c074a78793de8390b7c94",
+    "OPEN_PROBLEMS.md": "0cfde908dab7e736980e74830972d47efcf87541f43a61586d1d35c8e6e55bf0",
+    "STATE.json": "c5ee106f57e736db7097200b2dafa8e0a79ca0aeb02339cae8a1129e038e84d4",
+    "WORK_LOG.md": "a6d1f3e27b3b1a261b376e362855639761c971069c7c3b1534beee614d7c2c84"
+  },
+  "approval_reason": "Record direct AutoCAD runtime observations and preserve the remaining CTK and KCS evidence limits",
+  "before": {
+    "CHECKPOINT.json": "2610776c519917e1c62065f37fbfa953fa63eefc9f5ba010ba28a9b7913a6f8a",
+    "CURRENT_HANDOVER.md": "2532658c4e0c55fea6b19328977a8b2b58e3b15ab614d968cfabc7684e5a9f47",
+    "MEMORY_SNAPSHOT.md": "7f1298f17546dbf8f831a477e08b70def826519301cd593788675a8116603a6b",
+    "OPEN_PROBLEMS.md": "12c36746f3e491b1fdc07b18314f4ac2005bf1fbf84c1a82bd2af9b66fcd47c7",
+    "STATE.json": "40640d34ad26cef3185e5f4b411347cf6af07ff8c64351f2a5180931d3018848",
+    "WORK_LOG.md": "a007d76ae4910c03e5a33559d06fb02eab493e98ec32188e3372b28c8e8a7c15"
+  },
+  "created_at": "2026-12-12T20:04:15+07:00",
+  "event_id": "ha-lat-autocad-runtime-draw-xdata-20261212",
+  "finished_at": "2026-12-12T20:04:15+07:00",
+  "status": "COMMITTED",
+  "token": "22d1d6ae13114c61a10bef4d3b99ee15"
+}
