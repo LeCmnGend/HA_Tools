@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "04d6ec9d17e92ecb9a7453d92ee0cb29f9a2e2d9a38da1eed9b1032d07d9c1d5",
+    "MEMORY_SNAPSHOT.md": "d3be52a71fb71931f6250458846a35579b35ecd8fdf0fde1bda66c147cb370b8",
+    "STATE.json": "763c398fdf5c4fb64ec0640c7e94396ab577aa4fd06b925301a9b7d6f4ea80be",
+    "WORK_LOG.md": "5f396a20d802c5a967806ff4ff7ec27e567d9b11c59ce3c8c0261ac2406010f9"
+  },
+  "approval_reason": "Verify HA_command LAT aliases and deploy missing net10 DLL",
+  "before": {
+    "CHECKPOINT.json": "3d5ab1c790a7f282b73ad17fadc49e504498105693cf88b5fc442a2b72f99bda",
+    "MEMORY_SNAPSHOT.md": "4c5afe21d16c4951c505f1cc7c30f6b7ef62879b41fedf51a25e74ef43c6b9c8",
+    "STATE.json": "17a1e7fb67c3816aa3f762b709393e22498869be1bb308372f7e02962cdf97e3",
+    "WORK_LOG.md": "cf8d7fb454da8509b74e303db47d0721647086832775b3cd593fd2eab326ab0d"
+  },
+  "created_at": "2026-12-03T17:34:35+07:00",
+  "event_id": "ha-lat-cad-alias-20261203",
+  "finished_at": "2026-12-03T17:34:35+07:00",
+  "status": "COMMITTED",
+  "token": "10a542f1ceed4a8684bd403541142252"
+}

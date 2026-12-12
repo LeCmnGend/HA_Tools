@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b112eec0a87f5f74b88ae1594c44d8de4dbc22f76031dc4176bdd268a57d2477",
+    "MEMORY_SNAPSHOT.md": "60d2447efc1952b4324e78981d7ab440d3beea3a879ea97c4e23e9a5e48c142c",
+    "STATE.json": "d1ff0129c216e96a6028b476367950cfe13509c612412c217ed974b12b7d451b",
+    "WORK_LOG.md": "043512a0e50df137729035a630508a49bf03bfc72ae3b79ba8ccbbcad46e6279"
+  },
+  "approval_reason": "User reported original LAT panel can be dragged and docked to AutoCAD edges",
+  "before": {
+    "CHECKPOINT.json": "4e49fb83795dc3baa1294d170ec5371ffdbf1c797561a6969083715aa4c6ecf7",
+    "MEMORY_SNAPSHOT.md": "278acedf5b951f3c587f97694ba113ad675525db4fe1f38341662f41a42040e4",
+    "STATE.json": "7319e3ce8a1d7dd7dac98e6bbd20751aca32d1be66c3ad273d6bbffdcf7e25ee",
+    "WORK_LOG.md": "d1e2f6ba51bcf4cf4eeb8dda2995af972d6bdc109435f0cd701a181117afab15"
+  },
+  "created_at": "2026-12-12T17:39:26+07:00",
+  "event_id": "ha-lat-palette-dock-route-20261212",
+  "finished_at": "2026-12-12T17:39:26+07:00",
+  "status": "COMMITTED",
+  "token": "e546e86e66594edbb4bb4b7eb08d8256"
+}

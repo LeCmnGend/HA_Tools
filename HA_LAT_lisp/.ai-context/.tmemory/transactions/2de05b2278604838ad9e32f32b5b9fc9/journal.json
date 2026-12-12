@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e1340184620b5d5567a148f635cb3fb03a8abb0ff01336cc3df8ef571089f88c",
+    "MEMORY_SNAPSHOT.md": "cf0eff3f99371b14d0d2c4191aa0225ea390f21e552e4f5e5d9fdde726b56ee2",
+    "STATE.json": "57ff13da7eee2de665c6db084c170ce50fb8968cd7fd0358c2d55be9f83cbe03",
+    "WORK_LOG.md": "6162a14abeceb6d6870df42845a92fed1dce2b3b852b3a571afff9d8755869a6"
+  },
+  "approval_reason": "Complete provenance identity after source-only assumption carry-forward audit",
+  "before": {
+    "CHECKPOINT.json": "b689cb6c888ea790300563f8d2744dbad42f82974115482b499014351a99ffdb",
+    "MEMORY_SNAPSHOT.md": "206991c0004dab38356230ccd411e2610650e45076fe17e69ca8efc365baec2e",
+    "STATE.json": "f8345ace8f838df27772fcaa9378c3f187310828062b70acd3adce91ca6e559f",
+    "WORK_LOG.md": "86f21840eb70c9ed7f38e3f0684ac753208ce6244409fe28cc5db9ce8952a269"
+  },
+  "created_at": "2026-12-12T17:58:54+07:00",
+  "event_id": "ha-lat-deep-old-source-assumption-carryforward-hashes-20261212",
+  "finished_at": "2026-12-12T17:58:54+07:00",
+  "status": "COMMITTED",
+  "token": "2de05b2278604838ad9e32f32b5b9fc9"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "56acff75b4458ae8a10220c4aa5e4f84c08ad63cad64dd939fb3bb79e663ddb6",
+    "MEMORY_SNAPSHOT.md": "544376903fe86a90ff9e68cd896476a21881db326772c7ba125fd3f0c59d3175",
+    "STATE.json": "007d2e3b9c64b4f7e31e512e0da9c9e6644abe2db1590fd7bffb4c2de52c2baf",
+    "WORK_LOG.md": "8a56618b11b024a2e90d633a0e002517f3ca6b702ce0e831fb9980335c3731d7"
+  },
+  "approval_reason": "Register user-identified original DSG artifact for LeanREA evidence matching",
+  "before": {
+    "CHECKPOINT.json": "c5d31c3ac8aac5133f8a925852de270213892903606803deeb8aaaccf8700c8b",
+    "MEMORY_SNAPSHOT.md": "04b903bb1a3890b8fa6869a45484a6c1b073a5bd7a4d5b234d87e08f60ba6698",
+    "STATE.json": "ecd842375ab3d040ce78f6a05afb2874564d36cd64c922a23e4cecc2572e1632",
+    "WORK_LOG.md": "bae3d8dc2781cd2f7ed5c6416334a2b28a1fefa636c3b15552c7d4ffc889a6f2"
+  },
+  "created_at": "2026-12-12T18:04:10+07:00",
+  "event_id": "dsg-original-installation-identity-20261212",
+  "finished_at": "2026-12-12T18:04:11+07:00",
+  "status": "COMMITTED",
+  "token": "c9d86c1349764fc68e4c8c6149003257"
+}

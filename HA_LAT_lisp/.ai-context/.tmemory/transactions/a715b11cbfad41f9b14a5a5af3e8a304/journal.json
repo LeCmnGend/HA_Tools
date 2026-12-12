@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2bd354d97363b1da6a182d4d5f44ec8c6f25c1a9a653712e0742acde9dc02ebc",
+    "MEMORY_SNAPSHOT.md": "8504b0af176b00aec1c53d779aa040ddcffa53b74f6ac32a7f7c4b6825c512cb",
+    "STATE.json": "2e95bd06dff20d5abca552b87acf896b7c0a624592f9b658b31a7dd78f405594",
+    "WORK_LOG.md": "4bf046e5f35a69445fb673d7e06b0e1a4696f754148bd70509a4a24a2037b4dd"
+  },
+  "approval_reason": "Narrow evidence wording immediately after the XData field-order correction.",
+  "before": {
+    "CHECKPOINT.json": "3c29309a72eb11acef4efc18ad3a0d6ea7c4f49e920d27d194a5330b53000612",
+    "MEMORY_SNAPSHOT.md": "d1bf5ca9840f7613eee3e1f30c759c10955b79444a01bcffe4b874905ff590a5",
+    "STATE.json": "b15281ea06cd333862082ab8283da17728a954e2817d8a9b9e325da4ba18c05d",
+    "WORK_LOG.md": "e0113cea2588fdbf6131044a0ed92cf5269f0e9d561e18724734229b4e71b18b"
+  },
+  "created_at": "2026-12-12T18:26:21+07:00",
+  "event_id": "ha-lat-editor-xdata-comment-scope-correction-20261212",
+  "finished_at": "2026-12-12T18:26:21+07:00",
+  "status": "COMMITTED",
+  "token": "a715b11cbfad41f9b14a5a5af3e8a304"
+}

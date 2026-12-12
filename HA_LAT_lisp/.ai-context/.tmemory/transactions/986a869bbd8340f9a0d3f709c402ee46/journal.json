@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0ff9e8b2ad9d9b1e0680f5287b970bec43dc59f460166ba61aadf515c6a1daf1",
+    "MEMORY_SNAPSHOT.md": "8c31e894628c2993d7ad880111146d8b5cbe982c31a535a4d0513f98b299d9e0",
+    "STATE.json": "ad1b37b59fcab4eef9c844e008fe46f343e0f4033296945ba74741273a387f28",
+    "WORK_LOG.md": "329f4a7cf40c214c170bf8980f8c7ef462dcc715685f981ce181ac93a7d04a5a"
+  },
+  "approval_reason": "User identified D:\\HA_TOOLS\\HA_LAT_lisp as the old source tree and requested consolidation into the main source",
+  "before": {
+    "CHECKPOINT.json": "1cedc53f19ab0532bc8ab7b21501b89ca171404d1b3803ead29a4a1c188ef488",
+    "MEMORY_SNAPSHOT.md": "4a077efd16feae185a2f0123a1437eb4683d976917d32c41f8d00eb60988d367",
+    "STATE.json": "0d8f72a5bb949433187c663d5abc25fcb9455df0367439fc87070f5740014802",
+    "WORK_LOG.md": "9fc04f223ecec5007a03255548d779bf75d1bbe8b9352ff5c97de0ed2e68ec43"
+  },
+  "created_at": "2026-12-12T17:49:58+07:00",
+  "event_id": "ha-lat-merge-old-tree-command-aliases-20261212",
+  "finished_at": "2026-12-12T17:49:58+07:00",
+  "status": "COMMITTED",
+  "token": "986a869bbd8340f9a0d3f709c402ee46"
+}

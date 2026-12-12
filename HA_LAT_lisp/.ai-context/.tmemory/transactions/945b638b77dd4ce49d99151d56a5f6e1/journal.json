@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "07316677bd646e2c780419ee0a26ce983dd357d03bb4e5103f6b75be45f38343",
+    "MEMORY_SNAPSHOT.md": "c51af37c850aec61d1ea45038050958092ed74f381e655d3e37593a4978d0080",
+    "STATE.json": "ec6d8a4e3bc91da4b3f22968e0ce65c285cf20a22241885e68dd70302ee2cacd",
+    "WORK_LOG.md": "5acd918fca4b4bbc7bf261df2a2e68aa8a4a73b8ba63e848818ceacc18876538"
+  },
+  "approval_reason": "Prevent editable defaults UI from persisting data that its own threshold parser rejects.",
+  "before": {
+    "CHECKPOINT.json": "738166edc09a9a399db23178895c0392cae0f5cb2fc7142df431608e63ce3ff7",
+    "MEMORY_SNAPSHOT.md": "75bc8784a660d2e3b1c90d1102da036aed71c86166f0e3f8c37d517b0e6fe64e",
+    "STATE.json": "96f8ab2085246c42553f2288ee339641ef8b5c414151d6473177b528e173bbf7",
+    "WORK_LOG.md": "b3a4cccbf3333ec1243bdd15abba0fd5f9d90777b7b1b4980580b28d867c1daa"
+  },
+  "created_at": "2026-12-12T18:30:16+07:00",
+  "event_id": "ha-lat-vconfig-table-save-validation-20261212",
+  "finished_at": "2026-12-12T18:30:16+07:00",
+  "status": "COMMITTED",
+  "token": "945b638b77dd4ce49d99151d56a5f6e1"
+}

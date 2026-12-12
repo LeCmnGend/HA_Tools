@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b324a6d1321c3d21e5f453053e8ac36c00075186148987b85335267dd1dec3cd",
+    "MEMORY_SNAPSHOT.md": "c28d0f5870c6d8ddda139a9b066e200cfbdb557164fa5c576265f599059a2723",
+    "STATE.json": "804cb2579bd38752325b5b493a9f17957eacf15df911418358b13a791846b213",
+    "WORK_LOG.md": "78dd67160ea2de67e63fc4de28769eaf9192d10db057f9812935adc87910addd"
+  },
+  "approval_reason": "Keep label fallback consistent with the evidence-backed current editor name-mode route.",
+  "before": {
+    "CHECKPOINT.json": "31ebe4ff718f27d4622247abc36b97009c6e91964d90d9affa70249fab80b9ec",
+    "MEMORY_SNAPSHOT.md": "c84c7fafeb620591c844dfcb0815aeaf508a2ec7c1759b0ccae5cc4e7120873b",
+    "STATE.json": "da4dd07115fcb9d131e9cfa25124250d885cb5352e065eb19c86a3c64903ca59",
+    "WORK_LOG.md": "6ba8681387b2d03d46a830594cc957dfc96a27c22dab0ea6b90731c12ca5a68a"
+  },
+  "created_at": "2026-12-12T18:27:31+07:00",
+  "event_id": "ha-lat-statistics-label-mode-fallback-20261212",
+  "finished_at": "2026-12-12T18:27:31+07:00",
+  "status": "COMMITTED",
+  "token": "31ea9aee93354d43a1b62f269d738344"
+}

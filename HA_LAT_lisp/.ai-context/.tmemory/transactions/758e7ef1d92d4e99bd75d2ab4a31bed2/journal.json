@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "06366bdfada1e7c12d35716b75815278946e699c5479cca47db996f64b383442",
+    "MEMORY_SNAPSHOT.md": "6196824ec7e859c76c5a514c87465f35ae0477d4cd6c1379ce10478f1c17d323",
+    "STATE.json": "0d1aa8ca31bb2d830bb8f96f4fcf56453e77494f4b92ee92b1a5c7a071ed1219",
+    "WORK_LOG.md": "a6f359c0d81245c72aef57fcf1125c52ca0c5b4f5ceadd59af889f27dfa2b6f0"
+  },
+  "approval_reason": "Preserve newly found generic About-dialog source evidence without misattributing it to the hash-pinned HA_LAT handler.",
+  "before": {
+    "CHECKPOINT.json": "6cdcdbaba91c7da3d490ca654609239dec5eebd76ef8a1be2d4688ede5dc5485",
+    "MEMORY_SNAPSHOT.md": "c8b8b4de7b4f65508bbbe902df35a9bcdccf8e33ec435f0bc3a1768e58fef847",
+    "STATE.json": "ac9f48f6ab0462018e4af58201d8251a8c1782cacb4d075884e59eac6c2cff2f",
+    "WORK_LOG.md": "c2b1ffd518fa28e825b64c15a3892b5317d0f1904468ef3171d1f06a76087311"
+  },
+  "created_at": "2026-12-12T17:10:21+07:00",
+  "event_id": "ha-lat-help-about-generic-candidate-20261212",
+  "finished_at": "2026-12-12T17:10:21+07:00",
+  "status": "COMMITTED",
+  "token": "758e7ef1d92d4e99bd75d2ab4a31bed2"
+}

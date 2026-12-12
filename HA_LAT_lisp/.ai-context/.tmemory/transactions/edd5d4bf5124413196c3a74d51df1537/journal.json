@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bcf04741fe3f94f1f865c58ea6c0316ebc9a09fb58e5ebbf3ffee92b137cb9b0",
+    "MEMORY_SNAPSHOT.md": "02c071759e80aaa17345d7a05ca11eb8c44f37732a773b7878aa33b25934f868",
+    "STATE.json": "919db7bbe89542cd3bd9c82fba5733bd8de09ad0f33fbd60f9dbbcb13479cc8b",
+    "WORK_LOG.md": "14ce2e5b96f67db8e094e7b6e232e0015e4e971462d768e9d8033881cdcda0af"
+  },
+  "approval_reason": "Corrected a stale project-assets assumption while preserving the actual unresolved parity boundary; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "84ceaaa79bb1040061ea9621e546ae95ee8980db40f368e050ea012d53ade054",
+    "MEMORY_SNAPSHOT.md": "e928abd750eeb117c6b8b1c60dd0c80467d9b1d88fbeaf7535c219a1d092d3f6",
+    "STATE.json": "e1d9717b93449986142bf06b6a75e88b883b55b776c2514d37f83ac0e586eac5",
+    "WORK_LOG.md": "729aa93cac14ed200195863a33c173d25e1079af8f046edd071b3efdede8a8f4"
+  },
+  "created_at": "2026-12-12T16:44:03+07:00",
+  "event_id": "ha-lat-open-problem-correction-20261212",
+  "finished_at": "2026-12-12T16:44:03+07:00",
+  "status": "COMMITTED",
+  "token": "edd5d4bf5124413196c3a74d51df1537"
+}

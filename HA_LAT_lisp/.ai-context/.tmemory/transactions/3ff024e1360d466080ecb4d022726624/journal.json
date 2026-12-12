@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7be8dc6b16d753578fe390fe0877a9e5d6146fd7dd88ff32370f2425cead3124",
+    "MEMORY_SNAPSHOT.md": "30d1cf84732cc120ac1765bd833de73b1ba916be646f3467bd1c1ce4bc225f5f",
+    "STATE.json": "b9524cb2f229138b0a79332ccc7920272d423e3174ecaf7e019a065f7f35fa99",
+    "WORK_LOG.md": "49ccf256fb052f1d2a5240580b05b0389487c807d272e74a4f09f8d867f5f47b"
+  },
+  "approval_reason": "Use same-artifact BAML to verify HA_LAT styling and vConfig structural surface",
+  "before": {
+    "CHECKPOINT.json": "89cf1f76193bb8d5c8cb23c6515cfd612476d1316944f2b417cb38ac52a62c3a",
+    "MEMORY_SNAPSHOT.md": "561069632526c839128500d72d3c2cb4c37879ef7a696bea00b867ab7fd674d6",
+    "STATE.json": "e53bca1aca7f9c8ade0d92f058d0dc8926021ab99606653a92b693926585a356",
+    "WORK_LOG.md": "3915248f1d91074ef067349b9cdd9d2bdc3e7ebc77163c6df30778093bec676c"
+  },
+  "created_at": "2026-12-12T18:13:08+07:00",
+  "event_id": "dsg-original-ha-lat-baml-surfaces-20261212",
+  "finished_at": "2026-12-12T18:13:09+07:00",
+  "status": "COMMITTED",
+  "token": "3ff024e1360d466080ecb4d022726624"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b3c02db9125b4650b7ed7dc1f68af7c433793e5727c30dbe25ba84e7d8ab9905",
+    "MEMORY_SNAPSHOT.md": "1a8b539315fec21f5441883718708d43efc9f8f7bc6ce2a1619708847c0111ac",
+    "STATE.json": "eb640e14f6e74185b690e9bd03f0eff9813666f3d41b2e37fb8b030676b5dfc0",
+    "WORK_LOG.md": "65fbc51f0a07a4be77241a2c8057a38c410b9fe42f369ab0392c731d8e7bbfa0"
+  },
+  "approval_reason": "Prevent malformed config inputs from throwing across the default/threshold parser boundary.",
+  "before": {
+    "CHECKPOINT.json": "07316677bd646e2c780419ee0a26ce983dd357d03bb4e5103f6b75be45f38343",
+    "MEMORY_SNAPSHOT.md": "c51af37c850aec61d1ea45038050958092ed74f381e655d3e37593a4978d0080",
+    "STATE.json": "ec6d8a4e3bc91da4b3f22968e0ce65c285cf20a22241885e68dd70302ee2cacd",
+    "WORK_LOG.md": "5acd918fca4b4bbc7bf261df2a2e68aa8a4a73b8ba63e848818ceacc18876538"
+  },
+  "created_at": "2026-12-12T18:30:51+07:00",
+  "event_id": "ha-lat-xdata-parser-null-array-guards-20261212",
+  "finished_at": "2026-12-12T18:30:51+07:00",
+  "status": "COMMITTED",
+  "token": "71a0b4d73fc54194b3e95c2bd3dd1329"
+}

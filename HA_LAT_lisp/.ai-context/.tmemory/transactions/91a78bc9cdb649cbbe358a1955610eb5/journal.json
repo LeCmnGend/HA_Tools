@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6fd24dbbf87670a6d08f7f0a83e95a834a7cd907bb9fdfbe715cd7fcc677290b",
+    "DECISIONS.md": "874cdf4e7a143c3db43e450e18b0d701afdd4f653362d05fc7abf5ab77ceb67e",
+    "MEMORY_SNAPSHOT.md": "98cadb411060b6a63fdf292e79145247885beeadc30449b3eb43024da8ee025d",
+    "STATE.json": "e608723748cfc1651424f018c47ce2fef6632292797fc0f4e67d529e006848d9",
+    "WORK_LOG.md": "6bd6a362bc49aa47b78e5ce10e1f66c136dc2c499cd9c9e3f9aae6c716f9f52b"
+  },
+  "approval_reason": "User correction required shared protocol tooling; common denoise and dsg-toolkit verification completed",
+  "before": {
+    "CHECKPOINT.json": "ea35adfb773e8ec25bc8c1c5537aa7ead045e1a6cea4e955ef7ad8f18acb8ebe",
+    "DECISIONS.md": "e216bebc6d6a880d2a56159744e838b226ba3bdd64cae0f6c74087ab18f5fed8",
+    "MEMORY_SNAPSHOT.md": "bb4347561b3959e8c3895a947ea5049d3165a3238cdc6b48da38cb9f97e7fc8c",
+    "STATE.json": "4678aa73b37574ae62834eb2f4d5d4f1c8db840bcada1384ac532549f94778d6",
+    "WORK_LOG.md": "8fec03b47138b623aabc7c699cddd69a37e7c55109c865bcf2c6ec71f3253091"
+  },
+  "created_at": "2026-12-03T18:05:24+07:00",
+  "event_id": "ha-lat-common-tool-verification-20261203",
+  "finished_at": "2026-12-03T18:05:24+07:00",
+  "status": "COMMITTED",
+  "token": "91a78bc9cdb649cbbe358a1955610eb5"
+}

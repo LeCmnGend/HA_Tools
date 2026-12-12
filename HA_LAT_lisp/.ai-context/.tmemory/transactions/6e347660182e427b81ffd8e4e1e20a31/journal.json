@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3607d360d1a61a016ce15f358bb513e3cc244a4721149543363766825561d766",
+    "MEMORY_SNAPSHOT.md": "b641b2581d73f5fec3b62cc8d487a070796e3f82f8a256313cdb97b5db8822e3",
+    "STATE.json": "5b40d707d747132ee39652b49de3769e8a324da7ae9ab761adb2836258bf4c31",
+    "WORK_LOG.md": "7246d41412aa7f66029eee03ab19219769f37d029915a06ccaa5506b786d85ab"
+  },
+  "approval_reason": "Static source inspection; bridge and original configuration paths removed",
+  "before": {
+    "CHECKPOINT.json": "40d07c74d258dcbd1dbb93a927af726a07429a2073f4eb24290f53d0c8967ead",
+    "MEMORY_SNAPSHOT.md": "4ee3cb98d9b3bdcc3d60fffaa97b7adc50934cc8e231a65872774c3c640c5edc",
+    "STATE.json": "733f99a131dfd44afeb861c42dcc724a9f0a08eaf5732010373af2d476f49057",
+    "WORK_LOG.md": "7a4fe40c20d735032fffd44b3fd5673375c74ada7e17d963857e3c8724c20f28"
+  },
+  "created_at": "2026-12-03T17:17:47+07:00",
+  "event_id": "ha-lat-disconnect-dsg-20261203",
+  "finished_at": "2026-12-03T17:17:47+07:00",
+  "status": "COMMITTED",
+  "token": "6e347660182e427b81ffd8e4e1e20a31"
+}

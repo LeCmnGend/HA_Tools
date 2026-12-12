@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1916a8b5c4fe1c22b7e9fe54896237d67aa5f885b7006f970827d43a7026f130",
+    "MEMORY_SNAPSHOT.md": "9ae1d132b043d2ed956c7fe1f44a5133ad2633024a289263aa479de609ac3f28",
+    "STATE.json": "70da1e8693629c9e78628b0d67cf6e5233270fcfb76618c6899f577575e37ba1",
+    "WORK_LOG.md": "110e99caab6fa2bad62c9118bd99db9cd31cbff6dedf8b3d127e89e3df9f8596"
+  },
+  "approval_reason": "Make the remaining About fail-closed state explicit with same-hash route evidence.",
+  "before": {
+    "CHECKPOINT.json": "f5c7b284844a9223155188d9db25c97504811f26ce4f784aafa11dc87fee8bd8",
+    "MEMORY_SNAPSHOT.md": "8229578dfd93540f4981f40e874e57d1fb705e151da200ec8b2eed566bb4d5bf",
+    "STATE.json": "db365fb34b08d4c58cb15ff21dcf8c42ca3b360edf6c0972813a545811477e54",
+    "WORK_LOG.md": "d8f319a6186979763e3a1344dad1d751355daeed2fd002f6a4c2192d7ed65c21"
+  },
+  "created_at": "2026-12-12T17:12:15+07:00",
+  "event_id": "ha-lat-about-evidence-limit-label-20261212",
+  "finished_at": "2026-12-12T17:12:15+07:00",
+  "status": "COMMITTED",
+  "token": "3f5e08362cf7442aa7692cac1a9bb97a"
+}

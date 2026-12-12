@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "af5fe942f153135b45280c67fcd56641c7af733189c75d591b8cd466c1bf2dd8",
+    "MEMORY_SNAPSHOT.md": "534687d98f499bc854ed85c0486435ed6334eeb2bd96886987fb3543d7441a0d",
+    "STATE.json": "8fae6ab531f8068208fe02bd8142415e9881304297474709f1428d66b46203f9",
+    "WORK_LOG.md": "2b3a488026ca2ad62932518b6f958c7648abc97f4090fde62f2187e73c68e723"
+  },
+  "approval_reason": "Verified the HA_LAT project builds for net48 after restore using the available AutoCAD 2024 managed references and project HA_CTK dependency.",
+  "before": {
+    "CHECKPOINT.json": "88110b757d468571b7face40753e0529b2dcabb9485c780a13337fdba0246001",
+    "MEMORY_SNAPSHOT.md": "e56cb80b4113896b47b9bd94573508ae9613a1968f8263f265fcd66a55de4e4e",
+    "STATE.json": "1a4d80c56972e89cffc26bd2218242ea5dca9c137b41d0483b5c21b3e08149ed",
+    "WORK_LOG.md": "bd53775ccba53e3ce7eebc192b3cc48700ade1db6e62acf8bcde5f67293c3bb4"
+  },
+  "created_at": "2026-12-12T16:32:22+07:00",
+  "event_id": "ha-lat-build-net48-20261212",
+  "finished_at": "2026-12-12T16:32:22+07:00",
+  "status": "COMMITTED",
+  "token": "207084ec52d4433da0694ce27b2a1907"
+}

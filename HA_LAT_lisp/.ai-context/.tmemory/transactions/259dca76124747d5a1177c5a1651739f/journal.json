@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0c3eab809e7279a646d8c42bbb957a537cd3ad038d1bea5b7737e570670ccb34",
+    "MEMORY_SNAPSHOT.md": "7899556cfe85ff2a5d7ca80e05d7655d2fb4e9789ecaa6d3b7902b0cb79b9a78",
+    "STATE.json": "b49aad70c219af80dc2632deb9db6be7ab2da94739b69ebd7a87c205d2e370ee",
+    "WORK_LOG.md": "c907109b6113104b3da22cf2a19d8764b5d9bd3235d9c62ffd9719257bffb83d"
+  },
+  "approval_reason": "Ensure LAT supports both AutoCAD net48 and net10 targets like RCB",
+  "before": {
+    "CHECKPOINT.json": "19a68a6481a83cd05f43b8c203cca2dd20a127e858166f36b889a71f4c18f276",
+    "MEMORY_SNAPSHOT.md": "c014094aa062e378036d70134e7d6f315dca64e6d9ac03a6ca6e2f54b5d88f97",
+    "STATE.json": "04d6b8cbbd2cd025097078ba24bf7bb16ea6f9faacfac9fa2bf31a57700b1395",
+    "WORK_LOG.md": "a09862e65050cb400cf2e7adc3e1fe78e1e8213edfa7e9e5c4d08b9c64ec5d30"
+  },
+  "created_at": "2026-12-03T17:32:14+07:00",
+  "event_id": "ha-lat-dual-target-build-20261203",
+  "finished_at": "2026-12-03T17:32:14+07:00",
+  "status": "COMMITTED",
+  "token": "259dca76124747d5a1177c5a1651739f"
+}

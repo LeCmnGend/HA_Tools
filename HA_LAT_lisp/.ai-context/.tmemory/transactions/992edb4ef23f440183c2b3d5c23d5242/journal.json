@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ca41e5363a8107345430b27e418c75d0a4aa7dc969ef98f6ecfdb8cc2de923fc",
+    "MEMORY_SNAPSHOT.md": "932b59936075eeab828c991ac902ab5c46737c3bf502f02585f9f84c8ac74b29",
+    "STATE.json": "3469e654009720b66cefa5b2a5c7d69b20d58d9027312290e45cbc19ac6d444a",
+    "WORK_LOG.md": "7901ff752e2f864a65850bd6f9f694245b658c992cb85f8f162fb3a8c679e541"
+  },
+  "approval_reason": "Close remaining config consumer lookup gaps for the HA_LAT deployment file beside the assembly.",
+  "before": {
+    "CHECKPOINT.json": "2dcc26d73b81566ed766c7804ecd6a33ce8716cb927e339bd717d455346de262",
+    "MEMORY_SNAPSHOT.md": "3f5b5aba43effddb3cc658f2458f0a1bbaa8537ba9342addd4a43f63d4623e6f",
+    "STATE.json": "9dd53de6d00e6394557a827f235473a95308918fef2cf301924de1e9de910023",
+    "WORK_LOG.md": "d2639972eaddc97ef295f2f099dbea35170a0ffce9c9c2e1962b755407256409"
+  },
+  "created_at": "2026-12-12T17:16:01+07:00",
+  "event_id": "ha-lat-config-deploy-consumers-20261212",
+  "finished_at": "2026-12-12T17:16:01+07:00",
+  "status": "COMMITTED",
+  "token": "992edb4ef23f440183c2b3d5c23d5242"
+}

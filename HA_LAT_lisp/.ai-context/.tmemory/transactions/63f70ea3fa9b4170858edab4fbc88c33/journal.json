@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bd4c848cffb4bc58e9ad359f0c3e76734a56fe300bc8df6adc315fd3c66da639",
+    "MEMORY_SNAPSHOT.md": "17618c7895a959654c1c7a42cd25470cacd89fcc751f96dea361d3d2f735d374",
+    "STATE.json": "6b9b32231fd25bba5f9fc8c99086e8b2d4d0e066a6b5118c31f782e5887af918",
+    "WORK_LOG.md": "b2c4a1a22787580000a27f426b810c9f0fb51013c8c435e1ce23f4ee032901c8"
+  },
+  "approval_reason": "Record canonical dictionary path and post-edit checks for the LAT BAML parity addendum.",
+  "before": {
+    "CHECKPOINT.json": "29aacd579148a138fa1c90c048612ad1620e111343e671e398c5a4d8766d607f",
+    "MEMORY_SNAPSHOT.md": "25b6507f9f09853cdd9e29904a7bfb5b69d7670b245165fd227a22cc20f1fbc9",
+    "STATE.json": "225a26da7690a657b885c06642f356b85ad4c1d61790a5f0b21897803874b336",
+    "WORK_LOG.md": "1a68f30706683430cee024270ff7721557dcf0293f5d79b38d485de3ccc88869"
+  },
+  "created_at": "2026-12-03T18:55:47+07:00",
+  "event_id": "ha-lat-dictionary-parity-checks-20261203",
+  "finished_at": "2026-12-03T18:55:47+07:00",
+  "status": "COMMITTED",
+  "token": "63f70ea3fa9b4170858edab4fbc88c33"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ef47bbe17a2f82cb48509dff043a69e9ada0f21c9e46b485a64ba668d33a9b14",
+    "MEMORY_SNAPSHOT.md": "27cfc650951eaa39442b2560ad641700f31a553d8fca90ad4a4e30a376bb40d9",
+    "STATE.json": "e1eab71721b2352113b2f9d209a05ac4f0eb608a3c4888233fc490cfa2bac5cf",
+    "WORK_LOG.md": "0df8ceb2195361ba5eeb2d2874ed148e53fc644afb442d387e82c877cb7c3d43"
+  },
+  "approval_reason": "Record direct REA checks for broad-scan KCS_LAT candidate UI types and final dialog inventory boundary.",
+  "before": {
+    "CHECKPOINT.json": "44cb301541d7289b615077f3f626b82b651b397961a847d28cc92845bf1f04e7",
+    "MEMORY_SNAPSHOT.md": "9d7f5a02897ac2b04545b0a1654cc2fc3451a5a24c6f82ce975115219ac27efa",
+    "STATE.json": "1a9de989223712f41c691c1f2df8f87f67c860823c05df317ad07106f8eac661",
+    "WORK_LOG.md": "fc0bd4d9a4c78a331b87c03c9df59b5e2e5a722962de9e8340890881b67dcf8c"
+  },
+  "created_at": "2026-12-03T18:59:56+07:00",
+  "event_id": "ha-lat-extra-type-boundary-20261203",
+  "finished_at": "2026-12-03T18:59:56+07:00",
+  "status": "COMMITTED",
+  "token": "35d711280b764d3bba23db1ae13f9f02"
+}

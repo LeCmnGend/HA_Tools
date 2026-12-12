@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "86a51f88153e9e9ef219b6a137fe8ebc278e36cb94cf3c7509bb76b0167357f0",
+    "MEMORY_SNAPSHOT.md": "8e3e9a67ad5e54becff161c52f974fef03f2d37624d45dcfc59d2ba4470c5ebb",
+    "STATE.json": "c5311e54bf20248e1c7a334fb190a1b1c3844b6a633e037a3181bc6f8c23f9d3",
+    "WORK_LOG.md": "6e14819ba9d04c8d2c5ab2f604a15177350401d589b32722d223cdd09f60a27b"
+  },
+  "approval_reason": "Added candidate-source corroboration for the retained assumption without deleting or cross-promoting it; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "cb17fa34b31e84f62350bda77a50a2752fc514b84ceefd9c3468584f5c32e758",
+    "MEMORY_SNAPSHOT.md": "c69eb1cf657433cc1f98ab7f406a1df05c4e953c281809321213811153508bab",
+    "STATE.json": "cf2089dbe3d086664f1eda69cd9915fbcdc0f958fd7a8f587d3b5847f096a832",
+    "WORK_LOG.md": "421d39e9c92f15186504b6c1c5132fdcc474b52ade253eea7be52cd806edb573"
+  },
+  "created_at": "2026-12-12T16:55:22+07:00",
+  "event_id": "ha-lat-candidate-source-stub-confirmation-20261212",
+  "finished_at": "2026-12-12T16:55:22+07:00",
+  "status": "COMMITTED",
+  "token": "26bcce9d58cc47a69f6b7597eb20c49a"
+}

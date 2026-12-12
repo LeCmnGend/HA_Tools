@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3a0fdcffd5d23eb6f543334344295d3773b695478d829e5d5cdd6fbee4942f6e",
+    "MEMORY_SNAPSHOT.md": "e7f20c39c22c56a55ab2232d769e1a991715642bc3cecafc8ae0025c1652d2f2",
+    "STATE.json": "1a940d140753e0af61bb965a3cd00731fae1faf01da65144bd57e66ba4ab018c",
+    "WORK_LOG.md": "ef7d606ced948451497aaf146bc6f9d07f5dfae0bd83592346b99ac693b4309c"
+  },
+  "approval_reason": "Completed same-artifact evidence audit for remaining label and quantity stubs; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "fa2f6a09e0295ef9880323ef4c9abf9ab595db3062171b8c1c12b86716b94c52",
+    "MEMORY_SNAPSHOT.md": "f512260035fe4e623461f2f43b321f290eb746779fd2491190330d144562c0da",
+    "STATE.json": "e02f28aeec5cadd8af2ecfe10c2d9c14ad78b2bb308122c4fcc81abea20a8065",
+    "WORK_LOG.md": "c40a11280fc9fb5f14a0e49ae2344c681c241a09b7af8d46ff3f1633d36e4496"
+  },
+  "created_at": "2026-12-12T16:48:22+07:00",
+  "event_id": "ha-lat-same-artifact-stub-audit-20261212",
+  "finished_at": "2026-12-12T16:48:22+07:00",
+  "status": "COMMITTED",
+  "token": "98fb6f72c06b4090b490ba6b9111eff7"
+}

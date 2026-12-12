@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "d2fe45bcd45019a0642af3d168e244aec4b9d1557ae769ad08404d79a1f6b54f",
+    "MEMORY_SNAPSHOT.md": "35d8c21977205b8f59d19f0f7182d6c15e804376e698a316d80eaaab66df6604",
+    "STATE.json": "90735cc7e28be9a7448fee6a2c3de474b0bf96fff8ca28ab7522bbb50901579a",
+    "WORK_LOG.md": "8db7e4cfa75b84b54ebb0359b67e98befaa14269c1cd75dc1162e1ac33b0a693"
+  },
+  "approval_reason": "Record immediate host correction after discovering Window-only API in UserControl port.",
+  "before": {
+    "CHECKPOINT.json": "b2ded9bb0d6c3b55f23d091019b30dbf7a3de0b6f906e12075f6bed8a6a965aa",
+    "MEMORY_SNAPSHOT.md": "3c89e26eece835d4969e7a0dbde0b2c97298d23f3b2a34c7c7a9202074e66a71",
+    "STATE.json": "c92c0be67893951e3966373391e0a80630793a2c4e322966d01b4328569ad235",
+    "WORK_LOG.md": "9e3c7f7e034046ec693790ff5eebaf05489d60d20fe3d429ae626eb84bc8d0ed"
+  },
+  "created_at": "2026-12-12T18:19:45+07:00",
+  "event_id": "ha-lat-palette-usercontrol-dragmove-guard-20261212",
+  "finished_at": "2026-12-12T18:19:45+07:00",
+  "status": "COMMITTED",
+  "token": "4afdcc71341e454980a4dbba2d47e142"
+}

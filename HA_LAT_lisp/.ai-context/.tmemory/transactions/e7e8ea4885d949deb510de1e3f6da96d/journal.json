@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "bf5230f8c360942e87d03aac7e76608ce08bbaa694636d9c50ab039dc043eae5",
+    "DECISIONS.md": "fb3a64b4a65b19dc8822078f48826ee0c706bbe245d93a03ccf1aec8aa60026e",
+    "MEMORY_SNAPSHOT.md": "7926366d5500b3625254d969010afd17977079e5f36cc3d833c565c5cb7ae676",
+    "STATE.json": "4a5a93edb3dd4b82cd29b4e31dcfb4a344266ea3ce528d34b9cdebd9dd9dff28",
+    "WORK_LOG.md": "eaa8ec6896c2b0f490c6abf6ebd6398eb9d45a05ddf138e309c35acda98974ab"
+  },
+  "approval_reason": "Recorded user correction that evidence-backed assumptions must not be removed or downgraded.",
+  "before": {
+    "CHECKPOINT.json": "2323a7bbb183e8c76d5df76c651103bfced0d30536a73a0768494da8b84cd4cd",
+    "DECISIONS.md": "cbe0be01425fa18a928233138fd6ea569e606af6546a3d516605292ea1d52452",
+    "MEMORY_SNAPSHOT.md": "c54174007c8995a7c931e9162735be1b128c3dc622933253ec88a64b6c58cb87",
+    "STATE.json": "83e0c452f155c317a3d59ce8d52158aa20730c368ffe04cc32f6a85df0216d70",
+    "WORK_LOG.md": "714b85902f6410715ee1843d2fed3abbb83c602fd72aefc06cd3b0900e5cfe3b"
+  },
+  "created_at": "2026-12-12T16:50:25+07:00",
+  "event_id": "ha-lat-assumption-retention-decision-20261212",
+  "finished_at": "2026-12-12T16:50:25+07:00",
+  "status": "COMMITTED",
+  "token": "e7e8ea4885d949deb510de1e3f6da96d"
+}

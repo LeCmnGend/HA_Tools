@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7a36317974ea9dbde65cb29681c4099dda19c535b636677836f427c0e38e9663",
+    "MEMORY_SNAPSHOT.md": "c120556e05567d9ca420e49125ae4f0d2a4067aec1e712b757c44195144d0cb8",
+    "STATE.json": "3f8327689f9195cc8956d97ad63e5a242757893e54c616b41621478f3622ec25",
+    "WORK_LOG.md": "9110dcfe2ee1091cd9d4a4d9eb6b5538b5a13cf855405f58f400f7be471e2269"
+  },
+  "approval_reason": "closed remaining static LAT UI resources and restored original handler surfaces",
+  "before": {
+    "CHECKPOINT.json": "3014539d0bb53863689058120f3175f44cc887037fa2c177f2a4c7b214b8aaa4",
+    "MEMORY_SNAPSHOT.md": "d3f042e962650d96be3969e6daeaf0ba4480bfcba3d41d41f7ea8c25cea408d0",
+    "STATE.json": "4a3bdb97e039b190461a408586511ddb6a91a2dafd83004a7ec5cd825e1097ef",
+    "WORK_LOG.md": "da97872b45bbfe11d6074dc5bdb253732f8daea8300519018e165f061514eca9"
+  },
+  "created_at": "2026-12-03T18:28:49+07:00",
+  "event_id": "ha-lat-static-ui-remaining-20261203",
+  "finished_at": "2026-12-03T18:28:49+07:00",
+  "status": "COMMITTED",
+  "token": "d7abe2688c704fa38434f5fbcc66dd1d"
+}

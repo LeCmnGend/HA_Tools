@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "edf947b9e8d6edec9b1ea98b3f3ac0ba5bac8130518a6ee327f344623933aac6",
+    "MEMORY_SNAPSHOT.md": "e609286650968d9c67b248ba428f8503dc25ce8d684d2b4d6d15b6d4ef51c8c7",
+    "STATE.json": "78aa5e246a34754612456065a763be87ad7cd9baf69ef2d1569786c375a5d81f",
+    "WORK_LOG.md": "61026c75acbe832cc0ce40b07621d934b6db0424431b4ec5d48926118e206a3b"
+  },
+  "approval_reason": "Corrected evidence-backed fail-closed routes and stale assumptions; user forbids build until explicit authorization.",
+  "before": {
+    "CHECKPOINT.json": "af5fe942f153135b45280c67fcd56641c7af733189c75d591b8cd466c1bf2dd8",
+    "MEMORY_SNAPSHOT.md": "534687d98f499bc854ed85c0486435ed6334eeb2bd96886987fb3543d7441a0d",
+    "STATE.json": "8fae6ab531f8068208fe02bd8142415e9881304297474709f1428d66b46203f9",
+    "WORK_LOG.md": "2b3a488026ca2ad62932518b6f958c7648abc97f4090fde62f2187e73c68e723"
+  },
+  "created_at": "2026-12-12T16:41:01+07:00",
+  "event_id": "ha-lat-fail-closed-correction-20261212",
+  "finished_at": "2026-12-12T16:41:01+07:00",
+  "status": "COMMITTED",
+  "token": "2099cf09116f400d9c1c3286f4d1b0ad"
+}

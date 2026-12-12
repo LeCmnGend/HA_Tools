@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "97a5e6815fd95f4bdacad2f63fb14dbbd484044cf3844dbfdab00ec81b1b9c8c",
+    "MEMORY_SNAPSHOT.md": "8ef009a819d7eb00a655c192ea98b59b7935d1678ffb17708109d151be8e9052",
+    "STATE.json": "b4be597d4bf4e80a3eb9f2fbc0ddbdbfc41afb9ba69138774b472da7d516dc24",
+    "WORK_LOG.md": "7666c1d6d61ea19fe3116442c39a9c0a7af4a84241c20862b0f6f91adcbbbe6c"
+  },
+  "approval_reason": "Reviewed obsolete shared toolkit paths against the parent protocol",
+  "before": {
+    "CHECKPOINT.json": "002d1250eeb74455c47fe1db10b7fea22bfefaaa1179625d877b92339907b4db",
+    "MEMORY_SNAPSHOT.md": "5f16ace3ba4c34b4f8f1867f23916e506c6eff6501228774592d76eb11e268f7",
+    "STATE.json": "78ecaf50c3601f1d3a44b2629df91389263aeb0263c738d02e2b1aa644f72e44",
+    "WORK_LOG.md": "b839ac4f3fdea796f2bcd32e24ada67278a3578de9f14180fa677b10eca70b8e"
+  },
+  "created_at": "2026-12-08T17:28:01+07:00",
+  "event_id": "protocol-shared-path-audit-20261208",
+  "finished_at": "2026-12-08T17:28:01+07:00",
+  "status": "COMMITTED",
+  "token": "567a9622ab31416ea5951d781be695d8"
+}

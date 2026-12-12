@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c81b8d4a5767c8c12239e0b1811be5e883ce5d21c5964ad10499aa7ffc5d1eb8",
+    "MEMORY_SNAPSHOT.md": "7878aaa698b4c98ef7e9ddc0830487c8b4e2cc28a89378e6a7c5eb615871b457",
+    "STATE.json": "47972f358153ff68f5b42c7e71a41e108b6c37f4a2634b878d04f29af3f77a18",
+    "WORK_LOG.md": "ad536b73f2772b745170285210bbbf61370efd355fd36f95ec05047febb0990f"
+  },
+  "approval_reason": "Corrected stale source/dictionary wording to match the retained evidence-backed component-row route; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "86a51f88153e9e9ef219b6a137fe8ebc278e36cb94cf3c7509bb76b0167357f0",
+    "MEMORY_SNAPSHOT.md": "8e3e9a67ad5e54becff161c52f974fef03f2d37624d45dcfc59d2ba4470c5ebb",
+    "STATE.json": "c5311e54bf20248e1c7a334fb190a1b1c3844b6a633e037a3181bc6f8c23f9d3",
+    "WORK_LOG.md": "6e14819ba9d04c8d2c5ab2f604a15177350401d589b32722d223cdd09f60a27b"
+  },
+  "created_at": "2026-12-12T16:55:50+07:00",
+  "event_id": "ha-lat-statistics-metadata-correction-20261212",
+  "finished_at": "2026-12-12T16:55:50+07:00",
+  "status": "COMMITTED",
+  "token": "967db816611e44178c9e19b50103df40"
+}

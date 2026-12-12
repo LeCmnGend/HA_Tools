@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8f88a81c98bcadd105e72313013d5a440467b325c18bec2f56a60e357adde120",
+    "MEMORY_SNAPSHOT.md": "61e3be03a57d8833c00e76b207d428e9e935a24b467e561260dccbe826f6843c",
+    "STATE.json": "ef6d6ca6b91cf2e4657afbc3e8f7fc8f31eb51401301d2920b0af2e57fbdbdae",
+    "WORK_LOG.md": "172506092044b9d6e07c9c0a63f3477f32d3945475fa7cde71168c181c19ed59"
+  },
+  "approval_reason": "Remove misleading generic placeholder wording while preserving fail-closed behavior and evidence limits.",
+  "before": {
+    "CHECKPOINT.json": "1916a8b5c4fe1c22b7e9fe54896237d67aa5f885b7006f970827d43a7026f130",
+    "MEMORY_SNAPSHOT.md": "9ae1d132b043d2ed956c7fe1f44a5133ad2633024a289263aa479de609ac3f28",
+    "STATE.json": "70da1e8693629c9e78628b0d67cf6e5233270fcfb76618c6899f577575e37ba1",
+    "WORK_LOG.md": "110e99caab6fa2bad62c9118bd99db9cd31cbff6dedf8b3d127e89e3df9f8596"
+  },
+  "created_at": "2026-12-12T17:12:50+07:00",
+  "event_id": "ha-lat-pending-message-evidence-label-20261212",
+  "finished_at": "2026-12-12T17:12:50+07:00",
+  "status": "COMMITTED",
+  "token": "2496c50d55dd4adebbecb6df0b16ea83"
+}

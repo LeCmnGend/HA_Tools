@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1037d3e5477d4958ccacaa556db31801916694b0dcbc9a95583284fda7040a08",
+    "MEMORY_SNAPSHOT.md": "54bd3b7f7c5563281d11091187d435709ac3cd511867e374e583f9e7368853b6",
+    "STATE.json": "34a3bc009abb2733ef637f19a9184388736aa339bd1c9777fc418c89810e40cb",
+    "WORK_LOG.md": "33a9caa6a058468b709786c207660d6358d85cd2f2e51fb47ecf766bc493257d"
+  },
+  "approval_reason": "Static named-control comparison and report update reviewed",
+  "before": {
+    "CHECKPOINT.json": "2d0e917734c0bdeb76de35c1aa5a835024aabaf538b9a0bd181a2ec824e9f09e",
+    "MEMORY_SNAPSHOT.md": "a4460db18ada06851b7d80bdeeda3d7e9958856e9eca387de924303a7da4305d",
+    "STATE.json": "02abe6813eb1da7db1b9c2f1f7463b8c158cfd01c50245b73d7f6e256bc14af9",
+    "WORK_LOG.md": "9ad6c9e22390bbf53c40836e8c9b1255e3c57fa0cd8842929903c44c40af72da"
+  },
+  "created_at": "2026-12-03T18:45:13+07:00",
+  "event_id": "ha-lat-control-parity-20261203",
+  "finished_at": "2026-12-03T18:45:13+07:00",
+  "status": "COMMITTED",
+  "token": "0f5468dc5072465385d7407d23b5e688"
+}

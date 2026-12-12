@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "26654cc4d4de19974602328878d7aef9a1b2aae28e79318bd28c8a2cd570cb51",
+    "MEMORY_SNAPSHOT.md": "9056c131b2c4af7c78f2c951d6d50fa2043e987d48a95ab0fece81d56a239950",
+    "STATE.json": "a1e9aff4d94d96b2b0eb8cc3ad89187b0abcde84b6c6af33b58ff66ff7d1454a",
+    "WORK_LOG.md": "68f2dfbc39de8d76f84d1b160f98370c17098495bcebc57a2fbe79ffd9a38faa"
+  },
+  "approval_reason": "Make the evidence-backed bounded Help route fail closed on filesystem and shell-launch errors.",
+  "before": {
+    "CHECKPOINT.json": "8f88a81c98bcadd105e72313013d5a440467b325c18bec2f56a60e357adde120",
+    "MEMORY_SNAPSHOT.md": "61e3be03a57d8833c00e76b207d428e9e935a24b467e561260dccbe826f6843c",
+    "STATE.json": "ef6d6ca6b91cf2e4657afbc3e8f7fc8f31eb51401301d2920b0af2e57fbdbdae",
+    "WORK_LOG.md": "172506092044b9d6e07c9c0a63f3477f32d3945475fa7cde71168c181c19ed59"
+  },
+  "created_at": "2026-12-12T17:13:26+07:00",
+  "event_id": "ha-lat-help-launch-exception-guard-20261212",
+  "finished_at": "2026-12-12T17:13:26+07:00",
+  "status": "COMMITTED",
+  "token": "6e5a4ff066d64cabaefddd1925edc3b8"
+}

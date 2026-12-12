@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ec1985d648c3d035b923242c4efe19fc861692dc9fdfc06e78d94c0edd12a4d9",
+    "MEMORY_SNAPSHOT.md": "a58b133ff45ffd8756629210bbfd6930ea7da600b24edd9f20c3840b6acfc201",
+    "STATE.json": "8e7cda9dc605c0a265d2e1226651b2ee2754aa73610fd6171ff4c226d9b8dc64",
+    "WORK_LOG.md": "f86aad016cc084dd1f76c2d36c7eb07febe00c1ae0d36e3b2c448cd0a91bab1f"
+  },
+  "approval_reason": "Use LeanREA on original DSG artifact to verify open HA_LAT token bodies",
+  "before": {
+    "CHECKPOINT.json": "56acff75b4458ae8a10220c4aa5e4f84c08ad63cad64dd939fb3bb79e663ddb6",
+    "MEMORY_SNAPSHOT.md": "544376903fe86a90ff9e68cd896476a21881db326772c7ba125fd3f0c59d3175",
+    "STATE.json": "007d2e3b9c64b4f7e31e512e0da9c9e6644abe2db1590fd7bffb4c2de52c2baf",
+    "WORK_LOG.md": "8a56618b11b024a2e90d633a0e002517f3ca6b702ce0e831fb9980335c3731d7"
+  },
+  "created_at": "2026-12-12T18:07:08+07:00",
+  "event_id": "dsg-original-ha-lat-stub-audit-20261212",
+  "finished_at": "2026-12-12T18:07:08+07:00",
+  "status": "COMMITTED",
+  "token": "5c8bba9bc8a5443185af54b08d3c2eef"
+}

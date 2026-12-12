@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "02d41b4644aca3d70e3f0c1e13f36648e049fc4102bc0c7d1ca2c0c7631c7cc5",
+    "MEMORY_SNAPSHOT.md": "176063c2a195a84898f4c49cb242aa4c0146683fb7f5536955651257f8cea9eb",
+    "STATE.json": "a4cf15ee685a93728a421b6dd0c487ad235cb6d9969c64807d31d1a7835d3aa3",
+    "WORK_LOG.md": "6514756278c9c1e91bd71b8ae3394d96375a1090f3a328c0df41689fe23b32dd"
+  },
+  "approval_reason": "User corrected audit baseline and scope; protocol and shared dictionary updated.",
+  "before": {
+    "CHECKPOINT.json": "b3c02db9125b4650b7ed7dc1f68af7c433793e5727c30dbe25ba84e7d8ab9905",
+    "MEMORY_SNAPSHOT.md": "1a8b539315fec21f5441883718708d43efc9f8f7bc6ce2a1619708847c0111ac",
+    "STATE.json": "eb640e14f6e74185b690e9bd03f0eff9813666f3d41b2e37fb8b030676b5dfc0",
+    "WORK_LOG.md": "65fbc51f0a07a4be77241a2c8057a38c410b9fe42f369ab0392c731d8e7bbfa0"
+  },
+  "created_at": "2026-12-12T18:33:15+07:00",
+  "event_id": "ha-lat-kcs-root-behavioral-fidelity-20261212",
+  "finished_at": "2026-12-12T18:33:15+07:00",
+  "status": "COMMITTED",
+  "token": "3b452013346f45afb936f2d67baae064"
+}

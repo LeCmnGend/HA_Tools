@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6068f93847063960db2d5be303655bb22b082f70a8c4603553d4434d87b08813",
+    "MEMORY_SNAPSHOT.md": "b8e03eef770532002e199d22cbdbb86b88c8e2d0167afece0f87789a49d4ae62",
+    "STATE.json": "148dff3d1297d0bfd605e0928701b9455f176db505ad4bde38d8f3e730cae30e",
+    "WORK_LOG.md": "5e0791e3c203e5a77dae867c8f777a93e8285da931036ee37bcd0aa34a19a9aa"
+  },
+  "approval_reason": "Classify empty vConfig handlers against same-artifact STUB-ONLY evidence without inventing key or load behavior.",
+  "before": {
+    "CHECKPOINT.json": "9d78bc258a983a26401143de1467b0d847492fbafb6c616d1d0398e4b31accdb",
+    "MEMORY_SNAPSHOT.md": "890ec4df2d6ce13914f7d2b737e9b9933908ac9f7b4533157709a9485cd97a54",
+    "STATE.json": "46b1521df9bb06558782f0a4e89aec21f9223aedff8f5ae2bff6048668fabfd8",
+    "WORK_LOG.md": "173dbedac9264cdbc264dfc8d6e7e135b65e9bb95903011cd611d4937f0889c6"
+  },
+  "created_at": "2026-12-12T17:07:13+07:00",
+  "event_id": "ha-lat-vconfig-empty-handler-evidence-limit-20261212",
+  "finished_at": "2026-12-12T17:07:13+07:00",
+  "status": "COMMITTED",
+  "token": "2245f847f6f945ff8196ec46d5bc4d25"
+}

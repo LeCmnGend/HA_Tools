@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "90800b2fc4eb51f121182bdf4ad1ebf416eaf07576a244b30994582fb6a0abc1",
+    "MEMORY_SNAPSHOT.md": "b73d6154142bc2d7a0d1d93ab04c2c37c07352d03e32a8c73b3a5f2093046af0",
+    "STATE.json": "bd162909ffd54d3cdd42754a57d41c75586843a806c14ef9d73b7ec2e8f12024",
+    "WORK_LOG.md": "f44af0b5f829a37f67b0cd5e63eaf4ab41ed75b8e2d8b0426c9e1cef0e6e89c9"
+  },
+  "approval_reason": "Report and shared dictionary updated with the confirmed non-packaged Help status.",
+  "before": {
+    "CHECKPOINT.json": "5f6938417d1bd0c4bdfb37ddb9c3d479e9a35ddf547b48c5639f3d853f05527a",
+    "MEMORY_SNAPSHOT.md": "37ad3a73c2e5f912b523936a08d9b468fa670945b263b986792f1f91a11e936c",
+    "STATE.json": "8f980e4f8d32caebc2c135f4005eb61ee1fb147225b422b56de82839828d2f6f",
+    "WORK_LOG.md": "fce6196de2255c457a76364ba88a81cb8e6334a7b943528bbe8687347ccb1433"
+  },
+  "created_at": "2026-12-12T18:35:35+07:00",
+  "event_id": "ha-lat-help-asset-audit-report-20261212",
+  "finished_at": "2026-12-12T18:35:35+07:00",
+  "status": "COMMITTED",
+  "token": "2d8cadba21f948fa8daff0d02fd41237"
+}

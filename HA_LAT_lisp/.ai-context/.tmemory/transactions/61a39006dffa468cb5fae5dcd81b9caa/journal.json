@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b07a4a53db496109ead41585865160825fbc855764ea8a749fb5c2c053d3c6a9",
+    "MEMORY_SNAPSHOT.md": "02702606a46895e0334ef3b151a02ad99fef3931f2a2188ee339e9e61d587e01",
+    "STATE.json": "2cb5a62758c536054f853704380bd0bd3171c28075372d16caaef29d8b5c4058",
+    "WORK_LOG.md": "8d753fb41652755109a71fca3875e59984c63b740097d5e154c18e577f31799b"
+  },
+  "approval_reason": "REA static metadata, hash-pinned BAML export, shared dictionary update, and XML/tool checks reviewed",
+  "before": {
+    "CHECKPOINT.json": "7ee68de6817a6d0472e8e88d784d4084c283a3a787147966d4874e482e0fe09d",
+    "MEMORY_SNAPSHOT.md": "06d1ec98fec22e2826bf359115e6895baadcf404d8e365f320ed6394b5ef48d8",
+    "STATE.json": "a1bbfcb41d7937ec4381fea3b423ee797bbef410d820db34aa8f49b9e1d954f3",
+    "WORK_LOG.md": "68079ab49eccb4ab858f30f09c94f121e6ee8dae8dcb01e035a8a3078018e0ca"
+  },
+  "created_at": "2026-12-03T18:32:57+07:00",
+  "event_id": "ha-lat-static-ui-final-20261203",
+  "finished_at": "2026-12-03T18:32:57+07:00",
+  "status": "COMMITTED",
+  "token": "61a39006dffa468cb5fae5dcd81b9caa"
+}

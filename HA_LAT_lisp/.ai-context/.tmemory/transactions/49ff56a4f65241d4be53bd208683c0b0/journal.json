@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b2ded9bb0d6c3b55f23d091019b30dbf7a3de0b6f906e12075f6bed8a6a965aa",
+    "MEMORY_SNAPSHOT.md": "3c89e26eece835d4969e7a0dbde0b2c97298d23f3b2a34c7c7a9202074e66a71",
+    "STATE.json": "c92c0be67893951e3966373391e0a80630793a2c4e322966d01b4328569ad235",
+    "WORK_LOG.md": "9e3c7f7e034046ec693790ff5eebaf05489d60d20fe3d429ae626eb84bc8d0ed"
+  },
+  "approval_reason": "Immediately correct scope after user choice and prevent cross-artifact evidence from entering HA_LAT.",
+  "before": {
+    "CHECKPOINT.json": "081bb140242873b274a6e50cfc5b1e343147b8d49ad29fa0737ec3206580ffd2",
+    "MEMORY_SNAPSHOT.md": "8d943be2e51745b718d101782c9883cba1c349d46b61b1b0cad1017b0de7e1e0",
+    "STATE.json": "1d15102c1768032037c33f89a7cf9e28fd67f356ccd9c1b6cb87a3529f99e98b",
+    "WORK_LOG.md": "0d68f0908be0d53b453b4d720ac191cc48d0ff7ba8cc0bd8926da39a56a37aa2"
+  },
+  "created_at": "2026-12-12T18:18:53+07:00",
+  "event_id": "ha-lat-scope-correction-exclude-enjicad-zwcad-20261212",
+  "finished_at": "2026-12-12T18:18:53+07:00",
+  "status": "COMMITTED",
+  "token": "49ff56a4f65241d4be53bd208683c0b0"
+}

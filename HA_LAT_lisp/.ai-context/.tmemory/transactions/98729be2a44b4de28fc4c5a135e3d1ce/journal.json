@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f01a2e8d53449a366bb89e6856ea33e8dfb35a776fb4883127f2673c313894e8",
+    "MEMORY_SNAPSHOT.md": "4b843a46c5a4dffc0dcdb3277ae1a16ba5391fab596c6f06a5e6c7ed991f0527",
+    "STATE.json": "f08d3e5b60b081e59c62447c802cb48992393379d62d543d03e3b6665a481672",
+    "WORK_LOG.md": "0ec0a7f8dcd7c37fc47e28be2c46f024d17e74dd520db6a1bb3caa1fc0b5f2d8"
+  },
+  "approval_reason": "Close the remaining invalid-object lookup in the bounded partial-XData tool route.",
+  "before": {
+    "CHECKPOINT.json": "ba20868cbc59ef403b3fbc228fda70f42f2650e6ab8b3ca0ba3051cdf5422a0d",
+    "MEMORY_SNAPSHOT.md": "dbdb012af26b02c61cd1aed05e9d78f9cf3ac2136e41560706a8f6602160632e",
+    "STATE.json": "d21589feb3b1e5341612153f30711783d07ae1f284b065dfb2d187894fc24357",
+    "WORK_LOG.md": "c47027cba56b90e76210925a1ef1621ba5dc8369b1268a64ea58ef06e2dade4a"
+  },
+  "created_at": "2026-12-12T17:08:24+07:00",
+  "event_id": "ha-lat-partial-xdata-write-loop-correction-20261212",
+  "finished_at": "2026-12-12T17:08:24+07:00",
+  "status": "COMMITTED",
+  "token": "98729be2a44b4de28fc4c5a135e3d1ce"
+}

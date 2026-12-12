@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "aa37441c9ecff50672e4d01dca0d9f7b0c95a212c9481661b21e3f68238c3f7a",
+    "MEMORY_SNAPSHOT.md": "c8aa59196646528934a4eabd6a9e797faa9c745df89a0193be9a076b3b5347cb",
+    "STATE.json": "94a646f859d05f3e6c46751101665da10d20a62dc5309053fc1bc87c8da03e3b",
+    "WORK_LOG.md": "40deae196d8402a473a8f99e096698332fab9663c5891df4ee4cddcbb446fc88"
+  },
+  "approval_reason": "Connect a verified installed Help artifact to the bounded handler without claiming original launch parity.",
+  "before": {
+    "CHECKPOINT.json": "7e579a9e2c21162fc66d6c45d7c2ef75fad3e740e93ce21574400f6699712f68",
+    "MEMORY_SNAPSHOT.md": "ebee720cd45a6f8a3113014a236710fce69f5628da81a4df91c04dd50201e0f6",
+    "STATE.json": "60aaa8b62ce7dc11721fb4dde2b4d74560e0daa6b764d1d56103d5542a0c2da9",
+    "WORK_LOG.md": "36b24dfc146c369aa5e45061b93f39e23967511fce5a4152492fa4ccef8d21b4"
+  },
+  "created_at": "2026-12-12T18:29:07+07:00",
+  "event_id": "ha-lat-help-installed-candidate-20261212",
+  "finished_at": "2026-12-12T18:29:07+07:00",
+  "status": "COMMITTED",
+  "token": "972b97deee274bb2b19ba6ef70428568"
+}

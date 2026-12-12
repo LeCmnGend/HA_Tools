@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0fe4c3756a435b48b5f195cf3bf01e199a3765ec8a06e66ab028cd4a53523a0e",
+    "MEMORY_SNAPSHOT.md": "5fa8f3e548dda7ec0b16e1cea720228a6f2b5272fe6d3a55bcf23d4494483c18",
+    "STATE.json": "feaf9fa4e8b95b62c128ba702c5376a50e0aa929b2225da9e80eea7b21eb9b99",
+    "WORK_LOG.md": "da161cf521596fcf8a50f52645d2aceb7efc6645939a72fb93839a7fca14e819"
+  },
+  "approval_reason": "Source audit found a concrete CTK row contract mismatch; corrected bridge to match HA_CTK source.",
+  "before": {
+    "CHECKPOINT.json": "a993c53332f9a9fd8afe60f0fa3c4c673d6bbd2a11bd373df85d4a39810338bb",
+    "MEMORY_SNAPSHOT.md": "9156d1764df96c4f2b38dc5e3514cb44b7fd954a6f73eb8871ae7beebd7eefa2",
+    "STATE.json": "152fe41c5febea1a6756a8715693451108315425859686251229df5bf2044d95",
+    "WORK_LOG.md": "5b735fe3ebfb022bb52d44dcba687691a5588e52ff7e18d10fdb17cf2b661109"
+  },
+  "created_at": "2026-12-12T18:38:16+07:00",
+  "event_id": "ha-lat-ctk-component-symbol-correction-20261212",
+  "finished_at": "2026-12-12T18:38:16+07:00",
+  "status": "COMMITTED",
+  "token": "303d75ae82cb494e817a223d4fa0ea8e"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "44cb301541d7289b615077f3f626b82b651b397961a847d28cc92845bf1f04e7",
+    "MEMORY_SNAPSHOT.md": "9d7f5a02897ac2b04545b0a1654cc2fc3451a5a24c6f82ce975115219ac27efa",
+    "STATE.json": "1a9de989223712f41c691c1f2df8f87f67c860823c05df317ad07106f8eac661",
+    "WORK_LOG.md": "fc0bd4d9a4c78a331b87c03c9df59b5e2e5a722962de9e8340890881b67dcf8c"
+  },
+  "approval_reason": "Record final named-control text/default and theme-key parity checks against the original LAT BAML export.",
+  "before": {
+    "CHECKPOINT.json": "bd4c848cffb4bc58e9ad359f0c3e76734a56fe300bc8df6adc315fd3c66da639",
+    "MEMORY_SNAPSHOT.md": "17618c7895a959654c1c7a42cd25470cacd89fcc751f96dea361d3d2f735d374",
+    "STATE.json": "6b9b32231fd25bba5f9fc8c99086e8b2d4d0e066a6b5118c31f782e5887af918",
+    "WORK_LOG.md": "b2c4a1a22787580000a27f426b810c9f0fb51013c8c435e1ce23f4ee032901c8"
+  },
+  "created_at": "2026-12-03T18:58:34+07:00",
+  "event_id": "ha-lat-xaml-control-parity-20261203",
+  "finished_at": "2026-12-03T18:58:35+07:00",
+  "status": "COMMITTED",
+  "token": "4e730776d52d42079c79d99723ec1328"
+}

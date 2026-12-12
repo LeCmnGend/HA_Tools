@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2d0e917734c0bdeb76de35c1aa5a835024aabaf538b9a0bd181a2ec824e9f09e",
+    "MEMORY_SNAPSHOT.md": "a4460db18ada06851b7d80bdeeda3d7e9958856e9eca387de924303a7da4305d",
+    "STATE.json": "02abe6813eb1da7db1b9c2f1f7463b8c158cfd01c50245b73d7f6e256bc14af9",
+    "WORK_LOG.md": "9ad6c9e22390bbf53c40836e8c9b1255e3c57fa0cd8842929903c44c40af72da"
+  },
+  "approval_reason": "REA static editor identities, source handler wiring, XML checks, and refreshed evidence bundle reviewed",
+  "before": {
+    "CHECKPOINT.json": "c327ad658687567a3be8f163c407c45b51e90ac050e6135a60009ad9ee8e2842",
+    "MEMORY_SNAPSHOT.md": "bd56a08bfcdf79db922c0d67c89b0f768ba468c8591516c34fd6c6d97344fd1d",
+    "STATE.json": "3ae3fc4f80e1f8dd4e14d35f656c33e967861c01b0bfb618dcabab6153e0d650",
+    "WORK_LOG.md": "1488a1c018dbb268f5cfd45797cd3dd05ffa4d10683c770e4df401fe6af1ef23"
+  },
+  "created_at": "2026-12-03T18:44:53+07:00",
+  "event_id": "ha-lat-editor-drag-parity-20261203",
+  "finished_at": "2026-12-03T18:44:53+07:00",
+  "status": "COMMITTED",
+  "token": "630c7cc3fb7840919a77497111b57efa"
+}

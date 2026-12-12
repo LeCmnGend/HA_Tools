@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ea35adfb773e8ec25bc8c1c5537aa7ead045e1a6cea4e955ef7ad8f18acb8ebe",
+    "DECISIONS.md": "e216bebc6d6a880d2a56159744e838b226ba3bdd64cae0f6c74087ab18f5fed8",
+    "MEMORY_SNAPSHOT.md": "bb4347561b3959e8c3895a947ea5049d3165a3238cdc6b48da38cb9f97e7fc8c",
+    "STATE.json": "4678aa73b37574ae62834eb2f4d5d4f1c8db840bcada1384ac532549f94778d6",
+    "WORK_LOG.md": "8fec03b47138b623aabc7c699cddd69a37e7c55109c865bcf2c6ec71f3253091"
+  },
+  "approval_reason": "Explicit user authorization; canonical sandbox runtime capture against hash-pinned DSG",
+  "before": {
+    "CHECKPOINT.json": "6e28dcaaef266e5539ce46aaeec7935aae836beafb495548ea1c1c926db1f7b8",
+    "DECISIONS.md": "e01ddd37598dc5e4b5e3c93e20feac7cd9f4d261861ccc13a6a46209a29a2d47",
+    "MEMORY_SNAPSHOT.md": "43fa71a493de152b39469b60113867e069fe9af2958576b28c23e438f6f310c6",
+    "STATE.json": "b9f4db84b2fef76e0ed9822ac0dbb2b165bfacadb460079b0e76db04312cc6a1",
+    "WORK_LOG.md": "ede9b98b416fd38ec0c0cb472e6b7f67b1ac0ddadd2e14d70db4f0105cd389f6"
+  },
+  "created_at": "2026-12-03T18:00:31+07:00",
+  "event_id": "ha-lat-runtime-capture-20261203",
+  "finished_at": "2026-12-03T18:00:32+07:00",
+  "status": "COMMITTED",
+  "token": "ad6e4524924f44769eb8338e6d42dbab"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "88f9c13f9a03ffa6f8b75153912e0888ae91ee877eac85e9628144355675f546",
+    "MEMORY_SNAPSHOT.md": "6f4da24937133ad20bf7a1a761bd1c71d9a2cc93897da9eea839d315a6abdec6",
+    "STATE.json": "5d997a4b86beae18be5279704b13de0abc956297ca6480c1e17aca47b504bbbf",
+    "WORK_LOG.md": "3328b5babf0aef5a2b106a55e22d98ac15bb24230545e1224ede30e3e4ec28b9"
+  },
+  "approval_reason": "Verify complete consolidation from old HA_LAT source tree into main source",
+  "before": {
+    "CHECKPOINT.json": "0ff9e8b2ad9d9b1e0680f5287b970bec43dc59f460166ba61aadf515c6a1daf1",
+    "MEMORY_SNAPSHOT.md": "8c31e894628c2993d7ad880111146d8b5cbe982c31a535a4d0513f98b299d9e0",
+    "STATE.json": "ad1b37b59fcab4eef9c844e008fe46f343e0f4033296945ba74741273a387f28",
+    "WORK_LOG.md": "329f4a7cf40c214c170bf8980f8c7ef462dcc715685f981ce181ac93a7d04a5a"
+  },
+  "created_at": "2026-12-12T17:50:31+07:00",
+  "event_id": "ha-lat-source-merge-audit-20261212",
+  "finished_at": "2026-12-12T17:50:31+07:00",
+  "status": "COMMITTED",
+  "token": "2bbb5885ad8d439f9d1d63d5671249ab"
+}

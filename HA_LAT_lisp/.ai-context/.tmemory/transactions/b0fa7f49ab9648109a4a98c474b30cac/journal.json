@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "738166edc09a9a399db23178895c0392cae0f5cb2fc7142df431608e63ce3ff7",
+    "MEMORY_SNAPSHOT.md": "75bc8784a660d2e3b1c90d1102da036aed71c86166f0e3f8c37d517b0e6fe64e",
+    "STATE.json": "96f8ab2085246c42553f2288ee339641ef8b5c414151d6473177b528e173bbf7",
+    "WORK_LOG.md": "b3a4cccbf3333ec1243bdd15abba0fd5f9d90777b7b1b4980580b28d867c1daa"
+  },
+  "approval_reason": "Close filesystem race and permission failure paths in the bounded Help handler.",
+  "before": {
+    "CHECKPOINT.json": "aa37441c9ecff50672e4d01dca0d9f7b0c95a212c9481661b21e3f68238c3f7a",
+    "MEMORY_SNAPSHOT.md": "c8aa59196646528934a4eabd6a9e797faa9c745df89a0193be9a076b3b5347cb",
+    "STATE.json": "94a646f859d05f3e6c46751101665da10d20a62dc5309053fc1bc87c8da03e3b",
+    "WORK_LOG.md": "40deae196d8402a473a8f99e096698332fab9663c5891df4ee4cddcbb446fc88"
+  },
+  "created_at": "2026-12-12T18:29:32+07:00",
+  "event_id": "ha-lat-help-launch-race-guard-20261212",
+  "finished_at": "2026-12-12T18:29:32+07:00",
+  "status": "COMMITTED",
+  "token": "b0fa7f49ab9648109a4a98c474b30cac"
+}

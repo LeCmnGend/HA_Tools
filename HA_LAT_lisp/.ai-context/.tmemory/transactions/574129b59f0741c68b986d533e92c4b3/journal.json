@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5f6938417d1bd0c4bdfb37ddb9c3d479e9a35ddf547b48c5639f3d853f05527a",
+    "MEMORY_SNAPSHOT.md": "37ad3a73c2e5f912b523936a08d9b468fa670945b263b986792f1f91a11e936c",
+    "STATE.json": "8f980e4f8d32caebc2c135f4005eb61ee1fb147225b422b56de82839828d2f6f",
+    "WORK_LOG.md": "fce6196de2255c457a76364ba88a81cb8e6334a7b943528bbe8687347ccb1433"
+  },
+  "approval_reason": "Audited current source and confirmed Help is path-connected, not packaged; preserve OPEN status under source-only scope.",
+  "before": {
+    "CHECKPOINT.json": "02d41b4644aca3d70e3f0c1e13f36648e049fc4102bc0c7d1ca2c0c7631c7cc5",
+    "MEMORY_SNAPSHOT.md": "176063c2a195a84898f4c49cb242aa4c0146683fb7f5536955651257f8cea9eb",
+    "STATE.json": "a4cf15ee685a93728a421b6dd0c487ad235cb6d9969c64807d31d1a7835d3aa3",
+    "WORK_LOG.md": "6514756278c9c1e91bd71b8ae3394d96375a1090f3a328c0df41689fe23b32dd"
+  },
+  "created_at": "2026-12-12T18:34:59+07:00",
+  "event_id": "ha-lat-help-asset-port-status-20261212",
+  "finished_at": "2026-12-12T18:34:59+07:00",
+  "status": "COMMITTED",
+  "token": "574129b59f0741c68b986d533e92c4b3"
+}

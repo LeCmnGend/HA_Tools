@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "9d910b9de2ae49a12406448f5c404209f19a60118994155dda01bb09e1109f7c",
+    "MEMORY_SNAPSHOT.md": "b3089b5755eaa6f1f6c363e014718c5c6087edb2bb80122a6b6e7f0edc4b9072",
+    "STATE.json": "b64bf6d976da407717c21168489d5424c631e2d20dc9e93714feb8ff706d5553",
+    "WORK_LOG.md": "eaa7bbf365d760ef21b2ee3ee08b000fde9060d4fffb8fafc8c5871b39ea3178"
+  },
+  "approval_reason": "Carry forward a verified old-source configuration route that was missing from the current source.",
+  "before": {
+    "CHECKPOINT.json": "1efeccbfb44aa55810c5081ad1852206e28c37f0b8f7a422b496a1e0fd27c97a",
+    "MEMORY_SNAPSHOT.md": "40d41c70d77d9d54bf4d70bc571fde45abbcf65240410d067a8fd65d2b99f1e6",
+    "STATE.json": "65b1086d48f6da7db7f3e7f34980baa02adfd9c1f77b30933dfcc629bb20e260",
+    "WORK_LOG.md": "3f889e08c58add355aab776e65759ee6f8316654fb556a834dce182f8d60fe97"
+  },
+  "created_at": "2026-12-12T18:21:27+07:00",
+  "event_id": "ha-lat-legacy-config-path-carryforward-20261212",
+  "finished_at": "2026-12-12T18:21:27+07:00",
+  "status": "COMMITTED",
+  "token": "b78a26b22f6d442daf880eeae3bef055"
+}

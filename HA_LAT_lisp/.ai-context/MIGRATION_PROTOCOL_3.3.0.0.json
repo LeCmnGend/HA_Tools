@@ -1,0 +1,16 @@
+{
+  "approved_by": "codex",
+  "changed": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".ai-context/MEMORY_SNAPSHOT.md",
+    ".ai-context/CHECKPOINT.json"
+  ],
+  "custom_protocol_content_preserved": true,
+  "from_protocol": "3.3.0.0",
+  "migrated_at": "2026-12-04T20:43:15+07:00",
+  "migration": "unified release upgrade",
+  "project_local_tools_left_in_place": false,
+  "to_protocol": "3.3.0.0",
+  "tool_version": "3.3.0.0"
+}

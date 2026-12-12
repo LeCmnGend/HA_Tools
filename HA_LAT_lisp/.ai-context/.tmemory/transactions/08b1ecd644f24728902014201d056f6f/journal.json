@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b5434531300d81f6394e6bbef69220567eba5bdc0222c49c0a9cc65b76be8e97",
+    "MEMORY_SNAPSHOT.md": "e928abd750eeb117c6b8b1c60dd0c80467d9b1d88fbeaf7535c219a1d092d3f6",
+    "STATE.json": "e1d9717b93449986142bf06b6a75e88b883b55b776c2514d37f83ac0e586eac5",
+    "WORK_LOG.md": "729aa93cac14ed200195863a33c173d25e1079af8f046edd071b3efdede8a8f4"
+  },
+  "approval_reason": "Corrected remaining stale config-path assumption while continuing source-only work; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "5337b083c9b71e5717c47c1f7340b96c49b09e689adcdfe24a9faaf6ad975453",
+    "MEMORY_SNAPSHOT.md": "c480b52870498fd0c75a1e67be0113619939270eabbc6f7d2c174ae232c86b6e",
+    "STATE.json": "1cc0f5bff8edf1bb95e308b2cac663d5f43b7a8e2de7755a2734edcd4f7ee3a1",
+    "WORK_LOG.md": "e699317c45865aeb70b0ff8c42e4625d810e426c061bf65774d141b0a046800a"
+  },
+  "created_at": "2026-12-12T16:43:30+07:00",
+  "event_id": "ha-lat-layer-config-correction-20261212",
+  "finished_at": "2026-12-12T16:43:30+07:00",
+  "status": "COMMITTED",
+  "token": "08b1ecd644f24728902014201d056f6f"
+}

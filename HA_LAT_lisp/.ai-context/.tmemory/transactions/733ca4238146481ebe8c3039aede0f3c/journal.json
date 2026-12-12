@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "88110b757d468571b7face40753e0529b2dcabb9485c780a13337fdba0246001",
+    "MEMORY_SNAPSHOT.md": "e56cb80b4113896b47b9bd94573508ae9613a1968f8263f265fcd66a55de4e4e",
+    "STATE.json": "1a4d80c56972e89cffc26bd2218242ea5dca9c137b41d0483b5c21b3e08149ed",
+    "WORK_LOG.md": "bd53775ccba53e3ce7eebc192b3cc48700ade1db6e62acf8bcde5f67293c3bb4"
+  },
+  "approval_reason": "Audited LAT evidence routing against the parent protocol. All 11 LAT evidence roots are valid symbolic links to the parent canonical store; the parent holds 164 canonical payload files and the LAT set has no internal duplicate SHA-256 groups. Existing parent migration and retirement journals cover historical duplicate candidates.",
+  "before": {
+    "CHECKPOINT.json": "c27a24ce14e52ef11d3e82fc7c5e62cf5ccbdca50f54105ffdf4417ae33481c4",
+    "MEMORY_SNAPSHOT.md": "4006d6be0da565fee6fa91f2161f9c977c8943a613746dcb2a3cab00bcb8ce28",
+    "STATE.json": "29f513481ee46955f5ef67980fc35d9075ad7be26750971be2abfeada2082eec",
+    "WORK_LOG.md": "b074c51752292600e2111c921b3a133d1dbcb0732c8a04aecedf33b86e8a3fd6"
+  },
+  "created_at": "2026-12-12T16:23:38+07:00",
+  "event_id": "lat-evidence-centralization-audit-20261212",
+  "finished_at": "2026-12-12T16:23:38+07:00",
+  "status": "COMMITTED",
+  "token": "733ca4238146481ebe8c3039aede0f3c"
+}

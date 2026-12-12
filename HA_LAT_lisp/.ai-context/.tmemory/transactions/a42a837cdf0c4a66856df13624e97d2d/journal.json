@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3014539d0bb53863689058120f3175f44cc887037fa2c177f2a4c7b214b8aaa4",
+    "DECISIONS.md": "cbe0be01425fa18a928233138fd6ea569e606af6546a3d516605292ea1d52452",
+    "MEMORY_SNAPSHOT.md": "d3f042e962650d96be3969e6daeaf0ba4480bfcba3d41d41f7ea8c25cea408d0",
+    "STATE.json": "4a3bdb97e039b190461a408586511ddb6a91a2dafd83004a7ec5cd825e1097ef",
+    "WORK_LOG.md": "da97872b45bbfe11d6074dc5bdb253732f8daea8300519018e165f061514eca9"
+  },
+  "approval_reason": "material static UI reconstruction, shared-tool extension, and evidence update",
+  "before": {
+    "CHECKPOINT.json": "6fd24dbbf87670a6d08f7f0a83e95a834a7cd907bb9fdfbe715cd7fcc677290b",
+    "DECISIONS.md": "874cdf4e7a143c3db43e450e18b0d701afdd4f653362d05fc7abf5ab77ceb67e",
+    "MEMORY_SNAPSHOT.md": "98cadb411060b6a63fdf292e79145247885beeadc30449b3eb43024da8ee025d",
+    "STATE.json": "e608723748cfc1651424f018c47ce2fef6632292797fc0f4e67d529e006848d9",
+    "WORK_LOG.md": "6bd6a362bc49aa47b78e5ce10e1f66c136dc2c499cd9c9e3f9aae6c716f9f52b"
+  },
+  "created_at": "2026-12-03T18:21:40+07:00",
+  "event_id": "ha-lat-static-ui-20261203",
+  "finished_at": "2026-12-03T18:21:40+07:00",
+  "status": "COMMITTED",
+  "token": "a42a837cdf0c4a66856df13624e97d2d"
+}

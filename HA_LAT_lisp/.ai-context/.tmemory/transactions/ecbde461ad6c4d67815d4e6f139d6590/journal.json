@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "25c27556cbb26ad5202f54f2d927fea9455bc5645a036db4de96a44224654d61",
+    "MEMORY_SNAPSHOT.md": "4006d6be0da565fee6fa91f2161f9c977c8943a613746dcb2a3cab00bcb8ce28",
+    "STATE.json": "29f513481ee46955f5ef67980fc35d9075ad7be26750971be2abfeada2082eec",
+    "WORK_LOG.md": "b074c51752292600e2111c921b3a133d1dbcb0732c8a04aecedf33b86e8a3fd6"
+  },
+  "approval_reason": "Counted explicit open problem entries or structured OPEN problem blocks in local memory",
+  "before": {
+    "CHECKPOINT.json": "307344ede52ceef3515176987f02551fe463a4b7920405b5f0f8ca7ec0531fe2",
+    "MEMORY_SNAPSHOT.md": "06910cc4f2d91f2fc4cecb59458fa5db495867148a69579548909fd7c23a7560",
+    "STATE.json": "e2bb14e6b4ab7b0e6534a292aa32c104c03b81c7085930ce80d300bb52419f2c",
+    "WORK_LOG.md": "dad9a791d11967ba0896afe79f376e1d8dd974a8f6872cca757614eecd18f810"
+  },
+  "created_at": "2026-12-11T11:38:07+07:00",
+  "event_id": "open-problem-count-reconciliation-20261211",
+  "finished_at": "2026-12-11T11:38:07+07:00",
+  "status": "COMMITTED",
+  "token": "ecbde461ad6c4d67815d4e6f139d6590"
+}

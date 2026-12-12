@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8a0cbb73744421ed1f367a9de1c007e4117ee96e2e6b5e0a8f0b7655b4197db4",
+    "MEMORY_SNAPSHOT.md": "d1606edbc687b5a9afe1e71eade4b379bf7f19503ab1ac3bc32670ebc9e30b29",
+    "STATE.json": "2cf8372cdcf1d2d4a7e8db9299d030d5c46214e36d9c10a3f8620e82c698e72b",
+    "WORK_LOG.md": "93e1cd6790d2de3aeaa52c69d02ccff9a5cf296d200174c2f77e9d7c2e5ca823"
+  },
+  "approval_reason": "Port verified RCB/RCC HA_CTK statistics contract into LAT while preserving no-original-DSG decision",
+  "before": {
+    "CHECKPOINT.json": "9be538818c7d38206ec4dc6c42f0220ab9129e8904f54de9671962da62c8c275",
+    "MEMORY_SNAPSHOT.md": "b6fb42c074410d9caca3a36393b5c918c751c2366bc7ae7e888f9dc16400c950",
+    "STATE.json": "2ea0e832471a5acec0aface4cba9d356bd4af2fef11bc353c8a1279f4002627d",
+    "WORK_LOG.md": "76f25c258108ab6d22e1bbc16a8a1585fc62bb9a285dae8a7c494d688d32570f"
+  },
+  "created_at": "2026-12-03T17:25:52+07:00",
+  "event_id": "ha-lat-ctk-flow-20261203",
+  "finished_at": "2026-12-03T17:25:52+07:00",
+  "status": "COMMITTED",
+  "token": "ac7e382e9f0c4176bc02baefb31c00ea"
+}

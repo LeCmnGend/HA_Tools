@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "2dcc26d73b81566ed766c7804ecd6a33ce8716cb927e339bd717d455346de262",
+    "MEMORY_SNAPSHOT.md": "3f5b5aba43effddb3cc658f2458f0a1bbaa8537ba9342addd4a43f63d4623e6f",
+    "STATE.json": "9dd53de6d00e6394557a827f235473a95308918fef2cf301924de1e9de910023",
+    "WORK_LOG.md": "d2639972eaddc97ef295f2f099dbea35170a0ffce9c9c2e1962b755407256409"
+  },
+  "approval_reason": "Close the deploy-path lookup gap for the verified body-cover config copied beside HA_LAT output.",
+  "before": {
+    "CHECKPOINT.json": "9d9324d6d24bf92964044b1437dc9b451edcc6fecaf34dca9dc5a851cec8904c",
+    "MEMORY_SNAPSHOT.md": "5e3ea0d4b44bed2be86f5dba91e8264eb746642dead67224726d82b2b6636247",
+    "STATE.json": "e14e5bee9de8de4f474e51338769aa05f05c96f64a801f27d7327ad9b4808c44",
+    "WORK_LOG.md": "28781415ed6fb0275a6d302dba9e02a93a899c5bac06484e5a752bca282dc689"
+  },
+  "created_at": "2026-12-12T17:15:36+07:00",
+  "event_id": "ha-lat-body-cover-deploy-path-20261212",
+  "finished_at": "2026-12-12T17:15:36+07:00",
+  "status": "COMMITTED",
+  "token": "92bdc0756ccc45afba775090cf0472ba"
+}

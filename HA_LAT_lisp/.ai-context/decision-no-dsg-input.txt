@@ -1,0 +1,1 @@
+! DECISION 2026-12-03 ha-lat-no-original-dsg: HA_LAT must not connect to or depend on original DSG for operation. | user: "không nối vào dsg gốc, làm thế vớ vẩn, client kia làm sai rồi" | why: user rejects the original DSG bridge.

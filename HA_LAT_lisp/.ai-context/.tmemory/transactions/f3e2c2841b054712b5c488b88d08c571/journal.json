@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "5337b083c9b71e5717c47c1f7340b96c49b09e689adcdfe24a9faaf6ad975453",
+    "MEMORY_SNAPSHOT.md": "c480b52870498fd0c75a1e67be0113619939270eabbc6f7d2c174ae232c86b6e",
+    "STATE.json": "1cc0f5bff8edf1bb95e308b2cac663d5f43b7a8e2de7755a2734edcd4f7ee3a1",
+    "WORK_LOG.md": "e699317c45865aeb70b0ff8c42e4625d810e426c061bf65774d141b0a046800a"
+  },
+  "approval_reason": "User requested resolving fail-closed and placeholder routes in source only; build remains forbidden until explicit authorization.",
+  "before": {
+    "CHECKPOINT.json": "edf947b9e8d6edec9b1ea98b3f3ac0ba5bac8130518a6ee327f344623933aac6",
+    "MEMORY_SNAPSHOT.md": "e609286650968d9c67b248ba428f8503dc25ce8d684d2b4d6d15b6d4ef51c8c7",
+    "STATE.json": "78aa5e246a34754612456065a763be87ad7cd9baf69ef2d1569786c375a5d81f",
+    "WORK_LOG.md": "61026c75acbe832cc0ce40b07621d934b6db0424431b4ec5d48926118e206a3b"
+  },
+  "created_at": "2026-12-12T16:42:58+07:00",
+  "event_id": "ha-lat-source-only-placeholder-routes-20261212",
+  "finished_at": "2026-12-12T16:42:58+07:00",
+  "status": "COMMITTED",
+  "token": "f3e2c2841b054712b5c488b88d08c571"
+}

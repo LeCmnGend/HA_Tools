@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "389539e329e852ed9c9a843c04a93bcdec6387028fb6a423118102f9c7aeab1c",
+    "MEMORY_SNAPSHOT.md": "d288ffcb8bd6ae98acb56d44e1509a8ac4a0f2b999e20ba0edf695b905bc956c",
+    "STATE.json": "9580c05e2b3497da5aed1e52c7555cfd4869d2fd460131f4cf64d68e9e498a65",
+    "WORK_LOG.md": "453707a454c549773295a1bf1169991e3da332f51da32628594a2beabb2d0c65"
+  },
+  "approval_reason": "User explicitly selected removal of block/line draw modes",
+  "before": {
+    "CHECKPOINT.json": "d25c096ad0457f94e01f0fc9afdb49b6f976c901d7beef7257f0913e808f21bd",
+    "MEMORY_SNAPSHOT.md": "6c1ad632fbff308b32282fb1a97ecc062cd5306c8af9bf1993f0a8ef160bb472",
+    "STATE.json": "8a97cf421ac25f52757173eaac422f753627a63b69a865807ef03eb3b48e6800",
+    "WORK_LOG.md": "9dfa2164fdbda9e0c57489137ac0c4a69574b9252a0e6f6a790e5aa8540544a8"
+  },
+  "created_at": "2026-12-12T17:33:01+07:00",
+  "event_id": "ha-lat-remove-legacy-draw-mode-choice-20261212",
+  "finished_at": "2026-12-12T17:33:01+07:00",
+  "status": "COMMITTED",
+  "token": "e9c0ec4b54c3433aa2759c70234487b9"
+}

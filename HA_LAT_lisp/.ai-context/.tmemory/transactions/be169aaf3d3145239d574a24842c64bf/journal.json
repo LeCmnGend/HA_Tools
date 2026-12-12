@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "553d206f5838ee0c1c1cad04afc303fafd7a9f91820775b677d4aa1311649e50",
+    "MEMORY_SNAPSHOT.md": "a924a3351df5e657b0079bd05abcc0d9722775d9f754d6d7b6fbbcd800b8f105",
+    "STATE.json": "728d5bbf7a1342fa69fb378de477dcc283cdff15fb23a67c99ec0a58943756e0",
+    "WORK_LOG.md": "18f4b0990ba2e3f57ed747971d2d3b51f8084ba7eee58e895b034ba13b78e1fe"
+  },
+  "approval_reason": "Restored archived threshold implementation and checked section-type evidence",
+  "before": {
+    "CHECKPOINT.json": "3607d360d1a61a016ce15f358bb513e3cc244a4721149543363766825561d766",
+    "MEMORY_SNAPSHOT.md": "b641b2581d73f5fec3b62cc8d487a070796e3f82f8a256313cdb97b5db8822e3",
+    "STATE.json": "5b40d707d747132ee39652b49de3769e8a324da7ae9ab761adb2836258bf4c31",
+    "WORK_LOG.md": "7246d41412aa7f66029eee03ab19219769f37d029915a06ccaa5506b786d85ab"
+  },
+  "created_at": "2026-12-03T17:18:26+07:00",
+  "event_id": "ha-lat-independent-defaults-20261203",
+  "finished_at": "2026-12-03T17:18:26+07:00",
+  "status": "COMMITTED",
+  "token": "be169aaf3d3145239d574a24842c64bf"
+}

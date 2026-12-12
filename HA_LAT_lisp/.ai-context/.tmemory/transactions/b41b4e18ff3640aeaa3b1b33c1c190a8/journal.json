@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f5c7b284844a9223155188d9db25c97504811f26ce4f784aafa11dc87fee8bd8",
+    "MEMORY_SNAPSHOT.md": "8229578dfd93540f4981f40e874e57d1fb705e151da200ec8b2eed566bb4d5bf",
+    "STATE.json": "db365fb34b08d4c58cb15ff21dcf8c42ca3b360edf6c0972813a545811477e54",
+    "WORK_LOG.md": "d8f319a6186979763e3a1344dad1d751355daeed2fd002f6a4c2192d7ed65c21"
+  },
+  "approval_reason": "Make the bounded Help route fail closed on ambiguous candidate files.",
+  "before": {
+    "CHECKPOINT.json": "8dbf410852588dec757b6192165e06f221f2b7eba8377c677b4eb19b08cf59ed",
+    "MEMORY_SNAPSHOT.md": "d3f284e2f77385710c3fedd8ada6b2e6ddf9e99efa5613d5fc7b4966ff0350a3",
+    "STATE.json": "a05b421c7969b61f28719daf2a51970867feba7260f65219a3dfd3d1313edfed",
+    "WORK_LOG.md": "b7cf1e2b06bf3a0dcffa1907a9cf4b4287ded8bdf3ef5f8a06c3f0055ceb9663"
+  },
+  "created_at": "2026-12-12T17:11:54+07:00",
+  "event_id": "ha-lat-help-launch-ambiguity-correction-20261212",
+  "finished_at": "2026-12-12T17:11:54+07:00",
+  "status": "COMMITTED",
+  "token": "b41b4e18ff3640aeaa3b1b33c1c190a8"
+}

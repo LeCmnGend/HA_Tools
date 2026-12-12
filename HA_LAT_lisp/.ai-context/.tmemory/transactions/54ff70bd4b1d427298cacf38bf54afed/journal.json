@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "23af3148c1c34c65fed0497609ecebd40be381dffaf0bd26279a3216913093d5",
+    "MEMORY_SNAPSHOT.md": "f2b6efb432245130c739d322e0021eff0ccb4abaacd19f078e23e0547a275eec",
+    "STATE.json": "ddd8ef6ba4419723396d655231f3ab48c0b1fa80e669b1586b704ca4ba7f2e9b",
+    "WORK_LOG.md": "c3b0e637f440ddec64e562dc89761638cccb98110bbf5ced0a34f57cefbd56c2"
+  },
+  "approval_reason": "Record static project-file integration check for the completed LAT UI port.",
+  "before": {
+    "CHECKPOINT.json": "eef24b7d5dd09bbe3916853aa4ef380f3896f3b76adce5f9b031736826625d28",
+    "MEMORY_SNAPSHOT.md": "340242bef8e0931eda814c2a36ab7634cae309f0d290e46205a4e3ea282e5acf",
+    "STATE.json": "d7fe81d75d586e2c63940fff609905a878771a211c36b421df26adbd57dfcd9c",
+    "WORK_LOG.md": "97fe1fb95e88297f8e9843100c5f37dde69873ead5ae332c67fc109aef586512"
+  },
+  "created_at": "2026-12-03T19:01:30+07:00",
+  "event_id": "ha-lat-project-integration-20261203",
+  "finished_at": "2026-12-03T19:01:30+07:00",
+  "status": "COMMITTED",
+  "token": "54ff70bd4b1d427298cacf38bf54afed"
+}

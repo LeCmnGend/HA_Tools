@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "691a799866d1f36a223899de0b23028c94b77ce656884b7b3005c5ba98ffc7e4",
+    "MEMORY_SNAPSHOT.md": "bae45501571a648818c6a33f455de7ec05f4efcd1b77a8c143a04d82fc17c5ea",
+    "STATE.json": "ab40cebf62ce64e814b8edf71462dcbbfd2e564eb00d534b329d2167fdd78fed",
+    "WORK_LOG.md": "39ffc26067c32486871034bd848547534f9cf455465ae5acddcd038d4a5366a4"
+  },
+  "approval_reason": "Reviewed tool pass outputs and limits",
+  "before": {
+    "CHECKPOINT.json": "553d206f5838ee0c1c1cad04afc303fafd7a9f91820775b677d4aa1311649e50",
+    "MEMORY_SNAPSHOT.md": "a924a3351df5e657b0079bd05abcc0d9722775d9f754d6d7b6fbbcd800b8f105",
+    "STATE.json": "728d5bbf7a1342fa69fb378de477dcc283cdff15fb23a67c99ec0a58943756e0",
+    "WORK_LOG.md": "18f4b0990ba2e3f57ed747971d2d3b51f8084ba7eee58e895b034ba13b78e1fe"
+  },
+  "created_at": "2026-12-03T17:20:21+07:00",
+  "event_id": "ha-lat-static-denoise-pass-20261203",
+  "finished_at": "2026-12-03T17:20:21+07:00",
+  "status": "COMMITTED",
+  "token": "9a4ff0b256044e1f87285bac64a887ec"
+}

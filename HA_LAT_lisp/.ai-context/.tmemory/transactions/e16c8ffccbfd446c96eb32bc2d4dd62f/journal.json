@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c5d31c3ac8aac5133f8a925852de270213892903606803deeb8aaaccf8700c8b",
+    "MEMORY_SNAPSHOT.md": "04b903bb1a3890b8fa6869a45484a6c1b073a5bd7a4d5b234d87e08f60ba6698",
+    "STATE.json": "ecd842375ab3d040ce78f6a05afb2874564d36cd64c922a23e4cecc2572e1632",
+    "WORK_LOG.md": "bae3d8dc2781cd2f7ed5c6416334a2b28a1fefa636c3b15552c7d4ffc889a6f2"
+  },
+  "approval_reason": "Persist assumption corrections immediately to survive session compaction",
+  "before": {
+    "CHECKPOINT.json": "2c5ea7595f53b106eaae1edd1a7d4ae12075c536d5e08f0decfc1ea469bec73f",
+    "MEMORY_SNAPSHOT.md": "498dbe3cf838167fc1be8cd2c4d1c332bf828fb752cd12db9e716c2aec52ecba",
+    "STATE.json": "9578879b3afccd2dfc7de71c055899ece85ea67ddd6fef35eb1154b69fe3486c",
+    "WORK_LOG.md": "0e53f9f5af29ac55819431b091a9904216afccf58dcf0c97f7aa5fcce60e2f63"
+  },
+  "created_at": "2026-12-12T18:03:38+07:00",
+  "event_id": "immediate-assumption-correction-checkpoint-20261212",
+  "finished_at": "2026-12-12T18:03:38+07:00",
+  "status": "COMMITTED",
+  "token": "e16c8ffccbfd446c96eb32bc2d4dd62f"
+}

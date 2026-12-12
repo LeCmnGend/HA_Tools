@@ -1757,6 +1757,7 @@ public partial class MainWindow : Window
         // Original TMT stores one factor per class: C1=0.8, C2=1.0,
         // C3-a=1.2, C3-b=1.4.
         ImportanceFactorComboBox.SelectedIndex = Clamp(ImportanceClassComboBox.SelectedIndex, 0, 3);
+        UpdateSeismicPreview();
         MarkProjectModified();
     }
 
@@ -1811,6 +1812,7 @@ public partial class MainWindow : Window
             : districtRows.FirstOrDefault(row => row.Area.Split(',').Any(area => area.Trim() == selectedArea));
         WindZoneValue.Text = variant?.WindZone ?? "—";
         GroundAccelerationValue.Text = variant?.GroundAcceleration ?? "—";
+        UpdateSeismicPreview();
         WindPressureValue.Text = variant?.WindPressure ?? "—";
         WindVelocityValue.Text = variant is null ? "—" :
             variant.HasExplicitWindVelocity ? variant.WindVelocity :
@@ -2127,6 +2129,7 @@ public partial class MainWindow : Window
         SoilTypeC.IsChecked = soilType == 2;
         SoilTypeD.IsChecked = soilType == 3;
         _isLoadingProject = false;
+        UpdateSeismicPreview();
         UpdateWindowTitle();
     }
 
@@ -2424,13 +2427,9 @@ public partial class MainWindow : Window
         SetExcelCharacterStyle(sheet, 1290, 2, 22, 5, "Subscript");
         SetExcelCell(sheet, 1294, 2, location);
         SetExcelCell(sheet, 1295, 2, $"- Đỉnh gia tốc nền tham chiếu (Agr) : {GroundAccelerationValue.Text}*g m/s2");
-        var factor = new[] { 0.8, 1.0, 1.2, 1.4 }[Clamp(ImportanceFactorComboBox.SelectedIndex, 0, 3)];
+        var factor = GetSeismicFactor();
         if (_projectData is not null && ReadBool(_projectData, "IsTinhHSTamQTDongDatTheoTang", true))
         {
-            factor = 0;
-            if (ReadBool(_projectData, "Is4Den8Tang", true)) factor = 0.8;
-            if (ReadBool(_projectData, "Is9Den24", false)) factor = 1.0;
-            if (ReadBool(_projectData, "IsTren24", false)) factor = 1.2;
             if (ReadBool(_projectData, "IsKhongTinhDongDat", false))
                 for (var row = 1293; row <= 1300; row++) SetExcelRowHidden(sheet, row, true);
         }
@@ -2441,11 +2440,7 @@ public partial class MainWindow : Window
             throw new InvalidOperationException("Không xác định được gia tốc nền để xuất báo cáo.");
         var designAcceleration = acceleration * factor;
         SetExcelCell(sheet, 1298, 2, $"- Gia tốc nền thiết kế (Ag) : {Math.Round(designAcceleration, 3)}*g m/s2");
-        var assessment = designAcceleration < 0.04 ? "Động đất rất yếu (Ag < 0.04*g)" :
-            designAcceleration < 0.08 ? "Động đất yếu (0.04*g < Ag < 0.08*g)" : "Động đất mạnh (Ag > 0.08*g)";
-        var instruction = designAcceleration < 0.04 ? "→ Không cần thiết kế kháng chấn" :
-            designAcceleration < 0.08 ? "→ Chỉ cần áp dụng các giải pháp kháng chấn đã được giảm nhẹ" :
-            "→ Cần tính toán cấu tạo kháng chấn (Chi tiết xem bảng tính toán kèm theo)";
+        var (assessment, instruction) = GetSeismicAssessment(designAcceleration);
         SetExcelCell(sheet, 1299, 2, $"- Đánh giá mức độ động đất theo TCVN 9386:2025 : {assessment}");
         SetExcelCell(sheet, 1300, 2, instruction);
         var referenceText = $"- Đỉnh gia tốc nền tham chiếu (Agr) : {GroundAccelerationValue.Text}*g m/s2";
@@ -2454,6 +2449,41 @@ public partial class MainWindow : Window
         SetExcelCharacterStyle(sheet, 1295, 2, referenceText.Length, 1, "Superscript");
         SetExcelCharacterStyle(sheet, 1298, 2, "- Gia tốc nền thiết kế (Ag) : ".Length - 4, 1, "Subscript");
         SetExcelCharacterStyle(sheet, 1298, 2, designText.Length, 1, "Superscript");
+    }
+
+    private double GetSeismicFactor()
+    {
+        var factor = new[] { 0.8, 1.0, 1.2, 1.4 }[Clamp(ImportanceFactorComboBox.SelectedIndex, 0, 3)];
+        if (_projectData is null || !ReadBool(_projectData, "IsTinhHSTamQTDongDatTheoTang", true)) return factor;
+        factor = 0;
+        if (ReadBool(_projectData, "Is4Den8Tang", true)) factor = 0.8;
+        if (ReadBool(_projectData, "Is9Den24", false)) factor = 1.0;
+        if (ReadBool(_projectData, "IsTren24", false)) factor = 1.2;
+        return factor;
+    }
+
+    private static (string Assessment, string Instruction) GetSeismicAssessment(double designAcceleration) =>
+        designAcceleration < 0.04 ? ("Động đất rất yếu (Ag < 0.04*g)", "→ Không cần thiết kế kháng chấn") :
+        designAcceleration < 0.08 ? ("Động đất yếu (0.04*g < Ag < 0.08*g)", "→ Chỉ cần áp dụng các giải pháp kháng chấn đã được giảm nhẹ") :
+        ("Động đất mạnh (Ag > 0.08*g)", "→ Cần tính toán cấu tạo kháng chấn (Chi tiết xem bảng tính toán kèm theo)");
+
+    private void UpdateSeismicPreview()
+    {
+        if (SeismicReferencePreview is null || GroundAccelerationValue is null || ImportanceFactorComboBox is null) return;
+        var reference = GroundAccelerationValue.Text;
+        SeismicReferencePreview.Text = $"- Đỉnh gia tốc nền tham chiếu (Agr) : {reference}*g m/s²";
+        if (!TryParseCatalogNumber(reference, out var acceleration))
+        {
+            SeismicDesignPreview.Text = "- Gia tốc nền thiết kế (Ag) : —";
+            SeismicAssessmentPreview.Text = "- Đánh giá mức độ động đất theo TCVN 9386:2025 : —";
+            SeismicInstructionPreview.Text = "";
+            return;
+        }
+        var designAcceleration = acceleration * GetSeismicFactor();
+        var (assessment, instruction) = GetSeismicAssessment(designAcceleration);
+        SeismicDesignPreview.Text = $"- Gia tốc nền thiết kế (Ag) : {Math.Round(designAcceleration, 3)}*g m/s²";
+        SeismicAssessmentPreview.Text = $"- Đánh giá mức độ động đất theo TCVN 9386:2025 : {assessment}";
+        SeismicInstructionPreview.Text = instruction;
     }
 
     private void WriteExcelSlabSections(object sheet)

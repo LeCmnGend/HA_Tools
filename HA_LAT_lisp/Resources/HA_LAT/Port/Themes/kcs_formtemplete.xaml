@@ -1,0 +1,703 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib">
+  <Style TargetType="RadioButton" x:Key="{x:Type RadioButton}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>0,2.5,5,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="RadioButton">
+          <ControlTemplate.Resources>
+            <Storyboard x:Key="OuterRippleStoryboard">
+              <Storyboard.Children>
+                <DoubleAnimation From="1" To="2" Duration="00:00:00.7000000" Storyboard.TargetName="OuterRipple" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" />
+                <DoubleAnimation From="1" To="2" Duration="00:00:00.7000000" Storyboard.TargetName="OuterRipple" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" />
+                <DoubleAnimation From="1" To="0" Duration="00:00:00.7000000" Storyboard.TargetName="OuterRipple" Storyboard.TargetProperty="Opacity" />
+              </Storyboard.Children>
+            </Storyboard>
+          </ControlTemplate.Resources>
+          <StackPanel Orientation="Horizontal">
+            <Grid Width="16" Height="16">
+              <Ellipse Fill="#00FFFFFF" Stroke="#FF0D6EFD" StrokeThickness="2" Name="OuterRipple" Width="16" Height="16" HorizontalAlignment="Center" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5" Opacity="0" IsHitTestVisible="False">
+                <Ellipse.RenderTransform>
+                  <ScaleTransform ScaleX="1" ScaleY="1" />
+                </Ellipse.RenderTransform>
+              </Ellipse>
+              <Ellipse Fill="#00FFFFFF" Stroke="#FF000000" StrokeThickness="1" Name="OuterRing" Width="16" Height="16" HorizontalAlignment="Center" VerticalAlignment="Center" />
+              <Ellipse Fill="#FF0D6EFD" Name="InnerDot" Width="12" Height="12" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0" />
+            </Grid>
+            <ContentPresenter Content="{TemplateBinding ContentControl.Content}" ContentTemplate="{TemplateBinding ContentControl.ContentTemplate}" ContentStringFormat="{TemplateBinding ContentControl.ContentStringFormat}" Name="contentPresenter" Margin="5,0,0,0" VerticalAlignment="Center" />
+          </StackPanel>
+          <ControlTemplate.Triggers>
+            <EventTrigger RoutedEvent="ButtonBase.Click">
+              <BeginStoryboard>
+                <Storyboard>
+                  <Storyboard.Children>
+                    <DoubleAnimation From="1" To="2" Duration="00:00:00.7000000" Storyboard.TargetName="OuterRipple" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleX)" />
+                    <DoubleAnimation From="1" To="2" Duration="00:00:00.7000000" Storyboard.TargetName="OuterRipple" Storyboard.TargetProperty="(UIElement.RenderTransform).(ScaleTransform.ScaleY)" />
+                    <DoubleAnimation From="1" To="0" Duration="00:00:00.7000000" Storyboard.TargetName="OuterRipple" Storyboard.TargetProperty="Opacity" />
+                  </Storyboard.Children>
+                </Storyboard>
+              </BeginStoryboard>
+            </EventTrigger>
+            <Trigger Property="UIElement.IsMouseOver">
+              <Setter Property="Shape.Stroke" TargetName="OuterRing">
+                <Setter.Value>
+                  <SolidColorBrush>#FF0D6EFD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>True</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="ToggleButton.IsChecked">
+              <Setter Property="UIElement.Opacity" TargetName="InnerDot">
+                <Setter.Value>
+                  <s:Double>1</s:Double>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="Shape.Fill" TargetName="InnerDot">
+                <Setter.Value>
+                  <SolidColorBrush>#FF0D6EFD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="Shape.Stroke" TargetName="OuterRing">
+                <Setter.Value>
+                  <SolidColorBrush>#FF0D6EFD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="TextElement.Foreground" TargetName="contentPresenter">
+                <Setter.Value>
+                  <SolidColorBrush>#FF212121</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>True</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="ToggleButton.IsChecked">
+              <Setter Property="UIElement.Opacity" TargetName="InnerDot">
+                <Setter.Value>
+                  <s:Double>0</s:Double>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="TextElement.Foreground" TargetName="contentPresenter">
+                <Setter.Value>
+                  <SolidColorBrush>#FF212121</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>False</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="UIElement.IsEnabled">
+              <Setter Property="Shape.Stroke" TargetName="OuterRing">
+                <Setter.Value>
+                  <SolidColorBrush>#FF696969</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="TextElement.Foreground" TargetName="contentPresenter">
+                <Setter.Value>
+                  <SolidColorBrush>#FF696969</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>False</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <MultiTrigger>
+              <MultiTrigger.Conditions>
+                <Condition Property="UIElement.IsEnabled">
+                  <Condition.Value>
+                    <s:Boolean>False</s:Boolean>
+                  </Condition.Value>
+                </Condition>
+                <Condition Property="ToggleButton.IsChecked">
+                  <Condition.Value>
+                    <s:Boolean>True</s:Boolean>
+                  </Condition.Value>
+                </Condition>
+              </MultiTrigger.Conditions>
+              <Setter Property="UIElement.Opacity" TargetName="InnerDot">
+                <Setter.Value>
+                  <s:Double>1</s:Double>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="Shape.Fill" TargetName="InnerDot">
+                <Setter.Value>
+                  <SolidColorBrush>#FF696969</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+            </MultiTrigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="PasswordBox" x:Key="{x:Type PasswordBox}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>5,2.5,5,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.HorizontalContentAlignment">
+      <Setter.Value>
+        <x:Static Member="HorizontalAlignment.Left" />
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="GroupBox" x:Key="{x:Type GroupBox}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>0,0,0,5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Padding">
+      <Setter.Value>
+        <Thickness>10,10,5,5</Thickness>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="Label" x:Key="{x:Type Label}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="TextElement.Foreground">
+      <Setter.Value>
+        <SolidColorBrush>#FF696969</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>0,2.5,0,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Padding">
+      <Setter.Value>
+        <Thickness>0,0,0,0</Thickness>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="ComboBox" x:Key="{x:Type ComboBox}">
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsEnabled">
+        <Setter Property="Panel.Background">
+          <Setter.Value>
+            <SolidColorBrush>#FFE6E6E6</SolidColorBrush>
+          </Setter.Value>
+        </Setter>
+        <Setter Property="TextElement.Foreground">
+          <Setter.Value>
+            <SolidColorBrush>#FF888888</SolidColorBrush>
+          </Setter.Value>
+        </Setter>
+        <Setter Property="Border.BorderBrush">
+          <Setter.Value>
+            <SolidColorBrush>#FFBDBDBD</SolidColorBrush>
+          </Setter.Value>
+        </Setter>
+        <Trigger.Value>
+          <s:Boolean>False</s:Boolean>
+        </Trigger.Value>
+      </Trigger>
+    </Style.Triggers>
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>5,2.5,0,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Padding">
+      <Setter.Value>
+        <Thickness>5,5,5,5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.MinHeight">
+      <Setter.Value>
+        <s:Double>25</s:Double>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Panel.Background">
+      <Setter.Value>
+        <SolidColorBrush>#00FFFFFF</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Border.BorderBrush">
+      <Setter.Value>
+        <SolidColorBrush>#FF212121</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="ItemsControl.ItemContainerStyle">
+      <Setter.Value>
+        <Style TargetType="ComboBoxItem">
+          <Style.Triggers>
+            <DataTrigger Binding="{Binding Path=IsSelected, RelativeSource={RelativeSource Mode=Self}}" Value="True">
+              <Setter Property="TextElement.Foreground">
+                <Setter.Value>
+                  <SolidColorBrush>#FFFF0000</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+            </DataTrigger>
+          </Style.Triggers>
+          <Style.Resources>
+            <ResourceDictionary />
+          </Style.Resources>
+        </Style>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ComboBox">
+          <Grid>
+            <Border BorderThickness="1,1,1,1" CornerRadius="5,5,5,5" BorderBrush="{TemplateBinding Border.BorderBrush}" Background="{TemplateBinding Panel.Background}" Name="Border">
+              <Grid>
+                <ToggleButton IsChecked="False" ClickMode="Press" Name="ToggleButton" Focusable="False" Grid.Column="2">
+                  <ToggleButton.Template>
+                    <ControlTemplate TargetType="ToggleButton">
+                      <Grid>
+                        <Border CornerRadius="5,5,5,5" Background="#FFFFFFFF" Name="BtnBorder" />
+                        <Path Data="M0,0L4,4 8,0" Fill="#FF000000" Name="Arrow" Margin="0,0,10,0" HorizontalAlignment="Right" VerticalAlignment="Center" />
+                      </Grid>
+                      <ControlTemplate.Triggers>
+                        <MultiTrigger>
+                          <MultiTrigger.Conditions>
+                            <Condition Property="UIElement.IsMouseOver">
+                              <Condition.Value>
+                                <s:Boolean>True</s:Boolean>
+                              </Condition.Value>
+                            </Condition>
+                            <Condition Property="UIElement.IsEnabled">
+                              <Condition.Value>
+                                <s:Boolean>True</s:Boolean>
+                              </Condition.Value>
+                            </Condition>
+                          </MultiTrigger.Conditions>
+                          <Setter Property="Panel.Background" TargetName="BtnBorder">
+                            <Setter.Value>
+                              <SolidColorBrush>#FF388E3C</SolidColorBrush>
+                            </Setter.Value>
+                          </Setter>
+                          <Setter Property="Shape.Fill" TargetName="Arrow">
+                            <Setter.Value>
+                              <SolidColorBrush>#FFFFFFFF</SolidColorBrush>
+                            </Setter.Value>
+                          </Setter>
+                        </MultiTrigger>
+                        <Trigger Property="UIElement.IsEnabled">
+                          <Setter Property="Panel.Background" TargetName="BtnBorder">
+                            <Setter.Value>
+                              <SolidColorBrush>#FFEEEEEE</SolidColorBrush>
+                            </Setter.Value>
+                          </Setter>
+                          <Setter Property="Shape.Fill" TargetName="Arrow">
+                            <Setter.Value>
+                              <SolidColorBrush>#FF9E9E9E</SolidColorBrush>
+                            </Setter.Value>
+                          </Setter>
+                          <Trigger.Value>
+                            <s:Boolean>False</s:Boolean>
+                          </Trigger.Value>
+                        </Trigger>
+                      </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                  </ToggleButton.Template>
+                </ToggleButton>
+                <TextBox BorderThickness="0,0,0,0" Background="#00FFFFFF" Foreground="{TemplateBinding TextElement.Foreground}" VerticalContentAlignment="Center" Name="PART_EditableTextBox" Margin="0,0,20,0" Visibility="Collapsed" xml:space="preserve" />
+                <ContentPresenter Content="{TemplateBinding ComboBox.SelectionBoxItem}" ContentTemplate="{TemplateBinding ComboBox.SelectionBoxItemTemplate}" Name="ContentSite" Margin="10,0,0,0" HorizontalAlignment="Left" VerticalAlignment="Center" IsHitTestVisible="False">
+                  <ContentPresenter.Resources>
+                    <Style TargetType="TextBlock" x:Key="{x:Type TextBlock}">
+                      <Style.Triggers>
+                        <MultiDataTrigger>
+                          <MultiDataTrigger.Conditions>
+                            <Condition Binding="{Binding Path=IsMouseOver, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=ComboBox, AncestorLevel=1}}" Value="True" />
+                            <Condition Binding="{Binding Path=IsEnabled, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=ComboBox, AncestorLevel=1}}" Value="True" />
+                          </MultiDataTrigger.Conditions>
+                          <Setter Property="TextElement.Foreground">
+                            <Setter.Value>
+                              <SolidColorBrush>#FFFFFFFF</SolidColorBrush>
+                            </Setter.Value>
+                          </Setter>
+                        </MultiDataTrigger>
+                        <DataTrigger Binding="{Binding Path=IsEnabled, RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=ComboBox, AncestorLevel=1}}" Value="False">
+                          <Setter Property="TextElement.Foreground">
+                            <Setter.Value>
+                              <SolidColorBrush>#FF888888</SolidColorBrush>
+                            </Setter.Value>
+                          </Setter>
+                        </DataTrigger>
+                      </Style.Triggers>
+                      <Style.Resources>
+                        <ResourceDictionary />
+                      </Style.Resources>
+                      <Setter Property="TextBlock.TextTrimming">
+                        <Setter.Value>
+                          <x:Static Member="TextTrimming.CharacterEllipsis" />
+                        </Setter.Value>
+                      </Setter>
+                      <Setter Property="FrameworkElement.Margin">
+                        <Setter.Value>
+                          <Thickness>0,0,20,0</Thickness>
+                        </Setter.Value>
+                      </Setter>
+                      <Setter Property="TextElement.Foreground">
+                        <Setter.Value>
+                          <Binding Path="Foreground" RelativeSource="{RelativeSource Mode=FindAncestor, AncestorType=ComboBox, AncestorLevel=1}" />
+                        </Setter.Value>
+                      </Setter>
+                    </Style>
+                  </ContentPresenter.Resources>
+                </ContentPresenter>
+              </Grid>
+            </Border>
+            <Popup IsOpen="{TemplateBinding ComboBox.IsDropDownOpen}" Placement="Bottom" PopupAnimation="Slide" AllowsTransparency="True" Name="Popup" Focusable="False">
+              <Grid Name="DropDown" MinWidth="{TemplateBinding FrameworkElement.ActualWidth}" MaxHeight="{TemplateBinding ComboBox.MaxDropDownHeight}" SnapsToDevicePixels="True">
+                <Border BorderThickness="1,1,1,1" BorderBrush="#FF388E3C" Background="#FFFFFFFF" Name="DropDownBorder" />
+                <ScrollViewer SnapsToDevicePixels="True">
+                  <ItemsPresenter KeyboardNavigation.DirectionalNavigation="Continue" />
+                </ScrollViewer>
+              </Grid>
+            </Popup>
+          </Grid>
+          <ControlTemplate.Triggers>
+            <Trigger Property="ComboBox.IsEditable">
+              <Setter Property="UIElement.Visibility" TargetName="ContentSite">
+                <Setter.Value>
+                  <x:Static Member="Visibility.Collapsed" />
+                </Setter.Value>
+              </Setter>
+              <Setter Property="UIElement.Visibility" TargetName="PART_EditableTextBox">
+                <Setter.Value>
+                  <x:Static Member="Visibility.Visible" />
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>True</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="UIElement.IsEnabled">
+              <Setter Property="Panel.Background" TargetName="Border">
+                <Setter.Value>
+                  <SolidColorBrush>#FFE6E6E6</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="TextElement.Foreground">
+                <Setter.Value>
+                  <SolidColorBrush>#FF888888</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="Border.BorderBrush" TargetName="Border">
+                <Setter.Value>
+                  <SolidColorBrush>#FFBDBDBD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>False</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="TextBox" x:Key="{x:Type TextBox}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>5,2.5,0,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Block.TextAlignment">
+      <Setter.Value>
+        <x:Static Member="TextAlignment.Left" />
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.HorizontalContentAlignment">
+      <Setter.Value>
+        <x:Static Member="HorizontalAlignment.Left" />
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.VerticalContentAlignment">
+      <Setter.Value>
+        <x:Static Member="VerticalAlignment.Center" />
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Border.BorderBrush">
+      <Setter.Value>
+        <SolidColorBrush>#FF212121</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Border.BorderThickness">
+      <Setter.Value>
+        <Thickness>1,1,1,1</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Padding">
+      <Setter.Value>
+        <Thickness>5,0,5,0</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.MinHeight">
+      <Setter.Value>
+        <s:Double>24</s:Double>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="TextBox">
+          <Grid>
+            <Border BorderThickness="{TemplateBinding Border.BorderThickness}" CornerRadius="3,3,3,3" BorderBrush="{TemplateBinding Border.BorderBrush}" Background="{TemplateBinding Panel.Background}" Name="Border" />
+            <ScrollViewer VerticalScrollBarVisibility="Hidden" Name="PART_ContentHost" />
+          </Grid>
+          <ControlTemplate.Triggers>
+            <Trigger Property="UIElement.IsMouseOver">
+              <Setter Property="Border.BorderBrush" TargetName="Border">
+                <Setter.Value>
+                  <SolidColorBrush>#FF388E3C</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>True</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="UIElement.IsEnabled">
+              <Setter Property="Border.BorderBrush" TargetName="Border">
+                <Setter.Value>
+                  <SolidColorBrush>#FF808080</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="Panel.Background" TargetName="Border">
+                <Setter.Value>
+                  <SolidColorBrush>#FFEEEEEE</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="TextElement.Foreground">
+                <Setter.Value>
+                  <SolidColorBrush>#FF808080</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>False</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="DatePicker" x:Key="{x:Type DatePicker}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>5,2.5,5,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="CheckBox" x:Key="{x:Type CheckBox}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>0,2.5,5,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.VerticalAlignment">
+      <Setter.Value>
+        <x:Static Member="VerticalAlignment.Center" />
+      </Setter.Value>
+    </Setter>
+    <Setter Property="TextElement.Foreground">
+      <Setter.Value>
+        <SolidColorBrush>#FF212121</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="CheckBox">
+          <StackPanel Orientation="Horizontal">
+            <Border BorderThickness="1,1,1,1" CornerRadius="3,3,3,3" BorderBrush="#FF000000" Background="#00FFFFFF" Name="CheckBoxBorder" Width="16" Height="16" HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Path Data="M2,7L6,11 12,3" Stroke="#FFFFFFFF" StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Name="CheckMark" Opacity="0" />
+            </Border>
+            <ContentPresenter Content="{TemplateBinding ContentControl.Content}" ContentTemplate="{TemplateBinding ContentControl.ContentTemplate}" ContentStringFormat="{TemplateBinding ContentControl.ContentStringFormat}" Margin="5,0,0,0" VerticalAlignment="Center" />
+          </StackPanel>
+          <ControlTemplate.Triggers>
+            <Trigger Property="UIElement.IsMouseOver">
+              <Setter Property="Border.BorderBrush" TargetName="CheckBoxBorder">
+                <Setter.Value>
+                  <SolidColorBrush>#FF0D6EFD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>True</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="ToggleButton.IsChecked">
+              <Setter Property="Panel.Background" TargetName="CheckBoxBorder">
+                <Setter.Value>
+                  <SolidColorBrush>#FF0D6EFD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="Border.BorderBrush" TargetName="CheckBoxBorder">
+                <Setter.Value>
+                  <SolidColorBrush>#FF0D6EFD</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="UIElement.Opacity" TargetName="CheckMark">
+                <Setter.Value>
+                  <s:Double>1</s:Double>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>True</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+            <Trigger Property="UIElement.IsEnabled">
+              <Setter Property="Panel.Background" TargetName="CheckBoxBorder">
+                <Setter.Value>
+                  <SolidColorBrush>#FFEBECF0</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Setter Property="TextElement.Foreground">
+                <Setter.Value>
+                  <SolidColorBrush>#FF696969</SolidColorBrush>
+                </Setter.Value>
+              </Setter>
+              <Trigger.Value>
+                <s:Boolean>False</s:Boolean>
+              </Trigger.Value>
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="Button" x:Key="{x:Type Button}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>2.5,2.5,2.5,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="TextBlock" x:Key="{x:Type TextBlock}">
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsEnabled">
+        <Setter Property="TextElement.Foreground">
+          <Setter.Value>
+            <SolidColorBrush>#FFE4E4E4</SolidColorBrush>
+          </Setter.Value>
+        </Setter>
+        <Trigger.Value>
+          <s:Boolean>False</s:Boolean>
+        </Trigger.Value>
+      </Trigger>
+    </Style.Triggers>
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="TextElement.Foreground">
+      <Setter.Value>
+        <SolidColorBrush>#FF212121</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>0,2.5,0,2.5</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Block.Padding">
+      <Setter.Value>
+        <Thickness>0,0,0,0</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.VerticalAlignment">
+      <Setter.Value>
+        <x:Static Member="VerticalAlignment.Center" />
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="Image" x:Key="{x:Type Image}">
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="RenderOptions.BitmapScalingMode">
+      <Setter.Value>
+        <x:Static Member="BitmapScalingMode.Fant" />
+      </Setter.Value>
+    </Setter>
+    <Setter Property="RenderOptions.EdgeMode">
+      <Setter.Value>
+        <x:Static Member="EdgeMode.Aliased" />
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style TargetType="Button" x:Key="KCS_FormHeadButton">
+    <Style.Triggers>
+      <Trigger Property="UIElement.IsMouseOver">
+        <Setter Property="TextElement.Foreground">
+          <Setter.Value>
+            <SolidColorBrush>#FFC8E6C9</SolidColorBrush>
+          </Setter.Value>
+        </Setter>
+        <Trigger.Value>
+          <s:Boolean>True</s:Boolean>
+        </Trigger.Value>
+      </Trigger>
+    </Style.Triggers>
+    <Style.Resources>
+      <ResourceDictionary />
+    </Style.Resources>
+    <Setter Property="Panel.Background">
+      <Setter.Value>
+        <SolidColorBrush>#00FFFFFF</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.Margin">
+      <Setter.Value>
+        <Thickness>0,0,0,0</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Padding">
+      <Setter.Value>
+        <Thickness>0,0,0,0</Thickness>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="FrameworkElement.Width">
+      <Setter.Value>
+        <s:Double>NaN</s:Double>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="TextElement.Foreground">
+      <Setter.Value>
+        <SolidColorBrush>#FFFFFFFF</SolidColorBrush>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <Border Padding="{TemplateBinding Control.Padding}" CornerRadius="5,5,5,5" Background="{TemplateBinding Panel.Background}" Margin="{TemplateBinding FrameworkElement.Margin}">
+            <ContentPresenter Content="{TemplateBinding ContentControl.Content}" ContentTemplate="{TemplateBinding ContentControl.ContentTemplate}" ContentStringFormat="{TemplateBinding ContentControl.ContentStringFormat}" HorizontalAlignment="Center" VerticalAlignment="Center" TextElement.Foreground="{TemplateBinding TextElement.Foreground}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+</ResourceDictionary>

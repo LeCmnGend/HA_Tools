@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-12-12T18:38:10+07:00",
+  "last_event_id": "ha-lat-ctk-component-symbol-correction-20261212",
+  "manifest": {
+    "AGENTS.md": {
+      "sha256": "b781f904cf8f2e19093b695ba24df964c16c2a73dd4d9b25d2e60671b055805b",
+      "size": 600
+    },
+    "CLAUDE.md": {
+      "sha256": "b781f904cf8f2e19093b695ba24df964c16c2a73dd4d9b25d2e60671b055805b",
+      "size": 600
+    },
+    "CURRENT_HANDOVER.md": {
+      "sha256": "8b0f051e151e38264a0fbd6889bd39cd4aac99b1e0bf4dc7f487ea0c77ff02c4",
+      "size": 620
+    },
+    "DECISIONS.md": {
+      "sha256": "e711bfa94468ea67dc7c5acdc429d2ddaba601bc30dda4cbd4456719ed3fe387",
+      "size": 2278
+    },
+    "MEMORY_SNAPSHOT.md": {
+      "sha256": "5fa8f3e548dda7ec0b16e1cea720228a6f2b5272fe6d3a55bcf23d4494483c18",
+      "size": 3261
+    },
+    "OPEN_PROBLEMS.md": {
+      "sha256": "12c36746f3e491b1fdc07b18314f4ac2005bf1fbf84c1a82bd2af9b66fcd47c7",
+      "size": 673
+    },
+    "PROTOCOL.md": {
+      "sha256": "a876ce03b031f386a82f8971405cda8c37892515d1840430ee5173dbec83a18b",
+      "size": 50993
+    },
+    "STATE.json": {
+      "sha256": "feaf9fa4e8b95b62c128ba702c5376a50e0aa929b2225da9e80eea7b21eb9b99",
+      "size": 556
+    },
+    "WORK_LOG.md": {
+      "sha256": "00c7b84eacb87651161d0aace3d5dcba787d9d617a47757e1e7a3a929a75690a",
+      "size": 70620
+    }
+  },
+  "protocol_version": "3.3.0.0",
+  "shared_rules": null,
+  "state_updated_at": "2026-12-12T18:38:10+07:00"
+}

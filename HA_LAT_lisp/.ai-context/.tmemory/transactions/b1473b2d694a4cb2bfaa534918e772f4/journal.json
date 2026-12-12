@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "fa2f6a09e0295ef9880323ef4c9abf9ab595db3062171b8c1c12b86716b94c52",
+    "MEMORY_SNAPSHOT.md": "f512260035fe4e623461f2f43b321f290eb746779fd2491190330d144562c0da",
+    "STATE.json": "e02f28aeec5cadd8af2ecfe10c2d9c14ad78b2bb308122c4fcc81abea20a8065",
+    "WORK_LOG.md": "c40a11280fc9fb5f14a0e49ae2344c681c241a09b7af8d46ff3f1633d36e4496"
+  },
+  "approval_reason": "Corrected a source fail-closed route using already parsed valid XData; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "f46908cce886bd523407f137c7bf2bbc4c09ecf60821da0280c342e184862d44",
+    "MEMORY_SNAPSHOT.md": "e9cc7ee0a7f39bed2243bd47a057f12a46e75298d66c8e0db6775c53ba4bcef9",
+    "STATE.json": "aa97daad2922ce12f2ef6820cc739defada9c312dfbc7c205aab5b11d2979205",
+    "WORK_LOG.md": "72b572ddbf0752f4e4efd4293e166bab944f17e8bda5e573a306e36e1fb6cca8"
+  },
+  "created_at": "2026-12-12T16:45:36+07:00",
+  "event_id": "ha-lat-partial-xdata-processing-correction-20261212",
+  "finished_at": "2026-12-12T16:45:36+07:00",
+  "status": "COMMITTED",
+  "token": "b1473b2d694a4cb2bfaa534918e772f4"
+}

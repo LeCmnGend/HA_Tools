@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "cb17fa34b31e84f62350bda77a50a2752fc514b84ceefd9c3468584f5c32e758",
+    "MEMORY_SNAPSHOT.md": "c69eb1cf657433cc1f98ab7f406a1df05c4e953c281809321213811153508bab",
+    "STATE.json": "cf2089dbe3d086664f1eda69cd9915fbcdc0f958fd7a8f587d3b5847f096a832",
+    "WORK_LOG.md": "421d39e9c92f15186504b6c1c5132fdcc474b52ade253eea7be52cd806edb573"
+  },
+  "approval_reason": "Applied the retained evidence-backed call-plan assumption to reconnect the component row with a bounded display label; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "bc011785eddb62b89660283b91b51a9f74842ad31950035df0fe867b2dac2637",
+    "MEMORY_SNAPSHOT.md": "8bcc3cb1a3c36d4ff2ec55c58de239272aaee6d354ae2fb54232dfdc894724b4",
+    "STATE.json": "73522a5d6855bed55091b8b292f26022a47ec46debded0197679ddd8cd7d6cdc",
+    "WORK_LOG.md": "bd013f863b3bbe3edfd2fe9354cd9984c6ea531b462eb377fabdc6b1a55cede3"
+  },
+  "created_at": "2026-12-12T16:53:54+07:00",
+  "event_id": "ha-lat-component-statistics-route-20261212",
+  "finished_at": "2026-12-12T16:53:54+07:00",
+  "status": "COMMITTED",
+  "token": "d12de9463fef4e7e8e88be4e489bc8a7"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1639eab6bf3803b2f29226c87790ca83584f3c1053c8fdaaf32dde8b5e5d850b",
+    "MEMORY_SNAPSHOT.md": "323a2205aa210b7ce3cf44e960b33b469c8d4372bfe01680e4d5cf721072a824",
+    "STATE.json": "b92d450116c3af0a68b23b73c1810a6a29a123417775a837e58c10cb82f815a6",
+    "WORK_LOG.md": "dcea0d9307a90e557d96a8d86af8260d14909a4c528fee8904542957cafec687"
+  },
+  "approval_reason": "User explicitly authorized adding HTU_KSS.pdf to HA_TOOLS/HA_LAT; asset and project output inclusion corrected.",
+  "before": {
+    "CHECKPOINT.json": "90800b2fc4eb51f121182bdf4ad1ebf416eaf07576a244b30994582fb6a0abc1",
+    "MEMORY_SNAPSHOT.md": "b73d6154142bc2d7a0d1d93ab04c2c37c07352d03e32a8c73b3a5f2093046af0",
+    "STATE.json": "bd162909ffd54d3cdd42754a57d41c75586843a806c14ef9d73b7ec2e8f12024",
+    "WORK_LOG.md": "f44af0b5f829a37f67b0cd5e63eaf4ab41ed75b8e2d8b0426c9e1cef0e6e89c9"
+  },
+  "created_at": "2026-12-12T18:36:55+07:00",
+  "event_id": "ha-lat-help-asset-port-correction-20261212",
+  "finished_at": "2026-12-12T18:36:55+07:00",
+  "status": "COMMITTED",
+  "token": "d59f2e4b1bb94b488ae2efd3ee7e9f34"
+}

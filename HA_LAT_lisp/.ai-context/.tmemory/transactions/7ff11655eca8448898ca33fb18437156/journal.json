@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b689cb6c888ea790300563f8d2744dbad42f82974115482b499014351a99ffdb",
+    "MEMORY_SNAPSHOT.md": "206991c0004dab38356230ccd411e2610650e45076fe17e69ca8efc365baec2e",
+    "STATE.json": "f8345ace8f838df27772fcaa9378c3f187310828062b70acd3adce91ca6e559f",
+    "WORK_LOG.md": "86f21840eb70c9ed7f38e3f0684ac753208ce6244409fe28cc5db9ce8952a269"
+  },
+  "approval_reason": "Carry every old-source achievement and assumption into authoritative main source without overwriting newer fixes",
+  "before": {
+    "CHECKPOINT.json": "acb73c04b9e56271cfd3c9c212240ea088f0ffac1162b0b759c6d2365c8ee059",
+    "MEMORY_SNAPSHOT.md": "4cc8e7581f2050558b212004f02e8b38541812f25ec9a1664c98cabe302f25af",
+    "STATE.json": "7c58c461cf95326f4aec54e6888b13b8dde9041114ef056cb2039a61f1fb04f7",
+    "WORK_LOG.md": "e4e5274cf406017c5ab6732cbeb1dd85aacaf410ca2610b20efafae326c78ec0"
+  },
+  "created_at": "2026-12-12T17:58:18+07:00",
+  "event_id": "ha-lat-deep-old-source-assumption-carryforward-20261212",
+  "finished_at": "2026-12-12T17:58:18+07:00",
+  "status": "COMMITTED",
+  "token": "7ff11655eca8448898ca33fb18437156"
+}

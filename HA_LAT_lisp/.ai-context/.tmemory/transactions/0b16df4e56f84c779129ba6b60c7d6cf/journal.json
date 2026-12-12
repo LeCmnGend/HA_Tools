@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "565f70503fb00982d586793b0649f346f72674a20ba32825e6a11dc3e307448f",
+    "MEMORY_SNAPSHOT.md": "6b51a350cbeb754427b2f2817ff946ec90c4d1704a3389662002fdc4c004cca9",
+    "STATE.json": "624c0b323d4db007603011f32903edf9b41c596a8c2312f749717823da50ecad",
+    "WORK_LOG.md": "ba1fec77a1579dea160bca956c6e76f403a19c93f8a212a99d90d44ac84dbafc"
+  },
+  "approval_reason": "Corrected stale source documentation after bounded validation was connected; build remains forbidden.",
+  "before": {
+    "CHECKPOINT.json": "bed596d3561181bb34242d79800ac36e64d10d7ef70cbc62f92502c600cf3f2c",
+    "MEMORY_SNAPSHOT.md": "2c2e21d78ad2854dd6a057310f687e459244d4d34e06071fec9dde68dced062d",
+    "STATE.json": "de0ef810831e8a65d9787f1cfcf314b6919170621da8a6b57e5479cd6f400348",
+    "WORK_LOG.md": "3718fcdd6620c8456654cab5369bb81facaa350dae9f39f316cc7116ff183701"
+  },
+  "created_at": "2026-12-12T16:56:56+07:00",
+  "event_id": "ha-lat-source-metadata-cleanup-20261212",
+  "finished_at": "2026-12-12T16:56:56+07:00",
+  "status": "COMMITTED",
+  "token": "0b16df4e56f84c779129ba6b60c7d6cf"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c2c209048c0679f7c3437181cc12da80028e32117d793357f8506cb1659ecc6b",
+    "MEMORY_SNAPSHOT.md": "4b2a1d696a53621f26e75628960d60d3040d8ec892bf4c9228a4dcf754492206",
+    "STATE.json": "0eb1b7990ee71a01c2f29eb67db4812813b1f026b6a6e888c83517cfce9818ff",
+    "WORK_LOG.md": "dd6fa1a5fa804124d43abbc870e3a4fc39e72cbaeb922039dc8d0af774f3b6d7"
+  },
+  "approval_reason": "Prevent malformed XData/config from emitting negative CAD/statistics lengths while preserving unknown original guards.",
+  "before": {
+    "CHECKPOINT.json": "b324a6d1321c3d21e5f453053e8ac36c00075186148987b85335267dd1dec3cd",
+    "MEMORY_SNAPSHOT.md": "c28d0f5870c6d8ddda139a9b066e200cfbdb557164fa5c576265f599059a2723",
+    "STATE.json": "804cb2579bd38752325b5b493a9f17957eacf15df911418358b13a791846b213",
+    "WORK_LOG.md": "78dd67160ea2de67e63fc4de28769eaf9192d10db057f9812935adc87910addd"
+  },
+  "created_at": "2026-12-12T18:27:58+07:00",
+  "event_id": "ha-lat-ctk-geometry-validation-20261212",
+  "finished_at": "2026-12-12T18:27:59+07:00",
+  "status": "COMMITTED",
+  "token": "d3581291e16e4b70a4da84e33cc89f9d"
+}

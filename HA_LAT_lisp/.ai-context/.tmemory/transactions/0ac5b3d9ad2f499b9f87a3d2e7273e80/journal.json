@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "a993c53332f9a9fd8afe60f0fa3c4c673d6bbd2a11bd373df85d4a39810338bb",
+    "MEMORY_SNAPSHOT.md": "9156d1764df96c4f2b38dc5e3514cb44b7fd954a6f73eb8871ae7beebd7eefa2",
+    "STATE.json": "152fe41c5febea1a6756a8715693451108315425859686251229df5bf2044d95",
+    "WORK_LOG.md": "5b735fe3ebfb022bb52d44dcba687691a5588e52ff7e18d10fdb17cf2b661109"
+  },
+  "approval_reason": "User asked to place HTU_KSS.pdf into HA_TOOLS; current net48 output tree now contains a hash-matching copy.",
+  "before": {
+    "CHECKPOINT.json": "1639eab6bf3803b2f29226c87790ca83584f3c1053c8fdaaf32dde8b5e5d850b",
+    "MEMORY_SNAPSHOT.md": "323a2205aa210b7ce3cf44e960b33b469c8d4372bfe01680e4d5cf721072a824",
+    "STATE.json": "b92d450116c3af0a68b23b73c1810a6a29a123417775a837e58c10cb82f815a6",
+    "WORK_LOG.md": "dcea0d9307a90e557d96a8d86af8260d14909a4c528fee8904542957cafec687"
+  },
+  "created_at": "2026-12-12T18:37:31+07:00",
+  "event_id": "ha-lat-help-asset-release-output-20261212",
+  "finished_at": "2026-12-12T18:37:31+07:00",
+  "status": "COMMITTED",
+  "token": "0ac5b3d9ad2f499b9f87a3d2e7273e80"
+}

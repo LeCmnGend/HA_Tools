@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8378ae3a1b378f5f2bda7168cc7d8ae6230f9cdf04c9bd4a2fbd51dacb91b01b",
+    "MEMORY_SNAPSHOT.md": "537b0a8826d8a4d5f17e550a000a06eb8f8780029c27e33c3c6c147f6c1db97d",
+    "STATE.json": "f16993941722648bce5fcd8eea16976efb5a4da588e01b5d8dc46d76b1fccb5a",
+    "WORK_LOG.md": "d2e93abf8c206d72ca7c87e0d52d9339020d5381450dc22c9c48f1f20d8aea19"
+  },
+  "approval_reason": "Make the user-mandated assumption and stronger-evidence gate binding for every client",
+  "before": {
+    "CHECKPOINT.json": "fab496b31f771fbe189349b173e2af5b4bf402f22f78d79caabfba260c2ccf01",
+    "MEMORY_SNAPSHOT.md": "9d730b021d4f38b0a74c831a71522879efe67fd5a9abbf8b4c5fa40e72004ed2",
+    "STATE.json": "4255e30026669a318e09e64f2a8c7703238461859b674dba8f45b31775ad5e67",
+    "WORK_LOG.md": "1abebbd426fd6e0e636915a8cc6308478926a83e3892fef35a25e3b246e6c693"
+  },
+  "created_at": "2026-12-12T18:01:35+07:00",
+  "event_id": "mandatory-assumption-preservation-bounded-connection-20261212",
+  "finished_at": "2026-12-12T18:01:35+07:00",
+  "status": "COMMITTED",
+  "token": "f7519f2bd1fd405f96e9219af90a0c19"
+}

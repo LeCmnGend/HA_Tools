@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "40d07c74d258dcbd1dbb93a927af726a07429a2073f4eb24290f53d0c8967ead",
+    "DECISIONS.md": "e01ddd37598dc5e4b5e3c93e20feac7cd9f4d261861ccc13a6a46209a29a2d47",
+    "MEMORY_SNAPSHOT.md": "4ee3cb98d9b3bdcc3d60fffaa97b7adc50934cc8e231a65872774c3c640c5edc",
+    "STATE.json": "733f99a131dfd44afeb861c42dcc724a9f0a08eaf5732010373af2d476f49057",
+    "WORK_LOG.md": "7a4fe40c20d735032fffd44b3fd5673375c74ada7e17d963857e3c8724c20f28"
+  },
+  "approval_reason": "User rejected original DSG bridge",
+  "before": {
+    "CHECKPOINT.json": "e147ddc29d778b5d67c15cdae0542c45278821ff3663951e064d925e9ac2a30e",
+    "DECISIONS.md": "deb26dee29eea759160e34118f110c94022505dd61df7cddaeba5fc3672d89ee",
+    "MEMORY_SNAPSHOT.md": "1b1e9b3db477f7ad6e90300437c0beb7cf6e6e9c84a5ee7604825187c1df4611",
+    "STATE.json": "7bddf35ad97e78c082e46bcb2e90a4076b566770dc273150f02e12b18b864e2e",
+    "WORK_LOG.md": "49bc640a233ddb751b85abc7ef3e82f5a7bc4f26493570905ef38c1b24034a1b"
+  },
+  "created_at": "2026-12-03T17:17:12+07:00",
+  "event_id": "ha-lat-no-original-dsg-20261203",
+  "finished_at": "2026-12-03T17:17:12+07:00",
+  "status": "COMMITTED",
+  "token": "5301833ce8c9411ca16a39c85a64d6b3"
+}

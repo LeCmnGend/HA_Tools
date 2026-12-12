@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "23dbc03b1bec1d6b63e64162d404052bc5ef9ee3f46a7ddca24f49a741f8df2e",
+    "MEMORY_SNAPSHOT.md": "1f26dd276419c55f8b96ea415daf9fcc7dd77b695696317ab05dfd0a5b9de3e0",
+    "STATE.json": "76b5d055d7e1c7ced9fe5740b6ad742ef8912fbe41e9fd35c9be09ca5826a3d9",
+    "WORK_LOG.md": "df88d8fb86dfb31b78fe85e17afdad4c2ad7b96b39684649af0d1b2240b68ad9"
+  },
+  "approval_reason": "Audit the remaining Add_Handle fail-closed route and preserve conflicting phase-2 evidence without promoting an unbound artifact.",
+  "before": {
+    "CHECKPOINT.json": "f52bbe82791b3906b6a4e02d77f04acd37e9c777272ac82f9ef861dd3ceaacdc",
+    "MEMORY_SNAPSHOT.md": "5bf46eb3e0013949306c6f50178431550ec28a2f3ae1fc45b07663ba33090029",
+    "STATE.json": "208daf5f4726379866e819a89b8477966cf469de2e6215b9807b5f814edc14d0",
+    "WORK_LOG.md": "5c782df89bac309818ee0f525ffc429a8949490877e9468d264693cfdf804aef"
+  },
+  "created_at": "2026-12-12T17:02:07+07:00",
+  "event_id": "ha-lat-add-handle-artifact-boundary-20261212",
+  "finished_at": "2026-12-12T17:02:07+07:00",
+  "status": "COMMITTED",
+  "token": "2a015419fb2a435c8d752e5a6772ef3f"
+}

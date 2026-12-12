@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "59a5b09e15f9bab755a30438f932783337a52d2adee06095aba05cba210b3ad5",
+    "MEMORY_SNAPSHOT.md": "498dbe3cf838167fc1be8cd2c4d1c332bf828fb752cd12db9e716c2aec52ecba",
+    "STATE.json": "9578879b3afccd2dfc7de71c055899ece85ea67ddd6fef35eb1154b69fe3486c",
+    "WORK_LOG.md": "0e53f9f5af29ac55819431b091a9904216afccf58dcf0c97f7aa5fcce60e2f63"
+  },
+  "approval_reason": "Make progressive assumption handling binding for all clients",
+  "before": {
+    "CHECKPOINT.json": "8a226c4f8a630c311e61c567b21b5957eb531f52eb4ea51fc540a2e5341295ec",
+    "MEMORY_SNAPSHOT.md": "537b0a8826d8a4d5f17e550a000a06eb8f8780029c27e33c3c6c147f6c1db97d",
+    "STATE.json": "f16993941722648bce5fcd8eea16976efb5a4da588e01b5d8dc46d76b1fccb5a",
+    "WORK_LOG.md": "d2e93abf8c206d72ca7c87e0d52d9339020d5381450dc22c9c48f1f20d8aea19"
+  },
+  "created_at": "2026-12-12T18:02:38+07:00",
+  "event_id": "progressive-correction-assumption-chain-20261212",
+  "finished_at": "2026-12-12T18:02:38+07:00",
+  "status": "COMMITTED",
+  "token": "c600934f2cdf481e8dabae975964dbfb"
+}

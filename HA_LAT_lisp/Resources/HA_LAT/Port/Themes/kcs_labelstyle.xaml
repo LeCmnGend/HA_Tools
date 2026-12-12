@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary Source="/HA_LAT;component/Port/Themes/kcs_colors.xaml" />
+  </ResourceDictionary.MergedDictionaries>
+  <Style x:Key="KCS_Label_Success" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_SuccessColor}" />
+    <Setter Property="Border.BorderThickness" Value="1" />
+    <Setter Property="Control.Padding" Value="5,2,5,3" />
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Label}">
+          <Border Margin="{TemplateBinding FrameworkElement.Margin}" Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Panel.Background}" CornerRadius="3">
+            <Border.Child>
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" xmlns:p10="http://schemas.microsoft.com/winfx/2006/xaml/presentation" TextElement.Foreground="{TemplateBinding TextElement.Foreground}" />
+            </Border.Child>
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_Label_Success_Badge" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_SuccessColor}" />
+    <Setter Property="Border.BorderThickness" Value="1" />
+    <Setter Property="Control.Padding" Value="8,2,8,3" />
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Label}">
+          <Border Margin="{TemplateBinding FrameworkElement.Margin}" Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Panel.Background}" CornerRadius="10">
+            <Border.Child>
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" xmlns:p10="http://schemas.microsoft.com/winfx/2006/xaml/presentation" TextElement.Foreground="{TemplateBinding TextElement.Foreground}" TextElement.FontSize="{TemplateBinding TextElement.FontSize}" />
+            </Border.Child>
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_Label_Info" BasedOn="{StaticResource KCS_Label_Success}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextSecondaryColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_BGGrayColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Info_Badge" BasedOn="{StaticResource KCS_Label_Success_Badge}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextSecondaryColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_BGGrayColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Danger" BasedOn="{StaticResource KCS_Label_Success}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_DangerColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Danger_Badge" BasedOn="{StaticResource KCS_Label_Success_Badge}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_DangerColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Warning_Badge" BasedOn="{StaticResource KCS_Label_Success_Badge}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextPrimaryColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_WarningDarkColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Primary" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_PrimaryColor}" />
+    <Setter Property="Border.BorderThickness" Value="1" />
+    <Setter Property="Control.Padding" Value="5,2,5,3" />
+    <Setter Property="Control.Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="{x:Type Label}">
+          <Border Margin="{TemplateBinding FrameworkElement.Margin}" Padding="{TemplateBinding Control.Padding}" Background="{TemplateBinding Panel.Background}" CornerRadius="3">
+            <Border.Child>
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" xmlns:p10="http://schemas.microsoft.com/winfx/2006/xaml/presentation" TextElement.Foreground="{TemplateBinding TextElement.Foreground}" />
+            </Border.Child>
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="KCS_Label_Primary_Badge" BasedOn="{StaticResource KCS_Label_Success_Badge}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_PrimaryColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Purple" BasedOn="{StaticResource KCS_Label_Success}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_PurpleColor}" />
+  </Style>
+  <Style x:Key="KCS_Label_Purple_Badge" BasedOn="{StaticResource KCS_Label_Success_Badge}" TargetType="{x:Type Label}">
+    <Setter Property="TextElement.Foreground" Value="{StaticResource KCS_TextIconColor}" />
+    <Setter Property="Panel.Background" Value="{StaticResource KCS_PurpleColor}" />
+  </Style>
+</ResourceDictionary>

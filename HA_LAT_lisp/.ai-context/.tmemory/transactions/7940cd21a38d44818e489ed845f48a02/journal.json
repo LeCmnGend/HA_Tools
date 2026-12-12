@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "7e579a9e2c21162fc66d6c45d7c2ef75fad3e740e93ce21574400f6699712f68",
+    "MEMORY_SNAPSHOT.md": "ebee720cd45a6f8a3113014a236710fce69f5628da81a4df91c04dd50201e0f6",
+    "STATE.json": "60aaa8b62ce7dc11721fb4dde2b4d74560e0daa6b764d1d56103d5542a0c2da9",
+    "WORK_LOG.md": "36b24dfc146c369aa5e45061b93f39e23967511fce5a4152492fa4ccef8d21b4"
+  },
+  "approval_reason": "Align form validation with existing integer XData/CAD consumers and prevent late failure.",
+  "before": {
+    "CHECKPOINT.json": "c2c209048c0679f7c3437181cc12da80028e32117d793357f8506cb1659ecc6b",
+    "MEMORY_SNAPSHOT.md": "4b2a1d696a53621f26e75628960d60d3040d8ec892bf4c9228a4dcf754492206",
+    "STATE.json": "0eb1b7990ee71a01c2f29eb67db4812813b1f026b6a6e888c83517cfce9818ff",
+    "WORK_LOG.md": "dd6fa1a5fa804124d43abbc870e3a4fc39e72cbaeb922039dc8d0af774f3b6d7"
+  },
+  "created_at": "2026-12-12T18:28:32+07:00",
+  "event_id": "ha-lat-main-integer-input-validation-20261212",
+  "finished_at": "2026-12-12T18:28:33+07:00",
+  "status": "COMMITTED",
+  "token": "7940cd21a38d44818e489ed845f48a02"
+}

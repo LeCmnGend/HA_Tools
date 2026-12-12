@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ef358237e187e2d87e175cc8e9f660e3b90495fac2b8a97d6c69ea324f22a882",
+    "MEMORY_SNAPSHOT.md": "9d730b021d4f38b0a74c831a71522879efe67fd5a9abbf8b4c5fa40e72004ed2",
+    "STATE.json": "4255e30026669a318e09e64f2a8c7703238461859b674dba8f45b31775ad5e67",
+    "WORK_LOG.md": "1abebbd426fd6e0e636915a8cc6308478926a83e3892fef35a25e3b246e6c693"
+  },
+  "approval_reason": "Do not delete old tree until distinct historical generated artifacts are classified and indexed",
+  "before": {
+    "CHECKPOINT.json": "e1340184620b5d5567a148f635cb3fb03a8abb0ff01336cc3df8ef571089f88c",
+    "MEMORY_SNAPSHOT.md": "cf0eff3f99371b14d0d2c4191aa0225ea390f21e552e4f5e5d9fdde726b56ee2",
+    "STATE.json": "57ff13da7eee2de665c6db084c170ce50fb8968cd7fd0358c2d55be9f83cbe03",
+    "WORK_LOG.md": "6162a14abeceb6d6870df42845a92fed1dce2b3b852b3a571afff9d8755869a6"
+  },
+  "created_at": "2026-12-12T18:00:36+07:00",
+  "event_id": "ha-lat-old-source-closure-generated-artifacts-20261212",
+  "finished_at": "2026-12-12T18:00:36+07:00",
+  "status": "COMMITTED",
+  "token": "2aae66f678c9406e8728a4ed90bac524"
+}

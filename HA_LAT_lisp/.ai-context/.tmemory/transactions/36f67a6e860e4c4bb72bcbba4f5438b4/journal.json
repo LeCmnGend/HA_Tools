@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "f52bbe82791b3906b6a4e02d77f04acd37e9c777272ac82f9ef861dd3ceaacdc",
+    "MEMORY_SNAPSHOT.md": "5bf46eb3e0013949306c6f50178431550ec28a2f3ae1fc45b07663ba33090029",
+    "STATE.json": "208daf5f4726379866e819a89b8477966cf469de2e6215b9807b5f814edc14d0",
+    "WORK_LOG.md": "5c782df89bac309818ee0f525ffc429a8949490877e9468d264693cfdf804aef"
+  },
+  "approval_reason": "Preserve evidence-backed user assumptions and persist the config-backed name mode route without promoting unresolved semantics.",
+  "before": {
+    "CHECKPOINT.json": "579eab750d40581f395bb584d5d2504b0fec1f95eead8fc900f50d2bdf77ce6f",
+    "MEMORY_SNAPSHOT.md": "7826e963c814c676fe920c71db27266b14380dcce3a6f707d8494327317d0027",
+    "STATE.json": "91c11f4292826a433fd965dbf8d6c672636ea03119cbf0db0a11c3e0a40f3efb",
+    "WORK_LOG.md": "f9b6b1f737797961e6b2655a50c668e0965b560f2433d8c434f422b7c1b8d922"
+  },
+  "created_at": "2026-12-12T16:59:30+07:00",
+  "event_id": "ha-lat-assumption-retention-name-route-20261212",
+  "finished_at": "2026-12-12T16:59:30+07:00",
+  "status": "COMMITTED",
+  "token": "36f67a6e860e4c4bb72bcbba4f5438b4"
+}

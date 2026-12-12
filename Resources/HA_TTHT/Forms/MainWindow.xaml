@@ -412,9 +412,16 @@
               <Border Grid.Row="1" Grid.Column="0" Style="{StaticResource SectionBody}" Margin="0,0,5,0">
                 <Grid Margin="8" VerticalAlignment="Top">
                   <Grid.ColumnDefinitions><ColumnDefinition Width="260" /><ColumnDefinition Width="100" /><ColumnDefinition Width="100" /></Grid.ColumnDefinitions>
+                  <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
                   <TextBlock Grid.Column="0" Text="Hệ số tầm quan trọng (Động đất)" Style="{StaticResource FieldLabel}" Margin="2" VerticalAlignment="Center" />
                   <ComboBox Grid.Column="1" x:Name="ImportanceClassComboBox" Style="{StaticResource TmtComboBox}" ItemsSource="{StaticResource ImportanceClasses}" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" SelectionChanged="ImportanceClassComboBox_SelectionChanged" />
                   <ComboBox Grid.Column="2" x:Name="ImportanceFactorComboBox" Style="{StaticResource TmtComboBox}" ItemsSource="{StaticResource ImportanceFactors}" Foreground="#AAB4C0" MinWidth="0" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="2" SelectedIndex="0" IsHitTestVisible="False" IsTabStop="False" />
+                  <StackPanel Grid.Row="1" Grid.ColumnSpan="3" Margin="2,12,2,0">
+                    <TextBlock x:Name="SeismicReferencePreview" TextWrapping="Wrap" Margin="0,0,0,8" />
+                    <TextBlock x:Name="SeismicDesignPreview" TextWrapping="Wrap" Margin="0,0,0,8" />
+                    <TextBlock x:Name="SeismicAssessmentPreview" TextWrapping="Wrap" Margin="0,0,0,8" />
+                    <TextBlock x:Name="SeismicInstructionPreview" TextWrapping="Wrap" />
+                  </StackPanel>
                 </Grid>
               </Border>
               <Border Grid.Column="1" Style="{StaticResource SectionHeader}" Height="25" Margin="5,0,0,0"><TextBlock Text="Loại nền đất" Style="{StaticResource SectionTitle}" /></Border>

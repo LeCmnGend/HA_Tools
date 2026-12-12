@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "0c7ce1f5630521f9d74a667fb8756a0c3d21ff4e43acd7ea3c9192c2dd1aee43",
+    "MEMORY_SNAPSHOT.md": "93f3984cab6928cbd3fd18f737b481328cf9317adfd7ab3700dba6b906f9cda0",
+    "STATE.json": "c37a9f83660ba0254fd224ba1e5d87acdf37d3c399543d8536d8fc23597766f4",
+    "WORK_LOG.md": "c13c2854b9255eb7269a239d041e99612ac30255a3628954549e7a99b1ba247b"
+  },
+  "approval_reason": "Record fresh REA static resource and managed-identity boundary evidence after the LAT inventory pass.",
+  "before": {
+    "CHECKPOINT.json": "086bdd652b4cac30d33f3bc1d0000f876fea40b623b9b9157c3e39f7a3e586fb",
+    "MEMORY_SNAPSHOT.md": "a9be241969ef46b51ca02b3960ff70d642d404534243b2cb5bd40ae9554cb5c4",
+    "STATE.json": "4df74afc6a85afa2ebcf450678660c70464248f8cdac1cc2da15506e3ea13bc8",
+    "WORK_LOG.md": "3a3919be1ac87f0cea1bc125523fd883ba7bbe8f107519fab0ad09316ae103cb"
+  },
+  "created_at": "2026-12-03T18:50:11+07:00",
+  "event_id": "ha-lat-rea-resource-boundary-20261203",
+  "finished_at": "2026-12-03T18:50:11+07:00",
+  "status": "COMMITTED",
+  "token": "d06d7f5a38124be4b66afeb7edca3c2b"
+}

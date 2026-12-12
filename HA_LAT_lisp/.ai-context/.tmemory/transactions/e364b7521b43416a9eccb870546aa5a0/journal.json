@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "c327ad658687567a3be8f163c407c45b51e90ac050e6135a60009ad9ee8e2842",
+    "MEMORY_SNAPSHOT.md": "bd56a08bfcdf79db922c0d67c89b0f768ba468c8591516c34fd6c6d97344fd1d",
+    "STATE.json": "3ae3fc4f80e1f8dd4e14d35f656c33e967861c01b0bfb618dcabab6153e0d650",
+    "WORK_LOG.md": "1488a1c018dbb268f5cfd45797cd3dd05ffa4d10683c770e4df401fe6af1ef23"
+  },
+  "approval_reason": "REA static vConfig/editor/editorEx evidence, BAML parity, source handler wiring, XML validation, and common-tool AST check reviewed",
+  "before": {
+    "CHECKPOINT.json": "11093dc67ebf86a24b610e3a181b09793e8f069e248dd94d0f2cc910bb9357c7",
+    "MEMORY_SNAPSHOT.md": "09ef0bc17a3c797c4fadab28ca8e4aa3f7e66ab150cf5d44598221ee10520eba",
+    "STATE.json": "f296af5152e8023695eb034b6c074bf29ccea807b52ee6253da98210e760c5b4",
+    "WORK_LOG.md": "735d019154781d055247537f8db37aca24d3c014ce0f114a126a1e544a41daa3"
+  },
+  "created_at": "2026-12-03T18:43:54+07:00",
+  "event_id": "ha-lat-vconfig-handlers-20261203",
+  "finished_at": "2026-12-03T18:43:54+07:00",
+  "status": "COMMITTED",
+  "token": "e364b7521b43416a9eccb870546aa5a0"
+}

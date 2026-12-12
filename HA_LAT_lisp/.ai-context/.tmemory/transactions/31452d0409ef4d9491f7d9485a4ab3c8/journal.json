@@ -1,0 +1,23 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "e147ddc29d778b5d67c15cdae0542c45278821ff3663951e064d925e9ac2a30e",
+    "CURRENT_HANDOVER.md": "8b0f051e151e38264a0fbd6889bd39cd4aac99b1e0bf4dc7f487ea0c77ff02c4",
+    "MEMORY_SNAPSHOT.md": "1b1e9b3db477f7ad6e90300437c0beb7cf6e6e9c84a5ee7604825187c1df4611",
+    "STATE.json": "7bddf35ad97e78c082e46bcb2e90a4076b566770dc273150f02e12b18b864e2e",
+    "WORK_LOG.md": "49bc640a233ddb751b85abc7ef3e82f5a7bc4f26493570905ef38c1b24034a1b"
+  },
+  "approval_reason": "Compared archived files and current source",
+  "before": {
+    "CHECKPOINT.json": "10d7445bfc5f06420bf5999a8deb105101a1ec9ad3dea1785ea670a9e5471240",
+    "CURRENT_HANDOVER.md": "f97cc78cdb41241257607b02d941defce7c973e6963047508a2dcfe93b4597b3",
+    "MEMORY_SNAPSHOT.md": "e93761e68ad7a1168caf18b7e8a931f60549a06b1c35c5385b7413b71ff85d2e",
+    "STATE.json": "0b838b00e3fa576c4d689634e23bf95f5dc5f88ddf4477e8c14aab017188b0b9",
+    "WORK_LOG.md": "3f09b8dd2e7851569c05649a024e2bdf48ba2e77e60e6e97a5ae044f9eb171f0"
+  },
+  "created_at": "2026-12-03T17:14:05+07:00",
+  "event_id": "ha-lat-zip-comparison-20261203",
+  "finished_at": "2026-12-03T17:14:05+07:00",
+  "status": "COMMITTED",
+  "token": "31452d0409ef4d9491f7d9485a4ab3c8"
+}

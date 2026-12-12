@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "ba20868cbc59ef403b3fbc228fda70f42f2650e6ab8b3ca0ba3051cdf5422a0d",
+    "MEMORY_SNAPSHOT.md": "dbdb012af26b02c61cd1aed05e9d78f9cf3ac2136e41560706a8f6602160632e",
+    "STATE.json": "d21589feb3b1e5341612153f30711783d07ae1f284b065dfb2d187894fc24357",
+    "WORK_LOG.md": "c47027cba56b90e76210925a1ef1621ba5dc8369b1268a64ea58ef06e2dade4a"
+  },
+  "approval_reason": "Remove misleading UI placeholder wording while preserving the evidence limitation on original parity.",
+  "before": {
+    "CHECKPOINT.json": "6068f93847063960db2d5be303655bb22b082f70a8c4603553d4434d87b08813",
+    "MEMORY_SNAPSHOT.md": "b8e03eef770532002e199d22cbdbb86b88c8e2d0167afece0f87789a49d4ae62",
+    "STATE.json": "148dff3d1297d0bfd605e0928701b9455f176db505ad4bde38d8f3e730cae30e",
+    "WORK_LOG.md": "5e0791e3c203e5a77dae867c8f777a93e8285da931036ee37bcd0aa34a19a9aa"
+  },
+  "created_at": "2026-12-12T17:07:44+07:00",
+  "event_id": "ha-lat-editor-combobox-evidence-label-20261212",
+  "finished_at": "2026-12-12T17:07:44+07:00",
+  "status": "COMMITTED",
+  "token": "0b59b3797a9c421797a54be8f2a670eb"
+}

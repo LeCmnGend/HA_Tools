@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "307344ede52ceef3515176987f02551fe463a4b7920405b5f0f8ca7ec0531fe2",
+    "MEMORY_SNAPSHOT.md": "06910cc4f2d91f2fc4cecb59458fa5db495867148a69579548909fd7c23a7560",
+    "STATE.json": "e2bb14e6b4ab7b0e6534a292aa32c104c03b81c7085930ce80d300bb52419f2c",
+    "WORK_LOG.md": "dad9a791d11967ba0896afe79f376e1d8dd974a8f6872cca757614eecd18f810"
+  },
+  "approval_reason": "Align shared parent protocol routing",
+  "before": {
+    "CHECKPOINT.json": "f8cd577987bf21367e257e4a5b7d8f7fa18ced6a5aeff73b1ec98313eccb79da",
+    "MEMORY_SNAPSHOT.md": "8ef009a819d7eb00a655c192ea98b59b7935d1678ffb17708109d151be8e9052",
+    "STATE.json": "b4be597d4bf4e80a3eb9f2fbc0ddbdbfc41afb9ba69138774b472da7d516dc24",
+    "WORK_LOG.md": "7666c1d6d61ea19fe3116442c39a9c0a7af4a84241c20862b0f6f91adcbbbe6c"
+  },
+  "created_at": "2026-12-08T17:30:52+07:00",
+  "event_id": "protocol-parent-routing-20261208",
+  "finished_at": "2026-12-08T17:30:52+07:00",
+  "status": "COMMITTED",
+  "token": "51916d57b915401dabcce0063c418a63"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6cdcdbaba91c7da3d490ca654609239dec5eebd76ef8a1be2d4688ede5dc5485",
+    "MEMORY_SNAPSHOT.md": "c8b8b4de7b4f65508bbbe902df35a9bcdccf8e33ec435f0bc3a1768e58fef847",
+    "STATE.json": "ac9f48f6ab0462018e4af58201d8251a8c1782cacb4d075884e59eac6c2cff2f",
+    "WORK_LOG.md": "c2b1ffd518fa28e825b64c15a3892b5317d0f1904468ef3171d1f06a76087311"
+  },
+  "approval_reason": "Make the remaining Add_Handle fail-closed state explicit and artifact-bound without inventing behavior.",
+  "before": {
+    "CHECKPOINT.json": "f01a2e8d53449a366bb89e6856ea33e8dfb35a776fb4883127f2673c313894e8",
+    "MEMORY_SNAPSHOT.md": "4b843a46c5a4dffc0dcdb3277ae1a16ba5391fab596c6f06a5e6c7ed991f0527",
+    "STATE.json": "f08d3e5b60b081e59c62447c802cb48992393379d62d543d03e3b6665a481672",
+    "WORK_LOG.md": "0ec0a7f8dcd7c37fc47e28be2c46f024d17e74dd520db6a1bb3caa1fc0b5f2d8"
+  },
+  "created_at": "2026-12-12T17:09:11+07:00",
+  "event_id": "ha-lat-add-handle-fail-closed-label-20261212",
+  "finished_at": "2026-12-12T17:09:11+07:00",
+  "status": "COMMITTED",
+  "token": "784f4d0be32644a893d2266b1ebc2b44"
+}

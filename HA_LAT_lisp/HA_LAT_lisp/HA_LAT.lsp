@@ -1,0 +1,21 @@
+;; HA_LAT loader and comparison aliases for AutoCAD 2024+.
+(vl-load-com)
+(defun c:HA_LAT_LOAD (/ source dll)
+  (setq source (findfile "HA_LAT.lsp"))
+  (setq dll (if source (findfile (strcat (vl-filename-directory source) "/HA_LAT.dll"))))
+  (if (not dll) (setq dll (findfile "C:/HA_TOOL/HA_LAT_lisp/HA_LAT.dll")))
+  (if (not dll) (setq dll (findfile "HA_LAT.dll")))
+  (if dll
+    (if (not (and (boundp 'ha-lat-loaded) ha-lat-loaded))
+      (progn
+        (command "_.NETLOAD" dll)
+        (setq ha-lat-loaded T)))
+    (prompt "\nHA_LAT: khong tim thay HA_LAT.dll."))
+  (princ))
+(defun c:latat1 () (command-s "HA_LAT_AT1") (princ))
+(defun c:latatk1 () (command-s "HA_LAT_ATK1") (princ))
+(defun c:latdraw1 () (command-s "HA_LAT_DRAW1") (princ))
+(defun c:at1 () (c:latat1) (princ))
+(defun c:atk1 () (c:latatk1) (princ))
+(c:HA_LAT_LOAD)
+(princ)

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "29aacd579148a138fa1c90c048612ad1620e111343e671e398c5a4d8766d607f",
+    "MEMORY_SNAPSHOT.md": "25b6507f9f09853cdd9e29904a7bfb5b69d7670b245165fd227a22cc20f1fbc9",
+    "STATE.json": "225a26da7690a657b885c06642f356b85ad4c1d61790a5f0b21897803874b336",
+    "WORK_LOG.md": "1a68f30706683430cee024270ff7721557dcf0293f5d79b38d485de3ccc88869"
+  },
+  "approval_reason": "Record evidence-backed XAML parity corrections after per-type REA method and field inventory.",
+  "before": {
+    "CHECKPOINT.json": "f61580d1c0fa53c5fc59a7bf68464d13b405c7a7f82bc1df08a38c44cf2debc0",
+    "MEMORY_SNAPSHOT.md": "3167462878d4b1b7d081f4e9c3de210f81b1964bcff848e6ac13949ceb4d0ca5",
+    "STATE.json": "8cbe7bd82087583cda46f8d706d0583ab986cadf0a9835146e401bcda53f2325",
+    "WORK_LOG.md": "5768be35a53f54195cec0bd06029ff1bf8085e6f0c768dbe6e3b3a5d04b6c01c"
+  },
+  "created_at": "2026-12-03T18:55:42+07:00",
+  "event_id": "ha-lat-baml-parity-20261203",
+  "finished_at": "2026-12-03T18:55:42+07:00",
+  "status": "COMMITTED",
+  "token": "8cfd3bb8757044fd829e35d388e2330a"
+}

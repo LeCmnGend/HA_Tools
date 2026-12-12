@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "89cf1f76193bb8d5c8cb23c6515cfd612476d1316944f2b417cb38ac52a62c3a",
+    "MEMORY_SNAPSHOT.md": "561069632526c839128500d72d3c2cb4c37879ef7a696bea00b867ab7fd674d6",
+    "STATE.json": "e53bca1aca7f9c8ade0d92f058d0dc8926021ab99606653a92b693926585a356",
+    "WORK_LOG.md": "3915248f1d91074ef067349b9cdd9d2bdc3e7ebc77163c6df30778093bec676c"
+  },
+  "approval_reason": "Correct statistics provenance immediately after same-artifact stub evidence",
+  "before": {
+    "CHECKPOINT.json": "aeba09f16b98bf773f0e8219c5dd8e532c20016f712bfb97f141f0500ba6e667",
+    "MEMORY_SNAPSHOT.md": "df4101ad86b1f4e27492b48d1283a922bf18cd8d5775a9fef3d34748b0baf4e8",
+    "STATE.json": "aae3f83b9ed05676250cc2eaa28d4177387150a3d100eec71a89339aa2a7021f",
+    "WORK_LOG.md": "a6ac616ecd934d2a5a385baf7a8c6e43e047e856f02d1af18b415e0c11fb9c63"
+  },
+  "created_at": "2026-12-12T18:09:35+07:00",
+  "event_id": "ha-lat-statistics-provenance-correction-20261212",
+  "finished_at": "2026-12-12T18:09:35+07:00",
+  "status": "COMMITTED",
+  "token": "a770478847e646ada55766c495993efd"
+}

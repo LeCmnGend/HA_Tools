@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "11093dc67ebf86a24b610e3a181b09793e8f069e248dd94d0f2cc910bb9357c7",
+    "MEMORY_SNAPSHOT.md": "09ef0bc17a3c797c4fadab28ca8e4aa3f7e66ab150cf5d44598221ee10520eba",
+    "STATE.json": "f296af5152e8023695eb034b6c074bf29ccea807b52ee6253da98210e760c5b4",
+    "WORK_LOG.md": "735d019154781d055247537f8db37aca24d3c014ce0f114a126a1e544a41daa3"
+  },
+  "approval_reason": "REA type set, BAML host placement, source parity correction, XML validation, and tool AST check reviewed",
+  "before": {
+    "CHECKPOINT.json": "9baa520ac87d5862cc86562af6320240b4d23aa694206db07b360a96afc90acb",
+    "MEMORY_SNAPSHOT.md": "e717e547bdde603cd3b88a99dc21c01cbef4d4dd229716c9ed8d8dc0673637b2",
+    "STATE.json": "5d451f40ed635fd8006265cd37159c6614333357190c356155c8b3323d18932f",
+    "WORK_LOG.md": "591dd58c6c9750dd7af4659bea7b9a1c9a5cc76dc69697723f437331dd56d66c"
+  },
+  "created_at": "2026-12-03T18:40:46+07:00",
+  "event_id": "ha-lat-ui-boundary-20261203",
+  "finished_at": "2026-12-03T18:40:46+07:00",
+  "status": "COMMITTED",
+  "token": "6f47bdfaca3a4a51a3f4473476a70eb4"
+}

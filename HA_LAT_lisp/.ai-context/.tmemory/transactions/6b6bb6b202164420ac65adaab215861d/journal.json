@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "8dbf410852588dec757b6192165e06f221f2b7eba8377c677b4eb19b08cf59ed",
+    "MEMORY_SNAPSHOT.md": "d3f284e2f77385710c3fedd8ada6b2e6ddf9e99efa5613d5fc7b4966ff0350a3",
+    "STATE.json": "a05b421c7969b61f28719daf2a51970867feba7260f65219a3dfd3d1313edfed",
+    "WORK_LOG.md": "b7cf1e2b06bf3a0dcffa1907a9cf4b4287ded8bdf3ef5f8a06c3f0055ceb9663"
+  },
+  "approval_reason": "Connect the evidence-backed application-relative help launch while preserving the unresolved encrypted filename and fail-closed behavior.",
+  "before": {
+    "CHECKPOINT.json": "06366bdfada1e7c12d35716b75815278946e699c5479cca47db996f64b383442",
+    "MEMORY_SNAPSHOT.md": "6196824ec7e859c76c5a514c87465f35ae0477d4cd6c1379ce10478f1c17d323",
+    "STATE.json": "0d1aa8ca31bb2d830bb8f96f4fcf56453e77494f4b92ee92b1a5c7a071ed1219",
+    "WORK_LOG.md": "a6f359c0d81245c72aef57fcf1125c52ca0c5b4f5ceadd59af889f27dfa2b6f0"
+  },
+  "created_at": "2026-12-12T17:11:29+07:00",
+  "event_id": "ha-lat-help-launch-bounded-route-20261212",
+  "finished_at": "2026-12-12T17:11:29+07:00",
+  "status": "COMMITTED",
+  "token": "6b6bb6b202164420ac65adaab215861d"
+}

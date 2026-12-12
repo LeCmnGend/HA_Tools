@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "1efeccbfb44aa55810c5081ad1852206e28c37f0b8f7a422b496a1e0fd27c97a",
+    "MEMORY_SNAPSHOT.md": "40d41c70d77d9d54bf4d70bc571fde45abbcf65240410d067a8fd65d2b99f1e6",
+    "STATE.json": "65b1086d48f6da7db7f3e7f34980baa02adfd9c1f77b30933dfcc629bb20e260",
+    "WORK_LOG.md": "3f889e08c58add355aab776e65759ee6f8316654fb556a834dce182f8d60fe97"
+  },
+  "approval_reason": "Preserve legacy achievements while preventing removed UI modes from being reintroduced by later clients.",
+  "before": {
+    "CHECKPOINT.json": "d2fe45bcd45019a0642af3d168e244aec4b9d1557ae769ad08404d79a1f6b54f",
+    "MEMORY_SNAPSHOT.md": "35d8c21977205b8f59d19f0f7182d6c15e804376e698a316d80eaaab66df6604",
+    "STATE.json": "90735cc7e28be9a7448fee6a2c3de474b0bf96fff8ca28ab7522bbb50901579a",
+    "WORK_LOG.md": "8db7e4cfa75b84b54ebb0359b67e98befaa14269c1cd75dc1162e1ac33b0a693"
+  },
+  "created_at": "2026-12-12T18:20:40+07:00",
+  "event_id": "ha-lat-legacy-block-line-scope-note-20261212",
+  "finished_at": "2026-12-12T18:20:40+07:00",
+  "status": "COMMITTED",
+  "token": "23aef01ec4d644ccb21ace64b7712ec1"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "294d26d8183bcfade42e314ac3e551834f50698e9445657ba515dabe452633e1",
+    "MEMORY_SNAPSHOT.md": "17c3d11b97ee05001fd47cbc48457c8096cbe7af524c741325ff10100f9f031e",
+    "STATE.json": "a4e20dc5970eaa3187a8aa68affaec126341e90ef1d3e6b8feeb5d5699c5d476",
+    "WORK_LOG.md": "9d66fd26bf0d012f479ac3b5d8c72c3824c4d54c4b8520141a7c4c63d10aa454"
+  },
+  "approval_reason": "Build and verify LAT AutoLISP loader for both target frameworks",
+  "before": {
+    "CHECKPOINT.json": "0c3eab809e7279a646d8c42bbb957a537cd3ad038d1bea5b7737e570670ccb34",
+    "MEMORY_SNAPSHOT.md": "7899556cfe85ff2a5d7ca80e05d7655d2fb4e9789ecaa6d3b7902b0cb79b9a78",
+    "STATE.json": "b49aad70c219af80dc2632deb9db6be7ab2da94739b69ebd7a87c205d2e370ee",
+    "WORK_LOG.md": "c907109b6113104b3da22cf2a19d8764b5d9bd3235d9c62ffd9719257bffb83d"
+  },
+  "created_at": "2026-12-03T17:33:14+07:00",
+  "event_id": "ha-lat-lsp-build-20261203",
+  "finished_at": "2026-12-03T17:33:14+07:00",
+  "status": "COMMITTED",
+  "token": "8c92f924d83d4ba995ba069cdc6a041a"
+}

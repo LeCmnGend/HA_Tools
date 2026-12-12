@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3d5ab1c790a7f282b73ad17fadc49e504498105693cf88b5fc442a2b72f99bda",
+    "MEMORY_SNAPSHOT.md": "4c5afe21d16c4951c505f1cc7c30f6b7ef62879b41fedf51a25e74ef43c6b9c8",
+    "STATE.json": "17a1e7fb67c3816aa3f762b709393e22498869be1bb308372f7e02962cdf97e3",
+    "WORK_LOG.md": "cf8d7fb454da8509b74e303db47d0721647086832775b3cd593fd2eab326ab0d"
+  },
+  "approval_reason": "Reconcile LAT image and Excel resources into the shared HA_TOOLS resource tree",
+  "before": {
+    "CHECKPOINT.json": "294d26d8183bcfade42e314ac3e551834f50698e9445657ba515dabe452633e1",
+    "MEMORY_SNAPSHOT.md": "17c3d11b97ee05001fd47cbc48457c8096cbe7af524c741325ff10100f9f031e",
+    "STATE.json": "a4e20dc5970eaa3187a8aa68affaec126341e90ef1d3e6b8feeb5d5699c5d476",
+    "WORK_LOG.md": "9d66fd26bf0d012f479ac3b5d8c72c3824c4d54c4b8520141a7c4c63d10aa454"
+  },
+  "created_at": "2026-12-03T17:33:42+07:00",
+  "event_id": "ha-lat-resources-sync-20261203",
+  "finished_at": "2026-12-03T17:33:42+07:00",
+  "status": "COMMITTED",
+  "token": "eed07bb8b9a14e6eb4ad193880647ffb"
+}

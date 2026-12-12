@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "25583a79be809cc15de4ef696cf6224cc9ae3bc602c5b0b19ad2d00e7989bbd7",
+    "MEMORY_SNAPSHOT.md": "235a9227d95712409e89713fef4e3b6d8a9b009d89ca71d49a89fa2698b6d6e0",
+    "STATE.json": "5f5ee6564096a7c3c9a40242faa95f563613db204e3de5b44e3b39f1b4705cb9",
+    "WORK_LOG.md": "28f146a0b9e57d81780ba5ce7089bb21bc8e340d5bed864734c04b2113ab14cd"
+  },
+  "approval_reason": "Final static report line reviewed after source verification",
+  "before": {
+    "CHECKPOINT.json": "b07a4a53db496109ead41585865160825fbc855764ea8a749fb5c2c053d3c6a9",
+    "MEMORY_SNAPSHOT.md": "02702606a46895e0334ef3b151a02ad99fef3931f2a2188ee339e9e61d587e01",
+    "STATE.json": "2cb5a62758c536054f853704380bd0bd3171c28075372d16caaef29d8b5c4058",
+    "WORK_LOG.md": "8d753fb41652755109a71fca3875e59984c63b740097d5e154c18e577f31799b"
+  },
+  "created_at": "2026-12-03T18:34:25+07:00",
+  "event_id": "ha-lat-report-final-20261203",
+  "finished_at": "2026-12-03T18:34:25+07:00",
+  "status": "COMMITTED",
+  "token": "6542bc3eb6f74db8b281393beb2351e3"
+}

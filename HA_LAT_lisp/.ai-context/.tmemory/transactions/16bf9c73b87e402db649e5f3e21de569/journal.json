@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "eef24b7d5dd09bbe3916853aa4ef380f3896f3b76adce5f9b031736826625d28",
+    "MEMORY_SNAPSHOT.md": "340242bef8e0931eda814c2a36ab7634cae309f0d290e46205a4e3ea282e5acf",
+    "STATE.json": "d7fe81d75d586e2c63940fff609905a878771a211c36b421df26adbd57dfcd9c",
+    "WORK_LOG.md": "97fe1fb95e88297f8e9843100c5f37dde69873ead5ae332c67fc109aef586512"
+  },
+  "approval_reason": "Record the canonical shared denoise verification performed during the final static LAT inventory pass.",
+  "before": {
+    "CHECKPOINT.json": "ef47bbe17a2f82cb48509dff043a69e9ada0f21c9e46b485a64ba668d33a9b14",
+    "MEMORY_SNAPSHOT.md": "27cfc650951eaa39442b2560ad641700f31a553d8fca90ad4a4e30a376bb40d9",
+    "STATE.json": "e1eab71721b2352113b2f9d209a05ac4f0eb608a3c4888233fc490cfa2bac5cf",
+    "WORK_LOG.md": "0df8ceb2195361ba5eeb2d2874ed148e53fc644afb442d387e82c877cb7c3d43"
+  },
+  "created_at": "2026-12-03T19:00:37+07:00",
+  "event_id": "ha-lat-common-denoise-check-20261203",
+  "finished_at": "2026-12-03T19:00:37+07:00",
+  "status": "COMMITTED",
+  "token": "16bf9c73b87e402db649e5f3e21de569"
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "6e28dcaaef266e5539ce46aaeec7935aae836beafb495548ea1c1c926db1f7b8",
+    "MEMORY_SNAPSHOT.md": "43fa71a493de152b39469b60113867e069fe9af2958576b28c23e438f6f310c6",
+    "STATE.json": "b9f4db84b2fef76e0ed9822ac0dbb2b165bfacadb460079b0e76db04312cc6a1",
+    "WORK_LOG.md": "ede9b98b416fd38ec0c0cb472e6b7f67b1ac0ddadd2e14d70db4f0105cd389f6"
+  },
+  "approval_reason": "REA evidence id captured for current artifact conflict",
+  "before": {
+    "CHECKPOINT.json": "3617ddf616a36dad9362ffd851695e52ac18bf7d32fbee78cd5730429934924b",
+    "MEMORY_SNAPSHOT.md": "f3d083f94d2785fc834f7e09e9e499b7ed223509ddb419962b071413fcd82d61",
+    "STATE.json": "39bf61fc1af31a0888a0a2bc9a9518fa7ef5a716a555ff59e27b003771a2342c",
+    "WORK_LOG.md": "ed714feca30506719e5800984b8ce44a65490f1230b1a2831e678293bc11acee"
+  },
+  "created_at": "2026-12-03T17:49:24+07:00",
+  "event_id": "ha-lat-current-artifact-evidence-id-20261203",
+  "finished_at": "2026-12-03T17:49:24+07:00",
+  "status": "COMMITTED",
+  "token": "756df35bbf8949c5a1369c188ea068bb"
+}

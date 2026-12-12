@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "19a68a6481a83cd05f43b8c203cca2dd20a127e858166f36b889a71f4c18f276",
+    "MEMORY_SNAPSHOT.md": "c014094aa062e378036d70134e7d6f315dca64e6d9ac03a6ca6e2f54b5d88f97",
+    "STATE.json": "04d6b8cbbd2cd025097078ba24bf7bb16ea6f9faacfac9fa2bf31a57700b1395",
+    "WORK_LOG.md": "a09862e65050cb400cf2e7adc3e1fe78e1e8213edfa7e9e5c4d08b9c64ec5d30"
+  },
+  "approval_reason": "Align LAT project build with RCB net10 target and fix missing resource paths",
+  "before": {
+    "CHECKPOINT.json": "701301141a6f7e3ab07a0259f6d9abd2bedb36e5214e76cec8b06191a5b366b4",
+    "MEMORY_SNAPSHOT.md": "5f73607706127dbe14aa21addde92fd155d5242db6bd23faec15180ac20d5375",
+    "STATE.json": "27acdf72f00a4bc2fba88bbcdf5878943704fb2a06d7a3e8d0a66c4c9aa32a67",
+    "WORK_LOG.md": "a99344ef31ace6ec08f3cddca25f37d04ba3a96c399a1f86880c3c51647823f9"
+  },
+  "created_at": "2026-12-03T17:31:20+07:00",
+  "event_id": "ha-lat-net10-build-20261203",
+  "finished_at": "2026-12-03T17:31:20+07:00",
+  "status": "COMMITTED",
+  "token": "14a508b0e6de4715b0bd458fdeda571e"
+}

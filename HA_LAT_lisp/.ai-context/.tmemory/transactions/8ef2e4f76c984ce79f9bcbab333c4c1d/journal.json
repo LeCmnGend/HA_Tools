@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "b75ff33d930cd12c923fbe143013e24fc1735392f5b550a96001e5d244701ecc",
+    "MEMORY_SNAPSHOT.md": "c54174007c8995a7c931e9162735be1b128c3dc622933253ec88a64b6c58cb87",
+    "STATE.json": "83e0c452f155c317a3d59ce8d52158aa20730c368ffe04cc32f6a85df0216d70",
+    "WORK_LOG.md": "714b85902f6410715ee1843d2fed3abbb83c602fd72aefc06cd3b0900e5cfe3b"
+  },
+  "approval_reason": "User corrected that their assumptions with evidence must be retained; preserved the call-plan assumption and separated it from unproven helper return values.",
+  "before": {
+    "CHECKPOINT.json": "3a0fdcffd5d23eb6f543334344295d3773b695478d829e5d5cdd6fbee4942f6e",
+    "MEMORY_SNAPSHOT.md": "e7f20c39c22c56a55ab2232d769e1a991715642bc3cecafc8ae0025c1652d2f2",
+    "STATE.json": "1a940d140753e0af61bb965a3cd00731fae1faf01da65144bd57e66ba4ab018c",
+    "WORK_LOG.md": "ef7d606ced948451497aaf146bc6f9d07f5dfae0bd83592346b99ac693b4309c"
+  },
+  "created_at": "2026-12-12T16:49:33+07:00",
+  "event_id": "ha-lat-assumption-retention-correction-20261212",
+  "finished_at": "2026-12-12T16:49:33+07:00",
+  "status": "COMMITTED",
+  "token": "8ef2e4f76c984ce79f9bcbab333c4c1d"
+}

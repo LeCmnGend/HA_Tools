@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3617ddf616a36dad9362ffd851695e52ac18bf7d32fbee78cd5730429934924b",
+    "MEMORY_SNAPSHOT.md": "f3d083f94d2785fc834f7e09e9e499b7ed223509ddb419962b071413fcd82d61",
+    "STATE.json": "39bf61fc1af31a0888a0a2bc9a9518fa7ef5a716a555ff59e27b003771a2342c",
+    "WORK_LOG.md": "ed714feca30506719e5800984b8ce44a65490f1230b1a2831e678293bc11acee"
+  },
+  "approval_reason": "REA file-backed inspection of current DSG artifact; independent HA_CTK bridge review",
+  "before": {
+    "CHECKPOINT.json": "47d4b91c3b41f313322614d8d62d34bf18edda212233f756eb45b0046cfc851a",
+    "MEMORY_SNAPSHOT.md": "624f51f6268e3b64c0e30476d6d9991860774bdefc71d95443103baaad346243",
+    "STATE.json": "bc697418ac3281bf0dd140f11d77dcdbf63b0085ca7e16331f049115b633b357",
+    "WORK_LOG.md": "0b8c9659c4d972eb612dce03081acb45a4810c5af270cbb2a1cfb4c0935de1d9"
+  },
+  "created_at": "2026-12-03T17:48:35+07:00",
+  "event_id": "ha-lat-current-artifact-conflict-20261203b",
+  "finished_at": "2026-12-03T17:48:35+07:00",
+  "status": "COMMITTED",
+  "token": "dfed10065089440d84d8e4f26487ea01"
+}
