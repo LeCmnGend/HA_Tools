@@ -1,0 +1,21 @@
+{
+  "actor": "codex",
+  "after": {
+    "CHECKPOINT.json": "3d1a423e6d62bc30827380411670948a94b3915b0d5e852bb4f974f830b357d2",
+    "MEMORY_SNAPSHOT.md": "7dfe81504d05b35e02372ef78347b8958ccbf913d4994f3b7ee8d2ab633c1410",
+    "STATE.json": "96909753146620e12ef93732ee02ae4b0764b00ac1d32c94def3e9b721c25eb3",
+    "WORK_LOG.md": "5b65dc1c621587d09ba12503c17f7c4b401c65cd1ba31c2dabbcf1bd9fdaf922"
+  },
+  "approval_reason": "Original BAML and CAD UI observations reviewed",
+  "before": {
+    "CHECKPOINT.json": "b032cb3c7fcbf16df1b83e3b90d856e770e195e6e25f0e507ecea61e6f077519",
+    "MEMORY_SNAPSHOT.md": "ca409b7ac3c3b7f04ab2cd6f9e8a8f4201d20ba9eaba658bbdb45a79423a3238",
+    "STATE.json": "77ded819ca92c98646e18339fffd702c9f138f9b634a0c8a95771dc7aed25376",
+    "WORK_LOG.md": "c6e0a25f820f2b442805cce2c0d27b283226d6892982527f9260273a817095e4"
+  },
+  "created_at": "2026-12-12T19:09:15+07:00",
+  "event_id": "ha-lat-wpf-window-host-ui-test-20261212",
+  "finished_at": "2026-12-12T19:09:15+07:00",
+  "status": "COMMITTED",
+  "token": "2465c98311324fe5ba1212c4decc08e4"
+}

@@ -11,10 +11,6 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using AcApplication = Autodesk.AutoCAD.ApplicationServices.Application;
-using System.Windows.Forms.Integration;
-using AcDockSides = Autodesk.AutoCAD.Windows.DockSides;
-using AcPaletteSet = Autodesk.AutoCAD.Windows.PaletteSet;
-using AcPaletteSetStateEventArgs = Autodesk.AutoCAD.Windows.PaletteSetStateEventArgs;
 
 namespace HA_LAT
 {
@@ -36,8 +32,7 @@ namespace HA_LAT
 
         internal static DrawInput PendingDrawInput { get; private set; }
         private static LatMainWindow current;
-        private static AcPaletteSet palette;
-        private static ElementHost paletteHost;
+        private static Window hostWindow;
         private LatElementType selectedType = LatElementType.Lintel;
         private string configPath;
 
@@ -54,10 +49,6 @@ namespace HA_LAT
         {
             if (e.GetPosition(borMain).Y <= 26 && e.ButtonState == MouseButtonState.Pressed)
             {
-                // The port is a UserControl hosted by AutoCAD PaletteSet, not
-                // the original WPF Window. DragMove is valid only when a WPF
-                // Window actually owns this control; PaletteSet owns the
-                // normal docking/drag surface.
                 Window host = Window.GetWindow(this);
                 if (host != null) host.DragMove();
             }
@@ -65,12 +56,7 @@ namespace HA_LAT
 
         private void btnHuy_Click(object sender, RoutedEventArgs e)
         {
-            if (palette != null)
-            {
-                palette.Visible = false;
-                return;
-            }
-            Visibility = Visibility.Collapsed;
+            hostWindow?.Close();
         }
 
         private void btnOK_Click(object sender, RoutedEventArgs e)
@@ -278,39 +264,34 @@ namespace HA_LAT
 
         internal static void ShowWindow()
         {
-            if (palette != null)
+            if (hostWindow != null)
             {
-                palette.Visible = true;
+                hostWindow.Activate();
                 return;
             }
             var window = new LatMainWindow();
             current = window;
-            paletteHost = new ElementHost
+            // ASSUMPTION: AutoCAD modeless hosting connects the original WPF
+            // Window layout; the protected original show method remains unknown.
+            hostWindow = new Window
             {
-                Dock = System.Windows.Forms.DockStyle.Fill,
-                Child = window
+                Title = "Triển khai Lanh Tô",
+                Width = 320,
+                Height = 780,
+                Left = 25,
+                Top = 175,
+                WindowStartupLocation = WindowStartupLocation.Manual,
+                WindowStyle = WindowStyle.None,
+                AllowsTransparency = true,
+                Background = Brushes.Transparent,
+                Content = window
             };
-            palette = new AcPaletteSet("HA_LAT")
+            hostWindow.Closed += (sender, args) =>
             {
-                DockEnabled = AcDockSides.Left | AcDockSides.Right,
-                Dock = AcDockSides.Left,
-                Size = new System.Drawing.Size(320, 780)
-            };
-            palette.Add("Triển khai Lanh Tô", paletteHost);
-            palette.StateChanged += Palette_StateChanged;
-            palette.Visible = true;
-        }
-
-        private static void Palette_StateChanged(object sender, AcPaletteSetStateEventArgs e)
-        {
-            if (palette != null && !palette.Visible)
-            {
-                palette.StateChanged -= Palette_StateChanged;
-                paletteHost?.Dispose();
-                paletteHost = null;
-                palette = null;
+                hostWindow = null;
                 current = null;
-            }
+            };
+            AcApplication.ShowModelessWindow(hostWindow);
         }
 
         private void DispatchDrawMode()
